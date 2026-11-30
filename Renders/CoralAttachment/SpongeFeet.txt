@@ -1,0 +1,3 @@
+Individual sponge stems fitted and base rings checked: 665
+Unique terrain-fitted meshes: 133
+All base-ring vertices checked together after saving; embedded 35mm into the visual substrate. No support planes added.
