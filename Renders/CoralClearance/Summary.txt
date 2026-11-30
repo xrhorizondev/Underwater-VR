@@ -1,0 +1,4 @@
+Colonies checked: 1116
+Adjusted: 54
+Unresolved: 0
+Spacing uses conservative bounds with 10cm padding. Rock clearance uses visual mesh raycasts with 12mm attachment overlap. Scans sampled up to 1600 vertices.

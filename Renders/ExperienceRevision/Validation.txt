@@ -1,0 +1,6 @@
+Five original sound-design clips: decoded, non-silent, unclipped.
+Movement audio: silence at rest/menu, increases with movement, suppresses tracking/teleport jumps.
+Bubble source: non-looping, starts only after successful visible emission; particle budget <=64.
+Exactly one creature fact card with backing after switching; no duplicate diver caption.
+Blue palm material and hand pose visibility passed. Scene collision checks passed.
+Editor validation; headset listening/performance not measured.
