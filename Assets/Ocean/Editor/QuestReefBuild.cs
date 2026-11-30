@@ -37,6 +37,8 @@ public class QuestReefBuild : IProcessSceneWithReport {
   var rockMeshes=new System.Collections.Generic.Dictionary<Mesh,Mesh>();
   foreach(var filter in UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsSortMode.None)){
    if(filter.name!="Porous reef outcrop"&&filter.name!="Eroded arch voussoir")continue;
+   // Baked visibility depends on the authored occluder silhouette.
+   if(GameObjectUtility.AreStaticEditorFlagsSet(filter.gameObject,StaticEditorFlags.OccluderStatic))continue;
    var full=filter.sharedMesh;
    if(!rockMeshes.TryGetValue(full,out var lighter)){
     if(!int.TryParse(full.name.Replace("Limestone_",""),out int variant))variant=rockMeshes.Count;

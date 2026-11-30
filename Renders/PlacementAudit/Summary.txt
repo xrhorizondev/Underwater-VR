@@ -1,0 +1,5 @@
+Scenery objects / individual batched pieces checked: 16566
+Floating objects / grass blades lowered in this pass: 0
+Pieces requiring further review: 0
+Tolerance: 0.04m. Standalone coral colonies checked as a whole; batches checked per connected island. Arches preserved.
+Combined repair: 58 standalone scenery objects and 1,105 individual grass blades grounded. Final repeat audit: 0 floating / unsupported flagged pieces; Unity exit 0. Scene collision and hand shader / pose checks passed. Only intended positions, grass mesh references and LOD bounds merged back.

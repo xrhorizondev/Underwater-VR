@@ -7,7 +7,7 @@ public class Diver:MonoBehaviour {
  ReefContactFeedback contactFeedback;float nextCaution,nextContact;
  public bool MenuOpen=>menu;
  public bool GrabRequested {get;private set;}
- bool headingAligned;readonly System.Collections.Generic.List<XRInputSubsystem> trackingSystems=new System.Collections.Generic.List<XRInputSubsystem>();
+ bool headingAligned,spawnAligned;Vector3 startingEye;readonly System.Collections.Generic.List<XRInputSubsystem> trackingSystems=new System.Collections.Generic.List<XRInputSubsystem>();
  public Vector3 controllerHandPosition=Vector3.zero;
  public Vector3 controllerHandRotation=Vector3.zero;
  public bool showDiverBody=false,showMaskRim=false;
@@ -17,7 +17,7 @@ public class Diver:MonoBehaviour {
  public Vector3 RightFingertip=>rightGlove?rightGlove.FingertipPosition:RightPalm;
  public bool VoicePlaying=>voice&&voice.isPlaying;
  public bool ShowCreatureFacts=true;bool previousFactToggle;public bool currentAssist=true,consequences=true;Transform left,right;Vector3 velocity,previousLeft,previousRight;float idle,captionUntil;string caption="";int menuZone;float nextMenuStep;bool previousBack,previousMenuSelect;bool menu=true,previousMenu,previousTeleport,xrStarted;float yaw,pitch;AudioSource voice;Camera cam;TextMesh headsetCaption;
- void Start(){lifeCache=FindObjectsByType<SeaLife>(FindObjectsSortMode.None);atmosphereCache=FindFirstObjectByType<ReefAtmosphere>();Instance=this;Head=transform.Find("Head");motor=GetComponent<DiverCollisionMotor>();if(!motor)motor=gameObject.AddComponent<DiverCollisionMotor>();motor.Initialize();cam=Head.GetComponent<Camera>();voice=Head.gameObject.AddComponent<AudioSource>();voice.spatialBlend=0;
+ void Start(){lifeCache=FindObjectsByType<SeaLife>(FindObjectsSortMode.None);atmosphereCache=FindFirstObjectByType<ReefAtmosphere>();Instance=this;Head=transform.Find("Head");startingEye=Head.position;motor=GetComponent<DiverCollisionMotor>();if(!motor)motor=gameObject.AddComponent<DiverCollisionMotor>();motor.Initialize();cam=Head.GetComponent<Camera>();voice=Head.gameObject.AddComponent<AudioSource>();voice.spatialBlend=0;
  if(PlayerPrefs.GetInt("DiveHandFitVersion",0)!=4){controllerHandPosition=Vector3.zero;controllerHandRotation=Vector3.zero;}else controllerHandPosition=new Vector3(PlayerPrefs.GetFloat("DiveHandX",controllerHandPosition.x),PlayerPrefs.GetFloat("DiveHandY",controllerHandPosition.y),PlayerPrefs.GetFloat("DiveHandZ",controllerHandPosition.z));if(PlayerPrefs.GetInt("DiveHandFitVersion",0)==4)controllerHandRotation=new Vector3(PlayerPrefs.GetFloat("DiveHandPitch",controllerHandRotation.x),PlayerPrefs.GetFloat("DiveHandYaw",controllerHandRotation.y),controllerHandRotation.z);
  leftGlove=ScubaGlove.Create(transform,true);rightGlove=ScubaGlove.Create(transform,false);left=leftGlove.transform;right=rightGlove.transform;leftGlove.SetControllerFit(controllerHandPosition,controllerHandRotation,true);rightGlove.SetControllerFit(controllerHandPosition,controllerHandRotation,false);
  // The player rig renders only tracked hands; no torso, straps or mask.
@@ -85,7 +85,7 @@ public class Diver:MonoBehaviour {
  void ReleaseGrab(){ReleaseHand(leftGrab);ReleaseHand(rightGrab);}
  void OnEnable(){Application.onBeforeRender+=RefreshTrackedHands;SubsystemManager.GetSubsystems(trackingSystems);foreach(var system in trackingSystems)system.trackingOriginUpdated+=TrackingOriginUpdated;}
  void TrackingOriginUpdated(XRInputSubsystem system){headingAligned=false;}
- void AlignStartingHeading(InputDevice device){if(!headingAligned&&(!device.TryGetFeatureValue(CommonUsages.isTracked,out bool tracked)||tracked))headingAligned=motor.FaceHeading(Vector3.forward);}
+ void AlignStartingHeading(InputDevice device){if(device.TryGetFeatureValue(CommonUsages.isTracked,out bool tracked)&&!tracked)return;if(!spawnAligned){if(!motor.TryPlaceStartingHead(startingEye))return;spawnAligned=true;velocity=Vector3.zero;}if(!headingAligned)headingAligned=motor.FaceHeading(Vector3.forward);}
  void RefreshTrackedHands(){
   if(!Head||!left||!right)return;var h=InputDevices.GetDeviceAtXRNode(XRNode.Head);if(!h.isValid)return;
   if(h.TryGetFeatureValue(CommonUsages.devicePosition,out Vector3 p))Head.localPosition=p;if(h.TryGetFeatureValue(CommonUsages.deviceRotation,out Quaternion q)){Head.localRotation=q;AlignStartingHeading(h);}
@@ -98,6 +98,7 @@ public class Diver:MonoBehaviour {
  void OnDisable(){Application.onBeforeRender-=RefreshTrackedHands;foreach(var system in trackingSystems)system.trackingOriginUpdated-=TrackingOriginUpdated;trackingSystems.Clear();ReleaseGrab();} void Track(InputDevice d,Transform t){bool tracked=d.isValid&&(!d.TryGetFeatureValue(CommonUsages.isTracked,out bool isTracked)||isTracked);t.gameObject.SetActive(tracked);if(!tracked)return;if(d.TryGetFeatureValue(CommonUsages.devicePosition,out Vector3 p))t.localPosition=p;if(d.TryGetFeatureValue(CommonUsages.deviceRotation,out Quaternion q))t.localRotation=q;}
  public float DistanceToHands(Vector3 p)=>Mathf.Min(Vector3.Distance(LeftPalm,p),Vector3.Distance(RightPalm,p));
  public void Say(string text,AudioClip clip){caption=text;captionUntil=Time.time+3;if(clip)voice.PlayOneShot(clip);}
+ public void NarrateCreature(AudioClip clip){if(clip&&voice)voice.PlayOneShot(clip);}
  public bool TryCaution(string text,AudioClip clip){if(menu||Time.time<nextCaution)return false;nextCaution=Time.time+Mathf.Max(3,clip?clip.length:0);Say(text,clip);return true;}
  public void Hurt(AudioClip clip,bool leftHand=false){if(!consequences||menu||Time.time<nextContact)return;nextContact=Time.time+1;if(voice)voice.Stop();contactFeedback?.Pulse();Say("Whoa.",clip);var device=InputDevices.GetDeviceAtXRNode(leftHand?XRNode.LeftHand:XRNode.RightHand);if(device.TryGetHapticCapabilities(out var capabilities)&&capabilities.supportsImpulse)device.SendHapticImpulse(0,.25f,.12f);}
  void TeleportRay(){if(Physics.Raycast(Head.position,Head.forward,out RaycastHit hit,12)&&hit.collider.GetComponent<TeleportShell>()){if(motor.TryTeleport(hit.point+Vector3.up*.15f)){velocity=Vector3.zero;GetComponent<ReefSoundscape>()?.Cue(true);}else Say("That landing spot is obstructed.",null);}}
@@ -105,6 +106,7 @@ public class Diver:MonoBehaviour {
   var clip=Resources.Load<AudioClip>("ReefBreathing");if(!clip){Debug.LogError("Missing baked ReefBreathing audio. Run Underwater/Apply side boundaries and bake startup audio.");return;}var sound=new GameObject("Regulator breathing and water ambience");sound.transform.SetParent(Head,false);var a=sound.AddComponent<AudioSource>();a.clip=clip;a.loop=true;a.volume=.45f;a.spatialBlend=0;var filter=sound.AddComponent<AudioLowPassFilter>();filter.cutoffFrequency=1100;a.Play();
  }
  void OnGUI(){
+ if(UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.Head).isValid)return;
  if(Time.time<captionUntil)GUI.Box(new Rect(Screen.width/2-230,Screen.height-95,460,42),caption);
  if(!menu)return;GUILayout.BeginArea(new Rect(24,24,430,650),GUI.skin.box);GUILayout.Label("UNDERWATER EXPLORATION");GUILayout.Label(Namesafe());GUILayout.Space(10);GUILayout.Label("WASD swim • Q / E descend / ascend\nHold right mouse to look • Left mouse: scoop fish / touch moray\nT: gaze at a shell to teleport • Esc: menu\nVR: left stick swim • either grip: hold fish • both grips: paddle\nRight primary button: gaze teleport");if(GUILayout.Button("Back / Continue diving"))SetMenu(false);currentAssist=GUILayout.Toggle(currentAssist,"Gentle current after 20 seconds idle");consequences=GUILayout.Toggle(consequences,"Enable contact consequences");ShowCreatureFacts=GUILayout.Toggle(ShowCreatureFacts,"Optional creature facts and narration");GUILayout.Label("Explore a habitat");for(int i=0;i<8;i++){int zone=i;if(GUILayout.Button(OceanWorld.Names[i])){if(motor.TryTeleport(OceanWorld.Centers[zone])){velocity=Vector3.zero;menu=false;}else Say("That landing spot is obstructed.",null);}}GUILayout.EndArea();}
  string Namesafe()=>OceanWorld.Names[Zone];

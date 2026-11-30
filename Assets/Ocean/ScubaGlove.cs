@@ -92,7 +92,8 @@ namespace Underwater {
             tipHold=hold[tip];mesh.AddBlendShapeFrame("Fish hold",100,hold,null,null);
             skin=visual.gameObject.AddComponent<SkinnedMeshRenderer>();
             skin.sharedMesh=mesh;skin.localBounds=new Bounds(Vector3.zero,Vector3.one*.45f);
-            material=new Material(Resources.Load<Shader>("NeopreneGlove"));
+            var tropical=Resources.Load<Material>("TropicalDiveGlove");
+            material=tropical?new Material(tropical):new Material(Resources.Load<Shader>("NeopreneGlove"));
             skin.sharedMaterial=material;skin.shadowCastingMode=ShadowCastingMode.Off;
             skin.allowOcclusionWhenDynamic=false;skin.updateWhenOffscreen=true;
         }

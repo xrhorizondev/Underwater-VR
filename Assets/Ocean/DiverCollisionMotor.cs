@@ -36,5 +36,11 @@ public class DiverCollisionMotor:MonoBehaviour {
   if(Physics.CheckCapsule(center+Vector3.up*extent,center-Vector3.up*extent,controller.radius+.03f,DiverSolidMask,QueryTriggerInteraction.Ignore))return false;
   controller.enabled=false;transform.position=root;controller.enabled=true;previousLocal=head.localPosition;return true;
  }
+ // Anchor the first tracked eye pose to the authored view, independent of the
+ // headset's room origin or seated/standing tracking height.
+ public bool TryPlaceStartingHead(Vector3 eye){
+  if(!controller)Initialize();
+  return TryTeleport(new Vector3(eye.x,eye.y-head.localPosition.y,eye.z));
+ }
 }
 }

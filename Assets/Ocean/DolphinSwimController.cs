@@ -115,7 +115,7 @@ public sealed class DolphinSwimController:MonoBehaviour {
   body.Move(recoveryDirection*Mathf.Min(referenceSpeed*.2f,.2f)*dt);
  }
  public void StepVisual(float dt,float actualSpeed,float turnRate,Vector3? viewer=null){
- if(suppliedSwim){suppliedSwim.MatchTravel(actualSpeed,compactPatrol?compactSpeed:referenceSpeed);return;}
+ if(suppliedSwim){suppliedSwim.exactTravelSync=true;suppliedSwim.MatchTravel(actualSpeed,patrol?patrol.speed:compactPatrol?compactSpeed:referenceSpeed);return;}
  Initialize();finClock+=dt;float travel=Mathf.Clamp01(actualSpeed/referenceSpeed);finTravel=Mathf.MoveTowards(finTravel,travel,dt*.65f);
  // Keep a low-amplitude travelling wave during a glide, rather than freezing a bent tail.
  float moving=travel*Mathf.Lerp(.55f,1,drive);Effort=Mathf.MoveTowards(Effort,moving,dt*.8f);float rate=actualSpeed<.015f?0:Mathf.Clamp(.22f+actualSpeed/Mathf.Max(1,bodyLength*1.1f),.22f,.9f)*Mathf.Lerp(.72f,1,drive);StrokeRate=Mathf.MoveTowards(StrokeRate,rate,dt*.4f);StrokePhase+=dt*StrokeRate*Mathf.PI*2;
