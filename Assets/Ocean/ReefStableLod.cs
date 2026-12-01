@@ -27,18 +27,18 @@ public sealed class ReefStableLod:MonoBehaviour {
  public static void ConfigureCoral(LODGroup group){
   var lods=group.GetLODs();var s=group.transform.lossyScale;float size=group.size*Mathf.Max(Mathf.Abs(s.x),Mathf.Abs(s.y),Mathf.Abs(s.z));
   float margin=size*.5f;for(int i=0;i<lods.Length;i++){
-   float distance=i==lods.Length-1?90+margin:(i==0?10:24)+margin;
+   float distance=i==lods.Length-1?90+margin:(i==0?1.5f:i==1?4.5f:10)+margin;
    lods[i].screenRelativeTransitionHeight=Mathf.Clamp(size/(2*distance),.00001f,.95f);
    // Unity expresses width as a fraction of the whole screen-size interval.
    // A fixed 0.25 on LOD0 would start fading tiny corals at arm's length.
    float upper=i==0?1:lods[i-1].screenRelativeTransitionHeight;
-   lods[i].fadeTransitionWidth=Mathf.Clamp(lods[i].screenRelativeTransitionHeight*.2f/Mathf.Max(.00001f,upper-lods[i].screenRelativeTransitionHeight),.0001f,.5f);
+   lods[i].fadeTransitionWidth=Mathf.Clamp(lods[i].screenRelativeTransitionHeight*.08f/Mathf.Max(.00001f,upper-lods[i].screenRelativeTransitionHeight),.0001f,.25f);
   }
   group.SetLODs(lods);group.fadeMode=LODFadeMode.None;group.animateCrossFading=false;group.ForceLOD(-1);
  }
  void Start(){if(!readFadePreference)RefreshFadePreference();group=GetComponent<LODGroup>();coral=IsCoral(group);if(coral)ConfigureCoral(group);levels=group.GetLODs();if(!sharedCamera)sharedCamera=Camera.main;cameraView=sharedCamera;if(cameraView)viewer=cameraView.transform;next=Time.unscaledTime+(Mathf.Abs(GetHashCode())%120)*.001f;}
  public static bool NeedsCoralFade(LOD[] lods,float height){
-  for(int i=0;i<lods.Length;i++){float lower=lods[i].screenRelativeTransitionHeight;float upper=i==0?1:lods[i-1].screenRelativeTransitionHeight;float start=lower+(upper-lower)*lods[i].fadeTransitionWidth;if(height>=lower*.92f&&height<=start*1.08f)return true;}
+  for(int i=0;i<lods.Length;i++){float lower=lods[i].screenRelativeTransitionHeight;float upper=i==0?1:lods[i-1].screenRelativeTransitionHeight;float start=lower+(upper-lower)*lods[i].fadeTransitionWidth;float margin=(start-lower)*.1f;if(height>=lower-margin&&height<=start+margin)return true;}
   return false;
  }
  public int Choose(float height){if(levels==null){group=GetComponent<LODGroup>();levels=group.GetLODs();}int chosen=-1;for(int i=0;i<levels.Length;i++)if(height>=levels[i].screenRelativeTransitionHeight){chosen=i;break;}if(current==-2)return current=chosen;int previousRank=current<0?levels.Length:current,rank=chosen<0?levels.Length:chosen;if(rank>previousRank&&height>=levels[previousRank].screenRelativeTransitionHeight*(1-Hysteresis))return current;if(rank<previousRank&&height<levels[rank].screenRelativeTransitionHeight*(1+Hysteresis))return current;return current=chosen;}

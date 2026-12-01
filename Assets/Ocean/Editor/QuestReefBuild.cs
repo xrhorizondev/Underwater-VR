@@ -60,7 +60,7 @@ public class QuestReefBuild : IProcessSceneWithReport {
     if(r.name.StartsWith("Living coral |")){
      var full=r.GetComponent<MeshFilter>().sharedMesh;
      if(!distanceMeshes.TryGetValue(full,out var low)){
-      low=CoralDistanceMesh.Create(full);distanceMeshes.Add(full,low);
+      low=CoralDistanceMesh.Create(full,16);distanceMeshes.Add(full,low);
      }
      var child=new GameObject("Distant colony");
      child.transform.SetParent(r.transform,false);
@@ -73,7 +73,9 @@ public class QuestReefBuild : IProcessSceneWithReport {
      detail.RecalculateBounds();
      fullTriangles+=(long)full.GetIndexCount(0)/3;distanceTriangles+=(long)low.GetIndexCount(0)/3;
     }
-   }   r.shadowCastingMode=(r.name.StartsWith("Porous reef")||r.name.StartsWith("Eroded arch"))?ShadowCastingMode.On:ShadowCastingMode.Off;
+   }   bool reefShadow=r.name.StartsWith("Porous reef")||r.name.StartsWith("Eroded arch")||r.name.StartsWith("Living coral |")||r.name.StartsWith("Coral_")||r.name.StartsWith("CoralLow_")||r.name.StartsWith("Rocks_")||r.name=="Reef foundation stone"||r.name=="Grounded gap limestone";
+   for(var parent=r.transform;parent;parent=parent.parent)if(parent.name.StartsWith("Scanned ")||parent.name.Contains("weathered reef bed"))reefShadow=true;
+   r.shadowCastingMode=reefShadow?ShadowCastingMode.On:ShadowCastingMode.Off;r.receiveShadows=true;
    r.reflectionProbeUsage=ReflectionProbeUsage.Off;r.lightProbeUsage=LightProbeUsage.Off;
    foreach(var m in r.sharedMaterials)if(m)m.enableInstancing=true;
   }
@@ -100,6 +102,7 @@ public class QuestReefBuild : IProcessSceneWithReport {
    if(changed)renderer.sharedMaterials=materials;
   }
   Debug.Log("QUEST_MATERIALS_BAKED count="+mobileMaterials.Count);
+  QuestShadowBudget.Apply();
   foreach(var light in UnityEngine.Object.FindObjectsByType<Light>(FindObjectsSortMode.None)){light.shadows=light==RenderSettings.sun?LightShadows.Hard:LightShadows.None;if(light.type!=LightType.Directional)light.renderMode=LightRenderMode.ForceVertex;}
   // The diver's nearby cloud is already seeded. Do not also fast-forward each
   // 22-second environmental emitter on load or its first visible head turn.

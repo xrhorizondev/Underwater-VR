@@ -5,13 +5,15 @@ Shader "Underwater/Quest Reef" {
  #pragma vertex vert
  #pragma fragment frag
  #pragma multi_compile_instancing
+ #pragma multi_compile_fwdbase
  #pragma multi_compile_local _ REEF_WORLD_MAPPING
  #pragma multi_compile_fog
  #pragma multi_compile _ LOD_FADE_CROSSFADE
  #include "UnityCG.cginc"
  #include "Lighting.cginc"
- sampler2D _MainTex,_ReefCaustics,_BumpMap;half _BumpScale;half4 _Color;float _ReefTime,_WorldMapping,_WorldScale,_Sway,_TextureSaturation,_ReefLight,_CausticStrength;
- struct Output {float4 pos:SV_POSITION;float4 uv:TEXCOORD0;half4 light:TEXCOORD1;half3 tangentLight:TEXCOORD3;
+ #include "AutoLight.cginc"
+ sampler2D _MainTex,_ReefCaustics,_BumpMap;half _BumpScale;half4 _Color;float _ReefTime,_WorldMapping,_WorldScale,_Sway,_TextureSaturation,_ReefLight,_CausticStrength,_ReefShadowDistance;
+ struct Output {float4 pos:SV_POSITION;float4 uv:TEXCOORD0;half4 light:TEXCOORD1;half3 tangentLight:TEXCOORD3;SHADOW_COORDS(6) half4 direct:TEXCOORD7;
  #if defined(REEF_WORLD_MAPPING)
  float3 worldTex:TEXCOORD4;half3 weights:TEXCOORD5;
  #endif
@@ -26,8 +28,9 @@ Shader "Underwater/Quest Reef" {
  #endif
  half3 tangent=UnityObjectToWorldDir(v.tangent.xyz);half3 sun=_WorldSpaceLightPos0.xyz;o.tangentLight=half3(dot(sun,tangent),dot(sun,cross(n,tangent))*v.tangent.w,dot(sun,n));
  o.uv.zw=world.xz*.23+world.y*.08+_ReefTime*float2(.048,.032);
- o.light=half4((max(half3(.08,.12,.16),ShadeSH9(half4(n,1)))+_LightColor0.rgb*saturate(dot(n,_WorldSpaceLightPos0.xyz)))*v.color.rgb,1/(1+distance(world,_WorldSpaceCameraPos)*.06));
- UNITY_TRANSFER_FOG(o,o.pos);return o;}
+ o.direct=half4(_LightColor0.rgb*saturate(dot(n,_WorldSpaceLightPos0.xyz))*v.color.rgb,saturate((_ReefShadowDistance-distance(world,_WorldSpaceCameraPos))*.25));
+ o.light=half4(max(half3(.08,.12,.16),ShadeSH9(half4(n,1)))*v.color.rgb,1/(1+distance(world,_WorldSpaceCameraPos)*.06));
+ TRANSFER_SHADOW(o);UNITY_TRANSFER_FOG(o,o.pos);return o;}
  fixed4 frag(Output i):SV_Target{
  UNITY_SETUP_INSTANCE_ID(i);
  UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(i);
@@ -37,9 +40,22 @@ Shader "Underwater/Quest Reef" {
  #else
  half3 tex=tex2D(_MainTex,i.uv.xy).rgb;
  #endif
+ half attenuation=lerp(1,SHADOW_ATTENUATION(i),i.direct.a);i.light.rgb+=i.direct.rgb*attenuation;
  half3 mapped=UnpackNormal(tex2D(_BumpMap,i.uv.xy));i.light.rgb*=clamp(1+dot(mapped.xy,i.tangentLight.xy)*_BumpScale*i.light.w,.65,1.35);tex=lerp(dot(tex,half3(.21,.72,.07)),tex,_TextureSaturation);
  half caustic=tex2D(_ReefCaustics,i.uv.zw).r;
  fixed4 col=fixed4(tex*_Color.rgb*(i.light.rgb+caustic*_ReefLight*_CausticStrength*i.light.w*half3(.20,.27,.32)),1);UNITY_APPLY_FOG(i.fogCoord,col);return col;}
+ ENDCG}
+ Pass {Name "ShadowCaster" Tags {"LightMode"="ShadowCaster"} ZWrite On ZTest LEqual
+ CGPROGRAM
+ #pragma vertex shadowVert
+ #pragma fragment shadowFrag
+ #pragma multi_compile_shadowcaster
+ #pragma multi_compile_instancing
+ #include "UnityCG.cginc"
+ float _Sway,_ReefTime;
+ struct ShadowOutput {V2F_SHADOW_CASTER;UNITY_VERTEX_OUTPUT_STEREO};
+ ShadowOutput shadowVert(appdata_full v){ShadowOutput o;UNITY_SETUP_INSTANCE_ID(v);UNITY_INITIALIZE_OUTPUT(ShadowOutput,o);UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(o);float3 world=mul(unity_ObjectToWorld,v.vertex).xyz;v.vertex.x+=sin(_ReefTime+world.x+world.z*.7)*_Sway*saturate(v.vertex.y);TRANSFER_SHADOW_CASTER_NORMALOFFSET(o);return o;}
+ float4 shadowFrag(ShadowOutput i):SV_Target{SHADOW_CASTER_FRAGMENT(i)}
  ENDCG}
  }
 }

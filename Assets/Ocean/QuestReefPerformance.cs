@@ -3,8 +3,8 @@ using UnityEngine.Rendering;
 namespace Underwater {
 // Installed in Android build scenes only. Colliders always remain active.
 public class QuestReefPerformance:MonoBehaviour {
- public const float EyeResolution=.85f;
- public const int Samples=4;
+ public const float EyeResolution=.75f;
+ public const int Samples=2;
  Camera view;
  System.Collections.IEnumerator Start(){
 #if UNITY_ANDROID && !UNITY_EDITOR
@@ -23,7 +23,9 @@ public class QuestReefPerformance:MonoBehaviour {
  void Awake(){
   // Match the baseline Quest display cadence; stereo FOV stays runtime-owned.
   Application.targetFrameRate=72;
-  UnityEngine.XR.XRSettings.eyeTextureResolutionScale=EyeResolution;QualitySettings.antiAliasing=Samples;QualitySettings.shadows=ShadowQuality.Disable;QualitySettings.shadowResolution=ShadowResolution.Low;QualitySettings.shadowDistance=16;QualitySettings.shadowCascades=0;QualitySettings.pixelLightCount=1;QualitySettings.lodBias=1.15f;QualitySettings.maximumLODLevel=0;QualitySettings.vSyncCount=0;QualitySettings.realtimeReflectionProbes=false;
+  UnityEngine.XR.XRSettings.eyeTextureResolutionScale=EyeResolution;QualitySettings.antiAliasing=Samples;QualitySettings.shadows=ShadowQuality.HardOnly;QualitySettings.shadowResolution=ShadowResolution.Medium;QualitySettings.shadowDistance=14;QualitySettings.shadowCascades=0;QualitySettings.pixelLightCount=1;QualitySettings.lodBias=1.15f;QualitySettings.maximumLODLevel=0;QualitySettings.vSyncCount=0;QualitySettings.realtimeReflectionProbes=false;
+  Shader.SetGlobalFloat("_ReefShadowDistance",QualitySettings.shadowDistance);
+  if(RenderSettings.sun){RenderSettings.sun.shadows=LightShadows.Hard;RenderSettings.sun.shadowCustomResolution=1024;}
   QualitySettings.globalTextureMipmapLimit=0;QualitySettings.anisotropicFiltering=AnisotropicFiltering.ForceEnable;
   QualitySettings.streamingMipmapsActive=true;QualitySettings.streamingMipmapsMemoryBudget=256;
   view=Camera.main;if(view){view.allowHDR=false;view.allowMSAA=true;view.farClipPlane=160;var optics=view.GetComponent<ReefOptics>();if(optics)optics.enabled=false;view.depthTextureMode=DepthTextureMode.None;}
@@ -38,6 +40,7 @@ public class QuestReefPerformance:MonoBehaviour {
  }
  static bool ConsumeFrameTestRequest(){
 #if UNITY_ANDROID && !UNITY_EDITOR
+  using(var player=new AndroidJavaClass("com.unity3d.player.UnityPlayer"))using(var activity=player.GetStatic<AndroidJavaObject>("currentActivity"))using(var intent=activity.Call<AndroidJavaObject>("getIntent"))if(intent.Call<bool>("getBooleanExtra","reefFrameTest",false))return true;
   string marker=System.IO.Path.Combine(Application.persistentDataPath,"reef-frame-test");
   if(!System.IO.File.Exists(marker))return false;
   System.IO.File.Delete(marker);return true;

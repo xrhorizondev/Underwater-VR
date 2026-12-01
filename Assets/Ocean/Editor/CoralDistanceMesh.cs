@@ -4,7 +4,7 @@ using UnityEngine;
 namespace Underwater.Editor {
     // Vertex clustering preserves the colony envelope at small projected sizes.
     internal static class CoralDistanceMesh {
-        public static Mesh Create(Mesh source) {
+        public static Mesh Create(Mesh source,int resolution=24) {
             Vector3[] positions = source.vertices;
             Vector2[] uvs = source.uv;
             Color[] colors = source.colors;
@@ -14,7 +14,7 @@ namespace Underwater.Editor {
             var tints = new List<Color>();
             var counts = new List<int>();
             var remap = new int[positions.Length];
-            float cell = Mathf.Max(.001f,source.bounds.size.magnitude / 24f);
+            float cell = Mathf.Max(.001f,source.bounds.size.magnitude / Mathf.Max(3,resolution));
             for(int i=0;i<positions.Length;i++){
                 var key=Vector3Int.FloorToInt((positions[i]-source.bounds.min)/cell);
                 if(!bins.TryGetValue(key,out int id)){

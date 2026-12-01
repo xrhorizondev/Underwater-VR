@@ -1,0 +1,4 @@
+Mobile material conversion tested. Hard directional shadows, 1024 sun map, 18m distance, no cascades.
+Shadow-darkened pixels: 168335
+Static mesh shadow casters: 2639
+Shader render passed; device frame timings require focused/worn headset.
