@@ -1,0 +1,2 @@
+dt=0.03333334 duration=120s distance=15.11819 crawl bouts=9 minimum bout distance=1.160197 completed 5s rests=8 max rest timing error=0.03333282 touch interrupted rest and escaped; body clearance passed.
+dt=0.01388889 duration=120s distance=15.00959 crawl bouts=9 minimum bout distance=0.8659527 completed 5s rests=8 max rest timing error=0.0138855 touch interrupted rest and escaped; body clearance passed.

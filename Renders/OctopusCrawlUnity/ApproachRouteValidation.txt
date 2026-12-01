@@ -1,0 +1,5 @@
+dt=0.03333334 120s roam span=(3.14, 0.28, 2.41) path=14.03142 m; minimum distal arm separation=0.2784647 m (2/3 and 3/3 time=79.33334).
+dt=0.01388889 120s roam span=(2.99, 0.28, 2.40) path=9.253343 m; minimum distal arm separation=0.3841102 m (4/4 and 7/3 time=35).
+After 0 s roaming, head/surface query interrupted rest; hands out of reach; escape=0.8857676 m (away=0.8857676); no approach ink.
+After 45 s roaming, head/surface query interrupted rest; hands out of reach; escape=0.8813986 m (away=0.8807328); no approach ink.
+After 90 s roaming, head/surface query interrupted rest; hands out of reach; escape=0.8853455 m (away=0.8853455); no approach ink.

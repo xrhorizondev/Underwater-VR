@@ -4,8 +4,8 @@ namespace Underwater {
 // is baked from the actual sand triangles; no runtime mesh baking is needed.
 public sealed class OctopusGroundClearance:MonoBehaviour {
  public Vector2 terrainOrigin;public float terrainCell=.2f,footCell=.2f,clearance=.025f;
- public int terrainWidth,terrainDepth;public float[] terrainHeights;
- public Vector3[] supports;public float prediction=.35f;
+ public int terrainWidth,terrainDepth;[HideInInspector]public float[] terrainHeights;
+ [HideInInspector]public Vector3[] supports;public float prediction=.35f;
  public float RequiredHeight(Vector3 position){
   float required=float.NegativeInfinity;
   if(supports==null||terrainHeights==null||terrainWidth==0)return position.y;

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "roundTrip": "FBX imported back into Blender",
+  "bones": 75,
+  "triangles": 58640,
+  "loopSeamMetres": 0.0,
+  "sampledSizeMetres": [
+    1.0870568752288818,
+    0.8024990558624268,
+    0.2886695861816406
+  ],
+  "phases": 6
+}

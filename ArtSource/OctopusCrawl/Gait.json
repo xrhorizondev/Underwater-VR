@@ -1,0 +1,82 @@
+{
+  "cycleSeconds": 4,
+  "strideMetresAtSourceScale": 0.16,
+  "stanceFraction": 0.72,
+  "armPhaseOffsets": [
+    0,
+    0.5,
+    0.25,
+    0.75,
+    0.125,
+    0.625,
+    0.375,
+    0.875
+  ],
+  "chains": [
+    [
+      "L_LegA_jnt2.001",
+      "L_LegA_jnt2.002",
+      "L_LegA_jnt2.003",
+      "L_LegA_jnt2.004",
+      "L_LegA_jnt2.005",
+      "L_LegA_jnt2.006"
+    ],
+    [
+      "L_LegA_jnt2.007",
+      "L_LegA_jnt2.008",
+      "L_LegA_jnt2.009",
+      "L_LegA_jnt2.010",
+      "L_LegA_jnt2.011",
+      "L_LegA_jnt2.012"
+    ],
+    [
+      "L_LegA_jnt2.013",
+      "L_LegA_jnt2.014",
+      "L_LegA_jnt2.015",
+      "L_LegA_jnt2.016",
+      "L_LegA_jnt2.017",
+      "L_LegA_jnt2.018"
+    ],
+    [
+      "L_LegA_jnt2.019",
+      "L_LegA_jnt2.020",
+      "L_LegA_jnt2.021",
+      "L_LegA_jnt2.022",
+      "L_LegA_jnt2.023",
+      "L_LegA_jnt2.024"
+    ],
+    [
+      "L_LegA_jnt2.025",
+      "L_LegA_jnt2.026",
+      "L_LegA_jnt2.027",
+      "L_LegA_jnt2.028",
+      "L_LegA_jnt2.029",
+      "L_LegA_jnt2.030"
+    ],
+    [
+      "L_LegA_jnt2.031",
+      "L_LegA_jnt2.032",
+      "L_LegA_jnt2.033",
+      "L_LegA_jnt2.034",
+      "L_LegA_jnt2.035",
+      "L_LegA_jnt2.036"
+    ],
+    [
+      "L_LegA_jnt2.037",
+      "L_LegA_jnt2.038",
+      "L_LegA_jnt2.039",
+      "L_LegA_jnt2.040",
+      "L_LegA_jnt2.041",
+      "L_LegA_jnt2.042"
+    ],
+    [
+      "L_LegA_jnt2.043",
+      "L_LegA_jnt2.044",
+      "L_LegA_jnt2.045",
+      "L_LegA_jnt2.046",
+      "L_LegA_jnt2.047",
+      "L_LegA_jnt2.048"
+    ]
+  ],
+  "originalMeshAndEyesRetained": true
+}

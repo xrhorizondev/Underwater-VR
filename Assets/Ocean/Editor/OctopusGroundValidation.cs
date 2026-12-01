@@ -8,7 +8,7 @@ namespace Underwater.Editor {
 public static class OctopusGroundValidation {
  const string Scene="Assets/Scenes/Underwater_Realistic.unity";
  static SeaLife Actor()=>UnityEngine.Object.FindObjectsByType<SeaLife>(FindObjectsSortMode.None).Single(l=>l.kind=="Octopus");
- public static void CheckDelivery(){Validate();PreparedMarineIntegration.Validate();OctopusLiveMotionCheck.Run();}
+ public static void CheckDelivery(){OctopusCrawlIntegration.Validate();OctopusCrawlLiveCheck.Run();}
  public static void Run(){
   var scene=EditorSceneManager.OpenScene(Scene);var actor=Actor();var start=actor.transform.position;var skin=actor.transform.Find("Prepared animated model").GetComponentInChildren<SkinnedMeshRenderer>();var animation=skin.GetComponentInParent<Animation>();
   var ground=actor.GetComponent<OctopusGroundClearance>();if(!ground)ground=actor.gameObject.AddComponent<OctopusGroundClearance>();
