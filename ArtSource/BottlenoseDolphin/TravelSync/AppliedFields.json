@@ -1,0 +1,47 @@
+[
+  {
+    "component": 454232503,
+    "field": "referenceSpeed",
+    "value": 2.693426
+  },
+  {
+    "component": 6559927309230238777,
+    "field": "referenceTravelSpeed",
+    "value": 2.693426
+  },
+  {
+    "component": 454232506,
+    "field": "speed",
+    "value": 2.693426
+  },
+  {
+    "component": 1450313741,
+    "field": "referenceSpeed",
+    "value": 2.6934276
+  },
+  {
+    "component": 6283871856276649844,
+    "field": "referenceTravelSpeed",
+    "value": 2.6934276
+  },
+  {
+    "component": 1450313744,
+    "field": "speed",
+    "value": 2.6934276
+  },
+  {
+    "component": 2104719459,
+    "field": "referenceSpeed",
+    "value": 2.6934276
+  },
+  {
+    "component": 6574026690132282441,
+    "field": "referenceTravelSpeed",
+    "value": 2.6934276
+  },
+  {
+    "component": 2104719462,
+    "field": "speed",
+    "value": 2.6934276
+  }
+]

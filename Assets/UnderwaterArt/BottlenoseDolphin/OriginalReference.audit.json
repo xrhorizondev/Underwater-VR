@@ -1,0 +1,25 @@
+{
+  "source": "D:\\GIT Project\\Underwater-VR\\ArtSource\\BottlenoseDolphin\\Bottlenose_OriginalReference.blend",
+  "blender": "5.3.0",
+  "triangles": 40208,
+  "bones": 19,
+  "materials": [
+    "Dolphin Body",
+    "Dolphin Eyes"
+  ],
+  "clips": [
+    "Action.001"
+  ],
+  "images": {
+    "Dolphin_Diffuse.png.001": [
+      1024,
+      1024
+    ],
+    "dolphin_normal_005.png": [
+      1024,
+      1024
+    ]
+  },
+  "issues": [],
+  "status": "passed"
+}

@@ -1,0 +1,3 @@
+Dolphin 0 actual Play mode: travel=11.364 m; maximum original-clip bone pose error=0 degrees.
+Dolphin 1 actual Play mode: travel=11.366 m; maximum original-clip bone pose error=0 degrees.
+Dolphin 2 actual Play mode: travel=11.365 m; maximum original-clip bone pose error=0 degrees.

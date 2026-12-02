@@ -1,0 +1,1 @@
+PASS: swim and resting modes sampled at 60 Hz over 3.2 seconds; loop seam < 0.05 degrees; visible rotation; all bone positions and scales preserved.

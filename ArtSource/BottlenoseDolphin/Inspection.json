@@ -1,0 +1,91 @@
+{
+  "frames": [
+    1,
+    30
+  ],
+  "fps": 24,
+  "objects": [
+    {
+      "name": "Mesh",
+      "type": "MESH",
+      "dimensions": [
+        0.7438433170318604,
+        2.498126268386841,
+        0.6392407417297363
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertices": 20143,
+      "triangles": 40208,
+      "modifiers": [
+        [
+          "Armature",
+          "ARMATURE",
+          null
+        ]
+      ],
+      "materials": [
+        "Dolphin Body",
+        "Dolphin Eyes"
+      ],
+      "shapes": false
+    },
+    {
+      "name": "Armature",
+      "type": "ARMATURE",
+      "dimensions": [
+        0.6681864261627197,
+        2.463707447052002,
+        0.6217923760414124
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bones": [
+        "MAIN",
+        "dorsal",
+        "spine.001",
+        "head_01",
+        "jaw",
+        "scapula.L",
+        "flipper.L",
+        "scapula.R",
+        "flipper.R",
+        "spine.002",
+        "spine.003",
+        "spine.004",
+        "spine.005",
+        "spine.006",
+        "spine.007",
+        "fluke.L",
+        "fluke.L.001",
+        "fluke.R",
+        "fluke.R.001"
+      ]
+    }
+  ],
+  "actions": [
+    [
+      "Action.001",
+      [
+        1.0,
+        31.0
+      ]
+    ]
+  ]
+}

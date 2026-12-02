@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "sampledFrames": 61,
+  "maximumBoneStepMeters": 0.005738279254236594,
+  "boneTranslationsAndScalesPreserved": true,
+  "rootMotion": false,
+  "loopSeconds": 2
+}

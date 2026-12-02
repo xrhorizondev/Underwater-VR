@@ -1,0 +1,1 @@
+PASS: static before/after; distance=2.815m; spine motion=17.62deg; ground error=0.0000m; max step=0.0068m

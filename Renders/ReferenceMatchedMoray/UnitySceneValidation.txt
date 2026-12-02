@@ -1,0 +1,1 @@
+PASS: Blender FBX imported with ReferenceSwim; automatic looping playback; original materials; sampled culling bounds; half-cycle deformation=0.0976172m; seam=0m.

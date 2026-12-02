@@ -1,0 +1,17 @@
+{
+  "triangles": 12062,
+  "bones": 19,
+  "actions": [
+    [
+      "Armature|Scene",
+      [
+        2.000999927520752,
+        32.031002044677734
+      ]
+    ]
+  ],
+  "unweightedVertices": 0,
+  "materialSlots": 2,
+  "sampledPoses": 11,
+  "maxDeformation": 0.4507626512324251
+}

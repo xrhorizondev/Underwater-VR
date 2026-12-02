@@ -1,0 +1,201 @@
+{
+  "originalTopology": {
+    "boundaryEdges": 64,
+    "nonmanifoldEdges": 0,
+    "degenerateFaces": 0
+  },
+  "reducedTopology": {
+    "boundaryEdges": 54,
+    "nonmanifoldEdges": 0,
+    "degenerateFaces": 0
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "sourceToReducedMax": 0.0016886801458895206,
+      "reducedToSourceMax": 0.0007483145454898477,
+      "meanSourceToReduced": 8.45621750418837e-05
+    },
+    {
+      "frame": 2,
+      "sourceToReducedMax": 0.001744166249409318,
+      "reducedToSourceMax": 0.0008768090046942234,
+      "meanSourceToReduced": 8.963005394025753e-05
+    },
+    {
+      "frame": 3,
+      "sourceToReducedMax": 0.0019201695686206222,
+      "reducedToSourceMax": 0.0009998591849580407,
+      "meanSourceToReduced": 9.547368823622171e-05
+    },
+    {
+      "frame": 4,
+      "sourceToReducedMax": 0.0021005452144891024,
+      "reducedToSourceMax": 0.001113280886784196,
+      "meanSourceToReduced": 0.000101305031051841
+    },
+    {
+      "frame": 5,
+      "sourceToReducedMax": 0.0022268483880907297,
+      "reducedToSourceMax": 0.0012133585987612605,
+      "meanSourceToReduced": 0.00010687142626652021
+    },
+    {
+      "frame": 6,
+      "sourceToReducedMax": 0.002304727677255869,
+      "reducedToSourceMax": 0.0012971481774002314,
+      "meanSourceToReduced": 0.00011189239306045466
+    },
+    {
+      "frame": 7,
+      "sourceToReducedMax": 0.002340179868042469,
+      "reducedToSourceMax": 0.0013625058345496655,
+      "meanSourceToReduced": 0.00011601926501147284
+    },
+    {
+      "frame": 8,
+      "sourceToReducedMax": 0.0023412154987454414,
+      "reducedToSourceMax": 0.0014057849766686559,
+      "meanSourceToReduced": 0.00011924205803893654
+    },
+    {
+      "frame": 9,
+      "sourceToReducedMax": 0.0024656676687300205,
+      "reducedToSourceMax": 0.0014257048023864627,
+      "meanSourceToReduced": 0.00012137227988394656
+    },
+    {
+      "frame": 10,
+      "sourceToReducedMax": 0.0027009493205696344,
+      "reducedToSourceMax": 0.0014237830182537436,
+      "meanSourceToReduced": 0.00012221060867832292
+    },
+    {
+      "frame": 11,
+      "sourceToReducedMax": 0.002707561245188117,
+      "reducedToSourceMax": 0.0013402975164353848,
+      "meanSourceToReduced": 0.00011859525577221626
+    },
+    {
+      "frame": 12,
+      "sourceToReducedMax": 0.002972157672047615,
+      "reducedToSourceMax": 0.001133949845097959,
+      "meanSourceToReduced": 0.0001146657327849969
+    },
+    {
+      "frame": 13,
+      "sourceToReducedMax": 0.0035832503344863653,
+      "reducedToSourceMax": 0.0008876670617610216,
+      "meanSourceToReduced": 0.0001116060845762441
+    },
+    {
+      "frame": 14,
+      "sourceToReducedMax": 0.0040821498259902,
+      "reducedToSourceMax": 0.000709537707734853,
+      "meanSourceToReduced": 0.00010835299611989529
+    },
+    {
+      "frame": 15,
+      "sourceToReducedMax": 0.004381106700748205,
+      "reducedToSourceMax": 0.0007259722915478051,
+      "meanSourceToReduced": 0.00010577144187857046
+    },
+    {
+      "frame": 16,
+      "sourceToReducedMax": 0.004575302358716726,
+      "reducedToSourceMax": 0.0008059965912252665,
+      "meanSourceToReduced": 0.00010575063563183774
+    },
+    {
+      "frame": 17,
+      "sourceToReducedMax": 0.004687932785600424,
+      "reducedToSourceMax": 0.000844633555971086,
+      "meanSourceToReduced": 0.00010706479362742596
+    },
+    {
+      "frame": 18,
+      "sourceToReducedMax": 0.004672050941735506,
+      "reducedToSourceMax": 0.0008469450986012816,
+      "meanSourceToReduced": 0.00010822602926720135
+    },
+    {
+      "frame": 19,
+      "sourceToReducedMax": 0.004900377243757248,
+      "reducedToSourceMax": 0.0008196859853342175,
+      "meanSourceToReduced": 0.00011012402149659754
+    },
+    {
+      "frame": 20,
+      "sourceToReducedMax": 0.004967115819454193,
+      "reducedToSourceMax": 0.00075653096428141,
+      "meanSourceToReduced": 0.00011066843262801178
+    },
+    {
+      "frame": 21,
+      "sourceToReducedMax": 0.004707940388470888,
+      "reducedToSourceMax": 0.0006928137154318392,
+      "meanSourceToReduced": 0.0001093139928353505
+    },
+    {
+      "frame": 22,
+      "sourceToReducedMax": 0.004310109652578831,
+      "reducedToSourceMax": 0.0006928189541213214,
+      "meanSourceToReduced": 0.00010796751600502325
+    },
+    {
+      "frame": 23,
+      "sourceToReducedMax": 0.003838929580524564,
+      "reducedToSourceMax": 0.0006928456714376807,
+      "meanSourceToReduced": 0.00010688679397531321
+    },
+    {
+      "frame": 24,
+      "sourceToReducedMax": 0.003366181394085288,
+      "reducedToSourceMax": 0.0006927874055691063,
+      "meanSourceToReduced": 0.0001047477697129001
+    },
+    {
+      "frame": 25,
+      "sourceToReducedMax": 0.0028666756115853786,
+      "reducedToSourceMax": 0.0006928191869519651,
+      "meanSourceToReduced": 9.802242368033133e-05
+    },
+    {
+      "frame": 26,
+      "sourceToReducedMax": 0.0022949702106416225,
+      "reducedToSourceMax": 0.000692813890054822,
+      "meanSourceToReduced": 9.217299452730709e-05
+    },
+    {
+      "frame": 27,
+      "sourceToReducedMax": 0.0016853043343871832,
+      "reducedToSourceMax": 0.0006928099901415408,
+      "meanSourceToReduced": 8.871051045695975e-05
+    },
+    {
+      "frame": 28,
+      "sourceToReducedMax": 0.0013582007959485054,
+      "reducedToSourceMax": 0.0006928337970748544,
+      "meanSourceToReduced": 8.572599987800785e-05
+    },
+    {
+      "frame": 29,
+      "sourceToReducedMax": 0.0014825885882601142,
+      "reducedToSourceMax": 0.000692831352353096,
+      "meanSourceToReduced": 8.351138270219484e-05
+    },
+    {
+      "frame": 30,
+      "sourceToReducedMax": 0.001614276203326881,
+      "reducedToSourceMax": 0.0006928213406354189,
+      "meanSourceToReduced": 8.246957399083643e-05
+    },
+    {
+      "frame": 31,
+      "sourceToReducedMax": 0.0016886801458895206,
+      "reducedToSourceMax": 0.0007483145454898477,
+      "meanSourceToReduced": 8.45621750418837e-05
+    }
+  ],
+  "maxBidirectionalError": 0.004967115819454193
+}

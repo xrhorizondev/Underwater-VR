@@ -1,0 +1,3 @@
+Wreck dolphin 1: uploaded original model, 40208 triangles, original clip Uploaded_Dolphin_Original_Swim (1.25125 s); 19 source bones mapped; placement, colliders and patrol retained.
+Wreck dolphin 2: uploaded original model, 40208 triangles, original clip Uploaded_Dolphin_Original_Swim (1.25125 s); 19 source bones mapped; placement, colliders and patrol retained.
+Wreck dolphin 3: uploaded original model, 40208 triangles, original clip Uploaded_Dolphin_Original_Swim (1.25125 s); 19 source bones mapped; placement, colliders and patrol retained.

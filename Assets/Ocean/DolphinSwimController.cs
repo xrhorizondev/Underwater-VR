@@ -7,6 +7,7 @@ public sealed class DolphinSwimController:MonoBehaviour {
  public enum SwimMode {Together,Independent,Regrouping}
  public bool compactPatrol;public Vector3 compactCenter;public Vector2 compactRadii=new Vector2(4.5f,4);public float compactSpeed=.58f,compactStartAngle;float compactPhase;
  public int podIndex;public Animation animationPlayer;public SkinnedMeshRenderer skin;public DolphinSwimController[] pod;public ReefImportedAnimation suppliedSwim;
+ [Range(.25f,1.5f)]public float bodyLengthsPerStroke=.55f;
  public float referenceSpeed=.95f;public float minimumSeparation=3.9f;public float bodyLength=3.4f;public float recoveryDelay=.75f;public int ClearanceRecoveries{get;private set;}public bool RecoveryActive=>recoveryTime>0;public float RequiredTurnLift{get;private set;}public bool RotationBlocked{get;private set;}
  public SwimMode Mode{get;private set;}public float ActualSpeed{get;private set;}public float Clock{get;private set;}
  public float StrokePhase{get;private set;}public float StrokeRate{get;private set;}public float Effort{get;private set;}public float TurnRate{get;private set;}
@@ -14,7 +15,7 @@ public sealed class DolphinSwimController:MonoBehaviour {
  static readonly string[] TailNames={"TALE04","TALE03","TALE02","TALE01"},Sides={"L","R"};static readonly float[] TailAmplitudes={3,4.8f,7,9.5f};
  ReefSphereBody body;ReefAnimalClearance ground;ReefLargeAnimalPatrol patrol;WreckCreature encounter;readonly ReefRayNavigation navigation=new ReefRayNavigation();
  [SerializeField,HideInInspector] Transform[] authoredBones;[SerializeField,HideInInspector] Quaternion[] authoredRotations;[SerializeField,HideInInspector] Vector3[] authoredPositions,authoredScales;int blinkLeft=-1,blinkRight=-1;Vector3 focus,course;readonly Collider[] recoveryContacts=new Collider[32];Vector3 recoveryDirection;float stalledTime,recoveryTime;float speed=.65f,bank,yawVelocity,yawAcceleration,pitchVelocity,bankVelocity,gaitTime=4,drive=1,finClock,finTravel;bool ready;Transform[] bones;Quaternion[] rest;Vector3[] positions,scales;readonly Dictionary<string,Transform> named=new Dictionary<string,Transform>();
- public void Initialize(){if(ready)return;ready=true;body=GetComponent<ReefSphereBody>();patrol=GetComponent<ReefLargeAnimalPatrol>();ground=GetComponent<ReefAnimalClearance>();encounter=GetComponent<WreckCreature>();focus=encounter.habitatCenter;animationPlayer.enabled=false;animationPlayer.playAutomatically=false;bones=animationPlayer.GetComponentsInChildren<Transform>();rest=new Quaternion[bones.Length];positions=new Vector3[bones.Length];scales=new Vector3[bones.Length];bool authored=authoredBones!=null&&authoredBones.Length==bones.Length&&authoredRotations!=null&&authoredRotations.Length==bones.Length;for(int i=0;i<bones.Length;i++){named[bones[i].name]=bones[i];rest[i]=authored&&authoredBones[i]==bones[i]?authoredRotations[i]:bones[i].localRotation;positions[i]=authored&&authoredBones[i]==bones[i]?authoredPositions[i]:bones[i].localPosition;scales[i]=authored&&authoredBones[i]==bones[i]?authoredScales[i]:bones[i].localScale;}if(!authored){authoredBones=bones;authoredRotations=(Quaternion[])rest.Clone();authoredPositions=(Vector3[])positions.Clone();authoredScales=(Vector3[])scales.Clone();}blinkLeft=skin.sharedMesh.GetBlendShapeIndex("BlinkLeft");blinkRight=skin.sharedMesh.GetBlendShapeIndex("BlinkRight");StrokePhase=podIndex*.8f;finClock=podIndex*.7f;course=Vector3.ProjectOnPlane(transform.forward,Vector3.up).normalized;if(course.sqrMagnitude<.1f)course=Vector3.forward;speed=referenceSpeed*.9f;gaitTime=3.8f+podIndex*.9f;compactPhase=compactStartAngle;}
+ public void Initialize(){if(ready)return;ready=true;body=GetComponent<ReefSphereBody>();patrol=GetComponent<ReefLargeAnimalPatrol>();ground=GetComponent<ReefAnimalClearance>();encounter=GetComponent<WreckCreature>();focus=encounter.habitatCenter;if(suppliedSwim&&animationPlayer&&animationPlayer.clip){float stride=Mathf.Max(.1f,bodyLength*bodyLengthsPerStroke);referenceSpeed=stride/animationPlayer.clip.length;if(patrol)patrol.speed=referenceSpeed;suppliedSwim.metresPerCycle=stride;suppliedSwim.referenceTravelSpeed=referenceSpeed;suppliedSwim.exactTravelSync=true;suppliedSwim.speed=1;suppliedSwim.InitializePlayback();}animationPlayer.enabled=false;animationPlayer.playAutomatically=false;bones=animationPlayer.GetComponentsInChildren<Transform>();rest=new Quaternion[bones.Length];positions=new Vector3[bones.Length];scales=new Vector3[bones.Length];bool authored=authoredBones!=null&&authoredBones.Length==bones.Length&&authoredRotations!=null&&authoredRotations.Length==bones.Length;for(int i=0;i<bones.Length;i++){named[bones[i].name]=bones[i];rest[i]=authored&&authoredBones[i]==bones[i]?authoredRotations[i]:bones[i].localRotation;positions[i]=authored&&authoredBones[i]==bones[i]?authoredPositions[i]:bones[i].localPosition;scales[i]=authored&&authoredBones[i]==bones[i]?authoredScales[i]:bones[i].localScale;}if(!authored){authoredBones=bones;authoredRotations=(Quaternion[])rest.Clone();authoredPositions=(Vector3[])positions.Clone();authoredScales=(Vector3[])scales.Clone();}blinkLeft=skin.sharedMesh.GetBlendShapeIndex("BlinkLeft");blinkRight=skin.sharedMesh.GetBlendShapeIndex("BlinkRight");StrokePhase=podIndex*.8f;finClock=podIndex*.7f;course=Vector3.ProjectOnPlane(transform.forward,Vector3.up).normalized;if(course.sqrMagnitude<.1f)course=Vector3.forward;speed=referenceSpeed*.9f;gaitTime=3.8f+podIndex*.9f;compactPhase=compactStartAngle;}
  public void Step(float dt,Vector3? viewer=null,Vector3? hand=null){
   Initialize();if(dt<=0)return;Clock+=dt;if(patrol){var old=transform.forward;patrol.Step(dt);ActualSpeed=patrol.ActualSpeed;TurnRate=Vector3.SignedAngle(old,transform.forward,Vector3.up)/dt;StepVisual(dt,ActualSpeed,TurnRate,viewer);return;}if(compactPatrol){StepCompact(dt,viewer,hand);return;}float length=Mathf.Max(1,bodyLength),seed=31.7f+podIndex*17.31f;
   if(hand.HasValue&&encounter.HandDistance(hand.Value)<.16f)encounter.React();
@@ -141,15 +142,3 @@ public sealed class DolphinSwimController:MonoBehaviour {
  void Rotate(string name,Vector3 worldAxis,float degrees){var bone=Find(name);if(bone&&bone.parent)bone.localRotation=Quaternion.AngleAxis(degrees,bone.parent.InverseTransformDirection(worldAxis))*bone.localRotation;}
 }
 }
-
-
-
-
-
-
-
-
-
-
-
-

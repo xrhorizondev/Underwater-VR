@@ -1,0 +1,14 @@
+{
+  "smooth": {
+    "maxDeformationErrorMetres": 0.00025789088176457866,
+    "meanDeformationErrorMetres": 6.601931679436281e-06,
+    "blendShapeCount": 10,
+    "shapeAnimation": true
+  },
+  "roundtrip": {
+    "maxDeformationErrorMetres": 0.0005587246851064265,
+    "meanDeformationErrorMetres": 9.044995184544368e-06,
+    "blendShapeCount": 10,
+    "shapeAnimation": true
+  }
+}

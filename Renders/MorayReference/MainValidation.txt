@@ -1,0 +1,1 @@
+PASS: corrected reference moray in main scene; visible animation; touch reaction and settling; all unrelated creature transforms/settings preserved.

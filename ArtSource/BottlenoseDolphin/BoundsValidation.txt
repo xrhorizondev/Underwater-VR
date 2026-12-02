@@ -1,0 +1,3 @@
+Wreck dolphin 1: +Z forward; all vertices inside tight culling bounds across 61 poses; renderer bounds diagonal <6 m.
+Wreck dolphin 2: +Z forward; all vertices inside tight culling bounds across 61 poses; renderer bounds diagonal <6 m.
+Wreck dolphin 3: +Z forward; all vertices inside tight culling bounds across 61 poses; renderer bounds diagonal <6 m.

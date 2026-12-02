@@ -1,0 +1,9 @@
+{
+  "loopSeconds": 1.3333333333333333,
+  "loopSeamMeters": 0.0,
+  "halfCycleVertexMotionMeters": 0.18388765416386016,
+  "meshAndUVsPreserved": true,
+  "original4KTextures": true,
+  "weights": "four smoothed spine influences",
+  "status": "passed"
+}

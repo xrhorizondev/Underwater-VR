@@ -1,6 +1,6 @@
 using UnityEngine;
 namespace Underwater {
-[DefaultExecutionOrder(-20)]
+[DefaultExecutionOrder(10010)]
 public sealed class ReefImportedAnimation:MonoBehaviour {
  public Transform tailWarning,tailBone;public float speed=.72f;
  public float minimumTravelRate=.55f;
@@ -8,10 +8,44 @@ public sealed class ReefImportedAnimation:MonoBehaviour {
  public bool distanceClock;public Transform travelActor;public float referenceTravelSpeed=.4f;
  // Locomotion-owned clocks advance exactly with travel, including a full stop.
  public bool exactTravelSync;
+ // Opt-in distance-driven stroke, sampled after final seabed clearance in LateUpdate.
+ [Min(0)]public float metresPerCycle;
+ // Optional filtering for authored swim clips; other imported creatures retain their clocks.
+ [Min(0)]public float travelRateSmoothTime;
  public float CurrentRate{get;private set;}public float CycleTime{get;private set;}
- Vector3 previousPosition;bool ready;
- public void InitializePlayback(){if(ready)return;ready=true;player=GetComponent<Animation>();CurrentRate=speed;if(travelActor)previousPosition=travelActor.position;if(player&&player.clip){CycleTime=cycleOffset*player.clip.length;if(distanceClock){player.enabled=false;player.playAutomatically=false;}}}
- public void StepPlayback(float dt){InitializePlayback();if(!player||!player.clip||dt<=0)return;if(travelActor){var delta=travelActor.position-previousPosition;previousPosition=travelActor.position;if(!exactTravelSync){float actual=delta.sqrMagnitude>4?0:delta.magnitude/dt;desiredRate=Mathf.Clamp(actual/Mathf.Max(.1f,referenceTravelSpeed),minimumTravelRate,1.6f);}}float target=speed*(desiredRate>=0?desiredRate:exactTravelSync?0:1);CurrentRate=exactTravelSync?target:Mathf.Lerp(CurrentRate,target,1-Mathf.Exp(-dt*3.5f));CycleTime+=dt*CurrentRate;player.clip.SampleAnimation(gameObject,Mathf.Repeat(CycleTime,player.clip.length));var state=player[player.clip.name];if(state!=null){state.time=Mathf.Repeat(CycleTime,player.clip.length);state.speed=CurrentRate;}if(tailWarning&&tailBone)tailWarning.position=tailBone.position;}
+ Vector3 previousPosition;bool ready;float rateVelocity;
+ public void InitializePlayback(){if(ready)return;ready=true;player=GetComponent<Animation>();CurrentRate=exactTravelSync&&travelRateSmoothTime>0?0:speed;if(travelActor)previousPosition=travelActor.position;if(player&&player.clip){CycleTime=cycleOffset*player.clip.length;if(distanceClock){player.enabled=false;player.playAutomatically=false;}}}
+ public void StepPlayback(float dt){
+  InitializePlayback();if(!player||!player.clip||dt<=0)return;
+  if(distanceClock&&exactTravelSync&&metresPerCycle>0&&travelActor){
+   float distance=Vector3.Distance(previousPosition,travelActor.position);previousPosition=travelActor.position;
+   // Ignore a placement/teleport discontinuity; ordinary travel never resets stroke phase.
+   float advance=distance>4?0:distance/metresPerCycle*player.clip.length;
+   CurrentRate=advance/dt;CycleTime+=advance;SamplePose();return;
+  }
+  if(travelActor){
+   var delta=travelActor.position-previousPosition;previousPosition=travelActor.position;
+   if(!exactTravelSync){
+    float actual=delta.sqrMagnitude>4?0:delta.magnitude/dt;
+    desiredRate=Mathf.Clamp(actual/Mathf.Max(.1f,referenceTravelSpeed),minimumTravelRate,1.6f);
+   }
+  }
+  float target=speed*(desiredRate>=0?desiredRate:exactTravelSync?0:1);
+  float previousRate=CurrentRate;bool smooth=exactTravelSync&&travelRateSmoothTime>0;
+  if(smooth){
+   CurrentRate=Mathf.SmoothDamp(CurrentRate,target,ref rateVelocity,travelRateSmoothTime,Mathf.Infinity,dt);
+   if(Mathf.Abs(CurrentRate-target)<.0001f&&Mathf.Abs(rateVelocity)<.001f){CurrentRate=target;rateVelocity=0;}
+  }else CurrentRate=exactTravelSync?target:Mathf.Lerp(CurrentRate,target,1-Mathf.Exp(-dt*3.5f));
+  // Integrate the filtered rate without resetting the authored cycle's phase.
+  CycleTime+=dt*(smooth?(previousRate+CurrentRate)*.5f:CurrentRate);
+  SamplePose();
+ }
+ void SamplePose(){
+  float sampleTime=Mathf.Repeat(CycleTime,player.clip.length);
+  player.clip.SampleAnimation(gameObject,sampleTime);
+  var state=player[player.clip.name];if(state!=null){state.time=sampleTime;state.speed=CurrentRate;}
+  if(tailWarning&&tailBone)tailWarning.position=tailBone.position;
+ }
  Animation player;float desiredRate=-1;
  // Locomotion supplies actual travel speed rather than letting a blocked
  // animal keep the same full-speed stroke.

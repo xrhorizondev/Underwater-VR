@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "clip": "TripoMorayRig|ReferenceSwim",
+  "loopSeamMeters": 0.0,
+  "halfCycleMotionMeters": 0.09761730762469194,
+  "frames": [
+    1.0,
+    61.0
+  ],
+  "bones": 15,
+  "materials": 2
+}

@@ -1,0 +1,93 @@
+{
+  "originalTriangles": 40208,
+  "attempts": [
+    {
+      "ratio": 0.3,
+      "triangles": 12062,
+      "errors": [
+        {
+          "frame": 1,
+          "maxMetres": 0.0016886801458895206,
+          "meanMetres": 8.45621750418837e-05
+        },
+        {
+          "frame": 3,
+          "maxMetres": 0.0019201695686206222,
+          "meanMetres": 9.547368823622171e-05
+        },
+        {
+          "frame": 5,
+          "maxMetres": 0.0022268483880907297,
+          "meanMetres": 0.00010687142626652021
+        },
+        {
+          "frame": 7,
+          "maxMetres": 0.002340179868042469,
+          "meanMetres": 0.00011601926501147284
+        },
+        {
+          "frame": 9,
+          "maxMetres": 0.0024656676687300205,
+          "meanMetres": 0.00012137227988394656
+        },
+        {
+          "frame": 11,
+          "maxMetres": 0.002707561245188117,
+          "meanMetres": 0.00011859525577221626
+        },
+        {
+          "frame": 13,
+          "maxMetres": 0.0035832503344863653,
+          "meanMetres": 0.0001116060845762441
+        },
+        {
+          "frame": 15,
+          "maxMetres": 0.004381106700748205,
+          "meanMetres": 0.00010577144187857046
+        },
+        {
+          "frame": 17,
+          "maxMetres": 0.004687932785600424,
+          "meanMetres": 0.00010706479362742596
+        },
+        {
+          "frame": 19,
+          "maxMetres": 0.004900377243757248,
+          "meanMetres": 0.00011012402149659754
+        },
+        {
+          "frame": 21,
+          "maxMetres": 0.004707940388470888,
+          "meanMetres": 0.0001093139928353505
+        },
+        {
+          "frame": 23,
+          "maxMetres": 0.003838929580524564,
+          "meanMetres": 0.00010688679397531321
+        },
+        {
+          "frame": 25,
+          "maxMetres": 0.0028666756115853786,
+          "meanMetres": 9.802242368033133e-05
+        },
+        {
+          "frame": 27,
+          "maxMetres": 0.0016853043343871832,
+          "meanMetres": 8.871051045695975e-05
+        },
+        {
+          "frame": 29,
+          "maxMetres": 0.0014825885882601142,
+          "meanMetres": 8.351138270219484e-05
+        },
+        {
+          "frame": 31,
+          "maxMetres": 0.0016886801458895206,
+          "meanMetres": 8.45621750418837e-05
+        }
+      ]
+    }
+  ],
+  "triangles": 12062,
+  "unweightedVertices": 0
+}

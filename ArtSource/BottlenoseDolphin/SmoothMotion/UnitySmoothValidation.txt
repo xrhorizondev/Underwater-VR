@@ -1,0 +1,4 @@
+Wreck dolphin 1: 119.8801 Hz; 1.25125 s; max curve keys=151; 10 volume-correction shapes (at most two active); endpoint seam=0 m; maximum playback-rate change per 120 Hz frame=0.04174197. Acceleration/deceleration, half speed, cruise, faster speed, settled stop passed.
+Wreck dolphin 2: 119.8801 Hz; 1.25125 s; max curve keys=151; 10 volume-correction shapes (at most two active); endpoint seam=0 m; maximum playback-rate change per 120 Hz frame=0.04174197. Acceleration/deceleration, half speed, cruise, faster speed, settled stop passed.
+Wreck dolphin 3: 119.8801 Hz; 1.25125 s; max curve keys=151; 10 volume-correction shapes (at most two active); endpoint seam=0 m; maximum playback-rate change per 120 Hz frame=0.04174197. Acceleration/deceleration, half speed, cruise, faster speed, settled stop passed.
+120-second 60 Hz patrol: travel=114.00, 114.00, 114.00 m; max frame-to-frame travel-speed change after startup=0.000970304 m/s; no collisions.

@@ -1,0 +1,1 @@
+clip=Assets/UnderwaterArt/BottlenoseDolphin/OriginalReference.fbx fps=119.8801 len=1.25125 smoothing=0.22 playback=True renderers=Mesh

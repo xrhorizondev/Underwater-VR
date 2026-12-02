@@ -1,0 +1,4 @@
+Wreck dolphin 1: 19-bone rig, 12062 triangles; clip=1.25125 s; loop error=0 m; deformation=0.55639 m. Stop/half/cruise/1.5x playback verified.
+Wreck dolphin 2: 19-bone rig, 12062 triangles; clip=1.25125 s; loop error=0 m; deformation=0.5563901 m. Stop/half/cruise/1.5x playback verified.
+Wreck dolphin 3: 19-bone rig, 12062 triangles; clip=1.25125 s; loop error=0 m; deformation=0.556389 m. Stop/half/cruise/1.5x playback verified.
+120-second collision-controlled patrol: travel=114.00, 114.00, 114.00 m; longest stop=0 s.

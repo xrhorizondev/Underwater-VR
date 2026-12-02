@@ -1,0 +1,3 @@
+Wreck dolphin 1: one body length (3.370151 m) per 1.25125-second original swim loop; cruise=2.693428 m/s; animation=1x.
+Wreck dolphin 2: one body length (3.370151 m) per 1.25125-second original swim loop; cruise=2.693428 m/s; animation=1x.
+Wreck dolphin 3: one body length (3.370149 m) per 1.25125-second original swim loop; cruise=2.693426 m/s; animation=1x.

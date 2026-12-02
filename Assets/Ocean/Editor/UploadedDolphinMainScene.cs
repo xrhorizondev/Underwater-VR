@@ -1,0 +1,20 @@
+using System;using System.IO;using System.Linq;using UnityEngine;using UnityEditor;using UnityEditor.SceneManagement;
+namespace Underwater.Editor {
+public static class UploadedDolphinMainScene {
+ const string Scene="Assets/Scenes/Underwater_Realistic.unity",Asset="Assets/UnderwaterArt/BottlenoseDolphin/OriginalReference.fbx",Output="ArtSource/BottlenoseDolphin/MainReplacement/";
+ public static void Run(){
+  Directory.CreateDirectory(Output);AssetDatabase.Refresh();var prefab=AssetDatabase.LoadAssetAtPath<GameObject>(Asset);var reference=prefab.GetComponentInChildren<SkinnedMeshRenderer>();var clip=AssetDatabase.LoadAllAssetsAtPath(Asset).OfType<AnimationClip>().Single(c=>!c.name.StartsWith("__"));if(reference.sharedMesh.triangles.Length/3!=40208)throw new Exception("Expected the uploaded original comparison model");
+  var scene=EditorSceneManager.OpenScene(Scene);var dolphins=UnityEngine.Object.FindObjectsByType<DolphinSwimController>(FindObjectsSortMode.None).OrderBy(d=>d.podIndex).ToArray();if(dolphins.Length!=3)throw new Exception("Expected three main-scene dolphins");var report=new System.Text.StringBuilder();
+  foreach(var d in dolphins){
+   var pose=d.transform.localToWorldMatrix;var colliders=d.GetComponentsInChildren<Collider>(true).ToDictionary(c=>c,c=>EditorJsonUtility.ToJson(c));var player=d.animationPlayer;var skin=d.skin;var bones=player.GetComponentsInChildren<Transform>().GroupBy(t=>t.name).ToDictionary(g=>g.Key,g=>g.Single());
+   if((skin.transform.localPosition-reference.transform.localPosition).sqrMagnitude>.00001f||Quaternion.Angle(skin.transform.localRotation,reference.transform.localRotation)>.01f||(skin.transform.localScale-reference.transform.localScale).sqrMagnitude>.00001f)throw new Exception("Uploaded skin transform differs; visual remapping required");
+   skin.bones=reference.bones.Select(b=>bones[b.name]).ToArray();skin.rootBone=bones[reference.rootBone.name];skin.sharedMesh=reference.sharedMesh;skin.sharedMaterials=new[]{AssetDatabase.LoadAssetAtPath<Material>("Assets/UnderwaterArt/BottlenoseDolphin/Skin.mat"),AssetDatabase.LoadAssetAtPath<Material>("Assets/UnderwaterArt/BottlenoseDolphin/Eyes.mat")};
+   var oldClips=AnimationUtility.GetAnimationClips(player.gameObject);foreach(var oldClip in oldClips)player.RemoveClip(oldClip.name);player.AddClip(clip,clip.name);player.clip=clip;player.enabled=false;player.playAutomatically=false;player.wrapMode=WrapMode.Loop;player.cullingType=AnimationCullingType.AlwaysAnimate;d.suppliedSwim.speed=1;d.suppliedSwim.exactTravelSync=true;
+   bool first=true;Bounds envelope=default,local=default;for(int phase=0;phase<=60;phase++){clip.SampleAnimation(player.gameObject,clip.length*phase/60);foreach(var point in OctopusRepairValidation.Points(skin)){var a=d.transform.InverseTransformPoint(point);var b=skin.rootBone.InverseTransformPoint(point);if(first){envelope=new Bounds(a,Vector3.zero);local=new Bounds(b,Vector3.zero);first=false;}else{envelope.Encapsulate(a);local.Encapsulate(b);}}}
+   envelope.Expand(.08f);local.Expand(.08f/Mathf.Max(.0001f,skin.rootBone.lossyScale.x));skin.localBounds=local;skin.updateWhenOffscreen=false;d.GetComponent<ReefAnimalClearance>().animatedBody=envelope;clip.SampleAnimation(player.gameObject,clip.length*d.suppliedSwim.cycleOffset);
+   if(d.transform.localToWorldMatrix!=pose||colliders.Any(p=>!p.Key||EditorJsonUtility.ToJson(p.Key)!=p.Value))throw new Exception("Actor placement or touch colliders changed");EditorUtility.SetDirty(skin);EditorUtility.SetDirty(player);EditorUtility.SetDirty(d.GetComponent<ReefAnimalClearance>());EditorUtility.SetDirty(d.suppliedSwim);report.AppendLine(d.name+": uploaded original model, 40208 triangles, original clip "+clip.name+" ("+clip.length+" s); 19 source bones mapped; placement, colliders and patrol retained.");
+  }
+  EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);File.WriteAllText(Output+"Replacement.txt",report.ToString());BottlenoseDolphinIntegration.Validate();BottlenoseDolphinIntegration.ValidateBounds();DolphinSmoothMotion.Validate();Debug.Log("UPLOADED_DOLPHINS_MAIN_SCENE_PASSED\n"+report);
+ }
+}
+}

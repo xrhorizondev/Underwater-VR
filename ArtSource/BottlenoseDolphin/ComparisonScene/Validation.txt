@@ -1,0 +1,2 @@
+NEW - Dolphin from your uploaded ZIP - original animation: asset=Assets/UnderwaterArt/BottlenoseDolphin/OriginalReference.fbx; length=1.25125 s; deformation=0.5618975 m; auto-playing loop.
+OLD - Previous project dolphin - original animation: asset=Assets/UnderwaterArt/SuppliedSharkDolphin/Dolphin/Dolphin.fbx; length=2.24 s; deformation=0.8110796 m; auto-playing loop.
