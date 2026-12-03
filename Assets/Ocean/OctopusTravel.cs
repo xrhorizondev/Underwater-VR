@@ -76,7 +76,7 @@ public sealed class OctopusTravel:MonoBehaviour {
   if(!rock)return true;
   bool clear=crawl.ClearSweep(delta);if(!clear)BlockedBy=crawl.LastObstacle;return clear;
  }
- static bool IsSand(Collider collider){var mesh=collider as MeshCollider;return mesh&&mesh.sharedMesh&&mesh.sharedMesh.name.IndexOf("seabed",System.StringComparison.OrdinalIgnoreCase)>=0;}
+ static bool IsSand(Collider collider){var mesh=collider as MeshCollider;return mesh&&((mesh.sharedMesh&&mesh.sharedMesh.name.IndexOf("seabed",System.StringComparison.OrdinalIgnoreCase)>=0)||collider.name.StartsWith("Continuous seabed")||collider.name=="Octopus resting sand support");}
  void ReleaseInk(){
   if(!Application.isPlaying)return;
   if(!ink){

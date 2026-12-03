@@ -1,0 +1,8 @@
+Play mode; projection FOV=90; lodBias=1.15; target=Scanned Secale | Smithsonian; groups=948
+5m: LOD1 triangles=9372
+8m: LOD1 triangles=9372
+12m: LOD2 triangles=2710
+16m: LOD3 triangles=237
+24m: LOD3 triangles=237
+36m: LOD3 triangles=237
+64 habitat views; conservative geometry estimate, not headset FPS: full=161650678 selected=4471998 reduction=97.2% peakFull=9937948 peakSelected=286456

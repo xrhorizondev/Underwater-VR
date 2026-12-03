@@ -1,0 +1,28 @@
+dt=0.0333 t=0.0 bodyGap=0.0148 mantleGap=0.0153 armGaps=0.024,0.024,0.023,0.023,0.023,0.020,0.023,0.024 touching=8 resting=False
+dt=0.0333 t=2.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.019,0.018,-0.007,0.020,0.012,0.019,0.023,0.014 touching=8 resting=False
+dt=0.0333 t=4.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.021,0.021,0.020,0.024,0.021,0.018,0.020,0.024 touching=8 resting=False
+dt=0.0333 t=6.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.025,0.025,0.025,0.024,0.023,0.025,0.025,0.029 touching=8 resting=False
+dt=0.0333 t=8.0 bodyGap=0.0070 mantleGap=0.0258 armGaps=-0.005,-0.004,-0.005,-0.002,-0.008,-0.001,-0.001,-0.006 touching=8 resting=True
+dt=0.0333 t=10.0 bodyGap=0.0070 mantleGap=0.0258 armGaps=-0.005,-0.003,-0.005,-0.002,-0.008,-0.002,-0.003,-0.006 touching=8 resting=True
+dt=0.0333 t=12.0 bodyGap=0.0070 mantleGap=0.0258 armGaps=-0.005,-0.003,-0.005,-0.002,-0.008,-0.002,-0.004,-0.006 touching=8 resting=True
+dt=0.0333 t=14.0 bodyGap=0.0041 mantleGap=0.0250 armGaps=-0.007,0.000,-0.006,-0.004,-0.007,-0.006,-0.002,-0.005 touching=8 resting=False
+dt=0.0333 t=16.0 bodyGap=0.0151 mantleGap=0.0151 armGaps=0.025,0.025,0.025,0.026,0.023,0.021,0.025,0.023 touching=8 resting=False
+dt=0.0333 t=18.0 bodyGap=0.0187 mantleGap=0.0187 armGaps=0.025,0.028,0.024,0.024,0.023,0.024,0.024,0.024 touching=8 resting=False
+dt=0.0333 t=20.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.025,0.035,0.024,0.025,0.025,0.025,0.024,0.033 touching=8 resting=False
+dt=0.0333 t=22.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.025,0.030,0.024,0.025,0.025,0.025,0.025,0.025 touching=8 resting=True
+dt=0.0333 t=24.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.025,0.030,0.024,0.025,0.025,0.025,0.025,0.025 touching=8 resting=True
+PASS dt=0.03333334 travel=3.256557 checks=13 maximum body gap=0.01873112 minimum skin gap=-0.007606506 maximum per-arm gap=0.03493309
+dt=0.0139 t=0.0 bodyGap=0.0148 mantleGap=0.0153 armGaps=0.024,0.024,0.023,0.023,0.023,0.020,0.023,0.024 touching=8 resting=False
+dt=0.0139 t=2.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.019,0.018,0.003,0.019,0.013,0.019,0.023,0.015 touching=8 resting=False
+dt=0.0139 t=4.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.022,0.021,0.020,0.023,0.022,0.022,0.022,0.024 touching=8 resting=False
+dt=0.0139 t=6.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.025,0.025,0.025,0.024,0.023,0.025,0.025,0.028 touching=8 resting=False
+dt=0.0139 t=8.0 bodyGap=0.0069 mantleGap=0.0258 armGaps=-0.005,-0.004,-0.005,-0.002,-0.008,-0.001,-0.001,-0.006 touching=8 resting=True
+dt=0.0139 t=10.0 bodyGap=0.0069 mantleGap=0.0258 armGaps=-0.005,-0.003,-0.005,-0.002,-0.008,-0.002,-0.003,-0.006 touching=8 resting=True
+dt=0.0139 t=12.0 bodyGap=0.0069 mantleGap=0.0258 armGaps=-0.005,-0.003,-0.005,-0.002,-0.008,-0.003,-0.004,-0.006 touching=8 resting=True
+dt=0.0139 t=14.0 bodyGap=0.0050 mantleGap=0.0270 armGaps=-0.009,-0.002,-0.008,-0.006,-0.010,-0.009,-0.004,-0.008 touching=8 resting=False
+dt=0.0139 t=16.0 bodyGap=0.0138 mantleGap=0.0157 armGaps=0.023,0.023,0.023,0.025,0.023,0.018,0.022,0.021 touching=8 resting=False
+dt=0.0139 t=18.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.025,0.029,0.024,0.024,0.023,0.024,0.024,0.025 touching=8 resting=False
+dt=0.0139 t=20.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.031,0.034,0.024,0.024,0.025,0.025,0.024,0.036 touching=7 resting=False
+dt=0.0139 t=22.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.025,0.029,0.024,0.025,0.025,0.025,0.025,0.025 touching=8 resting=True
+dt=0.0139 t=24.0 bodyGap=0.0150 mantleGap=0.0150 armGaps=0.025,0.029,0.024,0.025,0.025,0.025,0.025,0.025 touching=8 resting=True
+PASS dt=0.01388889 travel=3.275827 checks=13 maximum body gap=0.01500034 minimum skin gap=-0.009840965 maximum per-arm gap=0.03567314

@@ -1,0 +1,5 @@
+Actual Update travel=1.740524 m.
+Planted tip slip=0 m.
+Blue ink peak particles=36; dissipated after lifetime.
+Menu pause passed.
+Frames=85

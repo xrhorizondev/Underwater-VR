@@ -39,25 +39,33 @@ public sealed class MorayReferenceMotion : MonoBehaviour {
     void LateUpdate() { if (externallyDriven) return; if (!paused) clock += Time.deltaTime * speed; Sample(clock); }
     public void ResetPose() { Initialize(); for (int i = 0; i < bones.Length; i++) bones[i].localRotation = rest[i]; }
     public void Sample(float seconds) {
+        Sample(seconds, resting ? 0 : 1);
+    }
+    public void Sample(float seconds, float swimWeight) {
         Initialize(); ResetPose();
+        swimWeight = Mathf.Clamp01(swimWeight);
         float phase = seconds * Mathf.PI * 2 / CycleSeconds;
-        foreach (var bone in bones) {
-            if (bone.name == "Head") {
-                float sway = (resting ? 1f : 4f) * Mathf.Sin(phase);
-                bone.rotation = Quaternion.AngleAxis(sway, transform.TransformDirection(dorsal)) * bone.rotation;
-            } else if (bone.name == "Jaw") {
-                float open = .5f - .5f * Mathf.Cos(phase);
-                bone.localRotation *= Quaternion.Euler(-(.5f + (resting ? 5 : 1.5f) * open), 0, 0);
-            }
-        }
         for (int i = 0; i < spine.Length; i++) {
             float t = i / (float)(spine.Length - 1);
             // Specify the tangent of the travelling wave, not twelve additive
             // joint angles. The head stays steady while the tail sweeps wider.
-            float angle = (resting ? 1f : Mathf.Lerp(4, 24, Mathf.Pow(t, 1.35f))) * Mathf.Sin(phase - t * Mathf.PI * 2);
-            Vector3 neutral = Vector3.Slerp(spineDirections[i], tailward, resting ? 0 : .2f);
+            float idle = Mathf.Lerp(.35f, 2.2f, t * t) * Mathf.Sin(phase * .5f - t * Mathf.PI);
+            float swimming = Mathf.Lerp(2, 24, Mathf.Pow(t, 1.35f)) * Mathf.Sin(phase - t * Mathf.PI * 2);
+            float angle = Mathf.Lerp(idle, swimming, swimWeight);
+            Vector3 neutral = Vector3.Slerp(spineDirections[i], tailward, swimWeight * .2f);
             Vector3 direction = Quaternion.AngleAxis(angle, dorsal) * neutral;
             spine[i].rotation = transform.rotation * Quaternion.FromToRotation(spineDirections[i], direction) * spineFrames[i];
+        }
+        // Apply head and jaw after their spine parents. Breathing has its own
+        // slower rhythm and continues through takeoff and settling.
+        foreach (var bone in bones) {
+            if (bone.name == "Head") {
+                float sway = Mathf.Lerp(.7f, 1.5f, swimWeight) * Mathf.Sin(phase * .5f);
+                bone.rotation = Quaternion.AngleAxis(sway, transform.TransformDirection(dorsal)) * bone.rotation;
+            } else if (bone.name == "Jaw") {
+                float open = .5f - .5f * Mathf.Cos(phase * .5f);
+                bone.localRotation *= Quaternion.Euler(-(1 + 5 * open), 0, 0);
+            }
         }
     }
     void OnGUI() {

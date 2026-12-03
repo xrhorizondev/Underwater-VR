@@ -19,12 +19,14 @@ public sealed class OctopusCrawlMotion:MonoBehaviour {
  readonly RaycastHit[] sweepHits=new RaycastHit[32];readonly Collider[] overlapHits=new Collider[32];
  readonly Vector3[] prediction=new Vector3[6];
  CapsuleCollider clearanceProbe;
+ OctopusSandContact sandContact;
+ readonly float[] contactLifts=new float[48];
  Transform[] bones;Vector3[] positions,scales;Quaternion[] rotations;OctopusGroundClearance ground;bool ready,restPose,lanesReady;Vector3 heading=Vector3.forward,webPivot;
  public Vector3 JointPosition(int arm,int joint)=>arms[arm].points[joint];
  public void Initialize(){
   if(ready)return;if(!player)player=GetComponentInChildren<Animation>();if(!player||!player.clip)throw new InvalidOperationException("Octopus crawl needs its imported rig and clip");
   foreach(var old in GetComponentsInChildren<ReefImportedAnimation>())old.enabled=false;
-  player.enabled=false;player.playAutomatically=false;player.Stop();player.clip.SampleAnimation(player.gameObject,0);
+  foreach(var skin in player.GetComponentsInChildren<SkinnedMeshRenderer>()){skin.quality=SkinQuality.Bone4;skin.updateWhenOffscreen=true;}player.enabled=false;player.playAutomatically=false;player.Stop();player.clip.SampleAnimation(player.gameObject,0);
   ground=GetComponent<OctopusGroundClearance>();bones=player.GetComponentsInChildren<Transform>();positions=new Vector3[bones.Length];scales=new Vector3[bones.Length];rotations=new Quaternion[bones.Length];
   var named=new Dictionary<string,Transform>();for(int i=0;i<bones.Length;i++){positions[i]=bones[i].localPosition;scales[i]=bones[i].localScale;rotations[i]=bones[i].localRotation;named[bones[i].name]=bones[i];}
   ContactPoints=new Vector3[8];
@@ -39,6 +41,9 @@ public sealed class OctopusCrawlMotion:MonoBehaviour {
   foreach(var arm in arms){var radial=arm.neutral[0]-webPivot;arm.lane=Mathf.Atan2(radial.x,radial.z)*Mathf.Rad2Deg;}
   for(int a=0;a<8;a++){float left=360,right=360;for(int b=0;b<8;b++)if(a!=b){left=Mathf.Min(left,Mathf.Repeat(arms[a].lane-arms[b].lane,360));right=Mathf.Min(right,Mathf.Repeat(arms[b].lane-arms[a].lane,360));}arms[a].lower=-left*.32f;arms[a].upper=right*.32f;}
   lanesReady=true;for(int a=0;a<8;a++)for(int j=0;j<6;j++)arms[a].anchor[j]=arms[a].from[j]=arms[a].points[j]=OnSand(transform.TransformPoint(arms[a].neutral[j]),j,a);
+  var contactJoints=new Transform[48];for(int a=0;a<8;a++)for(int j=0;j<6;j++)contactJoints[a*6+j]=arms[a].joints[j];
+  var contactSkin=player.GetComponentInChildren<SkinnedMeshRenderer>();
+  if(contactSkin&&ground)sandContact=new OctopusSandContact(contactSkin,player.transform,ground,contactJoints);
   ready=true;ApplyPose();
  }
  Vector3 ArmLane(Vector3 point,int joint,int index){
@@ -129,7 +134,7 @@ public sealed class OctopusCrawlMotion:MonoBehaviour {
   return Physics.ComputePenetration(clearanceProbe,(a+b)*.5f,Quaternion.FromToRotation(Vector3.up,b-a),obstacle,obstacle.transform.position,obstacle.transform.rotation,out _,out depth);
  }
  void OnDestroy(){if(clearanceProbe){if(Application.isPlaying)Destroy(clearanceProbe.gameObject);else DestroyImmediate(clearanceProbe.gameObject);}}
- static bool Sand(Collider collider){var mesh=collider as MeshCollider;return mesh&&mesh.sharedMesh&&mesh.sharedMesh.name.IndexOf("seabed",StringComparison.OrdinalIgnoreCase)>=0;}
+ static bool Sand(Collider collider){var mesh=collider as MeshCollider;return mesh&&((mesh.sharedMesh&&mesh.sharedMesh.name.IndexOf("seabed",StringComparison.OrdinalIgnoreCase)>=0)||collider.name.StartsWith("Continuous seabed")||collider.name=="Octopus resting sand support");}
  void ApplyPose(){
   for(int i=0;i<bones.Length;i++){bones[i].localPosition=positions[i];bones[i].localRotation=rotations[i];bones[i].localScale=scales[i];}
   PlantedArms=0;int replanting=0;foreach(var arm in arms)if(arm.replant||arm.freeing)replanting++;
@@ -142,9 +147,10 @@ public sealed class OctopusCrawlMotion:MonoBehaviour {
    bool planted=restPose||u<stanceFraction&&!arm.replant&&!arm.freeing;if(planted)PlantedArms++;
    for(int j=0;j<6;j++){
     float weight=Mathf.SmoothStep(0,1,Mathf.InverseLerp(0,.65f,j/5f));var original=transform.TransformPoint(arm.neutral[j]);var neutral=Vector3.Lerp(original,OnSand(original,j,a),Mathf.SmoothStep(0,1,j/2f));
-    Vector3 point;
+    Vector3 point;contactLifts[a*6+j]=0;
     if(planted){point=Vector3.Lerp(neutral,arm.anchor[j],weight);if(j==5)MaxPlantSlip=Mathf.Max(MaxPlantSlip,Vector3.Distance(point,arm.anchor[j]));}
     else{float v=arm.freeing?arm.recovery:arm.replant?Mathf.Clamp01((Phase-arm.replantPhase)/.22f):Mathf.Clamp01((u-arm.recoveryStart)/Mathf.Max(.001f,1-arm.recoveryStart));var reach=OnSand(neutral+heading*stride*stanceFraction*.5f*weight,j,a);point=Vector3.Lerp(arm.from[j],reach,Mathf.SmoothStep(0,1,v));point.y+=Mathf.Sin(v*Mathf.PI)*Mathf.Sin(v*Mathf.PI)*lift*weight;point=Vector3.Lerp(neutral,point,weight);point=ArmLane(point,j,a);}
+    if(!planted){float v=arm.freeing?arm.recovery:arm.replant?Mathf.Clamp01((Phase-arm.replantPhase)/.22f):Mathf.Clamp01((u-arm.recoveryStart)/Mathf.Max(.001f,1-arm.recoveryStart));contactLifts[a*6+j]=Mathf.Sin(v*Mathf.PI)*Mathf.Sin(v*Mathf.PI)*lift*weight;}
     arm.points[j]=point;
    }
    // Write global poses in chain order; endpoints in the source rig are roots.
@@ -154,6 +160,7 @@ public sealed class OctopusCrawlMotion:MonoBehaviour {
    }
    ContactPoints[a]=arm.points[5];arm.previous=u;
   }
+  sandContact?.Apply(contactLifts);
  }
 }
 }
