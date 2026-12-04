@@ -1,0 +1,1 @@
+PASS: 546 coral/plant groups have nonzero transition bands; native selection retains MSAA coverage blending instead of hard ForceLOD switches.

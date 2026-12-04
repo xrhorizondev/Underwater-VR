@@ -1,0 +1,71 @@
+RAY COLLISION AND ANTI-ALIASING FOLLOW-UP
+
+Recording reviewed: HeadsetRecording/Review.mp4 (60 seconds).
+At approximately 16 seconds the view begins darkening near the manta; subsequent
+sampled frames become fully black. The prior comfort fade used a conservative
+rendering envelope containing empty space around the moving fins. This prevented
+the close approach the player wanted.
+
+Implemented replacement
+- Rays are excluded from the broad renderer-envelope fade and travel checks.
+- Four ray actors now have small convex colliders fitted to their real geometry.
+  The manta volumes follow its skeleton; stingray fin-patch volumes follow the
+  same phase/displacement used by the skin shader. No model/texture/scale changes.
+- Head swimming, room-scale sweeps and teleport checks use these fitted volumes
+  with a 10 cm head sphere. The former capsule landing check no longer uses old
+  oversized animal-layer solids; terrain checks remain unchanged.
+- Ray locomotion stops against the head, and animated contact makes the animal
+  yield by a small collision-resolved movement. This avoids a black proximity
+  screen and avoids pushing the camera when a moving fin makes contact.
+- Mesh collider cooking is done from small convex hulls with at most 64 support
+  vertices per part. No full skinned-mesh baking or collider recooking per frame.
+- Added RayHeadCollision.cs, Editor/RayHeadCollisionRepair.cs and generated hull
+  assets in Assets/UnderwaterArt/HeadCollision, wired into the enabled scene.
+
+Anti-aliasing
+- Quest runtime requested MSAA increased from 2 to 4 samples.
+- Android's selected Medium tier and the active Editor Ultra tier now use 4x.
+- Added focused-runtime diagnostics for requested MSAA, XR eye target samples
+  and camera MSAA. Eye resolution scale remains 0.75 pending hardware profiling.
+
+Validation completed
+- Four-sided approaches on every ray stop close to the skin, not at a large box.
+- Eight animation phases tested on manta and stingray geometry.
+- Tracked-head stopping gap: manta 0.103 m, stingrays 0.107 m.
+- Clear view near the ray; no ray proximity fade.
+- Precise ray teleport rejection and stationary-head/moving-ray yielding passed.
+- Live Play mode: 25 seconds, all eight habitats, 1798 monitored frames, no game
+  exceptions, animated clearance checks passed. Desktop guard refresh 0.0493 ms
+  average, zero measured allocations. See RayColliderValidation.txt.
+
+The prior ImplementationSummary/BuildAndDevice reports describe the first review
+build; this follow-up supersedes their ray-envelope and 2x MSAA descriptions.
+Latest APK and headset verification are recorded below when complete.
+
+BREAK / RESUME STATE
+The fitted-ray update was installed. Its runtime requested MSAA=4, while the legacy XR eye descriptor reported 1 sample. Added explicit XRDisplaySubsystem.SetMSAALevel(4) and render-pass/texture diagnostics, using the installed Unity API documentation.
+The final APK rebuilt successfully (210188587 bytes), ARM64/artifact validation passed, and signature verification passed. This last XR-display adjustment is NOT installed or hardware-verified yet.
+Follow-up 45s recording: HeadsetRecording/RayColliderUpdate.mp4; sampled frames entirely black and no head motion logged. Cannot distinguish headset-off-head capture from a view issue without user confirmation. Do not claim this recording verifies the fix.
+User requested testing after a break. Resume by installing this final APK, checking REEF_XR_MSAA renderPassSamples/textureSamples, then reviewing a worn-headset ray approach with no black view and close collision.
+
+RESUMED DEVICE CHECK
+The final 210188587-byte APK was installed successfully and launched on Quest 2.
+Runtime confirms requested MSAA=4 and cameraMSAA=True; legacy xrEyeSamples=1.
+Correction to the earlier descriptor interpretation: Unity's XR Display manual
+documents that mobile providers use a one-sample resolved output even with MSAA.
+Thus xrEyeSamples=1 alone is NOT evidence that the requested 4x MSAA is disabled.
+Reference: https://docs.unity.cn/Components/xrsdk-display.html (MSAA section).
+The explicit XR sample request remains in place; no raw GPU render capture was
+obtained to independently inspect the multisampled attachment.
+Final 40-second recording: HeadsetRecording/FinalRayCheck.mp4. ADB recording is
+black, but the user explicitly confirms that the underwater scene is visible
+inside the worn headset. Treat this as an unreliable capture path, not proof of
+a black in-headset scene. Awaiting the user's close-approach/collision feedback.
+
+
+USER-CONFIRMED RESULT
+User wore the Quest and confirmed: 'Close approach works; no black view'. The final fitted-ray build is installed, package lastUpdateTime 2026-12-03 16:58:34 India time.
+MSAA remains configured/requested at 4x. Unity documents the single-sample resolved mobile XR output, so legacy xrEyeSamples=1 does not establish an AA failure.
+Remaining performance issue: live moving-headset samples in dense zone 2 had p95 frame intervals approximately 21-33 ms. Native VrApi reported application FPS 57-59 against display target 72, CPU/GPU level 5/5 and temperature 33 C. Do not claim sustained 72 FPS or attribute all of this cost solely to MSAA without a controlled A/B profile. No additional visual-quality reduction was applied during this verification.
+ADB videos remain black despite the user seeing the scene. Visual ray outcome is confirmed by user feedback and Editor collision tests, not by the black video.
+

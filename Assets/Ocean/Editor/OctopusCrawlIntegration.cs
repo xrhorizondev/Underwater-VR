@@ -89,14 +89,25 @@ public static class OctopusCrawlIntegration {
   }
   actor.GetComponent<CreatureContactSurface>().surfaces=surfaces.ToArray();
  }
+ static readonly RaycastHit[] skinFloorHits=new RaycastHit[32];
+ static readonly System.Collections.Generic.Dictionary<Vector2Int,(Vector3 point,Vector3 normal)> skinFloors=new System.Collections.Generic.Dictionary<Vector2Int,(Vector3,Vector3)>();
+ static float VisibleFloor(Vector3 p){
+  var key=new Vector2Int(Mathf.FloorToInt(p.x*100),Mathf.FloorToInt(p.z*100));
+  if(!skinFloors.TryGetValue(key,out var plane)){
+   var origin=new Vector3((key.x+.5f)*.01f,p.y+2,(key.y+.5f)*.01f);int count=Physics.RaycastNonAlloc(origin,Vector3.down,skinFloorHits,6,ReefSphereBody.SolidMask,QueryTriggerInteraction.Ignore);float highest=float.NegativeInfinity;plane=(Vector3.zero,Vector3.up);
+   for(int i=0;i<count;i++){var hit=skinFloorHits[i];var mesh=hit.collider as MeshCollider;if(mesh&&(hit.collider.name.StartsWith("Continuous seabed")||hit.collider.name=="Octopus resting sand support"||mesh.sharedMesh.name.ToLowerInvariant().Contains("seabed"))&&hit.point.y>highest){highest=hit.point.y;plane=(hit.point,hit.normal);}}
+   if(float.IsInfinity(highest))throw new Exception("Missing actual sand below crawling skin");skinFloors[key]=plane;
+  }
+  return plane.point.y-(plane.normal.x*(p.x-plane.point.x)+plane.normal.z*(p.z-plane.point.z))/Mathf.Max(.05f,plane.normal.y);
+ }
  public static void Validate(){
-  Directory.CreateDirectory(Output);var report=new System.Text.StringBuilder();
+  skinFloors.Clear();Directory.CreateDirectory(Output);var report=new System.Text.StringBuilder();
   foreach(float dt in new[]{1f/30,1f/72}){
    EditorSceneManager.OpenScene(Scene);Physics.SyncTransforms();var actor=Actor();var travel=actor.GetComponent<OctopusTravel>();travel.Initialize();var crawl=actor.GetComponent<OctopusCrawlMotion>();var body=actor.GetComponent<ReefSphereBody>();var ground=actor.GetComponent<OctopusGroundClearance>();var start=actor.transform.position;float minGap=100;string lowest="";int minPlanted=8,maxPlanted=0;
    for(int i=0;i<60/dt;i++){
     travel.Step(dt,actor.transform.position+Vector3.left*5,5);if(!travel.Resting){minPlanted=Mathf.Min(minPlanted,crawl.PlantedArms);maxPlanted=Mathf.Max(maxPlanted,crawl.PlantedArms);}
     if(!body.Clear(actor.transform.position)||actor.transform.position.y<ground.RequiredHeight(actor.transform.position)-.0001f)throw new Exception("Crawl lost body clearance time="+(i*dt)+" position="+actor.transform.position+" sphere="+body.WorldCenter+" radius="+body.radius);
-    if(i%30==0)foreach(var skin in actor.GetComponentsInChildren<SkinnedMeshRenderer>().Where(s=>s.enabled)){var points=OctopusRepairValidation.Points(skin);var weights=skin.sharedMesh.boneWeights;for(int v=0;v<points.Length;v++){var p=points[v];float gap=p.y-ground.SandUpperHeight(p);if(gap<minGap){minGap=gap;lowest=skin.bones[weights[v].boneIndex0].name+" point="+p;}}}
+    if(i%30==0)foreach(var skin in actor.GetComponentsInChildren<SkinnedMeshRenderer>().Where(s=>s.enabled)){var points=OctopusRepairValidation.Points(skin);var weights=skin.sharedMesh.boneWeights;for(int v=0;v<points.Length;v++){var p=points[v];float gap=p.y-VisibleFloor(p);if(gap<minGap){minGap=gap;lowest=skin.bones[weights[v].boneIndex0].name+" point="+p;}}}
    }
    if(travel.Travelled<.3f){Capture();throw new Exception("Octopus cannot travel: "+travel.Travelled+" blocked="+travel.BlockedBy);}
    if(crawl.MaxPlantSlip>.002f||minPlanted<4||maxPlanted==8)throw new Exception("Arms do not alternate/hold contacts");

@@ -1,0 +1,10 @@
+PASS: Eight mono recorded assets imported; non-silent, no sample clipping.
+PASS: Meta XR Audio native HRTF loaded. Voice limit 16, room reflections disabled.
+PASS: One VR camera listener; seven bounded environmental voices, non-looping.
+PASS: Offshore placement in every habitat remains underwater, varies in direction/depth and stays outside reef corridor.
+PASS: Nearby dolphin sources remain attached to their actor and use recorded communication with smooth attenuation.
+PASS: Audio randomness preserves Unity gameplay random state.
+PASS: Surface-wave legacy sources stopped and disconnected.
+PASS: Quiet periods suppress new animal calls.
+NOT TESTED: headset listening, perceived localization/realism, combined-output clipping, Quest frame time.
+Recordings and credits: Tools/NaturalAudio/UNDERWATER_AUDIO.md.

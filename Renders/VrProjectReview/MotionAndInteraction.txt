@@ -1,0 +1,85 @@
+PASS full two-hand fish contact, relative grip, release and habitat travel regressions
+PASS moray idle/touch/escape/settle and sand contact regressions
+PASS schooling: actors=227 seconds=30 minimum travel=1.66m max turn=61.12deg/s
+PASS Dolphin | Wreck dolphin 3 seconds=30 travel=18.82m max turn=14.97deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=4.29m max turn=5.04deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.87m max turn=11.63deg/s
+PASS Box jelly | Box jelly seconds=30 travel=6.00m max turn=5.04deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.95m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.98m max turn=5.04deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.60m max turn=20.05deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.60m max turn=20.33deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=5.00m max turn=12.09deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.85m max turn=20.76deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=4.18m max turn=5.04deg/s
+PASS Dolphin | Wreck dolphin 2 seconds=30 travel=44.44m max turn=18.28deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=4.31m max turn=5.07deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.29m max turn=5.04deg/s
+PASS Turtle | Loggerhead sea turtle seconds=30 travel=5.72m max turn=5.88deg/s
+PASS Octopus | Day 3 rocky octopus seconds=30 travel=4.00m max turn=0.00deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.60m max turn=5.11deg/s
+PASS Lumen | Lumen seconds=30 travel=15.30m max turn=33.82deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=4.35m max turn=5.11deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=3.95m max turn=5.17deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=5.14m max turn=5.04deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.82m max turn=5.04deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.84m max turn=20.77deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.95m max turn=5.04deg/s
+PASS Manta | Manta ray gliding over the reef seconds=30 travel=12.60m max turn=2.45deg/s
+PASS Lionfish | Lionfish seconds=30 travel=5.84m max turn=19.79deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=4.38m max turn=5.07deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.62m max turn=5.14deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.54m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=3.83m max turn=5.04deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.90m max turn=11.87deg/s
+PASS Turtle | Loggerhead sea turtle seconds=30 travel=5.72m max turn=5.88deg/s
+PASS Reef shark | Distant reef shark seconds=30 travel=31.50m max turn=7.24deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=4.15m max turn=5.04deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.87m max turn=11.57deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.54m max turn=5.04deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.61m max turn=5.07deg/s
+PASS Dolphin | Wreck dolphin 1 seconds=30 travel=24.88m max turn=10.19deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.50m max turn=5.04deg/s
+PASS Box jelly | Box jelly seconds=30 travel=5.26m max turn=5.11deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.24m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=3.91m max turn=5.04deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.87m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.51m max turn=5.17deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.93m max turn=20.08deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=5.06m max turn=5.04deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.61m max turn=5.04deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.80m max turn=5.04deg/s
+PASS Stingray | Resting stingray seconds=30 travel=9.60m max turn=22.05deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.69m max turn=5.00deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.75m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.48m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=3.79m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.30m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.36m max turn=5.04deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.88m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=5.15m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=5.39m max turn=5.04deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.59m max turn=5.04deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.92m max turn=11.96deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=3.78m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.68m max turn=5.07deg/s
+PASS Moray | Moray in wreck stern opening seconds=30 travel=0.09m max turn=0.00deg/s
+PASS Grouper | Calm finale grouper seconds=30 travel=7.81m max turn=16.00deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.38m max turn=5.04deg/s
+PASS Box jelly | Box jelly seconds=30 travel=5.49m max turn=5.04deg/s
+PASS Stingray | Resting stingray seconds=30 travel=8.33m max turn=22.49deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.98m max turn=11.90deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=3.93m max turn=5.04deg/s
+PASS Stingray | Resting stingray seconds=30 travel=9.58m max turn=22.49deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.86m max turn=5.04deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.44m max turn=5.07deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.27m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.42m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=5.03m max turn=5.04deg/s
+PASS Grouper | Calm wreck grouper seconds=30 travel=7.39m max turn=16.00deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.49m max turn=5.04deg/s
+PASS Anglerfish | Anglerfish seconds=30 travel=4.55m max turn=20.02deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.24m max turn=5.04deg/s
+PASS Moon jelly | Moon jelly seconds=30 travel=4.50m max turn=5.14deg/s
+PASS Comb jelly | Comb jelly seconds=30 travel=3.03m max turn=5.00deg/s
+PASS squid seconds=30 travel=8.94m

@@ -1,0 +1,23 @@
+Dolphin and moray body animation update
+
+Implemented:
+- Dolphins: front torso and rear torso flex plus a small head nod, synchronized to the existing distance-driven swim stroke. Additive motion fades when stopped. Four-bone skinning keeps deformation smooth.
+- Resting moray: stronger but gentle body/tail sway and subtle head movement, retaining existing jaw breathing. Four-second seamless loop; swimming and interaction logic preserved.
+
+Validation:
+- All three dolphins passed: torso excursion 2.88-3.38 degrees, head 0.89-1.22 degrees; added skin displacement about 2.1-2.2 cm torso and 4.1-4.2 cm head.
+- Bone positions/scales, stop behavior, animation distance clock, rendering bounds and fitted clearance bounds passed.
+- Moray eight-second idle: body/tail excursion 2.42 degrees, head 1.20 degrees; no horizontal drift, root vertical adjustment 0.2 mm, seamless loop.
+- Moray sand travel, breathing, touch escape and settling passed: ground error 0, maximum frame step 0.0102 m.
+- Focused changed-script whitespace check passed. Existing scene serialization has unrelated whitespace warnings.
+
+Modified files:
+Assets/Ocean/DolphinSwimController.cs
+Assets/Ocean/ReefImportedAnimation.cs
+Assets/Ocean/MorayReferenceMotion.cs
+Assets/Ocean/Editor/VrProjectReview.cs
+Assets/Ocean/Editor/DolphinMorayBodyValidation.cs (+ meta)
+
+Build and headset status: Unity exit 0; buildResult Succeeded; artifact validation passed; APK signature independently verified. Installed successfully and launched on Quest 2 (1WMHHA63UY2502). Artifact: Builds/QuestVR-DolphinMoray-BodyMotion/quest.apk.
+In-headset visual confirmation remains pending. Coral/plant clarity and worn-headset performance remain separate open issues; this animation update does not establish a fix for them.
+

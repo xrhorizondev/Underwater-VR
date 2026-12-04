@@ -1,0 +1,50 @@
+Scene assets=4
+SCENE Assets/Scenes/Moray_Blender_Reference.unity dependencies=9
+SCENE Assets/Scenes/Moray_Reference_Preview.unity dependencies=11
+SCENE Assets/Scenes/Underwater_Realistic.unity dependencies=1070
+SCENE Assets/Scenes/UnderwaterExploration.unity dependencies=2
+Prefab assets=22
+Model assets=53
+Material assets=155
+AnimationClip assets=40
+SPECIES Anglerfish count=12 components=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo
+SPECIES Blue tang count=19 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo
+SPECIES Box jelly count=3 components=SeaLife,ReefDangerZone,ReefJellyMotion,ReefAnimalClearance,ReefCreatureInfo,JellyReferenceMotion,JellyDrift,ReefSphereBody
+SPECIES Clownfish count=5 components=FishAgent,SeaLife,ReefSphereBody,FishTouchBody,ReefAnimalClearance,ReefCreatureInfo
+SPECIES Comb jelly count=25 components=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift
+SPECIES Copperband butterflyfish count=1 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo
+SPECIES Dolphin count=3 components=SeaLife,ReefSphereBody,WreckCreature,ReefCreatureInfo,ReefAnimalClearance,DolphinSwimController,FeaturedCreatureAudio,ReefLargeAnimalPatrol
+CLIP Dolphin active=True distance=True exact=True stride=0 reference=2.693426 speed=1 clip=Uploaded_Dolphin_Original_Swim
+DOLPHIN_BONES spine.001,head_01,spine.002,spine.003,spine.004,spine.005,spine.006,spine.007
+SPECIES Fire coral count=1 components=SeaLife,ReefDangerZone,ReefCreatureInfo,ReefStableLod
+SPECIES Grouper count=2 components=SeaLife,ReefSphereBody,WreckCreature,ReefCreatureInfo,ReefAnimalClearance,GrouperStroke,GrouperSwimController
+SPECIES Lionfish count=1 components=SeaLife,ReefSphereBody,ReefDangerZone,FishTouchBody,ReefEncounter,ReefAnimalClearance,LionfishTravelAnimation,ReefCreatureInfo
+SPECIES Lumen count=1 components=FishBodyMotion,SeaLife,ReefSphereBody,FishTouchBody,ReefFishFollower,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance
+SPECIES Lyretail anthias count=109 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo
+SPECIES Manta count=1 components=MarineSwimmer,SeaLife,ReefSphereBody,FishTouchBody,ReefAnimalClearance,ReefCreatureInfo,ReefLargeAnimalPatrol
+CLIP Manta active=True distance=True exact=False stride=0 reference=0.42 speed=0.72 clip=Manta swim with fixed curled face fins
+SPECIES Moon jelly count=25 components=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift
+SPECIES Moray count=1 components=SeaLife,ReefSphereBody,ReefCreatureInfo,ReefAnimalClearance,CurledMorayEncounter
+MORAY reference enabled=True active=True externallyDriven=True resting=False paused=False
+SPECIES Octopus count=1 components=ReefSphereBody,SeaLife,ReefEncounter,OctopusGroundClearance,ReefCreatureInfo,CreatureContactSurface,OctopusCrawlMotion,OctopusTravel
+SPECIES Ray tail count=3 components=SeaLife,ReefDangerZone
+SPECIES Reef shark count=1 components=ReefSphereBody,SeaLife,OpenWaterShark,ReefAnimalClearance,ReefCreatureInfo,FeaturedCreatureAudio,ReefLargeAnimalPatrol
+CLIP Reef shark active=True distance=True exact=False stride=0 reference=1.05 speed=1 clip=Scene
+SPECIES Royal gramma count=1 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo
+SPECIES Sergeant major count=90 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo
+SPECIES Stingray count=3 components=SeaLife,ReefSphereBody,StingraySwimmer,FishTouchBody,ReefCreatureInfo,ReefAnimalClearance
+SPECIES Turtle count=2 components=TurtleSwimmer,SeaLife,ReefSphereBody,FishTouchBody,ReefCreatureInfo,ReefAnimalClearance
+CLIP Turtle active=True distance=True exact=False stride=0 reference=0.2 speed=0.72 clip=Scene
+SPECIES Yellow tang count=2 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo
+Main scene transforms=7702 renderers=3907 colliders=3090
+PASS gloves: thick cuff, normal morphs, finite open/partial/closed poses, grip alignment
+PASS head protection: swept travel, blocked teleport, moving overlap fade, camera unchanged, escape allowed
+PASS distance-driven Manta stride=14.000m, zero/slow/cruise/stop/teleport; bodyFlex=0.00deg
+PASS distance-driven Dolphin stride=1.854m, zero/slow/cruise/stop/teleport; bodyFlex=0.40deg
+PASS distance-driven Turtle stride=0.972m, zero/slow/cruise/stop/teleport; bodyFlex=0.00deg
+PASS distance-driven Turtle stride=0.972m, zero/slow/cruise/stop/teleport; bodyFlex=0.00deg
+PASS distance-driven Reef shark stride=25.200m, zero/slow/cruise/stop/teleport; bodyFlex=0.00deg
+PASS distance-driven Dolphin stride=1.854m, zero/slow/cruise/stop/teleport; bodyFlex=0.40deg
+PASS distance-driven Dolphin stride=1.854m, zero/slow/cruise/stop/teleport; bodyFlex=0.40deg
+PASS moray: head=0.86deg jaw=5.00deg body=1.18deg root drift=0.00007m seamless 4s loop; bone lengths/scales preserved
+PASS glove shader compilation and eight back/palm/open/curled review frames

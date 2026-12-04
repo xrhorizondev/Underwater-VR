@@ -6,7 +6,7 @@ namespace Underwater.Editor {
 public static class ReefExperienceAudio {
  const int Rate=24000;const string Folder="Assets/Ocean/Resources/";
  public static void Bake(){
-  Write("DiverWaterMovement",8,0);Write("DiverBubbleRelease",.22f,1);Write("ReefFishCroaks",11,2);Write("ReefFishPops",13,3);Write("SharkWaterPass",9,4);AssetDatabase.Refresh();
+  Write("DiverWaterMovement",8,0);if(!File.Exists("Assets/Ocean/Resources/RegulatorCycle.wav"))Write("DiverBubbleRelease",.22f,1);Write("ReefFishCroaks",11,2);Write("ReefFishPops",13,3);Write("SharkWaterPass",9,4);AssetDatabase.Refresh();
   foreach(string n in new[]{"DiverWaterMovement","DiverBubbleRelease","ReefFishCroaks","ReefFishPops","SharkWaterPass"}){
    var importer=(AudioImporter)AssetImporter.GetAtPath(Folder+n+".wav");var settings=importer.defaultSampleSettings;settings.loadType=AudioClipLoadType.DecompressOnLoad;settings.compressionFormat=AudioCompressionFormat.Vorbis;settings.quality=.7f;importer.defaultSampleSettings=settings;importer.forceToMono=true;importer.SaveAndReimport();
    var clip=Resources.Load<AudioClip>(n);if(!clip)throw new Exception("Missing audio "+n);var samples=new float[clip.samples*clip.channels];if(!clip.GetData(samples,0))throw new Exception("Unreadable audio "+n);double energy=0;float peak=0;foreach(var value in samples){energy+=value*value;peak=Mathf.Max(peak,Mathf.Abs(value));}if(energy<.001||peak>.96f)throw new Exception("Silent/clipped "+n);Debug.Log("EXPERIENCE_AUDIO_VALIDATED "+n+" peak="+peak+" rms="+Math.Sqrt(energy/samples.Length));

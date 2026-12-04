@@ -13,15 +13,28 @@ public sealed class ReefImportedAnimation:MonoBehaviour {
  // Optional filtering for authored swim clips; other imported creatures retain their clocks.
  [Min(0)]public float travelRateSmoothTime;
  public float CurrentRate{get;private set;}public float CycleTime{get;private set;}
- Vector3 previousPosition;bool ready;float rateVelocity;
- public void InitializePlayback(){if(ready)return;ready=true;player=GetComponent<Animation>();CurrentRate=exactTravelSync&&travelRateSmoothTime>0?0:speed;if(travelActor)previousPosition=travelActor.position;if(player&&player.clip){CycleTime=cycleOffset*player.clip.length;if(distanceClock){player.enabled=false;player.playAutomatically=false;}}}
+ Vector3 previousPosition;bool ready;float rateVelocity,flexEffort;
+ Transform flexActor,bodyFlex,rearFlex,headFlex;DolphinSwimController flexDolphin;Quaternion bodyBase,rearBase,headBase;
+ public float BodyFlexAngle{get;private set;}
+ public void InitializePlayback(){
+  if(ready)return;ready=true;player=GetComponent<Animation>();
+  if(distanceClock&&travelActor&&player&&player.clip){
+   var dolphin=travelActor.GetComponent<DolphinSwimController>();var marine=travelActor.GetComponent<MarineSwimmer>();
+   bool swimmer=dolphin||travelActor.GetComponent<TurtleSwimmer>()||travelActor.GetComponent<OpenWaterShark>()||marine&&marine.isRay;
+   // Preserve the authored rate at cruise, but remove the minimum stroke at a stop.
+   if(swimmer&&metresPerCycle<=0){metresPerCycle=Mathf.Max(.01f,referenceTravelSpeed)*player.clip.length/Mathf.Max(.01f,speed);exactTravelSync=true;}
+   if(dolphin){flexDolphin=dolphin;flexActor=travelActor;if(dolphin.skin)dolphin.skin.quality=SkinQuality.Bone4;foreach(var bone in GetComponentsInChildren<Transform>()){if(bone.name=="spine.001")bodyFlex=bone;else if(bone.name=="spine.002")rearFlex=bone;else if(bone.name=="head_01")headFlex=bone;}if(bodyFlex)bodyBase=bodyFlex.localRotation;if(rearFlex)rearBase=rearFlex.localRotation;if(headFlex)headBase=headFlex.localRotation;}
+  }
+  CurrentRate=exactTravelSync&&travelRateSmoothTime>0?0:speed;if(travelActor)previousPosition=travelActor.position;
+  if(player&&player.clip){CycleTime=cycleOffset*player.clip.length;if(distanceClock){player.enabled=false;player.playAutomatically=false;}}
+ }
  public void StepPlayback(float dt){
   InitializePlayback();if(!player||!player.clip||dt<=0)return;
   if(distanceClock&&exactTravelSync&&metresPerCycle>0&&travelActor){
    float distance=Vector3.Distance(previousPosition,travelActor.position);previousPosition=travelActor.position;
    // Ignore a placement/teleport discontinuity; ordinary travel never resets stroke phase.
    float advance=distance>4?0:distance/metresPerCycle*player.clip.length;
-   CurrentRate=advance/dt;CycleTime+=advance;SamplePose();return;
+   CurrentRate=advance/dt;CycleTime+=advance;SamplePose(dt);return;
   }
   if(travelActor){
    var delta=travelActor.position-previousPosition;previousPosition=travelActor.position;
@@ -38,11 +51,22 @@ public sealed class ReefImportedAnimation:MonoBehaviour {
   }else CurrentRate=exactTravelSync?target:Mathf.Lerp(CurrentRate,target,1-Mathf.Exp(-dt*3.5f));
   // Integrate the filtered rate without resetting the authored cycle's phase.
   CycleTime+=dt*(smooth?(previousRate+CurrentRate)*.5f:CurrentRate);
-  SamplePose();
+  SamplePose(dt);
  }
- void SamplePose(){
+ void SamplePose(float dt){
   float sampleTime=Mathf.Repeat(CycleTime,player.clip.length);
+  if(bodyFlex)bodyFlex.localRotation=bodyBase;if(rearFlex)rearFlex.localRotation=rearBase;if(headFlex)headFlex.localRotation=headBase;
   player.clip.SampleAnimation(gameObject,sampleTime);
+  if(bodyFlex&&flexActor){
+   flexEffort=Mathf.MoveTowards(flexEffort,Mathf.Clamp01(CurrentRate),dt*2);
+   float stroke=sampleTime/player.clip.length*Mathf.PI*2;
+   BodyFlexAngle=Mathf.Sin(stroke)*flexDolphin.bodyFlexDegrees*flexEffort;
+   bodyFlex.rotation=Quaternion.AngleAxis(BodyFlexAngle,flexActor.right)*bodyFlex.rotation;
+   if(rearFlex)rearFlex.rotation=Quaternion.AngleAxis(Mathf.Sin(stroke-.7f)*flexDolphin.bodyFlexDegrees*.55f*flexEffort,flexActor.right)*rearFlex.rotation;
+   // The neck follows the torso with a small lag, rather than locking the
+   // whole front half while only the authored tail stroke moves.
+   if(headFlex)headFlex.rotation=Quaternion.AngleAxis(-BodyFlexAngle*.2f+Mathf.Sin(stroke-.65f)*flexDolphin.headNodDegrees*flexEffort,flexActor.right)*headFlex.rotation;
+  }
   var state=player[player.clip.name];if(state!=null){state.time=sampleTime;state.speed=CurrentRate;}
   if(tailWarning&&tailBone)tailWarning.position=tailBone.position;
  }

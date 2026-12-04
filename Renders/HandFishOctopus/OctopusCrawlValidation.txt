@@ -1,0 +1,2 @@
+dt=0.03333334 actual travel=7.762924 planted arms=4..6 max planted tip slip=0 minimum skin/sand gap=0.0005931854
+dt=0.01388889 actual travel=7.962441 planted arms=4..6 max planted tip slip=0 minimum skin/sand gap=0.0006141663

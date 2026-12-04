@@ -49,6 +49,7 @@ fish[i].Step(dt,clock,steer,handSpeed);
  Vector3 HandBypass(int index,Vector3? palm,ref int lane,ref float speed){
   if(!palm.HasValue){lane=0;return Vector3.zero;}
   var offset=positions[index]-palm.Value;float radius=.65f+fish[index].bodyLength*.5f;
+  if(fish[index].IsGrabbable&&Diver.Instance&&Diver.Instance.GrabRequested&&offset.sqrMagnitude<.25f)return Vector3.zero;
   if(Mathf.Abs(offset.y)>.5f||offset.sqrMagnitude>(radius+1.1f)*(radius+1.1f)){lane=0;return Vector3.zero;}
   var forward=Vector3.ProjectOnPlane(flow,Vector3.up).normalized;if(forward.sqrMagnitude<.1f)forward=Vector3.forward;var side=Vector3.Cross(Vector3.up,forward);
   float along=Vector3.Dot(offset,forward),across=Vector3.Dot(offset,side);

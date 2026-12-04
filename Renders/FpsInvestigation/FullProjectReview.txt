@@ -1,0 +1,45 @@
+GRASS UPDATE — 4 December 2026: The grass-specific sections below describe an earlier build. The newer grass shape/shader/LOD fix and current APK are documented in Renders/GrassEdgeFix/Report.txt. Root placement is retained, but upper blade widths were deliberately changed, superseding the earlier full-vertex preservation statement.
+
+UNDERWATER VR — IMPLEMENTATION AND PROJECT REVIEW
+4 December 2026
+
+CURRENT BUILD
+Builds/QuestVR-LOD20-HandFit-CleanGrass/quest.apk
+Installed on the connected Quest, preserving app data.
+Unity 6000.4.5f1; Android ARM64 IL2CPP; built-in rendering.
+Unity exit 0; artifact report passed; separate SDK signature verification passed; zero C# compilation errors and zero Vulkan shader errors in the final build log.
+SHA-256: C8BCD289EF900E2FD4DEBC86C18210F792F218E43484BAD72CCCACB46B45D2F9
+
+FPS AND GRASS CHECK
+Grass now combines neighbouring patches in world-space cells: 119 cells instead of 532, retaining all 12,224 blades. Near vertices and multiplicity were checked within 1 mm; distant segmentation retains blade count with one quarter of near triangles. Authored planting positions are preserved.
+Grass renders opaque at its original dimensions. Removed the subpixel widening and screen-space sample coverage pattern; removed the reused coral texture from the grass material and reduced caustic modulation. Grass sway uses blade UV height after world-space batching.
+Coral/grass near-detail threshold is 20 m as requested; middle boundary is 40 m where an intermediate mesh exists. Coral final cutoff 100 m, grass 90 m, plus a bounds margin. Two-level groups have one detail transition and a final cutoff, rather than a nonexistent middle mesh.
+Native LOD selection owns blend weights. Removed repeated ForceLOD resets and limited the expensive fade variant to the native transition band with a 0.35 m travel guard. Restored the explicit opaque diagnostic marker, read on startup.
+MSAA setup waits for XR readiness instead of only 20 startup frames. Final build device log confirms requested=4, renderPassSamples=4, textureSamples=4. Sustained-high CPU/GPU hints also confirmed.
+The user reports the hand fit and grass appearance are better in the current build. This is not proof that temporal shimmer has been eliminated at every distance.
+OPEN: FPS is still below the 72 Hz / 13.89 ms target. Recent final-build exploration windows in zone 1 were approximately 21–26 fps with p95 intervals around 44–53 ms. The longer requested detail range retains several million submitted triangles, including render passes. No stable-72-FPS claim is made. Device views and movement differ between builds, so these samples are not a controlled before/after benchmark.
+Evidence: LatestDevice.txt, DevicePerformance.json, EditorResults/Vegetation.txt, build extended-validation.json.
+
+HAND ALIGNMENT CHECK
+Input uses the OpenXR grip pose and refreshes tracked poses before rendering. Eighteen left/right, neutral/upright/rotated and finger-curl checks passed: actual palm center remains at the grip pivot; palm normal and finger axes follow the mirrored grip convention; calibration including roll retains the palm pivot; finger posing does not move the fit.
+Fixed an obsolete assertion that treated the whole asymmetric mesh/cuff bounds as the palm center. Exposed PalmCenterPosition for the anatomical center while preserving the separate surface grip anchor used to hold fish.
+Made calibration accessible with X from the left-controller pause menu. B resets to the standard grip alignment; right stick adjusts height/reach; left trigger plus right stick adjusts width; left stick adjusts pitch/yaw; right trigger plus left stick adjusts roll; Y saves and resumes. Roll now persists with the existing position, pitch and yaw preferences. Existing calibration is retained unless reset by the user.
+The user confirms improved fit after trying the current build. Physical fit cannot be established solely by editor geometry checks. The attempted Android screen recording was black and was not used as visual evidence.
+Evidence: EditorResults/HandAlignment.txt; source Diver.cs and ScubaGlove.cs.
+
+WHOLE-PROJECT CHECK
+Inventoried 4 scenes, 22 prefabs, 53 models, 155 materials and 40 animation clips. No missing-script issues were reported by this inventory.
+Passed: hand contact and fish holding/release, grab latch, eight habitat landings, collision/head clearance, flocking cadence, fish/featured-animal movement, warning surfaces, facing/hand bypass/manta, LOD and shader checks, recorded audio checks, dolphin contact recovery and body motion, current curled-moray sand contact and breathing, current controller movement for all 25 comb jellies, and the grass geometry preservation checks.
+Play mode advanced 1,382 frames over 25 seconds, visited 8/8 habitats and covered 1,609 head-protected surfaces; no runtime errors during the monitored interval. This is an editor behavior check, not a headset performance result.
+MSAA raster checks passed 31 complementary blend phases and 24 native LOD distances without uncovered gaps. Eight habitats were also captured with explicit 4x-MSAA render targets.
+Corrected outdated test setup: initialize terrain clearance before sampling motion; advance JellyDrift as well as the encounter response; validate the current grounded moray retreat rather than rejecting its Swimming state; advance dolphin peers together instead of treating other pod members as immobile obstacles.
+Found and fixed a real wreck-moray retreat issue: initialize its grounded home pose, remove the vertical component of retreat direction, and approach higher terrain cells at bounded speed. Moray recovery and animal movement checks subsequently passed.
+OPEN: the nested diver/shark suite reaches the wreck corridor check and fails because no collision-free straight centerline was found at the tested local head heights. Static-only and all-solid results are identical: best 21/25 centerline capsule samples clear. Main overlapping objects are Porous reef outcrop and Living coral objects in The Wreck. This does not establish that every curved/offset route is blocked; no authored rocks or coral were moved for this finding. See EditorResults/WreckRoute.txt and DiverSharkFinalValidation.log.
+The complete legacy suite therefore does not have an all-green result; the remaining corridor failure is retained explicitly.
+
+SCOPE AND ARTIFACT NOTES
+Source scene, authored planting and source ProjectSettings/packages were not rewritten by this task. Compilation, scene rendering and builds ran in an isolated copy because the source Editor was open. Existing unrelated working-tree changes were retained. ChangedFiles.txt lists intended source edits.
+Two intermediate APKs had Vulkan grass shader failures despite Unity's successful build result; both are marked REJECTED.txt. Use only the CURRENT BUILD above. The final build was checked directly for shader errors in addition to its artifact report.
+Workflow references read: underwater-vr/SKILL.md, unity-local-build/SKILL.md, using-unity/SKILL.md index, create-xr.md, unity-cli.md, common-workflows.md, playmode-verification-loop.md, and installed OpenXR features/foveatedrendering.md/input.md. Standard SRP foveation was not enabled in this built-in-renderer project.
+OpenXR grip convention reference: https://registry.khronos.org/OpenXR/specs/1.1/pdf/xrspec.pdf#page=137
+Unity LOD reference: https://docs.unity3d.com/6000.4/Documentation/Manual/lod/lod-transitions-lod-group.html

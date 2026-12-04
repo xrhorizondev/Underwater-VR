@@ -1,0 +1,1 @@
+PASS: 18 left/right neutral, upright and rotated pose cases; actual palm center at grip pivot; palm normals match mirrored OpenXR grip X axes; open fingers follow grip -Y; mirrored calibration including roll keeps palm pivot centered; finger curl never moves the controller fit. Physical user/controller fit must be confirmed with the hand-fit menu.

@@ -1,0 +1,74 @@
+Hand motion, grab deformation, reef clarity, fish avoidance and octopus follow-up
+
+Hand motion and grab mesh
+- Replaced per-frame CPU vertex projection, normal recalculation and mesh uploads during contact with coherent GPU blendshape poses. Palm/wrist vertices are no longer stretched onto the fish surface. Contact limits the authored pose as a whole; tracked controller alignment stays fixed.
+- Smoothed duplicate seam normals before adding the glove shell and pose normals.
+- Replaced the hard procedural triangular print with a 512px mipmapped, trilinear fabric texture. Fine weave still attenuates at minification.
+- Passed 56 held/moving/free-hand anatomy cases and 168 side/belly catches, relative-pose follow and release cases. Added triangle-stretch integrity checks; unrealistic free-hand penetration is no longer resolved by distorting the hand mesh.
+
+Coral/grass clarity and rendering cost
+- Eye render scale increased from 0.75 to 0.85; 4x MSAA retained. Reduced the extra distant texture bias from 0.75 to 0.15 to avoid excessive softness, while retaining normal-map footprint filtering.
+- Build-only seagrass cells retain all blades and original near geometry/UVs. Medium/far meshes use fewer curve segments. 532 cells: 195,584 near triangles vs 48,896 far triangles.
+- Thin grass blades conservatively widen to a subpixel coverage footprint, with bounded widening and compensating MSAA sample coverage. Close blades remain unchanged. Coverage combines with the existing smooth LOD transition masks.
+- Added distance geometry to the existing detail component for 25 animated comb-jelly renderers: 21,999 full triangles, 2,983 medium and 955 distant. Full mesh remains within 8m; far geometry retains bone bindings, morph frames, UVs and tissue colors. Level hysteresis avoids boundary oscillation.
+- Rendering changes are baked into the build scene; source animal models and saved scene geometry were preserved.
+
+Small fish
+- FishAgent actors up to 0.8m body length yield instead of blocking tracked-head movement, swimming or teleport destinations. Large animals retain fitted head collision.
+- Small fish commit to a horizontal bypass side around the player's head/body; avoidance turns can respond faster than cruise turns. Active close-range scoops retain grabbing priority. Held fish are not pulled from the hand by head-contact correction.
+- Passed a 1.4m/s crossing with unchanged player travel and no fish stationary interval; a separate large-animal obstacle still blocked head travel and teleport.
+
+Octopus
+- Kept mantle/neck and proximal arm-web bones together during sand fitting; only distal arms receive independent contact corrections. Removed separate mantle displacement and excessive body/root corrections that stretched shared web skin.
+- Worst sampled triangle-edge stretch decreased from 5.756x to 1.983x across eight crawl samples. Before/after captures saved here.
+- Passed 60-second crawl simulations at both 30Hz and 72Hz, preserving movement, alternating planted arms, stopping behavior and terrain constraints.
+- Ground validation now measures actual sand collision triangles with an independent raycast cache. The old conservative 0.2m cell maxima flagged a point 47.7mm below a cell bound, despite its being approximately 39mm ABOVE the actual support surface. The 2mm penetration tolerance was retained.
+
+Regression validation
+- Full-speed small-fish crossing and retained large-animal blocking passed.
+- Six dolphin contact/release cases and 1,854 fitted-collider approaches across all 309 animals passed.
+- MSAA coverage: 31 explicit phases plus 24 native Unity LOD distances, intermediate coverage observed without holes.
+- Live Editor Play mode: 25 seconds, all eight habitats, no monitored gameplay errors, idle moray placement preserved. This is not a headset performance measurement.
+
+Modified runtime assets
+Assets/Ocean/ScubaGlove.cs
+Assets/Ocean/AnimalHeadCollision.cs
+Assets/Ocean/ReefHeadClearance.cs
+Assets/Ocean/FishAgent.cs
+Assets/Ocean/FishSchool.cs
+Assets/Ocean/OctopusSandContact.cs
+Assets/Ocean/ReefFishDetail.cs
+Assets/Ocean/QuestReefPerformance.cs
+Assets/Ocean/Resources/TropicalDiveGlove.shader and TropicalDiveGlove.mat
+Assets/Ocean/Resources/QuestReef.shader and ReefLodCoverage.cginc
+Assets/UnderwaterArt/Shaders/ReefSurface.shader
+Assets/UnderwaterArt/Textures/DiveGlovePrint.png (new, with import metadata)
+
+Build/validation scripts
+Assets/Ocean/Editor/QuestReefBuild.cs
+Assets/Ocean/Editor/FishDistanceMesh.cs
+Assets/Ocean/Editor/SeagrassDistanceMesh.cs (new)
+Assets/Ocean/Editor/ContactFitValidation.cs
+Assets/Ocean/Editor/OctopusCrawlIntegration.cs
+Assets/Ocean/Editor/VrMeshIntegrityReview.cs and VrHandFishRepair.cs (new)
+
+Remaining verification
+Actual worn-headset frame timing, hand-motion smoothness and temporal reef appearance must be measured on the installed update. Mesh-count reductions and successful Editor tests do not establish a stable 72Hz frame rate or eliminate all subpixel aliasing. No manual Inspector changes are required.
+
+Live headset check after break
+- Recording: LiveCheck-20261204-113511.mp4 (45 seconds). Scene became visible after initial Home/passthrough frames.
+- Actual application VR focus was confirmed (VrApi Fov=3, app PID 10019). Main scene batches ran about 20-22 fps; native samples were 20-25/72 fps. GPU utilization was 99-100%, with app GPU samples around 43-54 ms in the slowest views.
+- Submitted triangle counter peaks were approximately 3.6-3.85 million. Stable 72Hz was NOT achieved. The resolution increase and current rendering path remain over budget; previous Editor successes do not override this device result.
+- This capture did not clearly show grabbing or the octopus, so those visual results are not confirmed on device.
+- User feedback: plants and corals still look aliased/insufficiently clear. Further rendering-cost and clarity work remains open.
+
+Follow-up after the live clarity feedback: ReefClarityBudget
+- Added build-only distance geometry for 340 unoptimized scenery renderers. Original close meshes and colliders remain; affected full meshes total 1,647,644 triangles and their distant meshes total 381,693.
+- At the same authored Editor camera/FOV, scenery category counts decreased from 2,037,910 to 1,459,179 triangles (about 28%). This audit is not a device frame-rate result.
+- Reduced spatial LOD overlap from 25% to 10% of the transition screen height; complementary MSAA blending remains. Native coverage and collision regressions passed.
+- Removed the remaining additional texture mip bias (now zero). Native mipmaps, anisotropy and normal-footprint filtering remain. Eye scale request remains 0.85 and MSAA request remains 4.
+- Added optional bounded scenery ranges to ReefStableLod and a build-only QuestSceneryBudget helper. Source scene geometry, models, physics colliders and XR project settings were preserved. Original near meshes are retained rather than replaced.
+- Final APK: Builds/QuestVR-ReefClarityBudget/quest.apk, 228,394,328 bytes. Unity build/artifact validation passed; direct signature verification passed. Installed successfully on Quest 2 and launched with the immersive VR intent category; app PID 12989 stayed running with no logged shader/runtime error.
+- Startup legacy XR eye dimensions returned 0x0 while XR rendering was inactive. That is not evidence of a valid rendered resolution; provider render-target dimensions must be confirmed during the next focused headset run.
+- The user finished testing before this follow-up build. Its visual clarity and worn-headset FPS remain unverified. The previous 20-25 FPS result still stands as an unresolved failed performance check.
+Additional modified files: Assets/Ocean/Editor/QuestSceneryBudget.cs, Assets/Ocean/ReefStableLod.cs, Assets/Ocean/ReefFrameMetrics.cs, Assets/Ocean/Editor/VrMeshIntegrityReview.cs.

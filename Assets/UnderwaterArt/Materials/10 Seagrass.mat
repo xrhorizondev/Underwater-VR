@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: 10 Seagrass
-  m_Shader: {fileID: 4800000, guid: 5d69da90dc775d84896585c98227a3d8, type: 3}
+  m_Shader: {fileID: 4800000, guid: 5171c9bc2af559246bbc82a055bf9a10, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -41,13 +41,13 @@ Material:
     - _CausticStrength: 0.65
     - _Encrustation: 0
     - _Glossiness: 0.12
-    - _Sway: 0.07
+    - _Sway: 0.035
     - _Swim: 0
     - _TextureSaturation: 1
     - _WorldMapping: 0
     - _WorldScale: 0
     m_Colors:
-    - _Color: {r: 0.21, g: 0.36, b: 0.19, a: 1}
+    - _Color: {r: 0.20999989, g: 0.35999995, b: 0.18999994, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

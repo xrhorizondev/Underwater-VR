@@ -1,0 +1,12 @@
+Held glove max edge stretch=1.424648 vertices=1680
+Octopus phase=0 max edge stretch=2.827737
+Octopus phase=1 max edge stretch=4.865391
+Octopus phase=2 max edge stretch=5.756209
+Stretched vertex=12199 world=(-0.46, -11.85, 33.03) bones=L_LegA_jnt2.031:0.6686079,L_LegA_jnt2.032:0.2131477,R_LegC_jnt1:0.1139787,L_LegA_jnt2.033:0.004265703
+Stretched vertex=12195 world=(-0.48, -11.69, 33.06) bones=L_LegA_jnt2.013:0.6028295,L_LegA_jnt2.014:0.2399323,R_LegC_jnt1:0.1512433,L_LegA_jnt2.015:0.005994924
+Octopus phase=3 max edge stretch=4.875959
+Octopus phase=4 max edge stretch=2.641179
+Octopus phase=5 max edge stretch=3.005284
+Octopus phase=6 max edge stretch=3.321389
+Octopus phase=7 max edge stretch=3.641393
+Octopus maximum=5.756209

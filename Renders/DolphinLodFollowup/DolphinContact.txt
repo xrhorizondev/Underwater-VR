@@ -1,0 +1,6 @@
+PASS Wreck dolphin 1 72Hz: three-second nose obstruction turn=30.00deg travel=1.164m; five-second release travel=7.407m, max stop=0.000s, max contact turn=0.00deg/s; head unchanged.
+PASS Wreck dolphin 2 72Hz: three-second nose obstruction turn=30.00deg travel=1.048m; five-second release travel=7.408m, max stop=0.000s, max contact turn=0.00deg/s; head unchanged.
+PASS Wreck dolphin 3 72Hz: three-second nose obstruction turn=30.00deg travel=1.107m; five-second release travel=7.408m, max stop=0.000s, max contact turn=0.00deg/s; head unchanged.
+PASS Wreck dolphin 1 30Hz: three-second nose obstruction turn=30.00deg travel=1.167m; five-second release travel=7.409m, max stop=0.000s, max contact turn=10.07deg/s; head unchanged.
+PASS Wreck dolphin 2 30Hz: three-second nose obstruction turn=30.00deg travel=1.050m; five-second release travel=7.409m, max stop=0.000s, max contact turn=10.07deg/s; head unchanged.
+PASS Wreck dolphin 3 30Hz: three-second nose obstruction turn=30.00deg travel=1.110m; five-second release travel=7.409m, max stop=0.000s, max contact turn=10.07deg/s; head unchanged.

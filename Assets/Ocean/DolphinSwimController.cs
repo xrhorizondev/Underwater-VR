@@ -8,6 +8,8 @@ public sealed class DolphinSwimController:MonoBehaviour {
  public bool compactPatrol;public Vector3 compactCenter;public Vector2 compactRadii=new Vector2(4.5f,4);public float compactSpeed=.58f,compactStartAngle;float compactPhase;
  public int podIndex;public Animation animationPlayer;public SkinnedMeshRenderer skin;public DolphinSwimController[] pod;public ReefImportedAnimation suppliedSwim;
  [Range(.25f,1.5f)]public float bodyLengthsPerStroke=.55f;
+ [Range(0,4)]public float bodyFlexDegrees=2.2f;
+ [Range(0,2)]public float headNodDegrees=.8f;
  public float referenceSpeed=.95f;public float minimumSeparation=3.9f;public float bodyLength=3.4f;public float recoveryDelay=.75f;public int ClearanceRecoveries{get;private set;}public bool RecoveryActive=>recoveryTime>0;public float RequiredTurnLift{get;private set;}public bool RotationBlocked{get;private set;}
  public SwimMode Mode{get;private set;}public float ActualSpeed{get;private set;}public float Clock{get;private set;}
  public float StrokePhase{get;private set;}public float StrokeRate{get;private set;}public float Effort{get;private set;}public float TurnRate{get;private set;}

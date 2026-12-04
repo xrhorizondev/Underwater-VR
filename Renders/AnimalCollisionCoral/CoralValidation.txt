@@ -1,0 +1,1 @@
+PASS: opaque coral LODs, no dither transition, 12% hysteresis across 440 multi-level groups; far micro-normal filtering; coral shaders compiled; four 4x-MSAA captures.

@@ -1,0 +1,98 @@
+[
+  {
+    "time": 54.8,
+    "zone": 0,
+    "frames": 342,
+    "approxFps": 68.4,
+    "p95Ms": 16,
+    "turnFrames": 0
+  },
+  {
+    "time": 59.8,
+    "zone": 0,
+    "frames": 347,
+    "approxFps": 69.4,
+    "p95Ms": 16,
+    "turnFrames": 0
+  },
+  {
+    "time": 64.8,
+    "zone": 0,
+    "frames": 346,
+    "approxFps": 69.2,
+    "p95Ms": 16,
+    "turnFrames": 0
+  },
+  {
+    "time": 69.8,
+    "zone": 0,
+    "frames": 300,
+    "approxFps": 60.0,
+    "p95Ms": 17,
+    "turnFrames": 3
+  },
+  {
+    "time": 74.9,
+    "zone": 0,
+    "frames": 68,
+    "approxFps": 13.6,
+    "p95Ms": 100,
+    "turnFrames": 43
+  },
+  {
+    "time": 79.9,
+    "zone": 0,
+    "frames": 70,
+    "approxFps": 14.0,
+    "p95Ms": 80,
+    "turnFrames": 8
+  },
+  {
+    "time": 85.0,
+    "zone": 0,
+    "frames": 75,
+    "approxFps": 15.0,
+    "p95Ms": 75,
+    "turnFrames": 35
+  },
+  {
+    "time": 90.0,
+    "zone": 0,
+    "frames": 85,
+    "approxFps": 17.0,
+    "p95Ms": 72,
+    "turnFrames": 29
+  },
+  {
+    "time": 95.0,
+    "zone": 0,
+    "frames": 90,
+    "approxFps": 18.0,
+    "p95Ms": 62,
+    "turnFrames": 22
+  },
+  {
+    "time": 100.1,
+    "zone": 1,
+    "frames": 106,
+    "approxFps": 21.2,
+    "p95Ms": 53,
+    "turnFrames": 10
+  },
+  {
+    "time": 105.1,
+    "zone": 1,
+    "frames": 128,
+    "approxFps": 25.6,
+    "p95Ms": 46,
+    "turnFrames": 11
+  },
+  {
+    "time": 110.1,
+    "zone": 1,
+    "frames": 129,
+    "approxFps": 25.8,
+    "p95Ms": 44,
+    "turnFrames": 16
+  }
+]

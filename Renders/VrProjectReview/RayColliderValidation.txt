@@ -1,0 +1,4 @@
+Resting stingray colliders=15 close approach from four sides passed; tracked head gap=0.107m; no black fade; precise teleport check passed.
+Manta ray gliding over the reef colliders=68 close approach from four sides passed; tracked head gap=0.103m; no black fade; precise teleport check passed.
+Resting stingray colliders=15 close approach from four sides passed; tracked head gap=0.107m; no black fade; precise teleport check passed.
+Resting stingray colliders=15 close approach from four sides passed; tracked head gap=0.107m; no black fade; precise teleport check passed.

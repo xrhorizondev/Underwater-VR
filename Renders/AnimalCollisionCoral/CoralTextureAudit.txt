@@ -1,0 +1,6 @@
+Assets/UnderwaterArt/Scans/Secale_scan.png | mipmaps=True filter=Trilinear aniso=4 mipBias=0 changed=False
+Assets/UnderwaterArt/Textures/BrainCoral_albedo.png | mipmaps=True filter=Trilinear aniso=4 mipBias=0 changed=False
+Assets/UnderwaterArt/Textures/BrainCoral_normal.png | mipmaps=True filter=Trilinear aniso=4 mipBias=0 changed=False
+Assets/UnderwaterArt/Textures/Caustics.png | mipmaps=True filter=Trilinear aniso=4 mipBias=0 changed=False
+Assets/UnderwaterArt/Textures/LivingCoral_albedo.png | mipmaps=True filter=Trilinear aniso=4 mipBias=0 changed=False
+Assets/UnderwaterArt/Textures/LivingCoral_normal.png | mipmaps=True filter=Trilinear aniso=4 mipBias=0 changed=False

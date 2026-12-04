@@ -1,3 +1,5 @@
+Current soundscape implementation and complete recording credits: [UNDERWATER_AUDIO.md](UNDERWATER_AUDIO.md). The notes below describe the legacy whale asset; runtime now uses the natural-speed HydrophoneWhale asset instead.
+
 # Blue whale audio source
 
 Source: NOAA Pacific Marine Environmental Laboratory (PMEL), Acoustics Program.

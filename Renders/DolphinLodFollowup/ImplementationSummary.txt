@@ -1,0 +1,43 @@
+Dolphin contact, LOD popping and distant reef shimmer follow-up
+
+Changes
+- Dolphin patrols now anticipate the fitted head contact surfaces, turn away at a bounded 10 degrees/second, and restart the route from the resulting position and tangent. This avoids chasing the old blocked route point after contact. Terrain constraints, pod separation and travel-driven animation remain in use.
+- A terrain-blocked patrol requests a new route instead of repeatedly returning with a frozen route timer.
+- Coral and seagrass/plant LOD groups now use spatial transition bands rather than hard mesh switches. The Quest shader uses complementary 4x-MSAA sample masks in those bands, retaining opaque depth writes and avoiding full-pixel screen-door discard. Non-transitioning groups keep the ordinary opaque shader variant.
+- Existing near/middle/far coral detail distances retained; transition bands widened to blend across approximately 20% of the corresponding distance interval.
+- Distant albedo and normal samples receive a gradual positive mip bias up to 0.75, in both desktop and Quest reef shaders. Existing mipmaps/trilinear/aniso settings and 4x MSAA retained.
+- Small distant plant sway reduces gradually between 8 and 32 metres to reduce motion shimmer from subpixel blades; close-range motion is preserved.
+
+Validation
+- Three dolphins each tested at 30 Hz and 72 Hz: three-second nose obstruction, 30-degree bounded avoidance turn, followed by five-second release. All resumed travel without a stationary interval or camera displacement. Fitted contact, reef collision and pod separation remain active.
+- Rendered 31 explicit MSAA coverage phases; outgoing brightness tracks its coverage and complementary meshes expose no dark gaps.
+- Rendered 24 native Unity LOD distances; intermediate coverage was observed without holes in the shared silhouette.
+- Checked transition bands for 546 saved coral/plant LOD groups; build-generated plant/coral groups use the same runtime configuration.
+- All 309 animals passed the existing 1,854 directional fitted-collider checks, plus swimming, room-scale, blocked teleport, wall-slide and seabed regressions.
+- Live Editor Play mode passed 25 seconds and all eight habitats, 2,235 frames, with no monitored gameplay errors; idle moray bone movement and horizontal root placement preserved.
+
+Modified runtime/assets
+Assets/Ocean/ReefLargeAnimalPatrol.cs
+Assets/Ocean/ReefStableLod.cs
+Assets/Ocean/Resources/QuestReef.shader
+Assets/Ocean/Resources/ReefLodCoverage.cginc (new shared coverage helper)
+Assets/UnderwaterArt/Shaders/ReefSurface.shader
+
+Validation assets
+Assets/Ocean/Editor/ReefFeedbackValidation.cs
+Assets/Ocean/Editor/ReefCoverageValidation.shader
+Assets/Ocean/Editor/CoralAliasingRepair.cs (updated expectations)
+
+Limits
+Coverage blends soften LOD transitions; they do not make differing meshes geometrically identical. Fine distant geometry can still alias at insufficient pixel density. Temporal appearance and comfort need actual headset observation; successful shader rendering is not proof that all shimmer is eliminated.
+The previous worn-headset run was below the 72 Hz target. No stable frame-rate claim is made without current on-device head-turn measurements. An unrelated Unity Editor Search database startup exception is present before the live test begins; the monitored gameplay phase passed.
+No scene, animal model, material asset or project quality setting was changed by this follow-up. No manual Inspector configuration is required.
+
+Build and Quest verification
+- Final Unity Android ARM64 IL2CPP build succeeded (exit 0); standard artifact validation passed.
+- APK: Builds/QuestVR-Dolphin-SmoothLOD/quest.apk, 210,434,399 bytes. Direct apksigner verification returned 0; lib/arm64-v8a/libil2cpp.so was independently verified in the APK.
+- Installed successfully on connected Quest 2 1WMHHA63UY2502. Application launched and remained running (PID 6966).
+- Startup diagnostics confirm MSAA=4, cameraMSAA=True, anisotropic filtering enabled, 309 animals / 1,609 fitted surfaces, proximityFade=false.
+- New transition path enabled: crossFadeEnabled=True. No runtime exception, fatal error or shader error appeared in collected app logs.
+- This run initially reported zero head-turn frames and zero rendered triangles; native VrApi Fov=0 and negligible app GPU time. Its 72 Hz intervals are not a valid worn-headset performance result.
+- Ten-second ADB screen recording was black; therefore it does not visually verify coral shimmer or the dolphin interaction. Capture and diagnostics are saved alongside this report. Awaiting a worn-headset test.

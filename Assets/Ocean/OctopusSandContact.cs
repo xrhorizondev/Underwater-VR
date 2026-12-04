@@ -9,8 +9,6 @@ internal sealed class OctopusSandContact {
  struct SandPlane {public Vector3 point,normal;public float Height(Vector3 p)=>point.y-(normal.x*(p.x-point.x)+normal.z*(p.z-point.z))/Mathf.Max(.05f,normal.y);}
  readonly SkinnedMeshRenderer skin;
  readonly Transform model;
- readonly Transform mantle;
- readonly bool[] mantleBones;
  readonly OctopusGroundClearance ground;
  readonly Transform[] joints;
  readonly Transform[] bones;
@@ -20,22 +18,21 @@ internal sealed class OctopusSandContact {
  readonly Sample[][] samples;
  readonly int[][] sampleBones;
  readonly int[][] descendants;
- readonly bool[] fixedBones;
+ readonly bool[] fixedBones;readonly bool[] attached;
  readonly Dictionary<Vector2Int,SandPlane> floorCache=new Dictionary<Vector2Int,SandPlane>();
  readonly RaycastHit[] hits=new RaycastHit[16];
  const float ContactGap=.015f,ArmGap=.025f,Cell=.02f;
  public OctopusSandContact(SkinnedMeshRenderer skin,Transform model,OctopusGroundClearance ground,Transform[] joints){
   this.skin=skin;this.model=model;this.ground=ground;bones=skin.bones;
-  foreach(var bone in bones)if(bone.name=="C_Head2_jnt")mantle=bone;
-  mantleBones=new bool[bones.Length];for(int i=0;i<bones.Length;i++)mantleBones[i]=mantle&&(bones[i]==mantle||bones[i].IsChildOf(mantle));
   var contactJoints=new List<Transform>(joints);foreach(var bone in bones)if(bone.name.Contains("Leg")&&!contactJoints.Contains(bone))contactJoints.Add(bone);
   this.joints=contactJoints.ToArray();joints=this.joints;
+  attached=new bool[joints.Length];for(int i=0;i<attached.Length;i++)attached[i]=i>=48||i%6<2;
   jointPositions=new Vector3[joints.Length];jointRotations=new Quaternion[joints.Length];samples=new Sample[joints.Length+1][];sampleBones=new int[samples.Length][];descendants=new int[joints.Length][];
   for(int i=0;i<joints.Length;i++){var children=new List<int>();for(int j=0;j<joints.Length;j++)if(j!=i&&joints[j].IsChildOf(joints[i]))children.Add(j);descendants[i]=children.ToArray();}
   var mesh=skin.sharedMesh;var vertices=mesh.vertices;var weights=mesh.boneWeights;
   bindposes=mesh.bindposes;matrices=new Matrix4x4[bindposes.Length];RefreshMatrices();
   var slots=new Dictionary<Transform,int>();for(int i=0;i<joints.Length;i++)slots[joints[i]]=i;
-  fixedBones=new bool[bones.Length];for(int i=0;i<bones.Length;i++)fixedBones[i]=slots.ContainsKey(bones[i]);
+  fixedBones=new bool[bones.Length];for(int i=0;i<bones.Length;i++)fixedBones[i]=slots.TryGetValue(bones[i],out int slot)&&!attached[slot];
   var grouped=new List<int>[samples.Length];var bounds=new Bounds[samples.Length];var points=new Vector3[vertices.Length];
   for(int i=0;i<grouped.Length;i++)grouped[i]=new List<int>();
   for(int i=0;i<vertices.Length;i++){
@@ -82,53 +79,30 @@ internal sealed class OctopusSandContact {
  }
  float Gap(int group){float gap=float.PositiveInfinity;foreach(var sample in samples[group]){var p=Point(sample);float floor=Floor(p);if(!float.IsInfinity(floor))gap=Mathf.Min(gap,p.y-floor);}return gap;}
  float BodyGap(out float influence){float gap=float.PositiveInfinity;influence=1;foreach(var sample in samples[joints.Length]){var p=Point(sample);float value=p.y-Floor(p);if(value>=gap)continue;gap=value;var w=sample.weight;influence=(fixedBones[w.boneIndex0]?0:w.weight0)+(fixedBones[w.boneIndex1]?0:w.weight1)+(fixedBones[w.boneIndex2]?0:w.weight2)+(fixedBones[w.boneIndex3]?0:w.weight3);}return gap;}
+ // The mantle, neck and arm web share skin weights. They move together;
+ // only distal arm joints are independently fitted to the sand.
+ void MoveBody(float amount){
+  for(int i=0;i<joints.Length;i++)if(!attached[i]){jointPositions[i]=joints[i].position;jointRotations[i]=joints[i].rotation;}
+  model.position+=Vector3.up*amount;
+  for(int i=0;i<joints.Length;i++)if(!attached[i])joints[i].SetPositionAndRotation(jointPositions[i],jointRotations[i]);
+ }
  public void Apply(float[] lifts){
-  for(int i=0;i<joints.Length;i++){jointPositions[i]=joints[i].position;jointRotations[i]=joints[i].rotation;}
-  RefreshMatrices();float bodyGap=BodyGap(out float bodyInfluence);
-  if(!float.IsInfinity(bodyGap))model.position+=Vector3.up*Mathf.Clamp((ContactGap-bodyGap)/Mathf.Max(.1f,bodyInfluence),-.65f,.25f);
-  // Preserve the independently planted arm locations when lowering the mantle.
-  for(int i=0;i<joints.Length;i++)joints[i].SetPositionAndRotation(jointPositions[i],jointRotations[i]);
+  RefreshMatrices();float bodyGap=BodyGap(out float influence);
+  if(!float.IsInfinity(bodyGap))MoveBody(Mathf.Clamp((ContactGap-bodyGap)/Mathf.Max(.25f,influence),-.08f,.15f));
   for(int pass=0;pass<3;pass++)for(int i=0;i<joints.Length;i++){
-   RefreshMatrices(i);float gap=Gap(i);if(float.IsInfinity(gap))continue;
-   // Procedural joints are independent world-space endpoints. Restore children
-   // so a proximal correction cannot drag a planted distal segment with it.
+   if(attached[i])continue;RefreshMatrices(i);float gap=Gap(i);if(float.IsInfinity(gap))continue;
    foreach(int j in descendants[i]){jointPositions[j]=joints[j].position;jointRotations[j]=joints[j].rotation;}
-   float lift=i<lifts.Length?lifts[i]:0;
-   joints[i].position+=Vector3.up*Mathf.Clamp(ArmGap+lift-gap,-.45f,.2f);
+   float lift=i<lifts.Length?lifts[i]:0;joints[i].position+=Vector3.up*Mathf.Clamp(ArmGap+lift-gap,-.08f,.12f);
    foreach(int j in descendants[i])joints[j].SetPositionAndRotation(jointPositions[j],jointRotations[j]);
   }
-  // Neighbouring joints share skin weights. Finish with upward-only corrections
-  // so a later segment cannot pull an already fitted underside into the sand.
-  for(int finish=0;finish<3;finish++){
-  RefreshMatrices();bodyGap=BodyGap(out bodyInfluence);
-  if(!float.IsInfinity(bodyGap)){
-   for(int i=0;i<joints.Length;i++){jointPositions[i]=joints[i].position;jointRotations[i]=joints[i].rotation;}
-   model.position+=Vector3.up*Mathf.Clamp((ContactGap-bodyGap)/Mathf.Max(.1f,bodyInfluence),-.3f,.2f);
-   for(int i=0;i<joints.Length;i++)joints[i].SetPositionAndRotation(jointPositions[i],jointRotations[i]);
-  }
-  for(int i=0;i<joints.Length;i++){
-   RefreshMatrices(i);float gap=Gap(i);if(float.IsInfinity(gap)||gap>=ArmGap)continue;
-   foreach(int j in descendants[i]){jointPositions[j]=joints[j].position;jointRotations[j]=joints[j].rotation;}
-   joints[i].position+=Vector3.up*(ArmGap-gap);
-   foreach(int j in descendants[i])joints[j].SetPositionAndRotation(jointPositions[j],jointRotations[j]);
-  }
-  }
-  // The rounded rear mantle has its own support; the lower arm web cannot be
-  // used as evidence that this separate part of the body is touching the sand.
-  if(mantle)for(int pass=0;pass<3;pass++){
-   RefreshMatrices();float gap=float.PositiveInfinity,influence=1;
-   foreach(var sample in samples[joints.Length]){var w=sample.weight;if(!mantleBones[w.boneIndex0])continue;var p=Point(sample);float value=p.y-Floor(p);if(value>=gap)continue;gap=value;influence=(mantleBones[w.boneIndex0]?w.weight0:0)+(mantleBones[w.boneIndex1]?w.weight1:0)+(mantleBones[w.boneIndex2]?w.weight2:0)+(mantleBones[w.boneIndex3]?w.weight3:0);}
-   if(!float.IsInfinity(gap))mantle.position+=Vector3.up*Mathf.Clamp((ContactGap-gap)/Mathf.Max(.1f,influence),-.25f,.15f);
-  }
-  // Settling the mantle can pull shared neck vertices down. Lift only that
-  // remaining web, preserving the mantle and every planted arm in world space.
-  RefreshMatrices();bodyGap=BodyGap(out bodyInfluence);
-  if(!float.IsInfinity(bodyGap)&&bodyGap<ContactGap){
-   var mantlePosition=mantle?mantle.position:Vector3.zero;
-   for(int i=0;i<joints.Length;i++){jointPositions[i]=joints[i].position;jointRotations[i]=joints[i].rotation;}
-   model.position+=Vector3.up*Mathf.Clamp((ContactGap-bodyGap)/Mathf.Max(.1f,bodyInfluence),0,.2f);
-   if(mantle)mantle.position=mantlePosition;
-   for(int i=0;i<joints.Length;i++)joints[i].SetPositionAndRotation(jointPositions[i],jointRotations[i]);
+  for(int pass=0;pass<3;pass++){
+   RefreshMatrices();bodyGap=BodyGap(out influence);if(!float.IsInfinity(bodyGap)&&bodyGap<ContactGap)MoveBody(Mathf.Clamp((ContactGap-bodyGap)/Mathf.Max(.25f,influence),0,.1f));
+   for(int i=0;i<joints.Length;i++){
+    if(attached[i])continue;RefreshMatrices(i);float gap=Gap(i);if(float.IsInfinity(gap)||gap>=ArmGap)continue;
+    foreach(int j in descendants[i]){jointPositions[j]=joints[j].position;jointRotations[j]=joints[j].rotation;}
+    joints[i].position+=Vector3.up*Mathf.Min(.1f,ArmGap-gap);
+    foreach(int j in descendants[i])joints[j].SetPositionAndRotation(jointPositions[j],jointRotations[j]);
+   }
   }
  }
 }

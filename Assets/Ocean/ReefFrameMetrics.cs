@@ -25,6 +25,7 @@ public sealed class ReefFrameMetrics : MonoBehaviour {
   if(!firstFocusedFrame){
    firstFocusedFrame=true;previous=head?head.rotation:Quaternion.identity;
    Debug.Log($"REEF_FIRST_FOCUSED_FRAME time={Time.realtimeSinceStartup:F3} loadingBoundaryIntervalMs={Time.unscaledDeltaTime*1000:F1} refreshHz={refreshRate:F1}");
+   Debug.Log("REEF_MSAA requested="+QualitySettings.antiAliasing+" xrEyeSamples="+XRSettings.eyeTextureDesc.msaaSamples+" cameraMSAA="+(Camera.main&&Camera.main.allowMSAA)+" eyeSize="+XRSettings.eyeTextureWidth+"x"+XRSettings.eyeTextureHeight+" viewportScale="+XRSettings.renderViewportScale);
    return; // Report the loading boundary separately from steady exploration.
   }
   float ms=Time.unscaledDeltaTime*1000;
@@ -44,7 +45,7 @@ public sealed class ReefFrameMetrics : MonoBehaviour {
   int target=Mathf.CeilToInt(frames*.95f),sum=0,p95=250;
   for(int i=0;i<histogram.Length;i++){sum+=histogram[i];if(sum>=target){p95=i;break;}}
   Debug.Log($"REEF_FRAMES time={Time.realtimeSinceStartup:F1} zone={(Diver.Instance?Diver.Instance.Zone:-1)} frames={frames} p95MsCeil={p95} worstMs={worst:F1} refreshHz={refreshRate:F1} intervalOverBudget={overBudget} turnFrames={turnFrames} turnMissedIntervals={slowTurns} mainThreadWorstMs={cpuWorst:F1} gpuWorstMs={gpuWorst:F1} xrGpuRawWorst={xrGpuRawWorst:F3} mainThreadTimingAvailable={cpuWorst>0} gpuTimingAvailable={gpuWorst>0}");
-  ReefStableLod.RefreshFadePreference();Debug.Log($"REEF_DRAW triangles={peakTriangles} drawCalls={peakBatches} fadingCorals={ReefStableLod.FadingCorals} crossFadeEnabled={ReefStableLod.CrossFadeEnabled} countersAvailable={triangles.Valid&&batches.Valid}");peakTriangles=peakBatches=0;
+  Debug.Log($"REEF_DRAW triangles={peakTriangles} drawCalls={peakBatches} nativeLod=true crossFadeEnabled={ReefStableLod.CrossFadeEnabled} countersAvailable={triangles.Valid&&batches.Valid}");peakTriangles=peakBatches=0;
   System.Array.Clear(histogram,0,histogram.Length);frames=turnFrames=slowTurns=overBudget=0;worst=cpuWorst=gpuWorst=xrGpuRawWorst=0;windowStart=Time.realtimeSinceStartup;
  }
  void OnApplicationFocus(bool focused){if(!focused)return;System.Array.Clear(histogram,0,histogram.Length);frames=turnFrames=slowTurns=overBudget=0;worst=cpuWorst=gpuWorst=xrGpuRawWorst=0;windowStart=Time.realtimeSinceStartup;if(head)previous=head.rotation;}

@@ -49,7 +49,7 @@ public sealed class MorayReferenceMotion : MonoBehaviour {
             float t = i / (float)(spine.Length - 1);
             // Specify the tangent of the travelling wave, not twelve additive
             // joint angles. The head stays steady while the tail sweeps wider.
-            float idle = Mathf.Lerp(.35f, 2.2f, t * t) * Mathf.Sin(phase * .5f - t * Mathf.PI);
+            float idle = Mathf.Lerp(.8f, 4.5f, t * t) * Mathf.Sin(phase * .5f - t * Mathf.PI);
             float swimming = Mathf.Lerp(2, 24, Mathf.Pow(t, 1.35f)) * Mathf.Sin(phase - t * Mathf.PI * 2);
             float angle = Mathf.Lerp(idle, swimming, swimWeight);
             Vector3 neutral = Vector3.Slerp(spineDirections[i], tailward, swimWeight * .2f);
@@ -60,8 +60,12 @@ public sealed class MorayReferenceMotion : MonoBehaviour {
         // slower rhythm and continues through takeoff and settling.
         foreach (var bone in bones) {
             if (bone.name == "Head") {
-                float sway = Mathf.Lerp(.7f, 1.5f, swimWeight) * Mathf.Sin(phase * .5f);
+                float sway = Mathf.Lerp(1.1f, 1.5f, swimWeight) * Mathf.Sin(phase * .5f);
                 bone.rotation = Quaternion.AngleAxis(sway, transform.TransformDirection(dorsal)) * bone.rotation;
+                // A small breathing nod reads from the side while the sheltering
+                // root and all authored bone lengths remain unchanged.
+                var lateral=transform.TransformDirection(Vector3.Cross(dorsal,tailward).normalized);
+                bone.rotation=Quaternion.AngleAxis(.35f*(1-swimWeight)*Mathf.Sin(phase*.5f+1.2f),lateral)*bone.rotation;
             } else if (bone.name == "Jaw") {
                 float open = .5f - .5f * Mathf.Cos(phase * .5f);
                 bone.localRotation *= Quaternion.Euler(-(1 + 5 * open), 0, 0);

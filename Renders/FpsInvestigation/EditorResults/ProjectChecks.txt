@@ -1,0 +1,3 @@
+FAIL Release suite: Release validation failed: All animal movement: Featured fish teleported: Moray in wreck stern opening frame=0 delta=(0.00, 0.66, 0.00) heading=(0.06, -0.32, 0.95); Diver and shark: Comb avoidance stalled; Warning surfaces: Moray resumed aerial sequence; LOD and shaders: Fade shader not limited to transition bands
+PASS Underwater audio
+PASS Vegetation

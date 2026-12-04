@@ -3,11 +3,22 @@ using UnityEngine.Rendering;
 namespace Underwater {
 // Installed in Android build scenes only. Colliders always remain active.
 public class QuestReefPerformance:MonoBehaviour {
- public const float EyeResolution=.75f;
- public const int Samples=2;
+ public const float EyeResolution=.85f;
+ public const int Samples=4;
  Camera view;
  System.Collections.IEnumerator Start(){
 #if UNITY_ANDROID && !UNITY_EDITOR
+  var displays=new System.Collections.Generic.List<UnityEngine.XR.XRDisplaySubsystem>();
+  // XR can start several seconds after launch when the headset is put on.
+  // Twenty menu frames are not a reliable runtime initialization boundary.
+  float displayDeadline=Time.realtimeSinceStartup+120;bool msaaApplied=false;
+  while(Time.realtimeSinceStartup<displayDeadline){
+   SubsystemManager.GetSubsystems(displays);bool applied=false;
+   foreach(var display in displays)if(display.running&&display.GetRenderPassCount()>0){display.SetMSAALevel(Samples);applied=true;msaaApplied=true;}
+   if(applied){yield return null;yield return null;foreach(var display in displays)if(display.running&&display.GetRenderPassCount()>0){display.GetRenderPass(0,out var pass);var target=display.GetRenderTextureForRenderPass(0);Debug.Log("REEF_XR_MSAA requested="+Samples+" renderPassSamples="+pass.renderTargetDesc.msaaSamples+" textureSamples="+(target?target.antiAliasing:0));}break;}
+   yield return new WaitForSecondsRealtime(.25f);
+  }
+  if(!msaaApplied)Debug.LogWarning("Quest XR display did not become ready for MSAA configuration.");
   for(int attempt=0;attempt<20;attempt++){
    if(UnityEngine.XR.OpenXR.OpenXRRuntime.IsExtensionEnabled("XR_EXT_performance_settings")){
     bool cpu=UnityEngine.XR.OpenXR.Features.Extensions.PerformanceSettings.XrPerformanceSettingsFeature.SetPerformanceLevelHint(UnityEngine.XR.OpenXR.Features.Extensions.PerformanceSettings.PerformanceDomain.Cpu,UnityEngine.XR.OpenXR.Features.Extensions.PerformanceSettings.PerformanceLevelHint.SustainedHigh);

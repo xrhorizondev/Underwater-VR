@@ -5,10 +5,11 @@ namespace Underwater {
   readonly ReefRayNavigation navigation=new ReefRayNavigation();
   readonly ReefSwimHeading course=new ReefSwimHeading();ReefAnimalClearance clearance;ReefLargeAnimalPatrol patrol;
   public Vector3 center;public float radius=3,speed=.12f,phase;public Transform[] fins;public bool isRay;public bool encounterRoll;
+  public float ActualSpeed{get;private set;}float strokePhase;
   public void Initialize(){if(initialized)return;initialized=true;heading=transform.forward;body=GetComponent<ReefSphereBody>();clearance=GetComponent<ReefAnimalClearance>();patrol=GetComponent<ReefLargeAnimalPatrol>();center=isRay?transform.position+transform.right*10:transform.position;skin=GetComponent<Renderer>();properties=new MaterialPropertyBlock();}
   void Start(){Initialize();}
  void Update(){if(Diver.Instance&&Diver.Instance.MenuOpen||!ReefSimulationRange.Active(transform))return;Step(Mathf.Min(Time.deltaTime,.05f));}
-  public void Step(float dt){Initialize();clock+=dt;if(patrol){patrol.Step(dt);return;}
+  public void Step(float dt){Initialize();clock+=dt;if(patrol){patrol.Step(dt);ActualSpeed=patrol.ActualSpeed;return;}
    if(isRay){
     Vector3 radial=Vector3.ProjectOnPlane(transform.position-center,Vector3.up);if(radial.sqrMagnitude<1)radial=-transform.right*10;
     Vector3 desired=Vector3.Cross(Vector3.up,radial.normalized)-radial.normalized*Mathf.Clamp((radial.magnitude-10)/10,-.5f,.5f);
@@ -26,8 +27,9 @@ namespace Underwater {
       for(int attempt=0;attempt<12;attempt++){var next=transform.position+delta;if(clearance.RequiredHeight(next,transform.rotation,out float floorHeight)&&floorHeight<=next.y+.0001f)break;delta.x*=.5f;delta.z*=.5f;}}
      // Sliding on a sloped rock normal can add an unplanned vertical impulse.
      // The ray instead slows at contact while navigation finds a clear arc.
-     navigation.RecordMovement(body.Move(delta).magnitude,.42f*dt,dt);}
-    if(skin){skin.GetPropertyBlock(properties);properties.SetFloat("_StrokePhase",clock*2.05f+phase);properties.SetFloat("_StrokeStrength",.9f);skin.SetPropertyBlock(properties);}return;
+     var moved=body.Move(delta).magnitude;ActualSpeed=moved/Mathf.Max(.001f,dt);navigation.RecordMovement(moved,.42f*dt,dt);}
+    strokePhase+=dt*2.05f*Mathf.Clamp(ActualSpeed/.42f,0,1.6f);
+    if(skin){skin.GetPropertyBlock(properties);properties.SetFloat("_StrokePhase",strokePhase+phase);properties.SetFloat("_StrokeStrength",Mathf.Lerp(.25f,.9f,Mathf.Clamp01(ActualSpeed/.42f)));skin.SetPropertyBlock(properties);}return;
    }
    float t=clock*speed+phase;Vector3 p=center+new Vector3(Mathf.Sin(t)*radius,Mathf.Sin(t*1.8f)*.25f,Mathf.Cos(t)*radius*.45f);Vector3 offset=p-transform.position;if(offset.sqrMagnitude>.00001f)transform.rotation=Quaternion.LookRotation(course.Step(transform.forward,offset,dt,18,10,5,20));if(body)body.Move(Vector3.ClampMagnitude(offset,Mathf.Max(.12f,speed))*dt);
   }

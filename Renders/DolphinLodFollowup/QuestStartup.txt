@@ -1,0 +1,5 @@
+
+I/Unity   ( 6966): REEF_VISUAL_QUALITY eyeScale=0.75 MSAA=4 mipLimit=0 anisotropic=ForceEnable
+I/Unity   ( 6966): REEF_HEAD_CLEARANCE animals=309 colliders=1609 proximityFade=false
+I/Unity   ( 6966): REEF_MSAA requested=4 xrEyeSamples=1 cameraMSAA=True
+

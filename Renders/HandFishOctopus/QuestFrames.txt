@@ -1,0 +1,10 @@
+
+I/Unity   (10019): REEF_FRAMES time=24.7 zone=0 frames=321 p95MsCeil=28 worstMs=28.5 refreshHz=72.0 intervalOverBudget=184 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=28.5 gpuWorstMs=0.0 xrGpuRawWorst=1.225 mainThreadTimingAvailable=True gpuTimingAvailable=False
+I/Unity   (10019): REEF_DRAW triangles=0 drawCalls=0 fadingCorals=323 crossFadeEnabled=True countersAvailable=False
+I/Unity   (10019): REEF_FRAMES time=29.7 zone=0 frames=321 p95MsCeil=28 worstMs=28.4 refreshHz=72.0 intervalOverBudget=179 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=28.4 gpuWorstMs=0.0 xrGpuRawWorst=1.276 mainThreadTimingAvailable=True gpuTimingAvailable=False
+I/Unity   (10019): REEF_DRAW triangles=0 drawCalls=0 fadingCorals=323 crossFadeEnabled=True countersAvailable=False
+I/Unity   (10019): REEF_FRAMES time=34.7 zone=0 frames=321 p95MsCeil=28 worstMs=28.4 refreshHz=72.0 intervalOverBudget=178 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=28.4 gpuWorstMs=0.0 xrGpuRawWorst=1.287 mainThreadTimingAvailable=True gpuTimingAvailable=False
+I/Unity   (10019): REEF_DRAW triangles=0 drawCalls=0 fadingCorals=323 crossFadeEnabled=True countersAvailable=False
+I/Unity   (10019): REEF_FRAMES time=39.7 zone=0 frames=320 p95MsCeil=28 worstMs=28.2 refreshHz=72.0 intervalOverBudget=176 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=28.2 gpuWorstMs=0.0 xrGpuRawWorst=1.257 mainThreadTimingAvailable=True gpuTimingAvailable=False
+I/Unity   (10019): REEF_DRAW triangles=0 drawCalls=0 fadingCorals=323 crossFadeEnabled=True countersAvailable=False
+

@@ -1,0 +1,21 @@
+PASS Hand contact
+PASS Catch follow
+PASS Grab latch
+PASS Travel clearance
+PASS Collision and performance cadence
+FAIL All animal movement: System.Exception: Featured fish teleported: Moray in wreck stern opening frame=0 delta=(0.00, 0.66, 0.00) heading=(0.06, -0.32, 0.95)
+  at Underwater.Editor.NaturalFishMotionAudit.RunAudit (System.Boolean includeHazards) [0x00cc1] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\NaturalFishMotionAudit.cs:26 
+  at Underwater.Editor.NaturalFishMotionAudit.Run () [0x00000] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\NaturalFishMotionAudit.cs:14 
+  at Underwater.Editor.ReefReleaseValidation.Check (System.String name, System.Action action, System.Collections.Generic.List`1[T] results, System.Collections.Generic.List`1[T] failures) [0x0000b] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefReleaseValidation.cs:28 
+FAIL Diver and shark: System.Exception: Comb avoidance stalled
+  at Underwater.Editor.ReefDayFive.Validate () [0x002e4] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefDayFive.cs:26 
+  at Underwater.Editor.ReefDaySix.Validate () [0x005fa] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefDaySix.cs:38 
+  at Underwater.Editor.DiverRevision.Validate () [0x002b2] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\DiverRevision.cs:54 
+  at Underwater.Editor.ReefReleaseValidation.Check (System.String name, System.Action action, System.Collections.Generic.List`1[T] results, System.Collections.Generic.List`1[T] failures) [0x0000b] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefReleaseValidation.cs:28 
+FAIL Warning surfaces: System.Exception: Moray resumed aerial sequence
+  at Underwater.Editor.VRFeedbackRepair.Validate () [0x00a1b] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\VRFeedbackRepair.cs:110 
+  at Underwater.Editor.ReefReleaseValidation.Check (System.String name, System.Action action, System.Collections.Generic.List`1[T] results, System.Collections.Generic.List`1[T] failures) [0x0000b] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefReleaseValidation.cs:28 
+PASS Facing, hand bypass and manta
+FAIL LOD and shaders: System.Exception: Fade shader not limited to transition bands
+  at Underwater.Editor.ReefLodBalance.Run () [0x008c8] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefLodBalance.cs:41 
+  at Underwater.Editor.ReefReleaseValidation.Check (System.String name, System.Action action, System.Collections.Generic.List`1[T] results, System.Collections.Generic.List`1[T] failures) [0x0000b] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefReleaseValidation.cs:28 

@@ -1,0 +1,48 @@
+Animal collision and coral stability update
+
+Implemented
+- Generalized the user-tested ray collision system to all 309 animal roots.
+- 1,609 convex trigger volumes fitted to displayed geometry, following bones or procedural swim deformation; 446 shared mesh assets.
+- Spatial envelopes only select nearby queries. They do not block the player. Distant collider volumes are disabled to reduce physics overhead.
+- Tracked-head motion, swimming and teleport destination checks use the fitted surfaces. No animal proximity blackout. Moving animals yield to contact; resting moray placement is preserved.
+- Coral uses opaque LODs and 12% hysteresis instead of default screen-door crossfades. Existing detail distances retained.
+- Retained 4x MSAA. Added minification filtering to fine normal-map detail in desktop and Quest reef shaders.
+- Audited six coral/caustic textures across twelve materials. Coral maps already had mipmaps, trilinear filtering and anisotropy 4. Corrected the caustic texture to those filter settings.
+
+Validation
+- All 309 actors passed six directional approaches (1,854 checks), close-approach clearance, collider ownership/layer and distant deactivation checks.
+- 288 further directional approaches across eight animation phases for unique active legacy swim meshes passed.
+- 25 seconds of live Editor Play mode: eight habitats, 1,166 frames, all 1,609 surfaces registered, no monitored runtime errors; resting moray moved its bones without horizontal root drift.
+- Swimming, wall sliding, room-scale movement, seabed and blocked teleport regressions passed.
+- Coral transition hysteresis checked across 440 multi-level groups. Both reef shaders compiled. Four desktop captures use 4x MSAA.
+- Scene comparison preserved all pre-existing objects, renderers, mesh references and skinning.
+
+Modified asset groups
+Assets/Ocean/AnimalHeadCollision.cs, ReefHeadClearance.cs, DiverCollisionMotor.cs, ReefSphereBody.cs, ReefStableLod.cs
+Assets/Ocean/Editor/AnimalHeadCollisionRepair.cs, CoralAliasingRepair.cs, VrProjectReview.cs
+Assets/Ocean/Resources/QuestReef.shader
+Assets/UnderwaterArt/Shaders/ReefSurface.shader
+Assets/UnderwaterArt/Textures/Caustics.png.meta
+Assets/UnderwaterArt/HeadCollision/ (shared generated collision meshes)
+Assets/Scenes/Underwater_Realistic.unity
+
+Limits
+Convex bone/section fitting approximates blended skin and fine tentacles; directional tests are not proof of exact per-triangle contact in every possible pose.
+Editor captures cannot establish temporal shimmer or VR comfort inside the headset. New on-device measurements and the user's visual check are required before claiming stable frame rate or complete elimination of aliasing.
+No manual Inspector configuration is required for the saved scene. Existing unrelated working changes were preserved.
+
+Build and device verification
+- Unity Android ARM64 IL2CPP build succeeded with exit code 0; standard artifact checks passed.
+- APK: Builds/QuestVR-AllAnimal-CoralStable/quest.apk (210,374,191 bytes).
+- Direct apksigner cryptographic verification returned exit code 0.
+- Installed successfully on Quest 2 1WMHHA63UY2502; app remained running, PID 6939.
+- Startup: animals=309, colliders=1609, proximityFade=false, MSAA=4, cameraMSAA=True, anisotropic=ForceEnable.
+- Runtime diagnostics: fadingCorals=0, crossFadeEnabled=False. No exceptions, fatal errors or shader errors in the collected app logs.
+- Early stationary zone-0 frame batches ran approximately 72 fps; no head-turn frames were recorded. This does not establish performance while worn or in dense habitats.
+- Awaiting the user's in-headset close-approach and coral shimmer check.
+
+Worn-headset follow-up (supersedes stationary startup performance)
+- Actual head turns recorded in habitats 0 and 1. Five-second batches measured roughly 31-40 fps with p95 frame intervals 33-45 ms; native VrApi samples included 32-34/72 fps. Stable 72 Hz is NOT achieved.
+- Coral fading remained zero with crossfade disabled. No runtime exceptions or shader errors in the monitored app log.
+- GPU provider raw worst-frame values were roughly 27-33 ms; sampled rendered triangle counts roughly 2.7-3.15 million. These observations identify a remaining rendering/performance investigation, not a proven single root cause.
+- Visual improvement and comfort still require the user's in-headset confirmation. Do not interpret successful build or startup as completion of performance optimization.

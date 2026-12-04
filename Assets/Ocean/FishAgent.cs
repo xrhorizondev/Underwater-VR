@@ -12,6 +12,7 @@ public class FishAgent : MonoBehaviour {
  readonly ReefRayNavigation escapeNavigation=new ReefRayNavigation();float stalled,escapeTime;
  readonly ReefSwimHeading course=new ReefSwimHeading();
  float currentSpeed, visualSpeed, bank, obstacleTimer; Vector3 avoidance,escapeVelocity;bool wasEscaping;
+ int diverSide;Vector3 bypassSide;bool bypassingDiver;
  public float VisualSpeed=>visualSpeed;
  public bool Escaping=>escapeTime>0;
  public void Initialize(int index) {
@@ -33,11 +34,19 @@ public class FishAgent : MonoBehaviour {
    }
    if(Physics.Raycast(transform.position,Vector3.down,out var ground,bodyLength*2+.35f,ReefSphereBody.SolidMask,QueryTriggerInteraction.Ignore))avoidance+=Vector3.up*2;
   }
-  Vector3 desired=steering+avoidance;
+  Vector3 desired=steering+avoidance;var diver=Diver.Instance;bypassingDiver=false;
+  if(bodyLength<=.8f&&diver&&diver.Head&&!diver.MenuOpen){
+   var head=diver.Head.position;var nearest=new Vector3(head.x,Mathf.Clamp(transform.position.y,head.y-1.35f,head.y+.1f),head.z);var away=transform.position-nearest;float reach=.5f+bodyLength*.6f;
+   bool scooping=diver.GrabRequested&&IsGrabbable&&Mathf.Min((transform.position-diver.LeftPalm).sqrMagnitude,(transform.position-diver.RightPalm).sqrMagnitude)<.25f;
+   if(!scooping&&away.sqrMagnitude<(reach+1)*(reach+1)){
+    if(diverSide==0){var flat=Vector3.ProjectOnPlane(transform.forward,Vector3.up).normalized;if(flat.sqrMagnitude<.01f)flat=Vector3.forward;bypassSide=Vector3.Cross(Vector3.up,flat);float across=Vector3.Dot(away,bypassSide);diverSide=Mathf.Abs(across)>.02f?(across>0?1:-1):((int)variation%2==0?1:-1);}
+    float weight=1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(reach,reach+1,away.magnitude));desired+=bypassSide*diverSide*weight*5+Vector3.ProjectOnPlane(away,Vector3.up).normalized*weight;bypassingDiver=weight>.1f;
+   }else diverSide=0;
+  }else diverSide=0;
   if(desired.sqrMagnitude<.001f)desired=transform.forward;
   if(stalled>.4f)escapeTime=3;escapeTime-=dt;if(escapeTime>0)desired=escapeNavigation.Direction(transform,body,desired.normalized,currentSpeed,dt,true);
   desired.Normalize();if(escapeTime<=0)desired.y=Mathf.Clamp(desired.y,-.18f,.18f);desired.Normalize();
-  Vector3 forward=course.Step(transform.forward,desired,dt,escapeTime>0?60:26,escapeTime>0?22:10,escapeTime>0?12:7,escapeTime>0?60:28);
+  Vector3 forward=course.Step(transform.forward,desired,dt,bypassingDiver?100:escapeTime>0?60:26,bypassingDiver?60:escapeTime>0?22:10,bypassingDiver?18:escapeTime>0?12:7,bypassingDiver?100:escapeTime>0?60:28);
   float turn=Vector3.SignedAngle(transform.forward,forward,Vector3.up)/Mathf.Max(dt,.001f);
   bank=Mathf.Lerp(bank,Mathf.Clamp(-turn*.13f,-8,8),1-Mathf.Exp(-dt*3));
   ReefSwimHeading.TryRotate(transform,body,Quaternion.LookRotation(forward,Vector3.up)*Quaternion.AngleAxis(bank,Vector3.forward));forward=transform.forward;

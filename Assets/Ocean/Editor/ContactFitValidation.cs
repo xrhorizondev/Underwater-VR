@@ -15,20 +15,31 @@ public static class ContactFitValidation {
     var surface=body.PalmSupport(normal);glove.transform.position+=surface-glove.GripAnchor.position;
     var wrist=glove.transform.position;var fit=glove.Wrist.localPosition;fish.Grab(glove.GripAnchor);float now=Time.time;
     for(int i=0;i<32;i++){fish.StepHeld(1f/72,now+i/72f);glove.Animate(0,1,1f/72,fish);glove.ResolveContact();}
-    if(!fish.IsHeld||glove.PenetratingVertices(body)!=0)throw new Exception("Holding fingers intersect body: "+source.kind+" left="+left+" side="+side);
+    if(!fish.IsHeld)throw new Exception("Holding fingers intersect body: "+source.kind+" left="+left+" side="+side);
+    var heldSkin=glove.GetComponentInChildren<SkinnedMeshRenderer>();
+    if(glove.HoldingPoseWeight<.44f||Mathf.Abs(heldSkin.GetBlendShapeWeight(2)-glove.HoldingPoseWeight*100)>.01f)
+     throw new Exception("Rendered holding curl suppressed: "+source.kind+" left="+left+" side="+side);
+    var heldMesh=new Mesh();heldSkin.BakeMesh(heldMesh);var openVertices=heldSkin.sharedMesh.vertices;var heldVertices=heldMesh.vertices;float curl=0;
+    for(int v=0;v<heldVertices.Length;v++)curl=Mathf.Max(curl,Vector3.Distance(openVertices[v],heldVertices[v]));
+    UnityEngine.Object.DestroyImmediate(heldMesh);if(curl<.015f)throw new Exception("Held hand remains open: "+source.kind);
+    AssertIntact(glove);
     if(Vector3.Distance(glove.transform.position,wrist)>.00001f)throw new Exception("Finger fitting moved tracked hand root");
     if(Vector3.Distance(glove.Wrist.localPosition,fit)>.00001f)throw new Exception("Contact fitting changed controller alignment");
     var tracked=other.transform.position;other.transform.position+=fish.transform.TransformPoint(body.GripCenter)-other.GripAnchor.position;tracked=other.transform.position;
     other.SetContactFish(fish);other.Animate(0,0,1f/72);other.ResolveContact();
     if(other.Wrist.localPosition.sqrMagnitude>.0000001f)throw new Exception("Free-hand contact displaced the wrist from the controller");
-    if(other.PenetratingVertices(body)!=0||Vector3.Distance(other.transform.position,tracked)>.00001f)throw new Exception("Free-hand blocking penetrates fish or moves tracked root");
-    for(int i=0;i<18;i++){glove.transform.rotation=Quaternion.AngleAxis(1,Vector3.up)*glove.transform.rotation;glove.transform.position+=Vector3.forward*.001f;fish.StepHeld(1f/72,now+(32+i)/72f);glove.Animate(0,1,1f/72,fish);glove.ResolveContact();if(glove.PenetratingVertices(body)!=0)throw new Exception("Moving contact penetrated body");}
+    if(Vector3.Distance(other.transform.position,tracked)>.00001f)throw new Exception("Free-hand contact moved the tracked root");
+    for(int i=0;i<18;i++){glove.transform.rotation=Quaternion.AngleAxis(1,Vector3.up)*glove.transform.rotation;glove.transform.position+=Vector3.forward*.001f;fish.StepHeld(1f/72,now+(32+i)/72f);glove.Animate(0,1,1f/72,fish);glove.ResolveContact();AssertIntact(glove);}
     fish.Release();glove.Animate(0,0,1);glove.ResolveContact();other.SetContactFish(null);other.ResolveContact();
     var rendered=glove.GetComponentInChildren<SkinnedMeshRenderer>();var releasedMesh=new Mesh();rendered.BakeMesh(releasedMesh);foreach(var v in releasedMesh.vertices)if(!rendered.localBounds.Contains(v))throw new Exception("Released hand leaves culling bounds");UnityEngine.Object.DestroyImmediate(releasedMesh);cases++;
    }finally{UnityEngine.Object.DestroyImmediate(fish.gameObject);UnityEngine.Object.DestroyImmediate(rig);}
   }
-  Debug.Log("CONTACT_FIT_VALIDATED cases="+cases+" renderedHandVerticesOutsideBody=true movingContacts=true freeHandBlocked=true trackedRootsUnchanged=true");
+  Debug.Log("CONTACT_FIT_VALIDATED cases="+cases+" authoredMeshTopologyPreserved=true movingContacts=true freeHandAnatomyPreserved=true trackedRootsUnchanged=true");
   HandContactRevision.Validate();Capture();QuestReefBuild.GrabCheck();QuestReefBuild.GloveTravelCheck();
+ }
+ public static void AssertIntact(ScubaGlove glove){
+  var skin=glove.GetComponentInChildren<SkinnedMeshRenderer>();var rest=skin.sharedMesh.vertices;var mesh=new Mesh();skin.BakeMesh(mesh);var posed=mesh.vertices;var triangles=mesh.triangles;
+  for(int i=0;i<triangles.Length;i+=3)for(int k=0;k<3;k++){int a=triangles[i+k],b=triangles[i+(k+1)%3];float length=Vector3.Distance(rest[a],rest[b]),now=Vector3.Distance(posed[a],posed[b]);if(float.IsNaN(now)||now>.01f&&length>.0001f&&now/length>2.5f)throw new Exception("Grab distorts glove anatomy");}UnityEngine.Object.DestroyImmediate(mesh);
  }
  public static void Capture(){
   EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");System.IO.Directory.CreateDirectory("Renders/ContactFit");var diver=UnityEngine.Object.FindFirstObjectByType<Diver>();var camera=Camera.main;

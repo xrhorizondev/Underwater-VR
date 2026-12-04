@@ -1,0 +1,26 @@
+GRASS EDGE FIX — 4 December 2026
+
+Specific grass shown in the user's image was traced to the shared procedural seagrass meshes and 10 Seagrass material.
+
+Changes
+- Broader strap-like blade profile, with taper limited to the final short section, replacing the long subpixel needle shape.
+- Dedicated Underwater/Seagrass shader in both source material and Quest build. Opaque depth-writing geometry, consistent diffuse lighting on both sides, gentle root-anchored sway; no texture, normal map, caustic, self-shadow, alpha mask or screen-door pattern.
+- Grass LODs do not use dither/crossfade. Quest selection uses the existing 12% hysteresis and only writes a forced level when the selected level changes.
+- Near detail range remains 20 metres. Planted roots, blade centerlines/heights, vertex/index counts and 119-cell batching remain intact: 12,224 blades and 195,584 near triangles.
+- Updated six existing mesh assets using Unity's Mesh/AssetDatabase APIs. Source material uses the same shader as the built cells. Source scene, coral placement and hand-fit preferences were not rewritten.
+
+Verification
+- Isolated Unity validation exited 0; checked roots/centerlines, unchanged topology counts, finite normals, shader compilation, grass fade mode, 20-metre boundary, cell count and blade count.
+- Old/new grass comparison renders at 2, 6 and 12 metres used explicit 4x MSAA. See Before_2m.png and After_2m.png for the representative tuft.
+- Final Quest ARM64 IL2CPP build exited 0 and passed APK artifact validation.
+- Final build log contains zero Vulkan shader or C# compile errors. Separate Android SDK signature verification passed.
+- APK installed with adb install -r, preserving app data, and launched on the connected Quest.
+
+Current APK
+D:/GIT Project/Underwater-VR/Builds/QuestVR-GrassEdges-StableLOD/quest.apk
+
+Remaining practical check
+The user should compare the same patch during headset movement. Static renders establish improved blade shape and removal of the shader/dither noise sources, but do not prove that every distant subpixel edge is shimmer-free. This targeted fix does not establish stable 72 FPS; earlier project performance and wreck-corridor findings remain separate.
+
+Backups
+.tmp/GrassEdgeBackup contains the original material/code and OriginalAssets contains the six prior mesh assets. Source hashes were verified before replacing the source mesh/material files with the editor-saved versions.

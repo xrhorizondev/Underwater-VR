@@ -1,0 +1,16 @@
+FISH HOLD CURL - 4 December 2026
+
+Removed whole-hand curl suppression caused by the coarse fish contact ellipsoid.
+Retained the authored size-adaptive holding pose and tracked wrist alignment.
+Added rendered blend-weight and baked-mesh curl assertions to ContactFitValidation.
+The focused contact suite has not been rerun after this fix; headset grip review remains pending.
+
+Build: Unity 6000.4.5f1, isolated FishHandWorkspace, Quest ARM64 IL2CPP.
+Unity build exit 0; buildResult Succeeded; Android manifest and ARM64 checks passed.
+Independent Android SDK apksigner verification exit 0.
+APK: Builds/QuestVR-FishHandCurl/quest.apk (230608913 bytes).
+
+Device: Quest 2. adb install -r succeeded, preserving app data.
+Installed package com.XRHorizon.UnderwaterExplorationVR, versionName 1.0, versionCode 1.
+Device lastUpdateTime: 2026-12-04 17:44:47 India time.
+Launcher command succeeded. Worn-headset visual confirmation remains pending.

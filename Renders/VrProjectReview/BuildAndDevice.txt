@@ -1,0 +1,34 @@
+Quest build: PASSED
+Unity version: 6000.4.5f1
+Unity/build process exit code: 0
+BuildPipeline result: Succeeded
+APK: Builds/QuestVR-ProjectReview/quest.apk
+Size: 210145395 bytes
+ARM64 library and Android manifest validation: passed
+Cryptographic APK signature verification: passed (apksigner exit code 0)
+No C# or shader compilation errors in the final Android build.
+All 13 changed runtime/scene assets match the isolated build workspace by hash.
+
+Device startup test: PASSED (physical interaction checks remain)
+The Quest 2 reconnected after the first install attempt. adb install -r returned
+Success. Launched UnityPlayerGameActivity with reefFrameTest=true.
+Package lastUpdateTime: 2026-12-03 15:22:19 India time.
+Verified running PID 6636; monitored approximately 35 seconds of focused logs.
+No gameplay exceptions, fatal errors or shader errors were reported.
+Runtime confirmed eyeScale=0.75, MSAA=2, and 997 head-protected renderers.
+See QuestDeviceLog.txt for the filtered evidence.
+
+Frame metrics: measured refresh rate 72 Hz. Steady five-second samples contained
+360-361 frames, with p95 interval ceilings of 15 ms and occasional 15-28 ms maxima.
+The first sample recorded a 541.3 ms spike and main-thread worst 24.6 ms.
+No head-turn frames were captured; GPU timing and draw counters were unavailable.
+These stationary startup samples do not certify sustained frame rate or comfort.
+Physical hand fit, leaning near moving animals, and focused head-turn profiling
+remain manual/device checks. The reviewed app is left running on the headset.
+
+Warnings/limits
+The toolkit's signature tool auto-discovery warning was resolved by running
+the installed Android SDK apksigner directly; verification succeeded.
+Unity 6000.4 reports existing obsolete-API warnings in the project.
+The Editor Search index startup exception is documented in ImplementationSummary.
+No sustained headset FPS claim is made.

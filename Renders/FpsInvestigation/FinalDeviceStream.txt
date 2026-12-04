@@ -1,0 +1,225 @@
+--------- beginning of main
+12-04 15:18:22.642 28312 28337 I Unity   : REEF_FRAMES time=240.3 zone=6 frames=214 p95MsCeil=25 worstMs=25.9 refreshHz=72.0 intervalOverBudget=214 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.9 gpuWorstMs=0.0 xrGpuRawWorst=19.442 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:18:22.642 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:22.642 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:22.642 28312 28337 I Unity   : 
+12-04 15:18:22.643 28312 28337 I Unity   : REEF_DRAW triangles=891648 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:18:22.643 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:22.643 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:22.643 28312 28337 I Unity   : 
+12-04 15:18:27.664 28312 28337 I Unity   : REEF_FRAMES time=245.3 zone=6 frames=215 p95MsCeil=25 worstMs=25.1 refreshHz=72.0 intervalOverBudget=215 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.1 gpuWorstMs=0.0 xrGpuRawWorst=18.944 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:18:27.664 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:27.664 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:27.664 28312 28337 I Unity   : 
+12-04 15:18:27.665 28312 28337 I Unity   : REEF_DRAW triangles=904718 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:18:27.665 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:27.665 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:27.665 28312 28337 I Unity   : 
+12-04 15:18:32.679 28312 28337 I Unity   : REEF_FRAMES time=250.3 zone=6 frames=214 p95MsCeil=25 worstMs=25.4 refreshHz=72.0 intervalOverBudget=214 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.4 gpuWorstMs=0.0 xrGpuRawWorst=19.250 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:18:32.679 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:32.679 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:32.679 28312 28337 I Unity   : 
+12-04 15:18:32.680 28312 28337 I Unity   : REEF_DRAW triangles=906598 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:18:32.680 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:32.680 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:32.680 28312 28337 I Unity   : 
+12-04 15:18:37.693 28312 28337 I Unity   : REEF_FRAMES time=255.3 zone=6 frames=216 p95MsCeil=25 worstMs=26.8 refreshHz=72.0 intervalOverBudget=216 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=26.8 gpuWorstMs=0.0 xrGpuRawWorst=19.085 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:18:37.693 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:37.693 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:37.693 28312 28337 I Unity   : 
+12-04 15:18:37.693 28312 28337 I Unity   : REEF_DRAW triangles=894304 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:18:37.693 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:37.693 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:37.693 28312 28337 I Unity   : 
+12-04 15:18:42.704 28312 28337 I Unity   : REEF_FRAMES time=260.3 zone=6 frames=216 p95MsCeil=25 worstMs=24.8 refreshHz=72.0 intervalOverBudget=216 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=24.8 gpuWorstMs=0.0 xrGpuRawWorst=18.947 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:18:42.704 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:42.704 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:42.704 28312 28337 I Unity   : 
+12-04 15:18:42.705 28312 28337 I Unity   : REEF_DRAW triangles=903104 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:18:42.705 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:42.705 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:42.705 28312 28337 I Unity   : 
+12-04 15:18:47.711 28312 28337 I Unity   : REEF_FRAMES time=265.3 zone=6 frames=216 p95MsCeil=25 worstMs=24.9 refreshHz=72.0 intervalOverBudget=216 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=24.9 gpuWorstMs=0.0 xrGpuRawWorst=18.947 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:18:47.711 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:47.711 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:47.711 28312 28337 I Unity   : 
+12-04 15:18:47.712 28312 28337 I Unity   : REEF_DRAW triangles=902144 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:18:47.712 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:47.712 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:47.712 28312 28337 I Unity   : 
+12-04 15:18:52.722 28312 28337 I Unity   : REEF_FRAMES time=270.3 zone=6 frames=219 p95MsCeil=25 worstMs=24.8 refreshHz=72.0 intervalOverBudget=219 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=24.8 gpuWorstMs=0.0 xrGpuRawWorst=18.804 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:18:52.722 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:52.722 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:52.722 28312 28337 I Unity   : 
+12-04 15:18:52.722 28312 28337 I Unity   : REEF_DRAW triangles=910597 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:18:52.722 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:52.722 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:52.722 28312 28337 I Unity   : 
+12-04 15:18:57.730 28312 28337 I Unity   : REEF_FRAMES time=275.3 zone=6 frames=217 p95MsCeil=25 worstMs=24.6 refreshHz=72.0 intervalOverBudget=217 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=24.6 gpuWorstMs=0.0 xrGpuRawWorst=18.787 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:18:57.730 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:57.730 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:57.730 28312 28337 I Unity   : 
+12-04 15:18:57.730 28312 28337 I Unity   : REEF_DRAW triangles=904048 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:18:57.730 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:18:57.730 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:18:57.730 28312 28337 I Unity   : 
+12-04 15:19:02.742 28312 28337 I Unity   : REEF_FRAMES time=280.4 zone=5 frames=216 p95MsCeil=25 worstMs=25.3 refreshHz=72.0 intervalOverBudget=216 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.3 gpuWorstMs=0.0 xrGpuRawWorst=18.893 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:02.742 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:02.742 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:02.742 28312 28337 I Unity   : 
+12-04 15:19:02.742 28312 28337 I Unity   : REEF_DRAW triangles=916091 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:02.742 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:02.742 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:02.742 28312 28337 I Unity   : 
+12-04 15:19:07.760 28312 28337 I Unity   : REEF_FRAMES time=285.4 zone=5 frames=220 p95MsCeil=25 worstMs=24.7 refreshHz=72.0 intervalOverBudget=220 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=24.7 gpuWorstMs=0.0 xrGpuRawWorst=19.305 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:07.760 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:07.760 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:07.760 28312 28337 I Unity   : 
+12-04 15:19:07.760 28312 28337 I Unity   : REEF_DRAW triangles=909371 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:07.760 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:07.760 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:07.760 28312 28337 I Unity   : 
+12-04 15:19:12.778 28312 28337 I Unity   : REEF_FRAMES time=290.4 zone=5 frames=216 p95MsCeil=25 worstMs=25.4 refreshHz=72.0 intervalOverBudget=216 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.4 gpuWorstMs=0.0 xrGpuRawWorst=18.809 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:12.778 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:12.778 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:12.778 28312 28337 I Unity   : 
+12-04 15:19:12.778 28312 28337 I Unity   : REEF_DRAW triangles=900169 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:12.778 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:12.778 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:12.778 28312 28337 I Unity   : 
+12-04 15:19:17.787 28312 28337 I Unity   : REEF_FRAMES time=295.4 zone=5 frames=216 p95MsCeil=25 worstMs=25.0 refreshHz=72.0 intervalOverBudget=216 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.0 gpuWorstMs=0.0 xrGpuRawWorst=19.220 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:17.787 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:17.787 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:17.787 28312 28337 I Unity   : 
+12-04 15:19:17.787 28312 28337 I Unity   : REEF_DRAW triangles=908283 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:17.787 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:17.787 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:17.787 28312 28337 I Unity   : 
+12-04 15:19:22.795 28312 28337 I Unity   : REEF_FRAMES time=300.4 zone=5 frames=216 p95MsCeil=25 worstMs=25.4 refreshHz=72.0 intervalOverBudget=216 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.4 gpuWorstMs=0.0 xrGpuRawWorst=18.926 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:22.795 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:22.795 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:22.795 28312 28337 I Unity   : 
+12-04 15:19:22.795 28312 28337 I Unity   : REEF_DRAW triangles=909198 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:22.795 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:22.795 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:22.795 28312 28337 I Unity   : 
+12-04 15:19:27.799 28312 28337 I Unity   : REEF_FRAMES time=305.4 zone=5 frames=216 p95MsCeil=25 worstMs=25.0 refreshHz=72.0 intervalOverBudget=216 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.0 gpuWorstMs=0.0 xrGpuRawWorst=18.839 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:27.799 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:27.799 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:27.799 28312 28337 I Unity   : 
+12-04 15:19:27.799 28312 28337 I Unity   : REEF_DRAW triangles=882686 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:27.799 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:27.799 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:27.799 28312 28337 I Unity   : 
+12-04 15:19:32.808 28312 28337 I Unity   : REEF_FRAMES time=310.4 zone=5 frames=215 p95MsCeil=25 worstMs=25.0 refreshHz=72.0 intervalOverBudget=215 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.0 gpuWorstMs=0.0 xrGpuRawWorst=19.550 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:32.808 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:32.808 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:32.808 28312 28337 I Unity   : 
+12-04 15:19:32.809 28312 28337 I Unity   : REEF_DRAW triangles=889901 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:32.809 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:32.809 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:32.809 28312 28337 I Unity   : 
+12-04 15:19:37.826 28312 28337 I Unity   : REEF_FRAMES time=315.4 zone=5 frames=215 p95MsCeil=25 worstMs=25.0 refreshHz=72.0 intervalOverBudget=215 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.0 gpuWorstMs=0.0 xrGpuRawWorst=19.145 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:37.826 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:37.826 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:37.826 28312 28337 I Unity   : 
+12-04 15:19:37.826 28312 28337 I Unity   : REEF_DRAW triangles=884541 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:37.826 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:37.826 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:37.826 28312 28337 I Unity   : 
+12-04 15:19:42.827 28312 28337 I Unity   : REEF_FRAMES time=320.4 zone=5 frames=215 p95MsCeil=25 worstMs=25.6 refreshHz=72.0 intervalOverBudget=215 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.6 gpuWorstMs=0.0 xrGpuRawWorst=19.235 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:42.827 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:42.827 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:42.827 28312 28337 I Unity   : 
+12-04 15:19:42.827 28312 28337 I Unity   : REEF_DRAW triangles=901337 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:42.827 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:42.827 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:42.827 28312 28337 I Unity   : 
+12-04 15:19:47.836 28312 28337 I Unity   : REEF_FRAMES time=325.4 zone=5 frames=216 p95MsCeil=25 worstMs=25.1 refreshHz=72.0 intervalOverBudget=216 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.1 gpuWorstMs=0.0 xrGpuRawWorst=18.940 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:47.836 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:47.836 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:47.836 28312 28337 I Unity   : 
+12-04 15:19:47.836 28312 28337 I Unity   : REEF_DRAW triangles=894329 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:47.836 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:47.836 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:47.836 28312 28337 I Unity   : 
+12-04 15:19:52.842 28312 28337 I Unity   : REEF_FRAMES time=330.5 zone=5 frames=217 p95MsCeil=25 worstMs=26.7 refreshHz=72.0 intervalOverBudget=217 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=26.7 gpuWorstMs=0.0 xrGpuRawWorst=18.772 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:52.842 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:52.842 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:52.842 28312 28337 I Unity   : 
+12-04 15:19:52.843 28312 28337 I Unity   : REEF_DRAW triangles=893683 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:52.843 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:52.843 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:52.843 28312 28337 I Unity   : 
+12-04 15:19:57.865 28312 28337 I Unity   : REEF_FRAMES time=335.5 zone=5 frames=219 p95MsCeil=24 worstMs=24.7 refreshHz=72.0 intervalOverBudget=219 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=24.7 gpuWorstMs=0.0 xrGpuRawWorst=18.772 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:19:57.865 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:57.865 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:57.865 28312 28337 I Unity   : 
+12-04 15:19:57.865 28312 28337 I Unity   : REEF_DRAW triangles=883555 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:19:57.865 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:19:57.865 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:19:57.865 28312 28337 I Unity   : 
+12-04 15:20:02.876 28312 28337 I Unity   : REEF_FRAMES time=340.5 zone=5 frames=218 p95MsCeil=24 worstMs=24.7 refreshHz=72.0 intervalOverBudget=218 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=24.7 gpuWorstMs=0.0 xrGpuRawWorst=18.810 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:20:02.876 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:20:02.876 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:20:02.876 28312 28337 I Unity   : 
+12-04 15:20:02.876 28312 28337 I Unity   : REEF_DRAW triangles=877741 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:20:02.876 28312 28337 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:20:02.876 28312 28337 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-04 15:20:02.876 28312 28337 I Unity   : 
+12-04 15:20:08.681 29556 29584 I Unity   : UnityApplication::CreateInstance
+12-04 15:20:08.681 29556 29584 I Unity   : GameActivity Package Version '4.4.0'
+12-04 15:20:08.681 29556 29584 I Unity   : Starting Game Loop
+12-04 15:20:08.688 29556 29584 I Unity   : Handle cmd APP_CMD_START(11)
+12-04 15:20:08.694 29556 29584 I Unity   : Handle cmd APP_CMD_RESUME(12)
+12-04 15:20:08.705 29556 29584 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+12-04 15:20:08.705 29556 29584 I Unity   : Handle cmd APP_CMD_LOST_FOCUS(8)
+12-04 15:20:08.707 29556 29584 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-04 15:20:08.712 29556 29584 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+12-04 15:20:08.714 29556 29584 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+12-04 15:20:08.720 29556 29584 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+12-04 15:20:08.740 29556 29584 I Unity   : SystemInfo CPU = ARM64 FP ASIMD AES, Cores = 3, Memory = 5832mb
+12-04 15:20:08.740 29556 29584 I Unity   : SystemInfo ARM big.LITTLE configuration: 3 big (mask: 0x70), 0 little (mask: 0x0)
+12-04 15:20:08.740 29556 29584 I Unity   : XR UsableCoreMask: 0x70
+12-04 15:20:08.740 29556 29584 I Unity   : ApplicationInfo 'com.XRHorizon.UnderwaterExplorationVR', Version '1.0', Min API Level '32', Target API Level '36'
+12-04 15:20:08.740 29556 29584 I Unity   : Built from '6000.4/staging' branch, Version '6000.4.5f1 (cc83ebd631f8)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+12-04 15:20:08.740 29556 29584 I Unity   : Device Model 'Oculus Quest 2', OS 'Android OS 14 (API 34)'
+12-04 15:20:08.827 29556 29584 I Unity   : Unity memory allocator detected: MetaXRAudio native memory allocations will be tracked.
+12-04 15:20:08.827 29556 29584 I Unity   : Company Name: XR Horizon
+12-04 15:20:08.827 29556 29584 I Unity   : Product Name: Underwater Exploration VR
+12-04 15:20:08.911 29556 29584 I Unity   : [XR] [489402169840] [15:20:08.911][Info   ] Available Layers: (0)
+12-04 15:20:09.075 29556 29584 I Unity   : XRGeneral Settings awakening...
+12-04 15:20:09.075 29556 29584 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:20:09.075 29556 29584 I Unity   : UnityEngine.XR.Management.XRGeneralSettings:Awake()
+12-04 15:20:09.075 29556 29584 I Unity   : 
+12-04 15:20:09.112 29556 29584 I Unity   : Loading OpenXR loader library at path: openxr_loader
+12-04 15:20:09.112 29556 29584 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-04 15:20:09.112 29556 29584 I Unity   : UnityEngine.XR.OpenXR.OpenXRLoaderBase:LoadOpenXRSymbols()
+12-04 15:20:09.112 29556 29584 I Unity   : UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-04 15:20:09.112 29556 29584 I Unity   : UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-04 15:20:09.112 29556 29584 I Unity   : UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-04 15:20:09.112 29556 29584 I Unity   : UnityEngine.XR.Management.XRGeneralSettings:InitXRSDK()
+12-04 15:20:09.112 29556 29584 I Unity   : 
+12-04 15:20:09.113 29556 29584 W Unity   : [XR] XR_META_performance_metrics: Attempted to stop before session ready
+12-04 15:20:09.136 29556 29584 I Unity   : [XR] [489402169840] [15:20:09.136][Info   ] Available Layers: (0)
+12-04 15:20:09.169 29556 29584 I Unity   :     HasWindow = 1, HasFocus = 0
+12-04 15:20:09.169 29556 29584 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+12-04 15:20:09.169 29556 29584 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+12-04 15:20:09.169 29556 29584 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+12-04 15:20:09.169 29556 29584 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-04 15:20:09.169 29556 29584 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-04 15:20:09.169 29556 29584 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-04 15:20:09.285 29556 29584 I Unity   : [XR] [489402169840] [15:20:09.285][Info   ] OpenXRSession::HandleSessionStateChangedEvent: state XR_SESSION_STATE_UNKNOWN->XR_SESSION_STATE_IDLE session=3 time=18294766611255
+12-04 15:20:09.286 29556 29584 I Unity   : [XR] [489402169840] [15:20:09.286][Info   ] OpenXRSession::HandleSessionStateChangedEvent: state XR_SESSION_STATE_IDLE->XR_SESSION_STATE_READY session=3 time=18294768753234
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: Active providers:
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/app/cpu_frametime
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/app/gpu_frametime
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/app/gpu_frametime
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/compositor/gpu_frametime
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/compositor/gpu_frametime
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/device/gpu_utilization
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/device/cpu_utilization_average
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/device/cpu_utilization_worst
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/compositor/dropped_frame_count
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/compositor/dropped_frame_count
+12-04 15:20:09.319 29556 29584 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/app/motion_to_photon_latency

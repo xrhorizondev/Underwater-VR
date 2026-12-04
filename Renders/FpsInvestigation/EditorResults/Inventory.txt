@@ -1,0 +1,39 @@
+Scene assets=4
+SCENE Assets/Scenes/Moray_Blender_Reference.unity dependencies=9
+SCENE Assets/Scenes/Moray_Reference_Preview.unity dependencies=11
+SCENE Assets/Scenes/Underwater_Realistic.unity dependencies=1517
+SCENE Assets/Scenes/UnderwaterExploration.unity dependencies=2
+Prefab assets=22
+Model assets=53
+Material assets=155
+AnimationClip assets=40
+SPECIES Anglerfish count=12 components=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision
+SPECIES Blue tang count=19 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision
+SPECIES Box jelly count=3 components=SeaLife,ReefDangerZone,ReefJellyMotion,ReefAnimalClearance,ReefCreatureInfo,JellyReferenceMotion,JellyDrift,ReefSphereBody,AnimalHeadCollision
+SPECIES Clownfish count=5 components=FishAgent,SeaLife,ReefSphereBody,FishTouchBody,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision
+SPECIES Comb jelly count=25 components=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision
+SPECIES Copperband butterflyfish count=1 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision
+SPECIES Dolphin count=3 components=SeaLife,ReefSphereBody,WreckCreature,ReefCreatureInfo,ReefAnimalClearance,DolphinSwimController,FeaturedCreatureAudio,ReefLargeAnimalPatrol,AnimalHeadCollision
+CLIP Dolphin active=True distance=True exact=True stride=0 reference=2.693426 speed=1 clip=Uploaded_Dolphin_Original_Swim
+DOLPHIN_BONES spine.001,head_01,spine.002,spine.003,spine.004,spine.005,spine.006,spine.007
+SPECIES Fire coral count=1 components=SeaLife,ReefDangerZone,ReefCreatureInfo,ReefStableLod
+SPECIES Grouper count=2 components=SeaLife,ReefSphereBody,WreckCreature,ReefCreatureInfo,ReefAnimalClearance,GrouperStroke,GrouperSwimController,AnimalHeadCollision
+SPECIES Lionfish count=1 components=SeaLife,ReefSphereBody,ReefDangerZone,FishTouchBody,ReefEncounter,ReefAnimalClearance,LionfishTravelAnimation,ReefCreatureInfo,AnimalHeadCollision
+SPECIES Lumen count=1 components=FishBodyMotion,SeaLife,ReefSphereBody,FishTouchBody,ReefFishFollower,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,AnimalHeadCollision
+SPECIES Lyretail anthias count=109 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision
+SPECIES Manta count=1 components=MarineSwimmer,SeaLife,ReefSphereBody,FishTouchBody,ReefAnimalClearance,ReefCreatureInfo,ReefLargeAnimalPatrol,AnimalHeadCollision
+CLIP Manta active=True distance=True exact=False stride=0 reference=0.42 speed=0.72 clip=Manta swim with fixed curled face fins
+SPECIES Moon jelly count=25 components=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision
+SPECIES Moray count=1 components=SeaLife,ReefSphereBody,ReefCreatureInfo,ReefAnimalClearance,CurledMorayEncounter,AnimalHeadCollision
+MORAY reference enabled=True active=True externallyDriven=True resting=False paused=False
+SPECIES Octopus count=1 components=ReefSphereBody,SeaLife,ReefEncounter,OctopusGroundClearance,ReefCreatureInfo,CreatureContactSurface,OctopusCrawlMotion,OctopusTravel,AnimalHeadCollision
+SPECIES Ray tail count=3 components=SeaLife,ReefDangerZone
+SPECIES Reef shark count=1 components=ReefSphereBody,SeaLife,OpenWaterShark,ReefAnimalClearance,ReefCreatureInfo,FeaturedCreatureAudio,ReefLargeAnimalPatrol,AnimalHeadCollision
+CLIP Reef shark active=True distance=True exact=False stride=0 reference=1.05 speed=1 clip=Scene
+SPECIES Royal gramma count=1 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision
+SPECIES Sergeant major count=90 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision
+SPECIES Stingray count=3 components=SeaLife,ReefSphereBody,StingraySwimmer,FishTouchBody,ReefCreatureInfo,ReefAnimalClearance,AnimalHeadCollision
+SPECIES Turtle count=2 components=TurtleSwimmer,SeaLife,ReefSphereBody,FishTouchBody,ReefCreatureInfo,ReefAnimalClearance,AnimalHeadCollision
+CLIP Turtle active=True distance=True exact=False stride=0 reference=0.2 speed=0.72 clip=Scene
+SPECIES Yellow tang count=2 components=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision
+Main scene transforms=9311 renderers=3907 colliders=4699

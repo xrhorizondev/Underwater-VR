@@ -10,7 +10,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.XR.OpenXR;
 using UnityEngine.XR.OpenXR.Features.MetaQuestSupport;
 namespace Underwater.Editor {
-[BuildCallbackVersion(20)]
+[BuildCallbackVersion(26)]
 public class QuestReefBuild : IProcessSceneWithReport {
  public int callbackOrder=>100;
  public void OnProcessScene(Scene scene,BuildReport report){if(report!=null&&report.summary.platform==BuildTarget.Android)OptimizeScene();}
@@ -25,7 +25,7 @@ public class QuestReefBuild : IProcessSceneWithReport {
   foreach(string guid in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/UnderwaterArt"})){string path=AssetDatabase.GUIDToAssetPath(guid);if(AssetImporter.GetAtPath(path) is TextureImporter imp){var platform=imp.GetPlatformTextureSettings("Android");platform.name="Android";platform.overridden=true;bool coral=path.Contains("Secale_scan")||path.Contains("LivingCoral_")||path.Contains("BrainCoral_");platform.maxTextureSize=coral?2048:1024;platform.format=coral?TextureImporterFormat.ASTC_4x4:TextureImporterFormat.ASTC_6x6;imp.SetPlatformTextureSettings(platform);imp.mipmapEnabled=true;imp.streamingMipmaps=!coral;imp.filterMode=FilterMode.Trilinear;imp.anisoLevel=4;imp.SaveAndReimport();}}
   AssetDatabase.SaveAssets();Debug.Log("QUEST_CONFIGURED ARM64 IL2CPP Vulkan multiview ASTC6x6");
  }
- static void OptimizeScene(){
+ internal static void OptimizeScene(){
   foreach(var optics in UnityEngine.Object.FindObjectsByType<ReefOptics>(FindObjectsSortMode.None))UnityEngine.Object.DestroyImmediate(optics);
   foreach(var camera in UnityEngine.Object.FindObjectsByType<Camera>(FindObjectsSortMode.None))camera.depthTextureMode=DepthTextureMode.None;
   FishDistanceMesh.Install();
@@ -109,6 +109,8 @@ public class QuestReefBuild : IProcessSceneWithReport {
   foreach(var ps in UnityEngine.Object.FindObjectsByType<ParticleSystem>(FindObjectsSortMode.None)){var main=ps.main;main.prewarm=false;main.cullingMode=ParticleSystemCullingMode.Pause;main.maxParticles=Mathf.Min(main.maxParticles,45);var emission=ps.emission;emission.rateOverTime=2;}
   if(!UnityEngine.Object.FindFirstObjectByType<QuestReefPerformance>())new GameObject("Quest 3 performance profile").AddComponent<QuestReefPerformance>();
   ReefClarityAudit.OptimizeGeometry();
+  QuestSceneryBudget.Apply();
+  SeagrassDistanceMesh.Install();
   foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){ReefStableLod.ExtendViewingRange(group);if(!group.GetComponent<ReefStableLod>())group.gameObject.AddComponent<ReefStableLod>();}
   Debug.Log($"QUEST_SCENE_OPTIMIZED colonies={colonies} meshTrianglesAllLODsBefore={before} after={Triangles()}");
  }

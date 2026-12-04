@@ -1,0 +1,1 @@
+PASS: player crossed school-fish path at full 1.4m/s; fish side displacement=0.744m, travel=1.629m, longest stop=0.000s. Large-animal surface still blocks head and teleport.

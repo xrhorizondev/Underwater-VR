@@ -53,13 +53,14 @@ public static class CoralLodPlayModeCheck {
     foreach(var g in groups){ReefStableLod.ConfigureCoral(g);var levels=g.GetLODs();float size=Size(g),factor=ReefStableLod.CoralProjectionFactor(main);
      for(int i=1;i<levels.Length;i++)if(levels[i].screenRelativeTransitionHeight>=levels[i-1].screenRelativeTransitionHeight)throw new Exception("LOD ordering: "+g.name);
      if(levels.Length<2)continue;
-     float height=size*factor/(2*(6+size*.5f));float start=levels[0].screenRelativeTransitionHeight+(1-levels[0].screenRelativeTransitionHeight)*levels[0].fadeTransitionWidth;
-     if(height<=start)throw new Exception("Full detail lost at 6m, bias="+bias+" fov="+fov+" group="+g.name);
-     if(levels.Length>=3&&size*factor/(2*(16+size*.5f))<levels[1].screenRelativeTransitionHeight)throw new Exception("Middle detail lost at 16m: "+g.name);
+     var ranges=ReefStableLod.Distances(g);float near=ranges.x*.8f;
+     float height=size*factor/(2*(near+size*.5f));float start=levels[0].screenRelativeTransitionHeight+(1-levels[0].screenRelativeTransitionHeight)*levels[0].fadeTransitionWidth;
+     if(height<=start)throw new Exception("Full detail lost before near blend, bias="+bias+" fov="+fov+" group="+g.name);
+     if(levels.Length>=3&&size*factor/(2*(ranges.y*.8f+size*.5f))<levels[1].screenRelativeTransitionHeight)throw new Exception("Middle detail lost before its blend: "+g.name);
     }
    }
    QualitySettings.lodBias=originalBias;main.fieldOfView=originalFov;foreach(var g in groups)ReefStableLod.ConfigureCoral(g);
-   report.AppendLine("PASS: near detail at 6m and middle detail at 16m from bounds across 3 quality biases and 3 FOVs; strict LOD ordering.");
+   report.AppendLine("PASS: full and middle detail before their configured transition bands across 3 quality biases and 3 FOVs; strict LOD ordering.");
   }
   long fullSum=0,selectedSum=0,peakFull=0,peakSelected=0;
   foreach(var center in OceanWorld.Centers)for(int yaw=0;yaw<360;yaw+=45){

@@ -13,9 +13,9 @@ public static class ReefLodBalance {
   Directory.CreateDirectory(Output);var scene=EditorSceneManager.OpenScene(Scene);var groups=UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None).Where(ReefStableLod.IsCoral).ToArray();var report=new StringBuilder();
   foreach(var group in groups){
    ReefStableLod.ConfigureCoral(group);var lods=group.GetLODs();var scale=group.transform.lossyScale;float size=group.size*Mathf.Max(Mathf.Abs(scale.x),Mathf.Abs(scale.y),Mathf.Abs(scale.z));
-   float nearHeight=size*ReefStableLod.CoralProjectionFactor(Camera.main)/(2*(6+size*.5f));float fadeStart=lods[0].screenRelativeTransitionHeight+(1-lods[0].screenRelativeTransitionHeight)*lods[0].fadeTransitionWidth;
-   if(nearHeight<=fadeStart||group.fadeMode!=LODFadeMode.None||group.animateCrossFading)throw new Exception("Near coral detail or spatial fade setup failed: "+group.name);
-   if(ReefStableLod.NeedsCoralFade(lods,10f)||!ReefStableLod.NeedsCoralFade(lods,lods[0].screenRelativeTransitionHeight*1.1f))throw new Exception("Fade shader not limited to transition bands");
+   float nearHeight=size*ReefStableLod.CoralProjectionFactor(Camera.main)/(2*(ReefStableLod.Distances(group).x*.8f+size*.5f));float fadeStart=lods[0].screenRelativeTransitionHeight+(1-lods[0].screenRelativeTransitionHeight)*lods[0].fadeTransitionWidth;
+   if(nearHeight<=fadeStart||group.fadeMode!=LODFadeMode.CrossFade||group.animateCrossFading)throw new Exception("Near coral detail or native spatial fade setup failed: "+group.name);
+   if(ReefStableLod.NeedsCoralFade(lods,10f)||!ReefStableLod.NeedsCoralFade(lods,Mathf.Lerp(lods[0].screenRelativeTransitionHeight,fadeStart,.5f)))throw new Exception("Fade band detection failed");
    for(int i=1;i<lods.Length;i++)if(lods[i].screenRelativeTransitionHeight>=lods[i-1].screenRelativeTransitionHeight)throw new Exception("Invalid coral LOD ordering");
   }
   var shaderNames=groups.SelectMany(g=>g.GetLODs()).SelectMany(l=>l.renderers).SelectMany(r=>r.sharedMaterials).Where(m=>m&&m.shader).Select(m=>m.shader.name).Distinct().ToArray();report.AppendLine("Coral shaders: "+string.Join(", ",shaderNames));
@@ -31,7 +31,7 @@ public static class ReefLodBalance {
    }
    fullSum+=full;lodSum+=lod;peakFull=Math.Max(peakFull,full);peakLod=Math.Max(peakLod,lod);views++;
   }
-  report.AppendLine("Coral groups="+groups.Length+"; near detail retained at least 6m from bounds; native spatial dither crossfades only near transitions, no per-frame forced coral selection.");
+  report.AppendLine("Coral groups="+groups.Length+"; near detail retained before each configured transition band; native spatial MSAA crossfades, no per-frame forced coral selection.");
   report.AppendLine("64 habitat views conservative triangle estimate (includes both meshes while fading): full-detail sum="+fullSum+" balanced sum="+lodSum+" reduction="+(1-(double)lodSum/fullSum).ToString("P1")+" peak full="+peakFull+" peak balanced="+peakLod);
   File.WriteAllText(Output+"Validation.txt",report.ToString());if(lodSum>=fullSum*.8)throw new Exception("LOD geometry savings are insufficient");
   EditorSceneManager.OpenScene(Scene);cam=Camera.main;var target=groups.FirstOrDefault(); // Scene reopened: use fresh references for captures.

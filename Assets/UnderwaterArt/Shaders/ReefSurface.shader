@@ -21,17 +21,18 @@ Shader "Underwater/Reef Surface" {
   #pragma surface surf Standard fullforwardshadows vertex:vert addshadow dithercrossfade
   #pragma multi_compile _ LOD_FADE_CROSSFADE
   #pragma target 3.0
-  sampler2D _MainTex,_BumpMap,_OcclusionMap,_ReefCaustics;
+  sampler2D _MainTex,_BumpMap,_OcclusionMap,_ReefCaustics;float4 _BumpMap_TexelSize;
   fixed4 _Color,_EmissionColor;
   half _Glossiness,_BumpScale,_WorldMapping,_WorldScale,_CausticStrength,_Sway,_Swim;
   float _ReefTime,_ReefLight;half _TextureSaturation,_Encrustation;
   float hash31(float3 p){return frac(sin(dot(p,float3(127.1,311.7,74.7)))*43758.5453);}
   float reefNoise(float3 p){float3 i=floor(p),f=frac(p);f=f*f*(3-2*f);return lerp(lerp(lerp(hash31(i),hash31(i+float3(1,0,0)),f.x),lerp(hash31(i+float3(0,1,0)),hash31(i+float3(1,1,0)),f.x),f.y),lerp(lerp(hash31(i+float3(0,0,1)),hash31(i+float3(1,0,1)),f.x),lerp(hash31(i+float3(0,1,1)),hash31(i+float3(1,1,1)),f.x),f.y),f.z);}
   struct Input {float2 uv_MainTex;float2 uv_BumpMap;float2 uv_OcclusionMap;float3 worldPos;float3 worldNormal;float4 color:COLOR; INTERNAL_DATA};
-  void vert(inout appdata_full v){float3 w=mul(unity_ObjectToWorld,v.vertex).xyz;v.vertex.x+=sin(_ReefTime*1.05+w.z*.7+w.x)*_Sway*saturate(v.vertex.y);v.vertex.x+=sin(_ReefTime*6+v.vertex.z*6+w.x)*_Swim*saturate(-v.vertex.z*2);}
+  void vert(inout appdata_full v){float3 w=mul(unity_ObjectToWorld,v.vertex).xyz;float swayFilter=lerp(1,.3,saturate((distance(w,_WorldSpaceCameraPos)-8)/24));v.vertex.x+=sin(_ReefTime*1.05+w.z*.7+w.x)*_Sway*saturate(v.vertex.y)*swayFilter;v.vertex.x+=sin(_ReefTime*6+v.vertex.z*6+w.x)*_Swim*saturate(-v.vertex.z*2);}
   void surf(Input IN,inout SurfaceOutputStandard o){
-   fixed4 tex=tex2D(_MainTex,IN.uv_MainTex);
-   if(_WorldMapping>.5){float3 n=abs(WorldNormalVector(IN,float3(0,0,1)));float3 weights=pow(n,4);weights/=max(.001,dot(weights,1));float3 p=IN.worldPos*_WorldScale;tex=tex2D(_MainTex,p.yz)*weights.x+tex2D(_MainTex,p.xz)*weights.y+tex2D(_MainTex,p.xy)*weights.z;}
+   float waterPath=distance(_WorldSpaceCameraPos,IN.worldPos);half detailBias=0;
+   fixed4 tex=tex2Dbias(_MainTex,float4(IN.uv_MainTex,0,detailBias));
+   if(_WorldMapping>.5){float3 n=abs(WorldNormalVector(IN,float3(0,0,1)));float3 weights=pow(n,4);weights/=max(.001,dot(weights,1));float3 p=IN.worldPos*_WorldScale;tex=tex2Dbias(_MainTex,float4(p.yz,0,detailBias))*weights.x+tex2Dbias(_MainTex,float4(p.xz,0,detailBias))*weights.y+tex2Dbias(_MainTex,float4(p.xy,0,detailBias))*weights.z;}
    float luminance=dot(tex.rgb,float3(.2126,.7152,.0722));
    o.Albedo=lerp(luminance.xxx,tex.rgb,_TextureSaturation)*_Color.rgb*IN.color.rgb;
    #if !defined(SHADER_API_MOBILE)
@@ -40,8 +41,9 @@ Shader "Underwater/Reef Surface" {
    if(_Encrustation>.01){half cover=smoothstep(.38,.68,tex.g)*_Encrustation;o.Albedo=lerp(o.Albedo,half3(.22,.025,.015)*(luminance+.2),cover*.65);}
    #endif
    // Water attenuates warm light with view distance; preserve nearby reef colors.
-   float waterPath=distance(_WorldSpaceCameraPos,IN.worldPos);o.Albedo*=exp(-float3(.022,.007,.002)*waterPath);
-   o.Normal=UnpackScaleNormal(tex2D(_BumpMap,IN.uv_BumpMap),_BumpScale);
+   o.Albedo*=exp(-float3(.022,.007,.002)*waterPath);
+   float footprint=max(length(ddx(IN.uv_BumpMap)*_BumpMap_TexelSize.zw),length(ddy(IN.uv_BumpMap)*_BumpMap_TexelSize.zw));half normalFilter=rsqrt(1+max(0,footprint-1)*.75);
+   o.Normal=UnpackScaleNormal(tex2Dbias(_BumpMap,float4(IN.uv_BumpMap,0,detailBias)),_BumpScale*normalFilter);
    o.Occlusion=lerp(.45,1,tex2D(_OcclusionMap,IN.uv_OcclusionMap).r)*lerp(.6,1,IN.color.a);
    o.Smoothness=_Glossiness;o.Metallic=0;o.Alpha=1;
    float2 uv=IN.worldPos.xz*.23+IN.worldPos.y*.08;

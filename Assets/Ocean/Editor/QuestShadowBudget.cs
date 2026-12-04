@@ -11,7 +11,7 @@ internal static class QuestShadowBudget {
    foreach(var renderer in levels[2].renderers){var f=renderer?renderer.GetComponent<MeshFilter>():null;if(!f||!f.sharedMesh)continue;
     if(!farMeshes.TryGetValue(f.sharedMesh,out var mesh)){mesh=CoralDistanceMesh.Create(f.sharedMesh,10);farMeshes.Add(f.sharedMesh,mesh);}
     var child=new GameObject("Quest far coral silhouette");child.transform.SetParent(f.transform,false);child.AddComponent<MeshFilter>().sharedMesh=mesh;var r=child.AddComponent<MeshRenderer>();r.sharedMaterials=renderer.sharedMaterials;r.shadowCastingMode=ShadowCastingMode.Off;r.receiveShadows=true;r.lightProbeUsage=LightProbeUsage.Off;r.reflectionProbeUsage=ReflectionProbeUsage.Off;distant.Add(r);
-   }if(distant.Count>0){group.SetLODs(levels.Concat(new[]{new LOD(.005f,distant.ToArray())}).ToArray());group.RecalculateBounds();farCount++;}
+   }if(distant.Count>0){float farHeight=Mathf.Min(.005f,levels[levels.Length-1].screenRelativeTransitionHeight*.5f);group.SetLODs(levels.Concat(new[]{new LOD(farHeight,distant.ToArray())}).ToArray());group.RecalculateBounds();farCount++;}
   }
   var proxyMeshes=new Dictionary<Mesh,Mesh>();int count=0;long before=0,after=0;
   foreach(var renderer in Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None)){

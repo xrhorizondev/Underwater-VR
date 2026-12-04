@@ -1,24 +1,27 @@
 using System.Collections.Generic;
 using UnityEngine;
 namespace Underwater {
-// A bounded voice pool, rather than an AudioSource on every schooling fish.
+// Two short water-displacement voices; no synthetic animal vocalizations.
 public sealed class CreatureProximityAudio:MonoBehaviour {
- readonly List<Transform> animals=new List<Transform>();readonly AudioSource[] voices=new AudioSource[4];readonly Transform[] owners=new Transform[4];
- AudioClip fish,dolphin,shark,croak,snap;float refresh;
- void Start(){fish=Resources.Load<AudioClip>("ReefFishSounds");dolphin=Resources.Load<AudioClip>("DolphinNearby");shark=Resources.Load<AudioClip>("SharkWaterPass");croak=Resources.Load<AudioClip>("ReefFishCroaks");snap=Resources.Load<AudioClip>("ReefFishPops");
-  foreach(var life in FindObjectsByType<SeaLife>(FindObjectsSortMode.None))animals.Add(life.transform);
-  foreach(var fishAgent in FindObjectsByType<FishAgent>(FindObjectsSortMode.None))if(!animals.Contains(fishAgent.transform))animals.Add(fishAgent.transform);
-  animals.RemoveAll(t=>t.GetComponent<FeaturedCreatureAudio>());
-  for(int i=0;i<voices.Length;i++){var go=new GameObject("Nearby animal voice "+i);go.transform.SetParent(transform,false);var a=go.AddComponent<AudioSource>();a.playOnAwake=false;a.loop=true;a.spatialBlend=1;a.dopplerLevel=0;a.minDistance=.6f;a.maxDistance=6;a.rolloffMode=AudioRolloffMode.Linear;a.priority=150;voices[i]=a;}
+ readonly List<Transform> animals=new List<Transform>();readonly AudioSource[] voices=new AudioSource[2];readonly Transform[] owners=new Transform[2];readonly Vector3[] previous=new Vector3[2];readonly float[] start=new float[2],until=new float[2],offset={-1,-1};
+ AudioClip movement;float nextPass;
+ void Start(){movement=Resources.Load<AudioClip>("SharkWaterPass");foreach(var life in FindObjectsByType<SeaLife>(FindObjectsSortMode.None)){string n=life.kind.ToLowerInvariant();if((n.Contains("shark")||n.Contains("ray")||n.Contains("moray")||n.Contains("turtle")||n.Contains("squid")||n.Contains("grouper")||n.Contains("dolphin"))&&(!life.GetComponent<FeaturedCreatureAudio>()||n.Contains("dolphin")))animals.Add(life.transform);}
+  foreach(var school in FindObjectsByType<FishSchool>(FindObjectsSortMode.None))if(!animals.Contains(school.transform))animals.Add(school.transform);
+  for(int i=0;i<voices.Length;i++){voices[i]=UnderwaterAudio.Create(transform,"Nearby water displacement "+i,true,7,150);voices[i].clip=movement;}
  }
- AudioClip ClipFor(Transform animal){string n=animal.name.ToLowerInvariant();if(n.Contains("shark")||n.Contains("jelly")||n.Contains("turtle")||n.Contains("squid")||n.Contains("octopus")||n.Contains("ray"))return shark;if(n.Contains("dolphin"))return dolphin;int choice=(animal.GetInstanceID()&int.MaxValue)%3;return choice==0&&croak?croak:choice==1&&snap?snap:fish;}
- void Update(){var d=Diver.Instance;if(!d||!d.Head)return;animals.RemoveAll(t=>!t);refresh-=Time.deltaTime;
-  if(refresh<=0){refresh=.4f;animals.Sort((a,b)=>(a.position-d.Head.position).sqrMagnitude.CompareTo((b.position-d.Head.position).sqrMagnitude));}
-  for(int i=0;i<voices.Length;i++){var a=voices[i];Transform desired=null;for(int n=0;n<animals.Count;n++){var candidate=animals[n];bool taken=false;for(int k=0;k<i;k++)if(owners[k]==candidate)taken=true;if(!taken&&(candidate.position-d.Head.position).sqrMagnitude<36){desired=candidate;break;}}
-   if(d.MenuOpen)desired=null;
-   if(desired!=owners[i]){a.volume=Mathf.MoveTowards(a.volume,0,Time.deltaTime*.7f);if(a.volume>.001f)continue;a.Stop();owners[i]=desired;if(desired){a.clip=ClipFor(desired);if(a.clip){a.time=(i*3.13f)%a.clip.length;a.Play();}}}
-   if(!owners[i])continue;a.transform.position=owners[i].position;float proximity=1-Mathf.SmoothStep(0,1,Vector3.Distance(a.transform.position,d.Head.position)/6);float volume=proximity*(d.VoicePlaying?.06f:.18f);a.volume=Mathf.MoveTowards(a.volume,volume,Time.deltaTime*.25f);
+ void Update(){var d=Diver.Instance;if(!d||!d.Head)return;float now=Time.time,dt=Time.deltaTime;if(dt<=0)return;
+  for(int i=0;i<voices.Length;i++){var a=voices[i];if(!owners[i]){if(a.isPlaying)a.Stop();continue;}var owner=owners[i];float delta=Vector3.Distance(owner.position,previous[i]),speed=delta/dt;previous[i]=owner.position;a.transform.position=owner.position;
+   float distance=Vector3.Distance(owner.position,d.Head.position);float gate=d.MenuOpen||!owner.gameObject.activeInHierarchy||now>=until[i]||delta>1.5f?0:Mathf.Clamp01(speed*.7f);
+   a.volume=Mathf.MoveTowards(a.volume,.065f*gate*UnderwaterAudio.Edge(now,start[i],until[i],.4f)*(d.VoicePlaying?.3f:1),dt*.2f);UnderwaterAudio.Filter(a,distance,2800,700);
+   if(a.volume<.001f&&(gate==0||!a.isPlaying)){a.Stop();owners[i]=null;}
   }
+  if(d.MenuOpen||now<nextPass)return;nextPass=now+UnderwaterAudio.Range(2,5);animals.RemoveAll(t=>!t);
+  // Nearest moving actor wins, rather than repeatedly selecting the first school.
+  Transform nearest=null;float closest=36;
+  foreach(var animal in animals){if(!animal.gameObject.activeInHierarchy)continue;bool taken=false;foreach(var owner in owners)if(owner==animal)taken=true;if(taken)continue;float distance=(animal.position-d.Head.position).sqrMagnitude;if(distance<closest){closest=distance;nearest=animal;}}
+  if(!nearest||!movement)return;
+  for(int i=0;i<voices.Length;i++)if(!owners[i]){owners[i]=nearest;previous[i]=nearest.position;start[i]=now;voices[i].transform.position=nearest.position;voices[i].pitch=UnderwaterAudio.Range(.98f,1.02f);until[i]=UnderwaterAudio.PlayExcerpt(voices[i],now,1.5f,3,ref offset[i]);return;}
  }
+ void OnDisable(){for(int i=0;i<voices.Length;i++){if(voices[i])voices[i].Stop();owners[i]=null;}}
 }
 }

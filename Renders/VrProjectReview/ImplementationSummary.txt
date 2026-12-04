@@ -1,0 +1,119 @@
+UNDERWATER VR PROJECT REVIEW - 3 December 2026
+
+Git checkpoint
+All 44 previously staged files were committed and pushed to origin/feature/bug-fix
+as ed314f7 before implementation began. The improvements below are subsequent
+local changes, not part of that checkpoint.
+
+Scope and evidence
+The asset inventory covered all 4 scene assets, 22 prefabs, 53 model assets,
+155 materials and 40 animation assets. Scene/prefab missing-script scans and
+scene dependencies were inspected. Detailed gameplay tests use the enabled
+Underwater_Realistic scene. Inventory is not a manual visual certification of
+every imported asset or every possible player interaction.
+
+Identified issues and implemented fixes
+1. The glove loader discarded the existing neoprene cuff. Restored it and added
+   an inward wrist return so the opening has visible thickness. Added a 2 mm
+   shell, a raised palm pad/seam, and dark fingertip reinforcement masks.
+2. Both prepared glove resources contained zero trigger/grip deltas. Rebuilt
+   actual finger curl from the original GLB bind skeleton and skin weights.
+   Added pose-specific normals, stable fabric coordinates and restrained cloth/
+   rubber shading. Holding, size-adaptive grip and contact fitting remain.
+3. Removed the arbitrary 1.06 hand enlargement. The grip pivot now uses the
+   palm cross-section, not bounds containing the asymmetric thumb and sleeve.
+   Left/right tracked roots remain unchanged during finger/contact fitting.
+   Fit preference version 5 clears offsets saved for the previous geometry.
+4. Animal collider coverage did not match every visible animated surface.
+   Added one shared head-clearance component, cached animal renderer references,
+   shader-displaced stingray reserves and coverage for the independent squid.
+   Swept virtual travel stops at envelopes and teleport destinations are checked.
+   Animal layer 9 no longer displaces the tracked camera through the character
+   controller. Unavoidable real leaning or an animal entering the head region
+   causes a stereo comfort fade; the player can back out without being trapped.
+5. Manta, shark and turtle imported swim clocks retained a minimum playback rate
+   when blocked. Their clocks now advance from collision-resolved distance,
+   preserving the original rate at reference cruise speed and ignoring teleports.
+   Dolphin travel sync remains, with up to 0.6 degrees of phase-matched body flex
+   and a small compensating head rotation after the imported pose.
+   Updated the procedural manta fallback to use actual travel too.
+   Jelly pulses/drift and squid hovering retain independent species-appropriate
+   activity; fish, ray, lionfish, grouper and octopus movement owners are retained.
+6. Moray breathing was already active in Editor testing. Added a 0.35 degree
+   breathing nod to its existing slow loop. Root location, scale, bone lengths,
+   textures and touch/escape/settle behavior are preserved.
+7. One clownfish was saved overlapping 'Living coral | 4' and could not move.
+   Moved only that fish 0.25 m to a collision-clear nearby point. The scene diff
+   contains exactly one changed transform position, with no animal size changes.
+
+Changed runtime/source assets
+Assets/Ocean/ScubaGlove.cs
+Assets/Ocean/Diver.cs
+Assets/Ocean/DiverCollisionMotor.cs
+Assets/Ocean/ReefHeadClearance.cs (+ meta, new)
+Assets/Ocean/ReefImportedAnimation.cs
+Assets/Ocean/MarineSwimmer.cs
+Assets/Ocean/MorayReferenceMotion.cs
+Assets/Ocean/Resources/GloveLeft.bytes
+Assets/Ocean/Resources/GloveRight.bytes
+Assets/Ocean/Resources/TropicalDiveGlove.shader
+Assets/Ocean/Resources/TropicalDiveGlove.mat
+Assets/Ocean/Resources/ReefHeadComfort.shader (+ meta, new)
+Assets/Scenes/Underwater_Realistic.unity
+
+New review/regeneration tools
+Assets/Ocean/Editor/VrProjectReview.cs (+ meta)
+Assets/Ocean/Editor/VrProjectPlayCheck.cs (+ meta)
+Tools/prepare_glove_poses.py (Python standard library only)
+
+Editor validation
+Unity 6000.4.5f1, isolated workspace; source Editor session not interrupted.
+- Actual trigger/grip vertex deformation, changing normals, finite intermediate
+  poses, mirrored grips and unchanged tracked wrist roots passed.
+- 56 holding/free-hand surface contact cases and 168 grip-follow cases passed.
+  Release, two-second fish escape latch and habitat travel regressions passed.
+- Swept animal entry, blocked teleport, moving overlap, fade recovery, escape
+  from an overlap and unchanged camera position passed.
+- All 7 featured imported swimmers passed zero/slow/cruise/stop/teleport clock
+  checks. Dolphin body flex stayed within 0.6 degrees.
+- 227 schooling fish and all other animal controllers ran 30-second movement
+  checks; schooling minimum travel 1.66 m, maximum turn 61.12 degrees/second.
+  Reef clearance and bounded frame displacement passed. Giant squid covered.
+- Moray idle loop, bone lengths, touch escape, settling and sand contact passed.
+  Five-second idle test: head 0.86 degrees, jaw 5 degrees, body 1.18 degrees;
+  maximum measured root drift 0.00007 m. Four-second idle loop seam passed.
+- Live Play mode: 25 seconds, all eight habitats, 997 protected renderers,
+  live moray motion and sampled animated clearance envelopes passed.
+- Desktop guard refresh averaged 0.0547 ms with zero measured allocations over
+  200 calls. This is not a Quest FPS guarantee.
+- Shader compilation and eight glove review renders passed.
+
+Manual configurations / remaining checks
+No new Inspector wiring is required: head protection and glove geometry are
+initialized by the existing diver/controller code.
+The project uses controller grip poses and trigger/grip finger animation; it has
+no optical finger-tracking integration. Physical hand size and controller fit
+still require an in-headset check. Existing menu fit controls remain available:
+left menu, both grips + right trigger; right stick height/reach, left trigger +
+right stick width, left stick pitch/mirrored yaw. Saved previous fits reset once.
+Animal head envelopes are conservative, especially around large skinned animals;
+a fade can start before the exact skin surface. Physical room-scale motion is
+covered visually rather than forcing the HMD away from its tracked position.
+Head-turn comfort, exact physical hand alignment and sustained device FPS require
+a person wearing the headset; automated startup cannot certify these.
+Unity's editor-only Search database produced an IndexOutOfRange startup exception
+in the isolated workspace before the live test. No gameplay exceptions occurred
+during the monitored Play mode window. No package/settings edits were made to
+work around that editor cache issue.
+
+See Inventory.txt, Validation.txt, MotionAndInteraction.txt, PlayMode.txt,
+StartClearanceRepairs.txt and the build/device reports for detailed evidence.
+
+Final headset status
+The verified 210145395-byte Quest APK is installed and running on the Quest 2.
+Approximately 35 seconds of focused startup logs contain no gameplay exceptions
+and confirm 997 head-protected renderers and 2x MSAA. The stationary sample had
+a 541.3 ms startup spike and occasional later 15-28 ms maxima; GPU timing was
+unavailable and no head-turn frames were captured. Physical hand alignment,
+leaning/moving-animal comfort and sustained moving-headset performance remain
+manual checks. See BuildAndDevice.txt and QuestDeviceLog.txt.

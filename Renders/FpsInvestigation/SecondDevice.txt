@@ -1,0 +1,8 @@
+12-04 15:15:32.256 28312 28337 I Unity   : REEF_FRAMES time=69.9 zone=2 frames=205 p95MsCeil=29 worstMs=30.1 refreshHz=72.0 intervalOverBudget=205 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=30.1 gpuWorstMs=0.0 xrGpuRawWorst=23.017 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:15:32.256 28312 28337 I Unity   : REEF_DRAW triangles=1290792 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:15:37.259 28312 28337 I Unity   : REEF_FRAMES time=74.9 zone=2 frames=228 p95MsCeil=24 worstMs=25.2 refreshHz=72.0 intervalOverBudget=228 turnFrames=17 turnMissedIntervals=14 mainThreadWorstMs=25.2 gpuWorstMs=0.0 xrGpuRawWorst=18.016 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:15:37.259 28312 28337 I Unity   : REEF_DRAW triangles=1090214 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:15:42.269 28312 28337 I Unity   : REEF_FRAMES time=79.9 zone=3 frames=231 p95MsCeil=24 worstMs=24.1 refreshHz=72.0 intervalOverBudget=231 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=24.1 gpuWorstMs=0.0 xrGpuRawWorst=17.620 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:15:42.269 28312 28337 I Unity   : REEF_DRAW triangles=993270 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-04 15:15:47.282 28312 28337 I Unity   : REEF_FRAMES time=84.9 zone=3 frames=226 p95MsCeil=24 worstMs=25.4 refreshHz=72.0 intervalOverBudget=226 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=25.4 gpuWorstMs=0.0 xrGpuRawWorst=18.001 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-04 15:15:47.282 28312 28337 I Unity   : REEF_DRAW triangles=974076 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False

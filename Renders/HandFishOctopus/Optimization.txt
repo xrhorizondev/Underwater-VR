@@ -1,0 +1,1 @@
+PASS: 25 skinned jelly detail components retain bones, morphs and tissue colors; full close geometry restored. 532 grass cells retain all near blades with fourfold distant triangle reduction and MSAA thin-blade coverage.

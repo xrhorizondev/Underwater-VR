@@ -1,0 +1,19 @@
+local head height=2.5 reef-only clear=4/25 all solids clear=4/25
+local head height=2.75 reef-only clear=6/25 all solids clear=6/25
+local head height=3 reef-only clear=12/25 all solids clear=12/25
+local head height=3.25 reef-only clear=14/25 all solids clear=14/25
+local head height=3.5 reef-only clear=16/25 all solids clear=16/25
+local head height=3.75 reef-only clear=17/25 all solids clear=17/25
+local head height=4 reef-only clear=17/25 all solids clear=17/25
+local head height=4.25 reef-only clear=18/25 all solids clear=18/25
+local head height=4.5 reef-only clear=20/25 all solids clear=20/25
+local head height=4.75 reef-only clear=20/25 all solids clear=20/25
+local head height=5 reef-only clear=21/25 all solids clear=21/25
+Best static=21/25 best including animals=21/25
+66 overlaps | layer=8 Porous reef outcrop / 03 | The Wreck
+64 overlaps | layer=8 Living coral | 4 / 03 | The Wreck
+6 overlaps | layer=8 Living coral | 1 / 03 | The Wreck
+4 overlaps | layer=8 Continuous seabed 2 / UNDERWATER | Living reef
+4 overlaps | layer=8 Living coral | 3 / 03 | The Wreck
+2 overlaps | layer=8 Living coral | 2 / 03 | The Wreck
+1 overlaps | layer=8 Scanned Secale | Smithsonian / 03 | The Wreck

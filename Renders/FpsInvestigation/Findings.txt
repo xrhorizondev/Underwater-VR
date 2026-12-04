@@ -1,0 +1,22 @@
+FPS and vegetation review — 4 December 2026
+
+Recording reviewed: com.XRHorizon.UnderwaterExplorationVR-20261204-144301-0.mp4 (63.26 seconds). Sampled across the clip and at one-second intervals from 38–57 seconds. Encoded stream has 1,897 frames, approximately 30 fps; this is capture cadence, not headset app FPS.
+
+FPS check
+Latest EcosystemAudio build log confirms 532 grass cells (195,584 near triangles / 48,896 far triangles) and 340 additional scenery LOD groups (1,647,644 original triangles / 381,693 far triangles). These are total build counts, not simultaneous visible counts. All-LOD triangle totals cannot establish rendering cost.
+ReefStableLod now applies the coral distance policy to grass and bounded scenery as well as coral. Crossfade is always enabled; the previous reef-opaque-lod diagnostic override is ignored. Every smooth group checks distance and potentially changes fade mode every 0.12 seconds. Each also calls ForceLOD(-1) repeatedly. These are regression candidates, not profiled root causes.
+Historical December 3 headset logs already show 117–139 frames in roughly five-second windows in the reef (approximately 23–28 fps). They cannot quantify a further regression in today's recording. Latest startup log has no REEF_FRAMES measurements. Fresh ADB read failed because its daemon could not start/connect.
+
+Grass and coral check
+Scene builder plants vegetation in editor/build preparation, not continuously as the diver swims. Build-only grass cells retain blade count and reduce vertical segmentation by distance. Apparent spawning is consistent with LOD transitions/culling; continuous runtime respawning was not found in the inspected path.
+ConfigureCoral uses 8 metres for the first transition by default and roughly 90 metres plus a bounds margin for final visibility. Two-level living coral therefore stays at full detail to about 8 metres, then uses its low mesh until about 90 metres. The serialized .09 near threshold in QuestReefBuild is overwritten by this policy. The third detailDistances component has no effect on a three-level group because its last boundary is always the 90-metre cutoff.
+Grass uses thin-foliage MSAA coverage and the coral fade policy. Extra coverage shading, doubled rendering during blends, cell draw submissions and longer high-detail retention need separate device measurements before selecting a fix.
+
+Recommended correction sequence
+1. Measure identical reef views with draw-call, triangle, CPU and GPU counters, including head turns and forward travel.
+2. Give grass, procedural coral and rocks separate distance budgets; compare high-detail retention against the earlier build.
+3. Remove repeated native LOD state writes where state does not change; evaluate native steady fade configuration against the current 0.12-second switching for pop-in.
+4. Compare grass cell sizes and coverage shading on device while preserving planted positions and near silhouettes.
+5. Validate actual headset frame time against the 13.89 ms budget for 72 Hz before calling performance fixed.
+
+No source, scene, graphics settings or APK changed by this review.

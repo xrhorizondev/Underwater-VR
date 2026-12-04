@@ -1,0 +1,3 @@
+PASS Wreck dolphin 3: torso excursion=3.38deg, head excursion=1.22deg, added torso skin motion=0.022m and head skin motion=0.042m; bone lengths/scales, distance clock, stop and rendering/clearance bounds preserved.
+PASS Wreck dolphin 2: torso excursion=3.27deg, head excursion=1.12deg, added torso skin motion=0.022m and head skin motion=0.042m; bone lengths/scales, distance clock, stop and rendering/clearance bounds preserved.
+PASS Wreck dolphin 1: torso excursion=2.88deg, head excursion=0.89deg, added torso skin motion=0.021m and head skin motion=0.041m; bone lengths/scales, distance clock, stop and rendering/clearance bounds preserved.

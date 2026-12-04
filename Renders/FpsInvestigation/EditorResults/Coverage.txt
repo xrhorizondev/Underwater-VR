@@ -1,0 +1,1 @@
+PASS: 31 complementary four-sample blend phases; outgoing coverage tracks its fade; 24 native LOD distances include intermediate blending with no dark gaps.

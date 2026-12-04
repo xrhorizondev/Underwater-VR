@@ -1,0 +1,1 @@
+PASS: eight-second unattended idle: body=2.42deg tail=2.42deg head=1.20deg root vertical adjustment=0.0002m; no horizontal drift, bone stretch or behaviour change; seamless four-second loop.

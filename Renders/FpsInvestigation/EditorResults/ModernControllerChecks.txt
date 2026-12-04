@@ -1,0 +1,3 @@
+PASS: current JellyDrift controller plus encounter response; 25 comb jellies moved over 0.1m in six seconds without reef penetration. Old encounter-only stall check omits this controller.
+SETUP Moray in wreck stern opening initial terrain correction=0.659m
+PASS: Moray in wreck stern opening maximum step after terrain initialization=0.0000m

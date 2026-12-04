@@ -1,0 +1,1 @@
+PASS: 12224 blades; all near vertices preserved to 1 mm including multiplicity; 119 shared cells versus previous 532; far triangles quarter near; individual final distance budgets honored; native spatial crossfade; no reef shader errors or missing texture mipmaps.

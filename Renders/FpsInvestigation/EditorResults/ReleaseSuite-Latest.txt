@@ -1,0 +1,16 @@
+PASS Hand contact
+PASS Catch follow
+PASS Grab latch
+PASS Travel clearance
+PASS Collision and performance cadence
+PASS All animal movement
+FAIL Diver and shark: System.Exception: Stuck/blocked wreck creature Wreck dolphin 2
+  at Underwater.Editor.ReefDayFour.Validate () [0x00309] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefDayFour.cs:53 
+  at Underwater.Editor.ReefCreaturePolish.Validate () [0x00000] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefCreaturePolish.cs:56 
+  at Underwater.Editor.ReefDayFive.Validate () [0x003f9] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefDayFive.cs:30 
+  at Underwater.Editor.ReefDaySix.Validate () [0x005fa] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefDaySix.cs:38 
+  at Underwater.Editor.DiverRevision.Validate () [0x002b2] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\DiverRevision.cs:54 
+  at Underwater.Editor.ReefReleaseValidation.Check (System.String name, System.Action action, System.Collections.Generic.List`1[T] results, System.Collections.Generic.List`1[T] failures) [0x0000b] in D:\GIT Project\Underwater-VR\.tmp\UnderwaterAudioValidation\Assets\Ocean\Editor\ReefReleaseValidation.cs:28 
+PASS Warning surfaces
+PASS Facing, hand bypass and manta
+PASS LOD and shaders

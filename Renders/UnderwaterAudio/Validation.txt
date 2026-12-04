@@ -1,0 +1,7 @@
+PASS: Unity imported four replacement clips; mono positional assets.
+PASS: Meta XR Audio native HRTF plugin loaded. Voice limit 16.
+PASS: exactly one active AudioListener on camera.
+PASS: reef/open-water habitat blend and seven bounded environmental voices, non-looping.
+PASS: positional voices enable Meta HRTF and disable room reflections.
+NOT TESTED: headset listening, six-direction localization, perceived realism, clipping of combined output, Quest frame time.
+Regulator/bubbles: timsc CC0 scuba recording. Bed/shrimp: NOAA passive acoustic recordings. Movement remains original sound design.

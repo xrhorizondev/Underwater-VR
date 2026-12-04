@@ -5,10 +5,12 @@ public class ReefSphereBody : MonoBehaviour {
  public const int SolidMask=1<<8;
  public float radius=.25f;public Vector3 centerOffset;
  ReefAnimalClearance sand;
+ AnimalHeadCollision headContact;bool checkedHead;
  ReefAnimalClearance Sand {get{if(!sand)sand=GetComponent<ReefAnimalClearance>();return sand;}}
  public Vector3 WorldCenter=>transform.position+transform.TransformVector(centerOffset);
  public bool Clear(Vector3 p){var ground=Sand;if(ground&&(!ground.RequiredHeight(p,transform.rotation,out float height)||p.y<height-.0001f))return false;return !Physics.CheckSphere(p+transform.TransformVector(centerOffset),radius,SolidMask,QueryTriggerInteraction.Ignore);}
  public Vector3 Move(Vector3 delta){
+  if(!checkedHead){checkedHead=true;headContact=GetComponent<AnimalHeadCollision>();}if(headContact)delta=headContact.LimitAnimalTravel(delta);
   var ground=Sand;if(ground)ground.Enforce();
   Vector3 start=transform.position;if(ground)delta=ground.ConstrainPosition(start+delta)-start;float distance=delta.magnitude;
   if(distance<.000001f||!Clear(start))return Vector3.zero;

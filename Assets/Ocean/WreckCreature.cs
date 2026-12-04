@@ -8,7 +8,7 @@ public sealed class WreckCreature:MonoBehaviour {
  DolphinSwimController coordinatedDolphin;GrouperSwimController smoothGrouper;ReefAnimalClearance clearance;ReefImportedAnimation swimStroke;float swimSpeed=.7f,dolphinBank;
  float grouperStroke,grouperSpeed=.17f;public float ActualSpeed{get;private set;}public float StrokePhase=>grouperStroke;
  public float JawAngle{get;private set;}public bool Reacting=>clock-reacted<4;
- public void Initialize(){if(ready)return;ready=true;body=GetComponent<ReefSphereBody>();clearance=GetComponent<ReefAnimalClearance>();info=GetComponent<ReefCreatureInfo>();skin=GetComponent<Renderer>();touch=transform.Find("Animal body solid")?.GetComponent<Collider>();block=new MaterialPropertyBlock();home=transform.position;homeForward=transform.forward;loopCenter=habitatCenter;if(species==Species.Dolphin)pod=FindObjectsByType<WreckCreature>(FindObjectsSortMode.None);}
+ public void Initialize(){if(ready)return;ready=true;body=GetComponent<ReefSphereBody>();clearance=GetComponent<ReefAnimalClearance>();info=GetComponent<ReefCreatureInfo>();skin=GetComponent<Renderer>();touch=transform.Find("Animal body solid")?.GetComponent<Collider>();block=new MaterialPropertyBlock();if(species==Species.Moray&&clearance)clearance.Enforce();home=transform.position;homeForward=species==Species.Moray?Vector3.ProjectOnPlane(transform.forward,Vector3.up).normalized:transform.forward;loopCenter=habitatCenter;if(species==Species.Dolphin)pod=FindObjectsByType<WreckCreature>(FindObjectsSortMode.None);}
  public float HandDistance(Vector3 hand)=>touch?Vector3.Distance(hand,touch.ClosestPoint(hand)):Mathf.Max(0,Vector3.Distance(hand,transform.position)-.3f);
  void Update(){var diver=Diver.Instance;if(diver&&diver.MenuOpen||!ReefSimulationRange.Active(transform))return;Initialize();Vector3? head=diver&&diver.Head?diver.Head.position:(Vector3?)null;Vector3? palm=diver?(HandDistance(diver.LeftPalm)<HandDistance(diver.RightPalm)?diver.LeftPalm:diver.RightPalm):(Vector3?)null;Step(Mathf.Min(Time.deltaTime,.05f),head,palm);}
  public void React(){Initialize();if(clock<cooldown)return;reacted=clock;cooldown=clock+9;if(info)info.Reveal();}
@@ -16,7 +16,15 @@ public sealed class WreckCreature:MonoBehaviour {
   if(species==Species.Grouper){if(!smoothGrouper)smoothGrouper=GetComponent<GrouperSwimController>();if(smoothGrouper&&smoothGrouper.enabled){smoothGrouper.Step(dt,head,hand);ActualSpeed=smoothGrouper.ActualSpeed;return;}}
   if(hand.HasValue&&HandDistance(hand.Value)<.16f||species==Species.Moray&&head.HasValue&&Vector3.Distance(head.Value,home)<1.5f)React();
   float age=clock-reacted;
-  if(species==Species.Moray){JawAngle=age<1.3f?38:7+Mathf.Sin(clock*1.8f)*3;if(jaw)jaw.localRotation=Quaternion.Slerp(jaw.localRotation,Quaternion.Euler(JawAngle,0,0),1-Mathf.Exp(-dt*7));float retreat=Mathf.SmoothStep(0,1,Mathf.Clamp01((age-.2f)/1))*(1-Mathf.SmoothStep(0,1,Mathf.Clamp01((age-3)/4)))*.65f;Vector3 delta=Vector3.ClampMagnitude(home-homeForward*retreat-transform.position,.55f*dt);if(body)body.MoveSliding(delta);return;}
+  if(species==Species.Moray){
+   JawAngle=age<1.3f?38:7+Mathf.Sin(clock*1.8f)*3;if(jaw)jaw.localRotation=Quaternion.Slerp(jaw.localRotation,Quaternion.Euler(JawAngle,0,0),1-Mathf.Exp(-dt*7));
+   float retreat=Mathf.SmoothStep(0,1,Mathf.Clamp01((age-.2f)/1))*(1-Mathf.SmoothStep(0,1,Mathf.Clamp01((age-3)/4)))*.65f;
+   Vector3 start=transform.position,morayGoal=home-homeForward*retreat;float step=.55f*dt;var proposed=Vector3.MoveTowards(start,morayGoal,step);
+   // Rise at the same bounded speed before crossing a higher terrain cell.
+   // Letting MoveSliding clamp the whole step could snap the moray upward.
+   if(clearance&&clearance.RequiredHeight(proposed,transform.rotation,out float floor)&&floor>proposed.y){if(floor-start.y>step)proposed=start+Vector3.up*step;else proposed=Vector3.MoveTowards(start,new Vector3(proposed.x,floor,proposed.z),step);}
+   if(body)body.Move(proposed-start);return;
+  }
   Vector3 goal;float speed;
   if(species==Species.Dolphin){var focus=habitatCenter;if(head.HasValue&&Vector3.Distance(head.Value,habitatCenter)<14){focus=habitatCenter+Vector3.ClampMagnitude(head.Value-habitatCenter,7);focus.y=Mathf.Clamp(head.Value.y+.35f,habitatCenter.y-1.5f,habitatCenter.y+2);}
    loopCenter=Vector3.MoveTowards(loopCenter,focus,dt*.6f);float radius=age<9?3.4f:4.5f;float angle=clock*.16f+phase;goal=loopCenter+new Vector3(Mathf.Sin(angle)*radius,Mathf.Sin(angle*1.4f)*.3f,Mathf.Cos(angle)*radius);speed=age<9?1:.7f;
@@ -34,4 +42,3 @@ public sealed class WreckCreature:MonoBehaviour {
  }
 }
 }
-

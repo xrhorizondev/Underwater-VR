@@ -1,0 +1,3 @@
+Coral shaders: Underwater/Reef Surface
+Coral groups=440; near detail retained before each configured transition band; native spatial MSAA crossfades, no per-frame forced coral selection.
+64 habitat views conservative triangle estimate (includes both meshes while fading): full-detail sum=115535772 balanced sum=9580934 reduction=91.7% peak full=7040483 peak balanced=621380

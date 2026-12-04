@@ -3,12 +3,12 @@ using UnityEngine.Rendering;
 namespace Underwater {
 // A small, bounded mesh-particle system. No screen grabs or camera distortion.
 public class DiverBubbles:MonoBehaviour {
- Transform head;ParticleSystem bubbles;Material material;Mesh sphere;float budget;Vector3 lastPosition;uint serial;AudioSource bubbleAudio;float nextBubbleSound;
+ Transform head;ParticleSystem bubbles;Material material;Mesh sphere;float budget;Vector3 lastPosition;uint serial;AudioSource bubbleAudio;float nextBubbleSound;bool wasExhaling;
  void Start(){Initialize(transform.Find("Head"));}
  public void Initialize(Transform viewpoint){
   if(bubbles)return;head=viewpoint;if(!head)return;var shader=Resources.Load<Shader>("DiverBubbles");if(!shader){Debug.LogError("Diver bubble shader missing");enabled=false;return;}
   material=new Material(shader);sphere=MakeBubble();var go=new GameObject("Regulator | rising air bubbles");go.transform.SetParent(transform,false);bubbles=go.AddComponent<ParticleSystem>();bubbles.Stop(true,ParticleSystemStopBehavior.StopEmittingAndClear);
-  var sound=new GameObject("Air release synchronized to bubbles");sound.transform.SetParent(head,false);sound.transform.localPosition=new Vector3(.25f,-.12f,-.12f);bubbleAudio=sound.AddComponent<AudioSource>();bubbleAudio.playOnAwake=false;bubbleAudio.spatialBlend=.35f;bubbleAudio.dopplerLevel=0;bubbleAudio.priority=100;bubbleAudio.volume=.24f;bubbleAudio.clip=Resources.Load<AudioClip>("DiverBubbleRelease");
+  var sound=new GameObject("Air release synchronized to bubbles");sound.transform.SetParent(head,false);sound.transform.localPosition=new Vector3(.25f,-.12f,-.12f);bubbleAudio=sound.AddComponent<AudioSource>();bubbleAudio.playOnAwake=false;UnderwaterAudio.Configure(bubbleAudio,true,5,100);bubbleAudio.dopplerLevel=0;bubbleAudio.priority=100;bubbleAudio.volume=.24f;bubbleAudio.clip=Resources.Load<AudioClip>("DiverBubbleRelease");
   var main=bubbles.main;main.loop=true;main.playOnAwake=false;main.simulationSpace=ParticleSystemSimulationSpace.World;main.maxParticles=64;main.startSpeed=0;main.startLifetime=4;main.startSize=.025f;main.startRotation3D=true;main.cullingMode=ParticleSystemCullingMode.AlwaysSimulate;
   var emission=bubbles.emission;emission.enabled=false;var shape=bubbles.shape;shape.enabled=false;
   var color=bubbles.colorOverLifetime;color.enabled=true;var gradient=new Gradient();gradient.SetKeys(new[]{new GradientColorKey(Color.white,0),new GradientColorKey(Color.white,1)},new[]{new GradientAlphaKey(0,0),new GradientAlphaKey(1,.06f),new GradientAlphaKey(.9f,.7f),new GradientAlphaKey(0,1)});color.color=gradient;
@@ -26,13 +26,13 @@ public class DiverBubbles:MonoBehaviour {
  void Update(){Tick(Mathf.Min(Time.deltaTime,.1f),Time.time);}
  public void Tick(float dt,float clock){
   if(!head||!bubbles)return;if((head.position-lastPosition).sqrMagnitude>36){bubbles.Clear();budget=0;}lastPosition=head.position;
-  float phase=clock%4;float envelope=phase<1.8f?Mathf.Sin(phase/1.8f*Mathf.PI):0;budget+=dt*24*envelope;
+  var breathing=head.GetComponent<DiverBreathing>();float phase=clock%4;float envelope=Application.isPlaying?(breathing?breathing.ExhaleEnvelope:0):(phase<1.8f?Mathf.Sin(phase/1.8f*Mathf.PI):0);if(envelope<=0)wasExhaling=false;if(bubbleAudio&&bubbleAudio.isPlaying)bubbleAudio.transform.position+=Vector3.up*dt*.4f;budget+=dt*24*envelope;
   Vector3 forward=Vector3.ProjectOnPlane(head.forward,Vector3.up);if(forward.sqrMagnitude<.01f)forward=transform.forward;forward.Normalize();Vector3 side=Vector3.Cross(Vector3.up,forward);
   // Release beside the ears, behind the eye plane, rather than in the view.
   while(budget>=1){budget--;serial++;float sign=serial%2==0?1:-1;Vector3 position=head.position-forward*.12f+side*(sign*Random.Range(.25f,.32f))-Vector3.up*.12f;float size=serial%5==0?Random.Range(.035f,.05f):Random.Range(.014f,.032f);
    if(Physics.CheckSphere(position,size,ReefSphereBody.SolidMask,QueryTriggerInteraction.Ignore))continue;
    bubbles.Emit(new ParticleSystem.EmitParams{position=position,velocity=Vector3.up*Random.Range(.28f,.48f)+side*sign*.065f-forward*.025f,startSize=size,startLifetime=Random.Range(3.2f,4.5f),startColor=Color.white,rotation3D=new Vector3(0,Random.Range(0,360),Random.Range(-12,12)),randomSeed=serial},1);
-   if(Application.isPlaying&&bubbleAudio&&bubbleAudio.clip&&clock>=nextBubbleSound){nextBubbleSound=clock+.24f;bubbleAudio.pitch=Random.Range(.9f,1.1f);bubbleAudio.volume=Diver.Instance&&Diver.Instance.VoicePlaying?.09f:.24f;bubbleAudio.PlayOneShot(bubbleAudio.clip);}
+   if(Application.isPlaying&&bubbleAudio&&bubbleAudio.clip&&!wasExhaling&&clock>=nextBubbleSound){wasExhaling=true;nextBubbleSound=clock+.5f;bubbleAudio.transform.SetParent(transform,true);bubbleAudio.transform.position=position;bubbleAudio.pitch=Random.Range(.9f,1.1f);bubbleAudio.volume=Diver.Instance&&Diver.Instance.VoicePlaying?.05f:.15f;bubbleAudio.PlayOneShot(bubbleAudio.clip);}
   }
  }
  public int ParticleCount=>bubbles?bubbles.particleCount:0;
