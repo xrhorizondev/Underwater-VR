@@ -25,10 +25,11 @@ public static class HandContactRevision {
     var hand=new GameObject("Body contact hand").transform;var bounds=touch.bodyBounds;var local=bounds.center+Vector3.Scale(side,bounds.extents+Vector3.one*.08f)+Vector3.forward*bounds.extents.z*along;hand.position=fish.transform.TransformPoint(local);hand.position=touch.GrabSurface(hand.position);hand.rotation=Quaternion.Euler(20,-15,32);
     try{
      var before=fish.transform.position;var initial=fish.transform.rotation;var life=fish.GetComponent<SeaLife>();life.Grab(hand);
-     if(Vector3.Distance(life.HeldContactPosition,touch.PalmSupport(hand.up))>.0001f)throw new Exception("Catch did not preserve the original palm support");
+     if(!life.HasGrabSnap&&Vector3.Distance(life.HeldContactPosition,touch.PalmSupport(hand.up))>.0001f)throw new Exception("Catch did not preserve the original palm support");
      if(!life.IsHeld||Vector3.Distance(before,fish.transform.position)>.00001f||Quaternion.Angle(initial,fish.transform.rotation)>.001f)throw new Exception("Catch snapped the fish");
      for(int i=0;i<20;i++)life.StepHeld(1f/72,Time.time+i/72f);
-     if(Quaternion.Angle(initial,fish.transform.rotation)>1.5f||Vector3.Distance(life.HeldContactPosition,hand.position)>.012f)throw new Exception("Side/belly catch changed fish pose or lost surface contact");
+     var expected=life.HasGrabSnap?hand.rotation*life.HeldRelativeRotation:initial;
+     if(Quaternion.Angle(expected,fish.transform.rotation)>1.5f||Vector3.Distance(life.HeldContactPosition,hand.position)>.012f)throw new Exception("Side/belly catch missed its snap pose or lost surface contact");
      var relative=Quaternion.Inverse(hand.rotation)*fish.transform.rotation;hand.rotation=Quaternion.Euler(-15,45,10)*hand.rotation;
      for(int i=0;i<50;i++){hand.position+=Vector3.forward*.002f;life.StepHeld(1f/72,Time.time+(20+i)/72f);}
      if(!life.IsHeld||Quaternion.Angle(hand.rotation*relative,fish.transform.rotation)>3||Vector3.Distance(life.HeldContactPosition,hand.position)>.022f)throw new Exception("Fish failed moving/rotating contact follow");

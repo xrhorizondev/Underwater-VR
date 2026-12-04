@@ -1,0 +1,31 @@
+PER-SPECIES SMALL-FISH SNAP POINTS - 4 December 2026
+
+Seven catchable species (227 current instances) now use saved body-mesh snap
+profiles: Lyretail anthias, Sergeant major, Blue tang, Clownfish, Yellow tang,
+Copperband butterflyfish and Royal gramma. Each profile has left flank, right
+flank, belly and upper-body contacts. Vertical contacts avoid the midline fin
+sheets. Positions are ray intersections with the full authored body mesh, not
+bounds or LOD meshes. The runtime selects a nearby palm-facing snap once per
+catch, retains it while held, and aligns fish length with the fingers. Grip
+closure uses the measured thickness across that selected snap.
+
+The glove grip anchor is also now on its actual palm triangle surface, replacing
+the old percentile of neighboring palm vertices. This avoids a false pass where
+attachment transforms coincide but the rendered surfaces remain separated.
+
+Focused Unity validation exit 0. 56 species/hand/snap cases passed; all 227 fish
+instances matched their profile geometry. Maximum attachment gap 0.061 mm;
+maximum rendered-palm-to-fish-snap separation 0.051 mm. Existing 56 contact-fit,
+168 catch/follow, clownfish latch/release and eight-destination hand travel
+regressions also passed. Wrist roots, fish scales and source scene retained.
+Images show held species on both hands. In-headset feel still needs user review.
+
+Authoritative snap data: Assets/Ocean/Resources/SmallFishGrabSnaps.json.
+Regenerate/check using Underwater.Editor.SmallFishSnapRepair.Bake / Validate.
+
+Build/device: Unity exit 0, buildResult Succeeded, manifest and ARM64 checks passed.
+Independent APK signature verification passed. APK size 230601307 bytes.
+Installed successfully with adb install -r and launched on Quest 2.
+Device lastUpdateTime 2026-12-04 18:09:56 India time.
+APK: Builds/QuestVR-SmallFishSnaps/quest.apk.
+

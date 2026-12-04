@@ -124,6 +124,9 @@ namespace Underwater {
             gripAnchor=new GameObject("Palm fish grip").transform;gripAnchor.SetParent(visual,false);
             var palmSamples=new System.Collections.Generic.List<float>();for(int i=0;i<vertices.Length;i++)if(Mathf.Abs(vertices[i].x-palmCenter.x)<.035f&&vertices[i].z>-.045f&&vertices[i].z<.02f&&normals[i].y<-.4f)palmSamples.Add(vertices[i].y);
             palmSamples.Sort();float palmY=palmSamples.Count>0?palmSamples[palmSamples.Count/3]:palmCenter.y-.025f;
+            // The snap belongs on the actual palm skin, not a percentile of
+            // neighboring vertices from a curved palm pad.
+            palmY=PalmSurfaceY(vertices,indices,palmCenter.x,-.015f,palmY);
             gripAnchor.localPosition=new Vector3(palmCenter.x,palmY,-.015f);
             gripAnchor.localRotation=Quaternion.LookRotation(Vector3.forward,Vector3.down);
             mesh.AddBlendShapeFrame("Index trigger",100,trigger,poseNormals[0],null);
@@ -145,7 +148,7 @@ namespace Underwater {
             if(holding&&posedFish!=heldFish){
                 posedFish=heldFish;var touch=heldFish.GetComponent<FishTouchBody>();
                 var size=touch?Vector3.Scale(touch.bodyBounds.size,heldFish.transform.lossyScale):Vector3.one*.08f;
-                float thickness=Mathf.Min(Mathf.Abs(size.x),Mathf.Abs(size.y));
+                float thickness=heldFish.HasGrabSnap?heldFish.HeldThickness:Mathf.Min(Mathf.Abs(size.x),Mathf.Abs(size.y));
                 holdClosure=Mathf.Lerp(1,.45f,Mathf.InverseLerp(.06f,.28f,thickness));
             }
             if(!holding)posedFish=null;
@@ -162,6 +165,15 @@ namespace Underwater {
             var sums=new System.Collections.Generic.Dictionary<Vector3Int,Vector3>();
             for(int i=0;i<count;i++){var key=Vector3Int.RoundToInt(positions[i]*100000);sums[key]=sums.TryGetValue(key,out var n)?n+normals[i]:normals[i];}
             for(int i=0;i<count;i++)normals[i]=sums[Vector3Int.RoundToInt(positions[i]*100000)].normalized;
+        }
+        static float PalmSurfaceY(Vector3[] vertices,int[] triangles,float x,float z,float fallback){
+            float surface=float.PositiveInfinity;
+            for(int i=0;i<triangles.Length;i+=3){var a=vertices[triangles[i]];var b=vertices[triangles[i+1]];var c=vertices[triangles[i+2]];
+                float det=(b.z-c.z)*(a.x-c.x)+(c.x-b.x)*(a.z-c.z);if(Mathf.Abs(det)<1e-10f)continue;
+                float u=((b.z-c.z)*(x-c.x)+(c.x-b.x)*(z-c.z))/det,v=((c.z-a.z)*(x-c.x)+(a.x-c.x)*(z-c.z))/det;
+                if(u<0||v<0||u+v>1)continue;surface=Mathf.Min(surface,u*a.y+v*b.y+(1-u-v)*c.y);
+            }
+            return float.IsPositiveInfinity(surface)?fallback:surface;
         }
         public void SetContactFish(SeaLife fish){contactFish=fish;}
         void LateUpdate(){ResolveContact();}

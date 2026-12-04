@@ -6,7 +6,7 @@ namespace Underwater.Editor {
 public static class ContactFitValidation {
  public static void Run(){ValidateHands();DiverRevision.Validate();}
  public static void ValidateHands(){
-  EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");var sources=UnityEngine.Object.FindObjectsByType<SeaLife>(FindObjectsSortMode.None).Where(f=>f.grabbable).GroupBy(f=>f.kind).Select(g=>g.First()).ToArray();int cases=0;
+  EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");var sources=UnityEngine.Object.FindObjectsByType<SeaLife>(FindObjectsSortMode.None).Where(f=>f.grabbable).GroupBy(f=>f.kind).Select(g=>g.First()).ToArray();int cases=0;float worstGap=0;
   foreach(bool left in new[]{true,false})foreach(var source in sources)foreach(var side in new[]{Vector3.left,Vector3.right,Vector3.up,Vector3.down}){
    var rig=new GameObject("Contact-fit test");rig.transform.position=new Vector3(900,2,0);var glove=ScubaGlove.Create(rig.transform,left);var other=ScubaGlove.Create(rig.transform,!left);
    var fish=UnityEngine.Object.Instantiate(source.gameObject,rig.transform.position,Quaternion.Euler(0,35,0)).GetComponent<SeaLife>();var clearance=fish.GetComponent<ReefAnimalClearance>();if(clearance)UnityEngine.Object.DestroyImmediate(clearance);var body=fish.GetComponent<FishTouchBody>();body.touchCollider.enabled=true;Physics.SyncTransforms();
@@ -16,6 +16,9 @@ public static class ContactFitValidation {
     var wrist=glove.transform.position;var fit=glove.Wrist.localPosition;fish.Grab(glove.GripAnchor);float now=Time.time;
     for(int i=0;i<32;i++){fish.StepHeld(1f/72,now+i/72f);glove.Animate(0,1,1f/72,fish);glove.ResolveContact();}
     if(!fish.IsHeld)throw new Exception("Holding fingers intersect body: "+source.kind+" left="+left+" side="+side);
+    worstGap=Mathf.Max(worstGap,Vector3.Distance(fish.HeldContactPosition,glove.GripAnchor.position));
+    if(Vector3.Distance(fish.HeldContactPosition,glove.GripAnchor.position)>.003f)
+     throw new Exception("Visible palm gap: "+source.kind+" left="+left+" side="+side+" gap="+Vector3.Distance(fish.HeldContactPosition,glove.GripAnchor.position));
     var heldSkin=glove.GetComponentInChildren<SkinnedMeshRenderer>();
     if(glove.HoldingPoseWeight<.44f||Mathf.Abs(heldSkin.GetBlendShapeWeight(2)-glove.HoldingPoseWeight*100)>.01f)
      throw new Exception("Rendered holding curl suppressed: "+source.kind+" left="+left+" side="+side);
@@ -29,12 +32,12 @@ public static class ContactFitValidation {
     other.SetContactFish(fish);other.Animate(0,0,1f/72);other.ResolveContact();
     if(other.Wrist.localPosition.sqrMagnitude>.0000001f)throw new Exception("Free-hand contact displaced the wrist from the controller");
     if(Vector3.Distance(other.transform.position,tracked)>.00001f)throw new Exception("Free-hand contact moved the tracked root");
-    for(int i=0;i<18;i++){glove.transform.rotation=Quaternion.AngleAxis(1,Vector3.up)*glove.transform.rotation;glove.transform.position+=Vector3.forward*.001f;fish.StepHeld(1f/72,now+(32+i)/72f);glove.Animate(0,1,1f/72,fish);glove.ResolveContact();AssertIntact(glove);}
+    for(int i=0;i<18;i++){glove.transform.rotation=Quaternion.AngleAxis(1,Vector3.up)*glove.transform.rotation;glove.transform.position+=Vector3.forward*(1f/72);fish.StepHeld(1f/72,now+(32+i)/72f);glove.Animate(0,1,1f/72,fish);glove.ResolveContact();AssertIntact(glove);worstGap=Mathf.Max(worstGap,Vector3.Distance(fish.HeldContactPosition,glove.GripAnchor.position));if(Vector3.Distance(fish.HeldContactPosition,glove.GripAnchor.position)>.003f)throw new Exception("Moving grip opens palm gap: "+source.kind);}
     fish.Release();glove.Animate(0,0,1);glove.ResolveContact();other.SetContactFish(null);other.ResolveContact();
     var rendered=glove.GetComponentInChildren<SkinnedMeshRenderer>();var releasedMesh=new Mesh();rendered.BakeMesh(releasedMesh);foreach(var v in releasedMesh.vertices)if(!rendered.localBounds.Contains(v))throw new Exception("Released hand leaves culling bounds");UnityEngine.Object.DestroyImmediate(releasedMesh);cases++;
    }finally{UnityEngine.Object.DestroyImmediate(fish.gameObject);UnityEngine.Object.DestroyImmediate(rig);}
   }
-  Debug.Log("CONTACT_FIT_VALIDATED cases="+cases+" authoredMeshTopologyPreserved=true movingContacts=true freeHandAnatomyPreserved=true trackedRootsUnchanged=true");
+  Debug.Log("CONTACT_FIT_VALIDATED cases="+cases+" worstPalmGapMetres="+worstGap+" movingSpeed=1m/s authoredMeshTopologyPreserved=true movingContacts=true freeHandAnatomyPreserved=true trackedRootsUnchanged=true");
   HandContactRevision.Validate();Capture();QuestReefBuild.GrabCheck();QuestReefBuild.GloveTravelCheck();
  }
  public static void AssertIntact(ScubaGlove glove){
@@ -48,6 +51,8 @@ public static class ContactFitValidation {
   var fish=UnityEngine.Object.Instantiate(source.gameObject,glove.GripAnchor.position+glove.GripAnchor.up*.1f,Quaternion.identity).GetComponent<SeaLife>();var clearance=fish.GetComponent<ReefAnimalClearance>();if(clearance)UnityEngine.Object.DestroyImmediate(clearance);var body=fish.GetComponent<FishTouchBody>();body.touchCollider.enabled=true;Physics.SyncTransforms();fish.Grab(glove.GripAnchor);
   for(int i=0;i<32;i++){fish.StepHeld(1f/72,Time.time+i/72f);glove.Animate(0,1,1f/72,fish);glove.ResolveContact();}
   camera.transform.position=glove.GripAnchor.position+new Vector3(.28f,.2f,.32f);camera.transform.LookAt(fish.transform.TransformPoint(body.GripCenter));camera.fieldOfView=48;camera.nearClipPlane=.01f;UnityEngine.Object.FindFirstObjectByType<ReefAtmosphere>()?.Apply(camera);ReefCorrectionAudit.Capture(camera,"Renders/ContactFit/BodyGrip.png");
+  camera.transform.position=glove.GripAnchor.position+new Vector3(-.28f,.15f,-.25f);camera.transform.LookAt(fish.transform.TransformPoint(body.GripCenter));ReefCorrectionAudit.Capture(camera,"Renders/ContactFit/BodyGripPalm.png");
+  camera.transform.position=glove.GripAnchor.position+new Vector3(-.3f,0,.3f);camera.transform.LookAt(glove.GripAnchor.position);ReefCorrectionAudit.Capture(camera,"Renders/ContactFit/BodyGripSide.png");
  }
 }
 }

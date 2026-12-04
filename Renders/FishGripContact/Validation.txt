@@ -1,0 +1,32 @@
+FISH GRIP CONTACT REGRESSION - 4 December 2026
+
+The open-hand fix retained finger curl but did not test palm separation.
+Existing SeaLife held targeting added 8 mm clearance above the authored glove
+surface and exponentially damped translation, increasing the gap during motion.
+Before-fix regression reproduced 0.007932266 m separation on the first fish case.
+
+Removed the extra clearance and restored collision-checked direct following,
+retaining the 4 m/s catch/follow movement cap, relative rotation, two-second
+escape, no snap at Grab(), tracked wrist alignment and size-adaptive curl.
+
+Focused Unity 6000.4.5f1 suite exited 0:
+- 56 species/hand/side cases, held and moving at 1 m/s, visible finger curl.
+- Maximum measured palm-anchor separation 0.00006103751 m (0.061 mm).
+- 168 side/belly catch, rotated follow and release cases.
+- Clownfish grab and two-hand travel through eight habitat destinations.
+- Baked mesh finite geometry and triangle-stretch checks passed.
+- Palm/back/side renders inspected; see BodyGrip images.
+
+Separate broader ContactFitValidation.Run exited 1 at DiverRevision's wreck
+stern route check, after contact, catch/follow and glove travel checks passed.
+This hand fix does not resolve or certify that navigation issue.
+
+Corrected APK build and headset installation status are recorded separately.
+
+Corrected build: Unity exit 0; buildResult Succeeded; APK artifact checks passed.
+Independent signature verification exit 0. APK size 230609049 bytes.
+adb install -r succeeded on Quest 2; launched successfully.
+Device lastUpdateTime: 2026-12-04 17:57:12 India time.
+APK: Builds/QuestVR-FishGripContact/quest.apk.
+Worn-headset confirmation remains pending.
+

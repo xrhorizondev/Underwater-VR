@@ -25,25 +25,38 @@ public class SeaLife:MonoBehaviour {
  public void DangerReaction(){if(kind=="Lionfish")reacted=Time.time;}
  public void React(){reacted=Time.time;GetComponent<ReefCreatureInfo>()?.Reveal();}
  public Vector3 HeldContactPosition=>transform.TransformPoint(heldContact);
+ public bool HasGrabSnap {get;private set;}
+ public string HeldSnapName {get;private set;}
+ public float HeldThickness {get;private set;}
+ public Quaternion HeldRelativeRotation=>heldRotation;
  public void Grab(Transform h){
   if(!grabbable||danger||observationOnly||!h||hand)return;
   if(scale.sqrMagnitude<.00001f)scale=transform.localScale;if(!body)body=GetComponent<ReefSphereBody>();
   var touch=GetComponent<FishTouchBody>();var contact=touch?touch.PalmSupport(h.up):h.position;
   heldContact=transform.InverseTransformPoint(contact);heldRotation=Quaternion.Inverse(h.rotation)*transform.rotation;
+  HasGrabSnap=FishGrabSnaps.Select(this,h,out var snap);HeldSnapName=HasGrabSnap?snap.name:null;HeldThickness=0;
+  if(HasGrabSnap){
+   heldContact=snap.position;
+   // The snap's inward normal faces the palm; fish length follows the fingers.
+   heldRotation=Quaternion.Inverse(Quaternion.LookRotation(Vector3.forward,-snap.normal));
+   HeldThickness=transform.TransformVector(snap.normal*snap.thickness).magnitude;
+  }
   hand=h;heldAt=Time.time;heldUntil=heldAt+2;
  }
  public void StepHeld(float dt,float now){
   if(!hand)return;if(now>=heldUntil||!hand.gameObject.activeInHierarchy){Release();return;}
-  // Capture the body surface and relative pose, rather than rotating every
-  // fish onto a universal palm-up seat. Both flanks and the belly work alike.
+  // Follow the selected mesh snap and its authored orientation. Actors without
+  // a small-fish profile retain their original relative catch orientation.
   var pose=hand.rotation*heldRotation*Quaternion.Euler(0,0,Mathf.Sin((now-heldAt)*12)*1.2f);
   var rotation=Quaternion.Slerp(transform.rotation,pose,1-Mathf.Exp(-dt*24));
   var offset=transform.InverseTransformVector(transform.TransformPoint(heldContact)-transform.position);
-  var target=hand.position+hand.up*.008f-rotation*Vector3.Scale(offset,transform.lossyScale);
+  // The grip anchor is already on the visible glove surface. Adding clearance
+  // here lifts the fish off the palm; damping this target adds a moving gap.
+  var target=hand.position-rotation*Vector3.Scale(offset,transform.lossyScale);
   if(now-heldAt>.2f&&(target-transform.position).sqrMagnitude>.45f*.45f){Release();return;}
   var before=transform.rotation;transform.rotation=rotation;
   if(body&&!body.Clear(transform.position)){transform.rotation=before;Release();return;}
-  var delta=Vector3.ClampMagnitude((target-transform.position)*(1-Mathf.Exp(-dt*28)),4*dt);
+  var delta=Vector3.ClampMagnitude(target-transform.position,4*Mathf.Max(0,dt));
   if(body)body.Move(delta);else transform.position+=delta;transform.localScale=scale;
  }
  public void Release(){if(!hand)return;origin=transform.position;hand=null;transform.localScale=scale;}

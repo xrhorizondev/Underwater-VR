@@ -1,0 +1,22 @@
+TURTLE HEAD COLLISION - 4 December 2026
+
+User reported the view entering the sea turtle at close range.
+Bone-space audit found 342 missed skin samples out of 7888 before repair.
+Rebuilt only the two turtles' collision coverage using all significant blended
+bone influences. Added a filled shell volume and overlapping padded joint
+volumes to account for the 6 cm camera near plane and diagonal seams. Existing
+bone-following flipper motion, small-fish snap profiles and animal materials
+are retained. No proximity blackout was added.
+
+Validation exit 0: zero missed skin samples across 8 swim phases; 96 swimming
+sweeps and 96 tracked-head entries from 6 directions passed. Close approach and
+teleport checks passed. Colliders stop tested views at least 7 cm from skin.
+
+Source scene changes were applied by turtle-owned Unity object IDs only.
+Unrelated serialized defaults in the isolated editor save were not copied.
+
+Quest build exit 0; artifact and independent signature checks passed.
+APK: Builds/QuestVR-TurtleHeadContact/quest.apk, 230610343 bytes.
+Installed with adb install -r on Quest 2, launched successfully.
+Device lastUpdateTime 2026-12-04 18:24:26 India time.
+Physical headset confirmation remains pending.

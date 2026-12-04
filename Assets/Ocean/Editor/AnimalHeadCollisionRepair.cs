@@ -9,6 +9,8 @@ using Object=UnityEngine.Object;
 
 namespace Underwater.Editor {
 public static class AnimalHeadCollisionRepair {
+ static bool turtlesOnly;
+ public static void ApplyTurtles(){turtlesOnly=true;try{ApplyAll();}finally{turtlesOnly=false;}}
  const string Folder="Assets/UnderwaterArt/HeadCollision";
  public static void ApplyRequested(){ApplyAll();CoralAliasingRepair.Apply();}
  static Vector3[] HullPoints(List<Vector3> cloud){
@@ -18,8 +20,9 @@ public static class AnimalHeadCollisionRepair {
  }
  static MeshCollider Shape(Transform parent,List<Vector3> cloud,string asset,Vector3 anchor,bool reuse=false){
   // A few millimetres of thickness make thin fins a valid convex solid.
-  var padded=new List<Vector3>(cloud.Count*6);var x=parent.InverseTransformVector(Vector3.right*.002f);var y=parent.InverseTransformVector(Vector3.up*.002f);var z=parent.InverseTransformVector(Vector3.forward*.002f);
-  foreach(var point in cloud){var p=point-anchor;padded.Add(p+x);padded.Add(p-x);padded.Add(p+y);padded.Add(p-y);padded.Add(p+z);padded.Add(p-z);}
+  bool turtle=asset.Contains("TurtleV2");float padding=turtle?.07f:.002f;
+  var padded=new List<Vector3>(cloud.Count*6);var x=parent.InverseTransformVector(Vector3.right*padding);var y=parent.InverseTransformVector(Vector3.up*padding);var z=parent.InverseTransformVector(Vector3.forward*padding);
+  foreach(var point in cloud){var p=point-anchor;if(turtle){for(int corner=0;corner<8;corner++)padded.Add(p+((corner&1)==0?-x:x)+((corner&2)==0?-y:y)+((corner&4)==0?-z:z));}else{padded.Add(p+x);padded.Add(p-x);padded.Add(p+y);padded.Add(p-y);padded.Add(p+z);padded.Add(p-z);}}
   string path=Folder+"/"+asset+".asset";var existing=AssetDatabase.LoadAssetAtPath<Mesh>(path);Mesh mesh=existing;
   if(!reuse||!existing){var points=HullPoints(padded);if(points.Length<4)return null;mesh=new Mesh{name=asset,vertices=points};var triangles=new List<int>();for(int i=1;i<points.Length-1;i++){triangles.Add(0);triangles.Add(i);triangles.Add(i+1);}mesh.triangles=triangles.ToArray();mesh.RecalculateBounds();if(existing){EditorUtility.CopySerialized(mesh,existing);Object.DestroyImmediate(mesh);mesh=existing;}else AssetDatabase.CreateAsset(mesh,path);}
   var go=new GameObject("Head collision | "+asset);go.layer=9;go.transform.SetParent(parent,false);go.transform.localPosition=anchor;var collider=go.AddComponent<MeshCollider>();collider.sharedMesh=mesh;collider.convex=true;collider.isTrigger=true;return collider;
@@ -29,8 +32,12 @@ public static class AnimalHeadCollisionRepair {
   foreach(var squid in Object.FindObjectsByType<SquidSwimmer>(FindObjectsSortMode.None))roots.Add(squid.transform);
   return roots.Where(t=>!roots.Any(p=>p!=t&&t.IsChildOf(p))).OrderBy(t=>t.name).ThenBy(t=>t.position.z).ThenBy(t=>t.position.x).ToArray();
  }
- static Dictionary<int,List<Vector3>> BoneClouds(Mesh mesh,SkinnedMeshRenderer skin){
+ static Dictionary<int,List<Vector3>> BoneClouds(Mesh mesh,SkinnedMeshRenderer skin,bool blended=false){
   var result=new Dictionary<int,List<Vector3>>();var weights=mesh.boneWeights;var world=OctopusRepairValidation.Points(skin);var triangles=mesh.triangles;var scores=new Dictionary<int,float>();
+  if(blended){
+   for(int v=0;v<world.Length;v++){var w=weights[v];void Add(int bone,float weight){if(weight<.08f||bone>=skin.bones.Length)return;if(!result.TryGetValue(bone,out var points)){points=new List<Vector3>();result[bone]=points;}points.Add(skin.bones[bone].InverseTransformPoint(world[v]));}Add(w.boneIndex0,w.weight0);Add(w.boneIndex1,w.weight1);Add(w.boneIndex2,w.weight2);Add(w.boneIndex3,w.weight3);}
+   return result;
+  }
   for(int t=0;t<triangles.Length;t+=3){scores.Clear();for(int k=0;k<3;k++){var w=weights[triangles[t+k]];void Add(int id,float amount){if(amount>0)scores[id]=scores.TryGetValue(id,out var sum)?sum+amount:amount;}Add(w.boneIndex0,w.weight0);Add(w.boneIndex1,w.weight1);Add(w.boneIndex2,w.weight2);Add(w.boneIndex3,w.weight3);}if(scores.Count==0)continue;int bone=scores.Aggregate((a,b)=>a.Value>b.Value?a:b).Key;if(!result.TryGetValue(bone,out var cloud)){cloud=new List<Vector3>();result[bone]=cloud;}for(int k=0;k<3;k++)cloud.Add(skin.bones[bone].InverseTransformPoint(world[triangles[t+k]]));}
   return result;
  }
@@ -39,21 +46,28 @@ public static class AnimalHeadCollisionRepair {
   var scene=EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");Directory.CreateDirectory(Folder);AssetDatabase.Refresh();
   var cache=new Dictionary<Mesh,Dictionary<int,List<Vector3>>>();var report=new System.Text.StringBuilder();int total=0;
   foreach(var actor in Actors()){
+   bool turtle=actor.GetComponent<TurtleSwimmer>();if(turtlesOnly&&!turtle)continue;
    var contact=actor.GetComponent<AnimalHeadCollision>();bool ray=actor.GetComponent<StingraySwimmer>()||actor.GetComponent<MarineSwimmer>()?.isRay==true;
-   if(!contact||!ray&&contact.fitVersion<1){
+   if(!contact||!ray&&contact.fitVersion<1||turtlesOnly){
     if(contact){foreach(var old in contact.surfaces)if(old){if(!old.name.StartsWith("Head collision |"))throw new Exception("Unexpected owned collision object");Object.DestroyImmediate(old.gameObject);}}else contact=actor.gameObject.AddComponent<AnimalHeadCollision>();var shapes=new List<Collider>();var patches=new List<AnimalHeadCollision.StrokePatch>();
     var lowerLods=new HashSet<Renderer>();foreach(var lod in actor.GetComponentsInChildren<LODGroup>()){var levels=lod.GetLODs();for(int level=1;level<levels.Length;level++)foreach(var r in levels[level].renderers)lowerLods.Add(r);}
     foreach(var renderer in actor.GetComponentsInChildren<Renderer>().Where(r=>r.enabled&&r.gameObject.activeInHierarchy&&!lowerLods.Contains(r)&&(r is MeshRenderer||r is SkinnedMeshRenderer))){
      if(renderer.sharedMaterial&&new[]{"Glow","Halo","Cilia"}.Any(s=>renderer.sharedMaterial.shader.name.IndexOf(s,StringComparison.OrdinalIgnoreCase)>=0))continue;
      var skin=renderer as SkinnedMeshRenderer;var mesh=skin?skin.sharedMesh:renderer.GetComponent<MeshFilter>()?.sharedMesh;if(!mesh||mesh.vertexCount<4)continue;
      if(skin&&skin.bones.Length>0&&mesh.boneWeights.Length==mesh.vertexCount){
-      if(!cache.TryGetValue(mesh,out var groups)){groups=BoneClouds(mesh,skin);cache[mesh]=groups;}
-      foreach(var group in groups){if(group.Key>=skin.bones.Length||!skin.bones[group.Key])continue;var shape=Shape(skin.bones[group.Key],group.Value,MeshKey(mesh)+"_Bone"+group.Key,Vector3.zero,true);if(shape)shapes.Add(shape);}
+      if(!cache.TryGetValue(mesh,out var groups)){groups=BoneClouds(mesh,skin,turtle);cache[mesh]=groups;}
+      foreach(var group in groups){if(group.Key>=skin.bones.Length||!skin.bones[group.Key])continue;var shape=Shape(skin.bones[group.Key],group.Value,MeshKey(mesh)+(turtle?"_TurtleV2_Bone":"_Bone")+group.Key,Vector3.zero,!turtle);if(shape)shapes.Add(shape);}
      }else{
       var vertices=mesh.vertices;var triangles=mesh.triangles;bool fish=renderer.sharedMaterial&&renderer.sharedMaterial.shader.name=="Underwater/Living Fish Skin",jelly=renderer.sharedMaterial&&renderer.sharedMaterial.shader.name=="Underwater/Translucent Jelly Tissue";var groups=new Dictionary<int,List<Vector3>>();
       for(int t=0;t<triangles.Length;t+=3){float z=(vertices[triangles[t]].z+vertices[triangles[t+1]].z+vertices[triangles[t+2]].z)/3;int bin=fish?(z<-.22f?0:z>.22f?2:1):0;if(!groups.TryGetValue(bin,out var cloud)){cloud=new List<Vector3>();groups[bin]=cloud;}for(int k=0;k<3;k++)cloud.Add(vertices[triangles[t+k]]);}
       foreach(var group in groups){var b=new Bounds(group.Value[0],Vector3.zero);foreach(var p in group.Value)b.Encapsulate(p);var anchor=fish||jelly?b.center:Vector3.zero;var shape=Shape(renderer.transform,group.Value,MeshKey(mesh)+(fish?"_Fish":jelly?"_Jelly":"_Static")+group.Key,anchor,true);if(!shape)continue;shapes.Add(shape);if(fish||jelly)patches.Add(new AnimalHeadCollision.StrokePatch{shape=shape.transform,anchor=anchor,source=renderer,deformation=fish?AnimalHeadCollision.Deformation.Fish:AnimalHeadCollision.Deformation.Jelly,tissueOffset=jelly?(Vector3)renderer.sharedMaterial.GetVector("_TissueOffset"):Vector3.zero});}
      }
+    }
+    if(turtle){
+     // Keep the shell a filled solid across bone seams; limb volumes still
+     // follow their bones rather than enclosing the entire flipper span.
+     var shell=new List<Vector3>();foreach(var skin in actor.GetComponentsInChildren<SkinnedMeshRenderer>())if(skin.sharedMesh&&skin.sharedMesh.vertexCount>1000)foreach(var world in OctopusRepairValidation.Points(skin)){var p=actor.InverseTransformPoint(world);if(Mathf.Abs(p.x)<.32f&&p.z>-.6f&&p.z<.48f)shell.Add(p);}
+     if(shell.Count>4){var solid=Shape(actor,shell,"TurtleV2_SolidShell",Vector3.zero);if(solid)shapes.Add(solid);}
     }
     contact.surfaces=shapes.ToArray();contact.strokePatches=patches.ToArray();contact.fitVersion=1;
    }
