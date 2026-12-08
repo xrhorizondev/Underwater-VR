@@ -5,7 +5,7 @@ namespace Underwater {
 public sealed class ReefSwimHeading {
  float yawRate,pitchRate;
  public void Reset(){yawRate=pitchRate=0;}
- public static bool TryRotate(Transform actor,ReefSphereBody body,Quaternion rotation){var previous=actor.rotation;actor.rotation=rotation;if(body&&!body.Clear(actor.position)){actor.rotation=previous;return false;}return true;}
+ public static bool TryRotate(Transform actor,ReefSphereBody body,Quaternion rotation){var previous=actor.rotation;actor.rotation=rotation;if(body&&(!body.Clear(actor.position)||body.Space&&!body.Space.RotationClear(previous))){actor.rotation=previous;if(body.Space)body.Space.RefreshPose();return false;}return true;}
  public Vector3 Step(Vector3 forward,Vector3 desired,float dt,float yawLimit,float pitchLimit=10,float pitchSpeed=8,float acceleration=35){
   if(dt<=0||desired.sqrMagnitude<.00001f)return forward;
   var flat=Vector3.ProjectOnPlane(forward,Vector3.up).normalized;if(flat.sqrMagnitude<.01f)flat=Vector3.forward;
