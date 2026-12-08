@@ -1,0 +1,807 @@
+Editor checks only. Quest headset, stereo comfort and frame timing NOT verified.
+CREATURE Resting stingray kind=Stingray wake=110m legacy=0 animators=0 drivers=SeaLife,ReefSphereBody,StingraySwimmer,FishTouchBody,ReefCreatureInfo,ReefAnimalClearance,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Box jelly kind=Box jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefDangerZone,ReefJellyMotion,ReefAnimalClearance,ReefCreatureInfo,JellyReferenceMotion,JellyDrift,ReefSphereBody,AnimalHeadCollision,ReefAnimalSpace
+  clip=Loop-200 boneDelta=50.3278 culling=BasedOnRenderers custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Royal gramma kind=Royal gramma wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Yellow tang kind=Yellow tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Loggerhead sea turtle kind=Turtle wake=110m legacy=1 animators=0 drivers=TurtleSwimmer,SeaLife,ReefSphereBody,FishTouchBody,ReefCreatureInfo,ReefAnimalClearance,AnimalHeadCollision,ReefAnimalSpace
+  clip=Scene boneDelta=36.5745 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Wreck dolphin 3 kind=Dolphin wake=200m legacy=2 animators=0 drivers=SeaLife,ReefSphereBody,WreckCreature,ReefCreatureInfo,ReefAnimalClearance,DolphinSwimController,FeaturedCreatureAudio,ReefLargeAnimalPatrol,AnimalHeadCollision,ReefAnimalSpace
+  clip=Uploaded_Dolphin_Original_Swim boneDelta=25.1724 culling=AlwaysAnimate custom=False
+  clip=Dolphin_Coordinated_Swim boneDelta=7.8578 culling=AlwaysAnimate custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Wreck dolphin 1 kind=Dolphin wake=200m legacy=2 animators=0 drivers=SeaLife,ReefSphereBody,WreckCreature,ReefCreatureInfo,ReefAnimalClearance,DolphinSwimController,FeaturedCreatureAudio,ReefLargeAnimalPatrol,AnimalHeadCollision,ReefAnimalSpace
+  clip=Uploaded_Dolphin_Original_Swim boneDelta=25.1724 culling=AlwaysAnimate custom=False
+  clip=Dolphin_Coordinated_Swim boneDelta=7.8578 culling=AlwaysAnimate custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Copperband butterflyfish kind=Copperband butterflyfish wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lumen kind=Lumen wake=110m legacy=0 animators=0 drivers=FishBodyMotion,SeaLife,ReefSphereBody,FishTouchBody,ReefFishFollower,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Manta ray gliding over the reef kind=Manta wake=200m legacy=1 animators=0 drivers=MarineSwimmer,SeaLife,ReefSphereBody,FishTouchBody,ReefAnimalClearance,ReefCreatureInfo,ReefLargeAnimalPatrol,AnimalHeadCollision,ReefAnimalSpace
+  clip=Manta swim with fixed curled face fins boneDelta=26.2870 culling=BasedOnRenderers custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Resting stingray kind=Stingray wake=110m legacy=0 animators=0 drivers=SeaLife,ReefSphereBody,StingraySwimmer,FishTouchBody,ReefCreatureInfo,ReefAnimalClearance,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Loggerhead sea turtle kind=Turtle wake=110m legacy=1 animators=0 drivers=TurtleSwimmer,SeaLife,ReefSphereBody,FishTouchBody,ReefCreatureInfo,ReefAnimalClearance,AnimalHeadCollision,ReefAnimalSpace
+  clip=Scene boneDelta=36.5745 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Clownfish kind=Clownfish wake=110m legacy=0 animators=0 drivers=FishAgent,SeaLife,ReefSphereBody,FishTouchBody,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Wreck dolphin 2 kind=Dolphin wake=200m legacy=2 animators=0 drivers=SeaLife,ReefSphereBody,WreckCreature,ReefCreatureInfo,ReefAnimalClearance,DolphinSwimController,FeaturedCreatureAudio,ReefLargeAnimalPatrol,AnimalHeadCollision,ReefAnimalSpace
+  clip=Uploaded_Dolphin_Original_Swim boneDelta=25.1724 culling=AlwaysAnimate custom=False
+  clip=Dolphin_Coordinated_Swim boneDelta=7.8578 culling=AlwaysAnimate custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Clownfish kind=Clownfish wake=110m legacy=0 animators=0 drivers=FishAgent,SeaLife,ReefSphereBody,FishTouchBody,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Day 3 rocky octopus kind=Octopus wake=110m legacy=1 animators=0 drivers=ReefSphereBody,SeaLife,ReefEncounter,OctopusGroundClearance,ReefCreatureInfo,CreatureContactSurface,OctopusCrawlMotion,OctopusTravel,AnimalHeadCollision,ReefAnimalSpace
+  clip=Scene boneDelta=10.4265 culling=BasedOnRenderers custom=True
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Resting stingray kind=Stingray wake=110m legacy=0 animators=0 drivers=SeaLife,ReefSphereBody,StingraySwimmer,FishTouchBody,ReefCreatureInfo,ReefAnimalClearance,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Yellow tang kind=Yellow tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lionfish kind=Lionfish wake=110m legacy=1 animators=0 drivers=SeaLife,ReefSphereBody,ReefDangerZone,FishTouchBody,ReefEncounter,ReefAnimalClearance,LionfishTravelAnimation,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+  clip=CoordinatedSwim boneDelta=21.3461 culling=BasedOnRenderers custom=False
+CREATURE Moray in wreck stern opening kind=Moray wake=110m legacy=3 animators=0 drivers=SeaLife,ReefSphereBody,WreckCreature,ReefCreatureInfo,ReefAnimalClearance,CurledMorayEncounter,AnimalHeadCollision,ReefAnimalSpace
+  clip=Idle boneDelta=6.0758 culling=BasedOnRenderers custom=True
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Calm wreck grouper kind=Grouper wake=110m legacy=0 animators=0 drivers=SeaLife,ReefSphereBody,WreckCreature,ReefCreatureInfo,ReefAnimalClearance,GrouperStroke,GrouperSwimController,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Clownfish kind=Clownfish wake=110m legacy=0 animators=0 drivers=FishAgent,SeaLife,ReefSphereBody,FishTouchBody,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Clownfish kind=Clownfish wake=110m legacy=0 animators=0 drivers=FishAgent,SeaLife,ReefSphereBody,FishTouchBody,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Clownfish kind=Clownfish wake=110m legacy=0 animators=0 drivers=FishAgent,SeaLife,ReefSphereBody,FishTouchBody,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Distant reef shark kind=Reef shark wake=200m legacy=2 animators=0 drivers=ReefSphereBody,SeaLife,OpenWaterShark,ReefAnimalClearance,ReefCreatureInfo,FeaturedCreatureAudio,ReefLargeAnimalPatrol,AnimalHeadCollision,ReefAnimalSpace
+  clip=Scene boneDelta=13.3221 culling=AlwaysAnimate custom=False
+  clip=Shark relaxed progressive swim boneDelta=22.3479 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Blue tang kind=Blue tang wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Box jelly kind=Box jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefDangerZone,ReefJellyMotion,ReefAnimalClearance,ReefCreatureInfo,JellyReferenceMotion,JellyDrift,ReefSphereBody,AnimalHeadCollision,ReefAnimalSpace
+  clip=Loop-200 boneDelta=50.3278 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Anglerfish kind=Anglerfish wake=110m legacy=0 animators=0 drivers=FishBodyMotion,ReefSphereBody,FishTouchBody,ReefCruiser,DeepWaterEncounter,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Calm finale grouper kind=Grouper wake=110m legacy=0 animators=0 drivers=ReefSphereBody,SeaLife,FishBodyMotion,ReefCruiser,ReefCreatureInfo,ReefAnimalClearance,GrouperStroke,GrouperSwimController,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Box jelly kind=Box jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefDangerZone,ReefJellyMotion,ReefAnimalClearance,ReefCreatureInfo,JellyReferenceMotion,JellyDrift,ReefSphereBody,AnimalHeadCollision,ReefAnimalSpace
+  clip=Loop-200 boneDelta=50.3278 culling=BasedOnRenderers custom=False
+CREATURE Moon jelly kind=Moon jelly wake=110m legacy=0 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Comb jelly kind=Comb jelly wake=110m legacy=1 animators=0 drivers=SeaLife,ReefJellyMotion,ReefSphereBody,DeepWaterEncounter,ReefCreatureInfo,ReefAnimalClearance,ReefDangerZone,JellyReferenceMotion,JellyDrift,AnimalHeadCollision,ReefAnimalSpace
+  clip=CombLobeWave boneDelta=7.1614 culling=BasedOnRenderers custom=False
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Sergeant major kind=Sergeant major wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+CREATURE Lyretail anthias kind=Lyretail anthias wake=110m legacy=0 animators=0 drivers=FishAgent,ReefSphereBody,FishTouchBody,SeaLife,ReefAnimalClearance,ReefCreatureInfo,AnimalHeadCollision,ReefAnimalSpace,ReefFishDetail,ReefStableLod
+OCTOPUS Day 3 rocky octopus distantIdleBoneDelta=0.532 noRootMovement=true repeatable=true
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=362
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=337
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.041 gap=0.00000 penetratingVertices=255
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.041 gap=0.00000 penetratingVertices=254
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.058 gap=0.00000 penetratingVertices=538
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.058 gap=0.00000 penetratingVertices=508
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.064 gap=0.00000 penetratingVertices=667
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.064 gap=0.00000 penetratingVertices=620
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.057 gap=0.00000 penetratingVertices=606
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.057 gap=0.00000 penetratingVertices=574
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=414
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=400
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=472
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=457
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=451
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=434
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.044 gap=0.00000 penetratingVertices=381
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.044 gap=0.00000 penetratingVertices=371
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.061 gap=0.00000 penetratingVertices=579
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.061 gap=0.00000 penetratingVertices=546
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.025 gap=0.00000 penetratingVertices=92
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.025 gap=0.00000 penetratingVertices=86
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=452
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=441
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.044 gap=0.00000 penetratingVertices=375
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.044 gap=0.00000 penetratingVertices=364
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.054 gap=0.00000 penetratingVertices=484
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.054 gap=0.00000 penetratingVertices=458
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=589
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=559
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.045 gap=0.00000 penetratingVertices=395
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.045 gap=0.00000 penetratingVertices=380
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=501
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=476
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.065 gap=0.00000 penetratingVertices=637
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.065 gap=0.00000 penetratingVertices=597
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=425
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=409
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.021 gap=0.00000 penetratingVertices=50
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.021 gap=0.00000 penetratingVertices=55
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.060 gap=0.00000 penetratingVertices=559
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.060 gap=0.00000 penetratingVertices=528
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=459
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=447
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.054 gap=0.00000 penetratingVertices=482
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.054 gap=0.00000 penetratingVertices=452
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=423
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=408
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.061 gap=0.00000 penetratingVertices=582
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.061 gap=0.00000 penetratingVertices=547
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.061 gap=0.00000 penetratingVertices=636
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.061 gap=0.00000 penetratingVertices=605
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.040 gap=0.00000 penetratingVertices=209
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.040 gap=0.00000 penetratingVertices=220
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.044 gap=0.00000 penetratingVertices=379
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.044 gap=0.00000 penetratingVertices=368
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.061 gap=0.00000 penetratingVertices=590
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.061 gap=0.00000 penetratingVertices=558
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.021 gap=0.00000 penetratingVertices=55
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.021 gap=0.00000 penetratingVertices=55
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.052 gap=0.00000 penetratingVertices=426
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.052 gap=0.00000 penetratingVertices=416
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=378
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=362
+GRIP Yellow tang kind=Yellow tang left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=738
+GRIP Yellow tang kind=Yellow tang left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=703
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.043 gap=0.00000 penetratingVertices=335
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.043 gap=0.00000 penetratingVertices=323
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.052 gap=0.00000 penetratingVertices=439
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.052 gap=0.00000 penetratingVertices=424
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=509
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=476
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=416
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=405
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.047 gap=0.00000 penetratingVertices=357
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.047 gap=0.00006 penetratingVertices=335
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.055 gap=0.00000 penetratingVertices=581
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.055 gap=0.00000 penetratingVertices=550
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=415
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=400
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=499
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=475
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.039 gap=0.00000 penetratingVertices=182
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.039 gap=0.00000 penetratingVertices=179
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.043 gap=0.00000 penetratingVertices=344
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.043 gap=0.00000 penetratingVertices=335
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=467
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=449
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.058 gap=0.00000 penetratingVertices=535
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.058 gap=0.00000 penetratingVertices=500
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=377
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=358
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.022 gap=0.00000 penetratingVertices=68
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.022 gap=0.00000 penetratingVertices=67
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.065 gap=0.00000 penetratingVertices=631
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.065 gap=0.00000 penetratingVertices=593
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.065 gap=0.00000 penetratingVertices=631
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.065 gap=0.00000 penetratingVertices=593
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=363
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=337
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.064 gap=0.00000 penetratingVertices=630
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.064 gap=0.00000 penetratingVertices=588
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.064 gap=0.00000 penetratingVertices=619
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.064 gap=0.00000 penetratingVertices=583
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.065 gap=0.00000 penetratingVertices=636
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.065 gap=0.00000 penetratingVertices=598
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.044 gap=0.00000 penetratingVertices=371
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.044 gap=0.00000 penetratingVertices=363
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=383
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=365
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.054 gap=0.00000 penetratingVertices=483
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.054 gap=0.00000 penetratingVertices=454
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.040 gap=0.00000 penetratingVertices=201
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.040 gap=0.00000 penetratingVertices=207
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=451
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=434
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.061 gap=0.00000 penetratingVertices=578
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.061 gap=0.00000 penetratingVertices=546
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.044 gap=0.00000 penetratingVertices=361
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.044 gap=0.00000 penetratingVertices=357
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.064 gap=0.00000 penetratingVertices=629
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.064 gap=0.00000 penetratingVertices=588
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.060 gap=0.00000 penetratingVertices=572
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.060 gap=0.00000 penetratingVertices=541
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.044 gap=0.00000 penetratingVertices=381
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.044 gap=0.00000 penetratingVertices=371
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.053 gap=0.00000 penetratingVertices=457
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.053 gap=0.00000 penetratingVertices=434
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=521
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=495
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=416
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=402
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.024 gap=0.00000 penetratingVertices=85
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.024 gap=0.00000 penetratingVertices=83
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=395
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=376
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.050 gap=0.00000 penetratingVertices=503
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.050 gap=0.00000 penetratingVertices=487
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.022 gap=0.00000 penetratingVertices=68
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.022 gap=0.00000 penetratingVertices=67
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.062 gap=0.00000 penetratingVertices=597
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.062 gap=0.00000 penetratingVertices=561
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.050 gap=0.00000 penetratingVertices=397
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.050 gap=0.00000 penetratingVertices=384
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=421
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=404
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.053 gap=0.00000 penetratingVertices=457
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.053 gap=0.00000 penetratingVertices=436
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=509
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=476
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.057 gap=0.00000 penetratingVertices=602
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.057 gap=0.00000 penetratingVertices=573
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.028 gap=0.00000 penetratingVertices=215
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.028 gap=0.00000 penetratingVertices=204
+GRIP Clownfish kind=Clownfish left=True anchor=Left flank thickness=0.046 gap=0.00000 penetratingVertices=336
+GRIP Clownfish kind=Clownfish left=False anchor=Right flank thickness=0.046 gap=0.00000 penetratingVertices=323
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.028 gap=0.00000 penetratingVertices=193
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.028 gap=0.00000 penetratingVertices=190
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.062 gap=0.00000 penetratingVertices=646
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.062 gap=0.00000 penetratingVertices=608
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.021 gap=0.00000 penetratingVertices=58
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.021 gap=0.00000 penetratingVertices=57
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.025 gap=0.00000 penetratingVertices=92
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.025 gap=0.00000 penetratingVertices=87
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.062 gap=0.00000 penetratingVertices=594
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.062 gap=0.00000 penetratingVertices=561
+GRIP Clownfish kind=Clownfish left=True anchor=Left flank thickness=0.046 gap=0.00000 penetratingVertices=336
+GRIP Clownfish kind=Clownfish left=False anchor=Right flank thickness=0.046 gap=0.00000 penetratingVertices=323
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.045 gap=0.00000 penetratingVertices=403
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.045 gap=0.00000 penetratingVertices=385
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.061 gap=0.00000 penetratingVertices=635
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.061 gap=0.00000 penetratingVertices=600
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=505
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=476
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.045 gap=0.00000 penetratingVertices=401
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.045 gap=0.00000 penetratingVertices=380
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.039 gap=0.00000 penetratingVertices=187
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.039 gap=0.00000 penetratingVertices=184
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.041 gap=0.00000 penetratingVertices=252
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.041 gap=0.00000 penetratingVertices=253
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.065 gap=0.00000 penetratingVertices=671
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.065 gap=0.00000 penetratingVertices=623
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.055 gap=0.00000 penetratingVertices=579
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.055 gap=0.00000 penetratingVertices=543
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.055 gap=0.00000 penetratingVertices=582
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.055 gap=0.00000 penetratingVertices=543
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.038 gap=0.00000 penetratingVertices=137
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.038 gap=0.00000 penetratingVertices=134
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.066 gap=0.00000 penetratingVertices=641
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.066 gap=0.00000 penetratingVertices=601
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=372
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=349
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=378
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=359
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.047 gap=0.00000 penetratingVertices=432
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.047 gap=0.00000 penetratingVertices=415
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.064 gap=0.00000 penetratingVertices=666
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.064 gap=0.00000 penetratingVertices=620
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.025 gap=0.00000 penetratingVertices=96
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.025 gap=0.00000 penetratingVertices=96
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.038 gap=0.00000 penetratingVertices=147
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.038 gap=0.00000 penetratingVertices=149
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=392
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=374
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=368
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=344
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.047 gap=0.00000 penetratingVertices=430
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.047 gap=0.00000 penetratingVertices=412
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.052 gap=0.00000 penetratingVertices=542
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.052 gap=0.00000 penetratingVertices=508
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.057 gap=0.00000 penetratingVertices=516
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.057 gap=0.00000 penetratingVertices=487
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.047 gap=0.00000 penetratingVertices=442
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.047 gap=0.00000 penetratingVertices=427
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=471
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=455
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=449
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=430
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.060 gap=0.00000 penetratingVertices=572
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.060 gap=0.00000 penetratingVertices=540
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=512
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=490
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=378
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=359
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.044 gap=0.00000 penetratingVertices=358
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.044 gap=0.00000 penetratingVertices=355
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.063 gap=0.00000 penetratingVertices=614
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.063 gap=0.00000 penetratingVertices=577
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.023 gap=0.00000 penetratingVertices=75
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.023 gap=0.00000 penetratingVertices=72
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.046 gap=0.00000 penetratingVertices=408
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.046 gap=0.00000 penetratingVertices=392
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.062 gap=0.00000 penetratingVertices=646
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.062 gap=0.00000 penetratingVertices=608
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=471
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=455
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.042 gap=0.00000 penetratingVertices=298
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.042 gap=0.00000 penetratingVertices=287
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=503
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=475
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.047 gap=0.00000 penetratingVertices=357
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.047 gap=0.00000 penetratingVertices=335
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.055 gap=0.00000 penetratingVertices=586
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.055 gap=0.00000 penetratingVertices=554
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.058 gap=0.00000 penetratingVertices=540
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.058 gap=0.00000 penetratingVertices=508
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.062 gap=0.00000 penetratingVertices=646
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.062 gap=0.00000 penetratingVertices=608
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.050 gap=0.00000 penetratingVertices=399
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.050 gap=0.00000 penetratingVertices=384
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.066 gap=0.00000 penetratingVertices=641
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.066 gap=0.00000 penetratingVertices=599
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.055 gap=0.00000 penetratingVertices=489
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.055 gap=0.00000 penetratingVertices=471
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.066 gap=0.00000 penetratingVertices=641
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.066 gap=0.00000 penetratingVertices=599
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.045 gap=0.00000 penetratingVertices=400
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.045 gap=0.00000 penetratingVertices=380
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.057 gap=0.00000 penetratingVertices=524
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.057 gap=0.00000 penetratingVertices=497
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.055 gap=0.00000 penetratingVertices=487
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.055 gap=0.00000 penetratingVertices=464
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.057 gap=0.00000 penetratingVertices=524
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.057 gap=0.00000 penetratingVertices=497
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=508
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=488
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.047 gap=0.00000 penetratingVertices=437
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.047 gap=0.00000 penetratingVertices=420
+GRIP Royal gramma kind=Royal gramma left=True anchor=Left flank thickness=0.063 gap=0.00000 penetratingVertices=648
+GRIP Royal gramma kind=Royal gramma left=False anchor=Right flank thickness=0.063 gap=0.00000 penetratingVertices=613
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.054 gap=0.00000 penetratingVertices=576
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.054 gap=0.00000 penetratingVertices=541
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=410
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=393
+GRIP Clownfish kind=Clownfish left=True anchor=Left flank thickness=0.046 gap=0.00000 penetratingVertices=336
+GRIP Clownfish kind=Clownfish left=False anchor=Right flank thickness=0.046 gap=0.00000 penetratingVertices=323
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=477
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=461
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.054 gap=0.00000 penetratingVertices=569
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.054 gap=0.00000 penetratingVertices=538
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=385
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=365
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.065 gap=0.00000 penetratingVertices=633
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.065 gap=0.00000 penetratingVertices=596
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.050 gap=0.00000 penetratingVertices=400
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.050 gap=0.00000 penetratingVertices=386
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.060 gap=0.00000 penetratingVertices=572
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.060 gap=0.00000 penetratingVertices=541
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.066 gap=0.00000 penetratingVertices=640
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.066 gap=0.00000 penetratingVertices=598
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.058 gap=0.00000 penetratingVertices=535
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.058 gap=0.00000 penetratingVertices=500
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.055 gap=0.00000 penetratingVertices=493
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.055 gap=0.00000 penetratingVertices=471
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.038 gap=0.00000 penetratingVertices=142
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.038 gap=0.00006 penetratingVertices=143
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.026 gap=0.00000 penetratingVertices=119
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.026 gap=0.00000 penetratingVertices=116
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=453
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=442
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.059 gap=0.00000 penetratingVertices=554
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.059 gap=0.00000 penetratingVertices=525
+GRIP Yellow tang kind=Yellow tang left=True anchor=Left flank thickness=0.057 gap=0.00000 penetratingVertices=737
+GRIP Yellow tang kind=Yellow tang left=False anchor=Right flank thickness=0.057 gap=0.00006 penetratingVertices=705
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.061 gap=0.00006 penetratingVertices=589
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.061 gap=0.00000 penetratingVertices=556
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=448
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=430
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.065 gap=0.00000 penetratingVertices=631
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.065 gap=0.00000 penetratingVertices=591
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.063 gap=0.00000 penetratingVertices=614
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.063 gap=0.00000 penetratingVertices=580
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.042 gap=0.00000 penetratingVertices=294
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.042 gap=0.00000 penetratingVertices=287
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.022 gap=0.00000 penetratingVertices=63
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.022 gap=0.00000 penetratingVertices=66
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.046 gap=0.00000 penetratingVertices=420
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.046 gap=0.00000 penetratingVertices=400
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.040 gap=0.00000 penetratingVertices=220
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.040 gap=0.00000 penetratingVertices=225
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.047 gap=0.00000 penetratingVertices=359
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.047 gap=0.00000 penetratingVertices=337
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.060 gap=0.00000 penetratingVertices=566
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.060 gap=0.00006 penetratingVertices=536
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.055 gap=0.00000 penetratingVertices=497
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.055 gap=0.00000 penetratingVertices=471
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.022 gap=0.00000 penetratingVertices=62
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.022 gap=0.00000 penetratingVertices=63
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=368
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=344
+GRIP Clownfish kind=Clownfish left=True anchor=Left flank thickness=0.046 gap=0.00000 penetratingVertices=336
+GRIP Clownfish kind=Clownfish left=False anchor=Right flank thickness=0.046 gap=0.00000 penetratingVertices=323
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.042 gap=0.00000 penetratingVertices=292
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.042 gap=0.00000 penetratingVertices=286
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=370
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=348
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.050 gap=0.00000 penetratingVertices=399
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.050 gap=0.00000 penetratingVertices=384
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.039 gap=0.00000 penetratingVertices=187
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.039 gap=0.00000 penetratingVertices=184
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=473
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=457
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.054 gap=0.00000 penetratingVertices=483
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.054 gap=0.00000 penetratingVertices=454
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.061 gap=0.00000 penetratingVertices=585
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.061 gap=0.00006 penetratingVertices=549
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.063 gap=0.00000 penetratingVertices=609
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.063 gap=0.00000 penetratingVertices=573
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.089 gap=0.00000 penetratingVertices=868
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.089 gap=0.00000 penetratingVertices=780
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.066 gap=0.00000 penetratingVertices=675
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.066 gap=0.00000 penetratingVertices=629
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=422
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=408
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.045 gap=0.00000 penetratingVertices=674
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.045 gap=0.00000 penetratingVertices=642
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.066 gap=0.00000 penetratingVertices=641
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.066 gap=0.00000 penetratingVertices=599
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.043 gap=0.00000 penetratingVertices=346
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.043 gap=0.00000 penetratingVertices=337
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.064 gap=0.00000 penetratingVertices=630
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.064 gap=0.00000 penetratingVertices=588
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.065 gap=0.00000 penetratingVertices=636
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.065 gap=0.00000 penetratingVertices=598
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.042 gap=0.00000 penetratingVertices=292
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.042 gap=0.00000 penetratingVertices=286
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.038 gap=0.00000 penetratingVertices=135
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.038 gap=0.00000 penetratingVertices=135
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.044 gap=0.00000 penetratingVertices=375
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.044 gap=0.00000 penetratingVertices=363
+GRIP Clownfish kind=Clownfish left=True anchor=Left flank thickness=0.046 gap=0.00000 penetratingVertices=336
+GRIP Clownfish kind=Clownfish left=False anchor=Right flank thickness=0.046 gap=0.00000 penetratingVertices=323
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=501
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=476
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.064 gap=0.00000 penetratingVertices=630
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.064 gap=0.00000 penetratingVertices=590
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.024 gap=0.00000 penetratingVertices=83
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.024 gap=0.00000 penetratingVertices=81
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.053 gap=0.00000 penetratingVertices=551
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.053 gap=0.00000 penetratingVertices=515
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.058 gap=0.00000 penetratingVertices=616
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.058 gap=0.00000 penetratingVertices=577
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.057 gap=0.00000 penetratingVertices=512
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.057 gap=0.00000 penetratingVertices=485
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.045 gap=0.00000 penetratingVertices=394
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.045 gap=0.00000 penetratingVertices=380
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.054 gap=0.00000 penetratingVertices=483
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.054 gap=0.00000 penetratingVertices=454
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.064 gap=0.00000 penetratingVertices=663
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.064 gap=0.00000 penetratingVertices=617
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.059 gap=0.00000 penetratingVertices=554
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.059 gap=0.00000 penetratingVertices=521
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.053 gap=0.00000 penetratingVertices=458
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.053 gap=0.00000 penetratingVertices=437
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=368
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=348
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.063 gap=0.00000 penetratingVertices=615
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.063 gap=0.00000 penetratingVertices=581
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.050 gap=0.00000 penetratingVertices=490
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.050 gap=0.00000 penetratingVertices=473
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.062 gap=0.00000 penetratingVertices=591
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.062 gap=0.00000 penetratingVertices=559
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.042 gap=0.00000 penetratingVertices=293
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.042 gap=0.00000 penetratingVertices=287
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.051 gap=0.00000 penetratingVertices=426
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.051 gap=0.00000 penetratingVertices=415
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.025 gap=0.00000 penetratingVertices=89
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.025 gap=0.00000 penetratingVertices=84
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.055 gap=0.00006 penetratingVertices=487
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.055 gap=0.00000 penetratingVertices=463
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.050 gap=0.00000 penetratingVertices=503
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.050 gap=0.00000 penetratingVertices=487
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.046 gap=0.00000 penetratingVertices=408
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.046 gap=0.00000 penetratingVertices=393
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=454
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=445
+GRIP Copperband butterflyfish kind=Copperband butterflyfish left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=751
+GRIP Copperband butterflyfish kind=Copperband butterflyfish left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=708
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.056 gap=0.00000 penetratingVertices=500
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.056 gap=0.00000 penetratingVertices=474
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.057 gap=0.00000 penetratingVertices=524
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.057 gap=0.00006 penetratingVertices=494
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.071 gap=0.00000 penetratingVertices=682
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.071 gap=0.00000 penetratingVertices=641
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=365
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=340
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.054 gap=0.00000 penetratingVertices=477
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.054 gap=0.00000 penetratingVertices=452
+GRIP Blue tang kind=Blue tang left=True anchor=Left flank thickness=0.026 gap=0.00000 penetratingVertices=109
+GRIP Blue tang kind=Blue tang left=False anchor=Right flank thickness=0.026 gap=0.00000 penetratingVertices=108
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.047 gap=0.00000 penetratingVertices=445
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.047 gap=0.00000 penetratingVertices=428
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.044 gap=0.00000 penetratingVertices=361
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.044 gap=0.00000 penetratingVertices=357
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.039 gap=0.00000 penetratingVertices=173
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.039 gap=0.00000 penetratingVertices=176
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.063 gap=0.00000 penetratingVertices=614
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.063 gap=0.00000 penetratingVertices=578
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.042 gap=0.00000 penetratingVertices=305
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.042 gap=0.00000 penetratingVertices=299
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.066 gap=0.00000 penetratingVertices=641
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.066 gap=0.00000 penetratingVertices=601
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=362
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=337
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.042 gap=0.00000 penetratingVertices=301
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.042 gap=0.00000 penetratingVertices=288
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.049 gap=0.00000 penetratingVertices=476
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.049 gap=0.00000 penetratingVertices=458
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.053 gap=0.00000 penetratingVertices=449
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.053 gap=0.00000 penetratingVertices=431
+GRIP Lyretail anthias kind=Lyretail anthias left=True anchor=Left flank thickness=0.063 gap=0.00000 penetratingVertices=614
+GRIP Lyretail anthias kind=Lyretail anthias left=False anchor=Right flank thickness=0.063 gap=0.00000 penetratingVertices=579
+GRIP Sergeant major kind=Sergeant major left=True anchor=Left flank thickness=0.048 gap=0.00000 penetratingVertices=447
+GRIP Sergeant major kind=Sergeant major left=False anchor=Right flank thickness=0.048 gap=0.00000 penetratingVertices=429
+Individual grip cases=454

@@ -1,0 +1,33 @@
+Underwater VR movement, functionality and aliasing review - 2026-12-05
+
+MOVEMENT AND COLLISION REPAIRS
+Added baked animal envelopes and spatially indexed avoidance for 309 animal roots. Jellyfish now check their full animated envelope against scenery; returning home no longer overrides avoidance. Small fish yield to existing dolphin/ray routes rather than blocking those routes. Avoidance decisions are throttled, with no runtime mesh reads or skin baking.
+Adjusted 33 initial animal placements. Octopus travel now checks its full arm envelope and starts on clear sand. Schooling fish have bounded recovery from blocked movement, reset their heading controller after a rejected turn, and use a 52-degree/second escape yaw peak.
+All existing serialized colliders checked by the comparison (3,838 box, sphere, capsule, mesh and terrain colliders) were byte-identical before returning the repaired scene. Authored scenery placements were preserved; source project settings were not modified.
+
+MOVEMENT VALIDATION
+Eight movement suites passed: 227 schooling fish and 27 featured animals; dolphin routes for 600 seconds at 30/60/72 Hz; manta and three stingrays for 360 seconds; all 53 jellyfish for 600 seconds; squid for 600 seconds; actual moray rest/escape; octopus crawling at 30/72 Hz; companion swim/stop/look/resume/teleport.
+After the final fish-controller change, the original 60-second fish assertions passed again: maximum turn 53.27579 degrees/second, maximum step 0.02472354m, zero reef penetrations, zero backward non-escape steps, minimum travel 3.40709m.
+Final actual Editor Play run: 309 actors over 64.02974 game seconds, all eight habitat teleports succeeded, zero body-blocked/floor samples, no unexpected stop over eight seconds, and zero overlapping fitted animal collision volumes. Six flagged octopus/floor contact records were checked against actual mesh vertices: zero intersecting vertices. The earlier jellyfish/rock and octopus/rock intersections did not recur. Gameplay error log was empty.
+See Checks/Suites.txt, FinalFishMotion.txt, FinalDirectChecks.txt, HabitatTravelLive.txt, HabitatTravelVisits.txt, HabitatTravelAnimalPairs.txt and HabitatTravelVerifiedMeshContacts.txt.
+
+FUNCTIONALITY CHECKS AND REMAINING FINDINGS
+The broad 22-suite audit completed with 17 initial passes and five failed umbrella suites. Read the individual failures rather than treating its zero runner exit code as an all-pass result.
+The performance check subsequently passed with the repaired controller and the original assertion limits: maximum turn 53.08 degrees/second; 90 flocking decisions over 720 frames.
+Isolated fish touch, both palm grips and contact-relative holding passed direct rechecks. Two old fixtures needed their cloned seabed guard removed because they run at x=900, outside the authored terrain. The older hold fixture now checks the selected grip rotation rather than assuming no grip snap. Production terrain guards remain intact.
+The three wreck-dependent umbrella suites (holding-pose, diver/shark and companion) still stop at the previously reported obstructed straight wreck corridor. Alternative offset routes exist; the specified centre route remains obstructed by authored coral. Coral placement was preserved.
+After the direct ray/touch/grip checks passed, their historical umbrella chain reached another old assertion: one of 24 fixed teleport-shell samples is blocked by Living coral | 1 at (-1.80,-11.26,27.00). The collision motor rejects it. The eight actual habitat destinations all succeeded in the live run.
+The prior moray safety-envelope mismatch remains: a fresh 32.19-second Play run measured maximum 3.452149 actor-local units outside animatedBody for Supplied moray skin; the other 19 sampled skinned parts had zero excess. This is an envelope mismatch, not proof of a 3.45-world-metre seabed penetration. It was outside the earlier requested issue-3/issue-4 repair scope.
+See Checks/WholeProjectResults.txt, FinalChecks.txt, WreckRoutes.txt and LiveEnvelopes.txt. The project is not being reported as fully green.
+
+ALIASING AND LOD REVIEW
+Reviewed source and Quest-converted rock/coral views in all eight habitats at requested near/mid/far distances (3/9/22m): 96 full captures and four comparison sheets. Camera positions were raised above scenery where necessary; actual focus distances are recorded in ../HabitatVisualAudit/Results.txt. The Trench has no local coral, so its coral row is explicitly an overview.
+All active materials had no shader compiler errors under the Editor target (54 source, 57 converted). All 759 source and 2,256 Quest-converted LOD groups had valid renderer references after removing an obsolete empty moray LOD group and its dependent stable-LOD component. Existing rock/coral geometry and transition fixes were retained.
+Improved the remaining three dolphin/shark texture imports to mipmaps, trilinear filtering and anisotropy 4. Existing rock/coral texture filtering remains mipmapped/trilinear with anisotropy 8. Added pixel-footprint filtering to ray micro-grain/normal variation and jelly emission stripes to reduce distance shimmer. Captures used 4x MSAA.
+Visual evidence: ../HabitatVisualAudit/Source_Rock_Sheet.png, Source_Coral_Sheet.png, Quest_Rock_Sheet.png and Quest_Coral_Sheet.png.
+
+LIMITS
+No Quest headset was available. Stereo appearance, temporal aliasing during physical head turns, controller hardware, physical sound localisation and on-device frame time are not verified. Desktop Play logs contain the known Unity Search indexing exception and unavailable OpenXR form factor, separately from the empty gameplay error log. The new APK build result is recorded alongside its artifact, not inferred from Editor tests.
+
+UPDATED BUILD
+../../Builds/QuestVR-2026-12-05-MovementFixes/quest.apk built successfully, Unity exit 0, ARM64 IL2CPP. Artifact/manifest checks passed and the bundled SDK apksigner verified APK Signature Scheme v2. Source/build input hashes still matched after packaging. See BuildSummary.txt alongside the APK. This replaces the earlier VisualFixes APK for the current movement changes.

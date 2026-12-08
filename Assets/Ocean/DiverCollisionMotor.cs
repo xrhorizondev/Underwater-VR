@@ -22,7 +22,7 @@ public class DiverCollisionMotor:MonoBehaviour {
  }
  void ConstrainWater(){float excess=head.position.y-maximumHeadHeight;if(excess<=0)return;controller.enabled=false;transform.position-=Vector3.up*excess;controller.enabled=true;}
  public void RefreshHeadComfort(){if(animalClearance)animalClearance.Refresh(0);}
- public Vector3 Move(Vector3 delta){if(!controller)Initialize();Physics.SyncTransforms();delta.y=Mathf.Min(delta.y,Mathf.Max(0,maximumHeadHeight-head.position.y));delta=animalClearance.LimitTravel(head.position,delta);Vector3 start=transform.position;controller.Move(delta);ConstrainWater();return transform.position-start;}
+ public Vector3 Move(Vector3 delta){using var metric=ReefWorkMetrics.Measure(ReefWorkMetrics.Work.Motor);if(!controller)Initialize();Physics.SyncTransforms();delta.y=Mathf.Min(delta.y,Mathf.Max(0,maximumHeadHeight-head.position.y));delta=animalClearance.LimitTravel(head.position,delta);Vector3 start=transform.position;controller.Move(delta);ConstrainWater();return transform.position-start;}
  public bool FaceHeading(Vector3 forward){
   if(!controller)Initialize();var current=Vector3.ProjectOnPlane(head.forward,Vector3.up);var desired=Vector3.ProjectOnPlane(forward,Vector3.up);
   if(current.sqrMagnitude<.01f||desired.sqrMagnitude<.01f)return false;

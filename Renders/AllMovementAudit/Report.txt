@@ -1,0 +1,57 @@
+All-animal movement / collision audit - 2026-12-05
+Current repaired scene and assets tested in isolated Unity 6000.4.5f1 project.
+No gameplay changes were applied during this audit. Source scene hash matches the isolated saved scene after all tests.
+
+VERDICT
+Movement is not completely clear. Basic navigation-body tests pass, but deeper live geometry/contact tests found scenery intersections, animal-to-animal collision-volume overlaps, and one intermittent long stop.
+
+COVERAGE
+309 movement roots monitored in actual desktop Editor Play mode: 227 schooling fish, 53 jellyfish, 27 featured animals, one octopus and one giant squid. Intentional moray rest and octopus rest periods were excluded from stuck classification.
+Eight long movement suites completed: 8 passed. All Unity audit invocations exited 0; the audit runners collect and report geometry findings rather than treating every contact as a process failure. Exit 0 is not an all-geometry-clear verdict.
+Source scene live check: 60s, 309 animals.
+Quest-converted scene live check: 60s, 309 animals.
+Quest-converted scene habitat visits: 64s, all eight destinations accepted. Repeated for another 64s with shader-deformed moon-jelly vertex checks and stall diagnostics.
+Quest conversion exercises the build-time geometry/material/LOD transformations in Editor Play mode. It does not emulate Android runtime culling or test the installed APK on hardware.
+
+FINDINGS
+1. Jellyfish meshes can enter reef rocks while their navigation sphere remains clear.
+   Verified animated skinned vertices for box/comb jellyfish, and reproduced the moon-jelly shader deformation on CPU for its mesh vertices. Vertex positions were tested against the flagged closed rock collider using top/bottom surface ray intersections; screenshots were captured in live Play mode.
+   Repeated habitat run: moon jelly near (-4.19,-27.02,170.97) had mesh vertices inside Porous reef outcrop with maximum vertical inside depth 0.429m. Comb jelly near (4.15,-30.10,96.93): up to 0.355m. Box jelly near (8,-30,165): up to 0.067m. These are vertical point-inside measurements, not minimum translation distances.
+   Basic ReefSphereBody.Clear tests still report clear. Navigation clearance therefore does not cover all animated/deformed jelly tissue and tentacles around rocks.
+   Evidence: FinalLive/HabitatTravelVerifiedMeshContacts.txt and HabitatTravel_Contact_*jelly_Porousreefoutcrop.png.
+
+2. Octopus arm geometry can intersect nearby limestone while crawling.
+   Verified skinned vertices inside Grounded gap limestone at root positions around (-2.93,-11.36,33.92). Repeated run measured up to 0.172m vertical inside depth; initial habitat run measured 0.207m. Navigation-body samples remained clear.
+   The underlying main seabed vertex tests passed at the sampled crawling poses. Initial overlap with the separate Octopus resting sand support collider was also measured, but that collider is not proof of visible sand penetration and is recorded separately in the evidence.
+   Evidence: FinalLive/HabitatTravelVerifiedMeshContacts.txt and HabitatTravel_Contact_Octopus_Groundedgaplimestone.png.
+
+3. Animal-to-animal collision volumes overlap.
+   Repeated habitat run recorded 30 position/contact records (not 30 distinct animal pairs). Moon-jelly pairs overlapped by up to about 0.57m in fitted collision-volume penetration tests. Moon/box jelly pairs also overlapped. Turtle/sergeant-major volume overlaps reached about 0.20m; some schooling-fish overlaps were also found.
+   These are fitted collision-volume tests. Exact visible mesh intersection was not independently measured for every animal pair, so oversized proxy volumes can contribute. This is still a separation/avoidance concern; jelly drift and cross-species paths do not consistently maintain separate fitted body volumes.
+   Evidence: FinalLive/HabitatTravelAnimalPairs.txt. Contacts were checked with Physics.ComputePenetration on different animals' fitted surfaces, excluding surfaces belonging to the same animal.
+
+4. Intermittent sergeant-major long stop.
+   First habitat-visiting run recorded one sergeant major stationary for 20.82051s. Start (-0.86,1.39,22.37), ending near (-0.54,1.76,23.13), around the Sunlit Reef arch. Body collision/floor samples remained clear. It travelled 9.56m during the overall run.
+   The repeat habitat run did not reproduce an over-eight-second stop, so this is an intermittent observation rather than a deterministic reproduction. No claim of a permanently stuck fish. Initial fixed-view source and Quest-converted runs also had no over-eight-second stops.
+   Evidence: InitialLive/HabitatTravelLive.txt, first animal row. Recheck: FinalLive/HabitatTravelLive.txt and empty HabitatTravelStallDetails.txt.
+
+PASSED MOVEMENT TESTS
+- Schooling: 227 fish, 14 schools, 60 simulated seconds, zero reef-body penetrations/backwards-motion samples; minimum travel 4.13m.
+- Dolphins: 600s each at 30/60/72Hz, route variation, pod separation and travel/stroke synchronization passed.
+- Manta and three stingrays: 360s each; no persistent four-second stalls or jumps. One stingray briefly paused 2.73s and recovered.
+- Jellyfish: all 53 (25 comb, 25 moon, 3 box), 600s each; no path stalls or navigation-body collision failures. Mesh/other-animal contact findings above still apply.
+- Squid: 600s, 171.68m travel, no stationary interval or full body/arm sweep failure.
+- Actual moray controller: rest animation, touch-triggered escape, sand support and recovery passed. Intentional resting was not counted as a stall.
+- Octopus: 30/72Hz crawling, planted-arm movement and main seabed tests passed; live limestone arm intersections remain.
+- Companion: turn/stop/resume/front-hover comfort regressions passed at 30/72Hz and 80ms steps.
+- All 309 roots: zero sampled blocked navigation bodies or below-floor navigation-body poses in all live passes. No gameplay exceptions captured. The known Unity Editor Search indexing exception appeared during editor startup and is outside gameplay code.
+- All eight habitat teleports accepted in both visiting runs.
+
+LIMITS
+Finite tests cannot prove every future route/interaction is clear. No physical Quest headset, controller tracking, hand contact session, Android runtime simulation-distance behaviour, headset stereo view or device FPS was tested. Near/far LOD selection was exercised by moving the actual viewer between habitats; temporary evidence cameras can display a LOD selected for the main viewer, so captures are supporting evidence alongside the vertex tests.
+
+EVIDENCE
+InitialLive: first simulations and live passes, including the intermittent 20.8s stop.
+FinalLive: repeated eight-habitat live pass and per-animal/contact measurements.
+FeaturedAndSchooling.txt, DolphinVariedRoutes_*.txt: detailed long simulation metrics.
+Tools: audit harnesses, outside Assets so they are not part of project compilation.

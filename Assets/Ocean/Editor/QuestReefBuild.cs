@@ -10,7 +10,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.XR.OpenXR;
 using UnityEngine.XR.OpenXR.Features.MetaQuestSupport;
 namespace Underwater.Editor {
-[BuildCallbackVersion(26)]
+[BuildCallbackVersion(32)]
 public class QuestReefBuild : IProcessSceneWithReport {
  public int callbackOrder=>100;
  public void OnProcessScene(Scene scene,BuildReport report){if(report!=null&&report.summary.platform==BuildTarget.Android)OptimizeScene();}
@@ -22,32 +22,16 @@ public class QuestReefBuild : IProcessSceneWithReport {
   PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android,ScriptingImplementation.IL2CPP);PlayerSettings.Android.targetArchitectures=AndroidArchitecture.ARM64;PlayerSettings.Android.minSdkVersion=AndroidSdkVersions.AndroidApiLevel32;PlayerSettings.Android.targetSdkVersion=AndroidSdkVersions.AndroidApiLevelAuto;
   PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android,false);PlayerSettings.SetGraphicsAPIs(BuildTarget.Android,new[]{GraphicsDeviceType.Vulkan});PlayerSettings.colorSpace=ColorSpace.Linear;
   var xr=OpenXRSettings.GetSettingsForBuildTargetGroup(BuildTargetGroup.Android);if(!xr)throw new Exception("Missing Android OpenXR settings");xr.renderMode=OpenXRSettings.RenderMode.SinglePassInstanced;var meta=xr.GetFeature<MetaQuestFeature>();if(!meta)throw new Exception("Missing Meta Quest feature");meta.enabled=true;EditorUtility.SetDirty(meta);EditorUtility.SetDirty(xr);
-  foreach(string guid in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/UnderwaterArt"})){string path=AssetDatabase.GUIDToAssetPath(guid);if(AssetImporter.GetAtPath(path) is TextureImporter imp){var platform=imp.GetPlatformTextureSettings("Android");platform.name="Android";platform.overridden=true;bool coral=path.Contains("Secale_scan")||path.Contains("LivingCoral_")||path.Contains("BrainCoral_");platform.maxTextureSize=coral?2048:1024;platform.format=coral?TextureImporterFormat.ASTC_4x4:TextureImporterFormat.ASTC_6x6;imp.SetPlatformTextureSettings(platform);imp.mipmapEnabled=true;imp.streamingMipmaps=!coral;imp.filterMode=FilterMode.Trilinear;imp.anisoLevel=4;imp.SaveAndReimport();}}
+  foreach(string guid in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/UnderwaterArt"})){string path=AssetDatabase.GUIDToAssetPath(guid);if(AssetImporter.GetAtPath(path) is TextureImporter imp){var platform=imp.GetPlatformTextureSettings("Android");platform.name="Android";platform.overridden=true;bool coral=path.Contains("Secale_scan")||path.Contains("LivingCoral_")||path.Contains("BrainCoral_");platform.maxTextureSize=coral||platform.format==TextureImporterFormat.ASTC_4x4?2048:1024;platform.format=coral||platform.format==TextureImporterFormat.ASTC_4x4?TextureImporterFormat.ASTC_4x4:TextureImporterFormat.ASTC_6x6;imp.SetPlatformTextureSettings(platform);imp.mipmapEnabled=true;imp.streamingMipmaps=!coral;imp.filterMode=FilterMode.Trilinear;imp.anisoLevel=Mathf.Max(4,imp.anisoLevel);imp.SaveAndReimport();}}
   AssetDatabase.SaveAssets();Debug.Log("QUEST_CONFIGURED ARM64 IL2CPP Vulkan multiview ASTC6x6");
  }
  internal static void OptimizeScene(){
   foreach(var optics in UnityEngine.Object.FindObjectsByType<ReefOptics>(FindObjectsSortMode.None))UnityEngine.Object.DestroyImmediate(optics);
   foreach(var camera in UnityEngine.Object.FindObjectsByType<Camera>(FindObjectsSortMode.None))camera.depthTextureMode=DepthTextureMode.None;
-  FishDistanceMesh.Install();
+  // Creature LODs are selected after mobile materials have been prepared.
   long before=Triangles();int colonies=0;
-  foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){
-   var lods=group.GetLODs();if(lods.Length<3)continue;
-   group.SetLODs(new[]{new LOD(.18f,lods[0].renderers),new LOD(.055f,lods[1].renderers),new LOD(.016f,lods[2].renderers)});group.fadeMode=LODFadeMode.None;group.RecalculateBounds();var coralLevels=group.GetLODs();var scale=group.transform.lossyScale;float visibleSize=group.size*Mathf.Max(Mathf.Abs(scale.x),Mathf.Abs(scale.y),Mathf.Abs(scale.z));coralLevels[2].screenRelativeTransitionHeight=Mathf.Min(.025f,visibleSize*.005f);group.SetLODs(coralLevels);colonies++;
-  }
-  var rockMeshes=new System.Collections.Generic.Dictionary<Mesh,Mesh>();
-  foreach(var filter in UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsSortMode.None)){
-   if(filter.name!="Porous reef outcrop"&&filter.name!="Eroded arch voussoir")continue;
-   // Baked visibility depends on the authored occluder silhouette.
-   if(GameObjectUtility.AreStaticEditorFlagsSet(filter.gameObject,StaticEditorFlags.OccluderStatic))continue;
-   var full=filter.sharedMesh;
-   if(!rockMeshes.TryGetValue(full,out var lighter)){
-    if(!int.TryParse(full.name.Replace("Limestone_",""),out int variant))variant=rockMeshes.Count;
-    var geometry=new ReefGeometry();
-    geometry.Ellipsoid(Vector3.zero,Vector3.one,16,24,.23f,variant+17);
-    lighter=geometry.Mesh(full.name+" Quest");rockMeshes.Add(full,lighter);
-   }
-   filter.sharedMesh=lighter;
-  }
+  colonies=UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None).Length;
+  // Preserve authored near rock geometry; scenery LODs own distance meshes.
   var distanceMeshes=new System.Collections.Generic.Dictionary<Mesh,Mesh>();
   long fullTriangles=0,distanceTriangles=0;
   foreach(var r in UnityEngine.Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None)){
@@ -76,7 +60,7 @@ public class QuestReefBuild : IProcessSceneWithReport {
    }   bool reefShadow=r.name.StartsWith("Porous reef")||r.name.StartsWith("Eroded arch")||r.name.StartsWith("Living coral |")||r.name.StartsWith("Coral_")||r.name.StartsWith("CoralLow_")||r.name.StartsWith("Rocks_")||r.name=="Reef foundation stone"||r.name=="Grounded gap limestone";
    for(var parent=r.transform;parent;parent=parent.parent)if(parent.name.StartsWith("Scanned ")||parent.name.Contains("weathered reef bed"))reefShadow=true;
    r.shadowCastingMode=reefShadow?ShadowCastingMode.On:ShadowCastingMode.Off;r.receiveShadows=true;
-   r.reflectionProbeUsage=ReflectionProbeUsage.Off;r.lightProbeUsage=LightProbeUsage.Off;
+   r.reflectionProbeUsage=ReefVisualQuality.IsFish(r)?ReflectionProbeUsage.Simple:ReflectionProbeUsage.Off;r.lightProbeUsage=LightProbeUsage.Off;
    foreach(var m in r.sharedMaterials)if(m)m.enableInstancing=true;
   }
   Debug.Log($"CORAL_DISTANCE_TRIANGLES full={fullTriangles} distant={distanceTriangles}");
@@ -102,8 +86,9 @@ public class QuestReefBuild : IProcessSceneWithReport {
    if(changed)renderer.sharedMaterials=materials;
   }
   Debug.Log("QUEST_MATERIALS_BAKED count="+mobileMaterials.Count);
+  ReefVisualQuality.ApplyFishMaterials(false);
   QuestShadowBudget.Apply();
-  foreach(var light in UnityEngine.Object.FindObjectsByType<Light>(FindObjectsSortMode.None)){light.shadows=light==RenderSettings.sun?LightShadows.Hard:LightShadows.None;if(light.type!=LightType.Directional)light.renderMode=LightRenderMode.ForceVertex;}
+  foreach(var light in UnityEngine.Object.FindObjectsByType<Light>(FindObjectsSortMode.None)){light.shadows=light==RenderSettings.sun?LightShadows.Soft:LightShadows.None;if(light.type!=LightType.Directional)light.renderMode=LightRenderMode.ForceVertex;}
   // The diver's nearby cloud is already seeded. Do not also fast-forward each
   // 22-second environmental emitter on load or its first visible head turn.
   foreach(var ps in UnityEngine.Object.FindObjectsByType<ParticleSystem>(FindObjectsSortMode.None)){var main=ps.main;main.prewarm=false;main.cullingMode=ParticleSystemCullingMode.Pause;main.maxParticles=Mathf.Min(main.maxParticles,45);var emission=ps.emission;emission.rateOverTime=2;}
@@ -111,7 +96,10 @@ public class QuestReefBuild : IProcessSceneWithReport {
   ReefClarityAudit.OptimizeGeometry();
   QuestSceneryBudget.Apply();
   SeagrassDistanceMesh.Install();
-  foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){ReefStableLod.ExtendViewingRange(group);if(!group.GetComponent<ReefStableLod>())group.gameObject.AddComponent<ReefStableLod>();}
+  // Scenery simplification can create new coincident faces across UV seams.
+  ReefClarityAudit.OptimizeGeometry();
+  foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){var stable=group.GetComponent<ReefStableLod>();if(!stable)stable=group.gameObject.AddComponent<ReefStableLod>();if(ReefStableLod.IsVegetation(group))stable.detailDistances=new Vector3(5.5f,13,75);else if(stable.boundedScenery)stable.detailDistances=new Vector3(6,18,95);ReefStableLod.ExtendViewingRange(group);}
+  QuestCoralDetail.Apply();FishDistanceMesh.Install();ReefLodReview.ApplyGroups();QuestCoralDetail.MarkRigidBatching();
   Debug.Log($"QUEST_SCENE_OPTIMIZED colonies={colonies} meshTrianglesAllLODsBefore={before} after={Triangles()}");
  }
  static long Triangles(){long count=0;foreach(var f in UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsSortMode.None))if(f.sharedMesh)for(int s=0;s<f.sharedMesh.subMeshCount;s++)count+=(long)f.sharedMesh.GetIndexCount(s)/3;return count;}
@@ -126,11 +114,13 @@ public class QuestReefBuild : IProcessSceneWithReport {
   foreach(bool left in new[]{true,false}){
    var hand=ScubaGlove.Create(camera.transform,left);
    var renderer=hand.GetComponentInChildren<SkinnedMeshRenderer>();
-   if(renderer.sharedMesh.blendShapeCount!=3||renderer.sharedMesh.vertexCount<1000)throw new Exception("Incomplete glove mesh");
+   if(renderer.sharedMesh.blendShapeCount!=48||renderer.sharedMesh.vertexCount<1000)throw new Exception("Incomplete glove mesh");
    hand.Animate(1,0,1);
-   if(renderer.GetBlendShapeWeight(0)!=100||renderer.GetBlendShapeWeight(1)!=0)throw new Exception("Trigger pose failed");
+   if(Mathf.Abs(renderer.GetBlendShapeWeight(0)-100)>.01f||Mathf.Abs(renderer.GetBlendShapeWeight(1)-16)>.01f)throw new Exception("Trigger pose failed");
    hand.Animate(0,1,1);
-   if(renderer.GetBlendShapeWeight(0)!=0||renderer.GetBlendShapeWeight(1)!=100)throw new Exception("Grip pose failed");
+   if(Mathf.Abs(renderer.GetBlendShapeWeight(0)-10)>.01f||Mathf.Abs(renderer.GetBlendShapeWeight(1)-100)>.01f)throw new Exception("Grip pose failed");
+   hand.Animate(0,0,1);
+   if(Mathf.Abs(renderer.GetBlendShapeWeight(0)-10)>.01f||Mathf.Abs(renderer.GetBlendShapeWeight(1)-16)>.01f)throw new Exception("Relaxed idle pose failed");
   }
   Debug.Log($"GLOVE_TRAVEL_CHECK two hands passed; clear habitat destinations={clear}/8");
  } public static void GrabCheck(){
@@ -155,19 +145,3 @@ public class QuestReefBuild : IProcessSceneWithReport {
  public static void Build(){Configure();Directory.CreateDirectory("Builds/Quest3");var report=BuildPipeline.BuildPlayer(new[]{"Assets/Scenes/Underwater_Realistic.unity"},"Builds/Quest3/Underwater-Quest3.apk",BuildTarget.Android,Environment.GetEnvironmentVariable("REEF_CLEAN_BUILD")=="1"?BuildOptions.CleanBuildCache:BuildOptions.None);if(report.summary.result!=BuildResult.Succeeded)throw new Exception("Quest build failed: "+report.summary.result);Debug.Log("QUEST_BUILD_SUCCESS bytes="+report.summary.totalSize);}
 }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

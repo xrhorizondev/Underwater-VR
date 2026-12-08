@@ -1,0 +1,1 @@
+600-second 72 Hz patrol: route changes=26,18,25; distance=888.6468,888.6421,888.6452; max stop=0; max turn degrees/s=18.89586; min pod gap=4.422817

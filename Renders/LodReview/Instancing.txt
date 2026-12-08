@@ -1,0 +1,1 @@
+PASS actual GPU-instanced draw, same shared mesh/material. Identical-phase silhouette difference=0 pixels; independent-phase difference=585 pixels. Swim properties remain independent within one instanced draw.

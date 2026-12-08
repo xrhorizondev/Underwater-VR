@@ -1,0 +1,173 @@
+REPAIRED missing LOD references Prepared animated model retained renderers=0
+TEXTURE Assets/UnderwaterArt/BlenderSquid/SquidFin.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/BlenderSquid/SquidSkin.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/BottlenoseDolphin/dolphin_diffuse_009.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/BottlenoseDolphin/dolphin_normal_007.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/CombJellyComparison/Tissue.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/GameplayLionfish/Albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/GameplayLionfish/Normal.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/HabitatExpansion/Ship/Albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/ImportedBoxJelly/textures/Bell.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/ImportedBoxJelly/textures/Tentacles.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/PreparedMarine/LoggerheadTurtle/textures/LoggerheadTurtle_albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/PreparedMarine/LoggerheadTurtle/textures/LoggerheadTurtle_normal.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/PreparedMarine/MantaRay/textures/MantaRay_albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/PreparedMarine/MantaRay/textures/MantaRay_normal.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/PreparedMarine/Octopus/textures/Octopus_BaseColor.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Scans/Secale_scan.png mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/SuppliedReview/Anchor/Albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/SuppliedSharkDolphin/Shark/textures/Shark_Skin.jpeg mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/BrainCoral_albedo.png mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/BrainCoral_normal.png mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_arm_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_diff_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_nor_gl_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_ao_2k.jpg mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_diff_2k.jpg mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_nor_gl_2k.jpg mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_ao_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_diff_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_nor_gl_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/FishScan_albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/FishScan_normal.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/LivingCoral_albedo.png mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/LivingCoral_normal.png mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/TripoMoray/BaseColor.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/TripoMoray/Normal.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/TripoMoray/ORM.png mip=True filter=Trilinear aniso=4
+PASS material shader compilation=54 LOD references=759
+CAPTURE Source_Rock_1_3m.png habitat=Sunlit Reef target=Porous reef outcrop actualDistance=3.19085 focus=(-4.53, -3.56, 1.95)
+CAPTURE Source_Rock_1_9m.png habitat=Sunlit Reef target=Porous reef outcrop actualDistance=8.999999 focus=(-4.53, -3.56, 1.95)
+CAPTURE Source_Rock_1_22m.png habitat=Sunlit Reef target=Porous reef outcrop actualDistance=22 focus=(-4.53, -3.56, 1.95)
+CAPTURE Source_Rock_2_3m.png habitat=Rocky Ledge target=Grounded gap limestone actualDistance=3.201586 focus=(2.64, -11.47, 32.64)
+CAPTURE Source_Rock_2_9m.png habitat=Rocky Ledge target=Grounded gap limestone actualDistance=16.4905 focus=(2.64, -11.47, 32.64)
+CAPTURE Source_Rock_2_22m.png habitat=Rocky Ledge target=Grounded gap limestone actualDistance=23.49253 focus=(2.64, -11.47, 32.64)
+CAPTURE Source_Rock_3_3m.png habitat=The Wreck target=Broken hull plank actualDistance=2.999999 focus=(-3.89, -19.06, 65.00)
+CAPTURE Source_Rock_3_9m.png habitat=The Wreck target=Broken hull plank actualDistance=9.000005 focus=(-3.89, -19.06, 65.00)
+CAPTURE Source_Rock_3_22m.png habitat=The Wreck target=Broken hull plank actualDistance=22.20341 focus=(-3.89, -19.06, 65.00)
+CAPTURE Source_Rock_4_3m.png habitat=Twilight Drift target=Porous reef outcrop actualDistance=3.636071 focus=(4.98, -32.53, 96.01)
+CAPTURE Source_Rock_4_9m.png habitat=Twilight Drift target=Porous reef outcrop actualDistance=9.407434 focus=(4.98, -32.53, 96.01)
+CAPTURE Source_Rock_4_22m.png habitat=Twilight Drift target=Porous reef outcrop actualDistance=24.03998 focus=(4.98, -32.53, 96.01)
+CAPTURE Source_Rock_5_3m.png habitat=The Trench target=Grounded gap limestone actualDistance=3.181979 focus=(7.72, -51.00, 129.50)
+CAPTURE Source_Rock_5_9m.png habitat=The Trench target=Grounded gap limestone actualDistance=10.63038 focus=(7.72, -51.00, 129.50)
+CAPTURE Source_Rock_5_22m.png habitat=The Trench target=Grounded gap limestone actualDistance=27.48067 focus=(7.72, -51.00, 129.50)
+CAPTURE Source_Rock_6_3m.png habitat=Jellyfish Drift target=Porous reef outcrop actualDistance=3.000003 focus=(-7.44, -33.37, 157.44)
+CAPTURE Source_Rock_6_9m.png habitat=Jellyfish Drift target=Porous reef outcrop actualDistance=8.999994 focus=(-7.44, -33.37, 157.44)
+CAPTURE Source_Rock_6_22m.png habitat=Jellyfish Drift target=Porous reef outcrop actualDistance=21.99999 focus=(-7.44, -33.37, 157.44)
+CAPTURE Source_Rock_7_3m.png habitat=Open Water Drift target=Porous reef outcrop actualDistance=3.000003 focus=(5.13, -18.58, 190.51)
+CAPTURE Source_Rock_7_9m.png habitat=Open Water Drift target=Porous reef outcrop actualDistance=9.046898 focus=(5.13, -18.58, 190.51)
+CAPTURE Source_Rock_7_22m.png habitat=Open Water Drift target=Porous reef outcrop actualDistance=22.00001 focus=(5.13, -18.58, 190.51)
+CAPTURE Source_Rock_8_3m.png habitat=Wreck & Rays target=Broken hull plank actualDistance=3.000003 focus=(-3.89, -8.05, 225.00)
+CAPTURE Source_Rock_8_9m.png habitat=Wreck & Rays target=Broken hull plank actualDistance=8.999994 focus=(-3.89, -8.05, 225.00)
+CAPTURE Source_Rock_8_22m.png habitat=Wreck & Rays target=Broken hull plank actualDistance=22.00001 focus=(-3.89, -8.05, 225.00)
+CAPTURE Source_Coral_1_3m.png habitat=Sunlit Reef target=Living coral | 1 actualDistance=3.540651 focus=(2.87, -2.28, -2.19)
+CAPTURE Source_Coral_1_9m.png habitat=Sunlit Reef target=Living coral | 1 actualDistance=8.999999 focus=(2.87, -2.28, -2.19)
+CAPTURE Source_Coral_1_22m.png habitat=Sunlit Reef target=Living coral | 1 actualDistance=22 focus=(2.87, -2.28, -2.19)
+CAPTURE Source_Coral_2_3m.png habitat=Rocky Ledge target=Secale_LOD0 actualDistance=17.05099 focus=(-0.44, -10.71, 25.77)
+CAPTURE Source_Coral_2_9m.png habitat=Rocky Ledge target=Secale_LOD0 actualDistance=9.591919 focus=(-0.44, -10.71, 25.77)
+CAPTURE Source_Coral_2_22m.png habitat=Rocky Ledge target=Secale_LOD0 actualDistance=22.83152 focus=(-0.44, -10.71, 25.77)
+CAPTURE Source_Coral_3_3m.png habitat=The Wreck target=Living coral | 2 actualDistance=2.999999 focus=(-4.16, -18.38, 62.43)
+CAPTURE Source_Coral_3_9m.png habitat=The Wreck target=Living coral | 2 actualDistance=9.000001 focus=(-4.16, -18.38, 62.43)
+CAPTURE Source_Coral_3_22m.png habitat=The Wreck target=Living coral | 2 actualDistance=22.26035 focus=(-4.16, -18.38, 62.43)
+CAPTURE Source_Coral_4_3m.png habitat=Twilight Drift target=Secale_LOD2 actualDistance=4.585019 focus=(9.00, -29.24, 86.00)
+CAPTURE Source_Coral_4_9m.png habitat=Twilight Drift target=Secale_LOD2 actualDistance=11.12165 focus=(9.00, -29.24, 86.00)
+CAPTURE Source_Coral_4_22m.png habitat=Twilight Drift target=Secale_LOD2 actualDistance=26.32412 focus=(9.00, -29.24, 86.00)
+NO LOCAL CORAL The Trench; habitat overview captured instead
+CAPTURE Source_Coral_5_3m.png habitat=The Trench target=habitat overview actualDistance=3.000003 focus=(0.00, -48.00, 128.00)
+CAPTURE Source_Coral_5_9m.png habitat=The Trench target=habitat overview actualDistance=9.000001 focus=(0.00, -48.00, 128.00)
+CAPTURE Source_Coral_5_22m.png habitat=The Trench target=habitat overview actualDistance=23.98142 focus=(0.00, -48.00, 128.00)
+CAPTURE Source_Coral_6_3m.png habitat=Jellyfish Drift target=Secale_LOD2 actualDistance=3.000003 focus=(-6.99, -23.50, 178.00)
+CAPTURE Source_Coral_6_9m.png habitat=Jellyfish Drift target=Secale_LOD2 actualDistance=8.999994 focus=(-6.99, -23.50, 178.00)
+CAPTURE Source_Coral_6_22m.png habitat=Jellyfish Drift target=Secale_LOD2 actualDistance=21.99999 focus=(-6.99, -23.50, 178.00)
+CAPTURE Source_Coral_7_3m.png habitat=Open Water Drift target=Secale_LOD1 actualDistance=3.304573 focus=(7.00, -17.50, 186.00)
+CAPTURE Source_Coral_7_9m.png habitat=Open Water Drift target=Secale_LOD1 actualDistance=8.999994 focus=(7.00, -17.50, 186.00)
+CAPTURE Source_Coral_7_22m.png habitat=Open Water Drift target=Secale_LOD1 actualDistance=22.00001 focus=(7.00, -17.50, 186.00)
+CAPTURE Source_Coral_8_3m.png habitat=Wreck & Rays target=Living coral | 3 actualDistance=3.000003 focus=(-3.88, -8.61, 225.29)
+CAPTURE Source_Coral_8_9m.png habitat=Wreck & Rays target=Living coral | 3 actualDistance=8.999994 focus=(-3.88, -8.61, 225.29)
+CAPTURE Source_Coral_8_22m.png habitat=Wreck & Rays target=Living coral | 3 actualDistance=22.00001 focus=(-3.88, -8.61, 225.29)
+TEXTURE Assets/UnderwaterArt/BlenderSquid/SquidFin.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/BlenderSquid/SquidSkin.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/BottlenoseDolphin/dolphin_diffuse_009.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/BottlenoseDolphin/dolphin_normal_007.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/CombJellyComparison/Tissue.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/GameplayLionfish/Albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/GameplayLionfish/Normal.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/HabitatExpansion/Ship/Albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/ImportedBoxJelly/textures/Bell.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/ImportedBoxJelly/textures/Tentacles.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/PreparedMarine/LoggerheadTurtle/textures/LoggerheadTurtle_albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/PreparedMarine/LoggerheadTurtle/textures/LoggerheadTurtle_normal.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/PreparedMarine/MantaRay/textures/MantaRay_albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/PreparedMarine/MantaRay/textures/MantaRay_normal.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/PreparedMarine/Octopus/textures/Octopus_BaseColor.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Scans/Secale_scan.png mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/SuppliedReview/Anchor/Albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/SuppliedSharkDolphin/Shark/textures/Shark_Skin.jpeg mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/BrainCoral_albedo.png mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/BrainCoral_normal.png mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_arm_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_diff_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_nor_gl_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_ao_2k.jpg mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_diff_2k.jpg mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_nor_gl_2k.jpg mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_ao_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_diff_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_nor_gl_2k.jpg mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/FishScan_albedo.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/FishScan_normal.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/Textures/LivingCoral_albedo.png mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/Textures/LivingCoral_normal.png mip=True filter=Trilinear aniso=8
+TEXTURE Assets/UnderwaterArt/TripoMoray/BaseColor.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/TripoMoray/Normal.png mip=True filter=Trilinear aniso=4
+TEXTURE Assets/UnderwaterArt/TripoMoray/ORM.png mip=True filter=Trilinear aniso=4
+PASS material shader compilation=57 LOD references=2256
+CAPTURE Quest_Rock_1_3m.png habitat=Sunlit Reef target=Quest shadow silhouette actualDistance=3.19085 focus=(-4.53, -3.56, 1.95)
+CAPTURE Quest_Rock_1_9m.png habitat=Sunlit Reef target=Quest shadow silhouette actualDistance=8.999999 focus=(-4.53, -3.56, 1.95)
+CAPTURE Quest_Rock_1_22m.png habitat=Sunlit Reef target=Quest shadow silhouette actualDistance=22 focus=(-4.53, -3.56, 1.95)
+CAPTURE Quest_Rock_2_3m.png habitat=Rocky Ledge target=Quest shadow silhouette actualDistance=3.201586 focus=(2.64, -11.47, 32.64)
+CAPTURE Quest_Rock_2_9m.png habitat=Rocky Ledge target=Quest shadow silhouette actualDistance=16.4905 focus=(2.64, -11.47, 32.64)
+CAPTURE Quest_Rock_2_22m.png habitat=Rocky Ledge target=Quest shadow silhouette actualDistance=23.49253 focus=(2.64, -11.47, 32.64)
+CAPTURE Quest_Rock_3_3m.png habitat=The Wreck target=Broken hull plank actualDistance=2.999999 focus=(-3.89, -19.06, 65.00)
+CAPTURE Quest_Rock_3_9m.png habitat=The Wreck target=Broken hull plank actualDistance=9.000005 focus=(-3.89, -19.06, 65.00)
+CAPTURE Quest_Rock_3_22m.png habitat=The Wreck target=Broken hull plank actualDistance=22.20341 focus=(-3.89, -19.06, 65.00)
+CAPTURE Quest_Rock_4_3m.png habitat=Twilight Drift target=Quest scenery detail 2 actualDistance=3.636071 focus=(4.98, -32.53, 96.01)
+CAPTURE Quest_Rock_4_9m.png habitat=Twilight Drift target=Quest scenery detail 2 actualDistance=9.407434 focus=(4.98, -32.53, 96.01)
+CAPTURE Quest_Rock_4_22m.png habitat=Twilight Drift target=Quest scenery detail 2 actualDistance=24.03998 focus=(4.98, -32.53, 96.01)
+CAPTURE Quest_Rock_5_3m.png habitat=The Trench target=Grounded gap limestone actualDistance=3.181979 focus=(7.72, -51.00, 129.50)
+CAPTURE Quest_Rock_5_9m.png habitat=The Trench target=Grounded gap limestone actualDistance=10.63038 focus=(7.72, -51.00, 129.50)
+CAPTURE Quest_Rock_5_22m.png habitat=The Trench target=Grounded gap limestone actualDistance=27.48067 focus=(7.72, -51.00, 129.50)
+CAPTURE Quest_Rock_6_3m.png habitat=Jellyfish Drift target=Porous reef outcrop actualDistance=3.000003 focus=(-7.44, -33.37, 157.44)
+CAPTURE Quest_Rock_6_9m.png habitat=Jellyfish Drift target=Porous reef outcrop actualDistance=8.999994 focus=(-7.44, -33.37, 157.44)
+CAPTURE Quest_Rock_6_22m.png habitat=Jellyfish Drift target=Porous reef outcrop actualDistance=21.99999 focus=(-7.44, -33.37, 157.44)
+CAPTURE Quest_Rock_7_3m.png habitat=Open Water Drift target=Quest scenery detail 2 actualDistance=3.000003 focus=(5.13, -18.58, 190.51)
+CAPTURE Quest_Rock_7_9m.png habitat=Open Water Drift target=Quest scenery detail 2 actualDistance=9.046898 focus=(5.13, -18.58, 190.51)
+CAPTURE Quest_Rock_7_22m.png habitat=Open Water Drift target=Quest scenery detail 2 actualDistance=22.00001 focus=(5.13, -18.58, 190.51)
+CAPTURE Quest_Rock_8_3m.png habitat=Wreck & Rays target=Broken hull plank actualDistance=3.000003 focus=(-3.89, -8.05, 225.00)
+CAPTURE Quest_Rock_8_9m.png habitat=Wreck & Rays target=Broken hull plank actualDistance=8.999994 focus=(-3.89, -8.05, 225.00)
+CAPTURE Quest_Rock_8_22m.png habitat=Wreck & Rays target=Broken hull plank actualDistance=22.00001 focus=(-3.89, -8.05, 225.00)
+CAPTURE Quest_Coral_1_3m.png habitat=Sunlit Reef target=Distant colony actualDistance=3.540651 focus=(2.87, -2.28, -2.19)
+CAPTURE Quest_Coral_1_9m.png habitat=Sunlit Reef target=Distant colony actualDistance=8.999999 focus=(2.87, -2.28, -2.19)
+CAPTURE Quest_Coral_1_22m.png habitat=Sunlit Reef target=Distant colony actualDistance=22 focus=(2.87, -2.28, -2.19)
+CAPTURE Quest_Coral_2_3m.png habitat=Rocky Ledge target=Quest shadow silhouette actualDistance=17.05099 focus=(-0.44, -10.71, 25.77)
+CAPTURE Quest_Coral_2_9m.png habitat=Rocky Ledge target=Quest shadow silhouette actualDistance=9.591919 focus=(-0.44, -10.71, 25.77)
+CAPTURE Quest_Coral_2_22m.png habitat=Rocky Ledge target=Quest shadow silhouette actualDistance=22.83152 focus=(-0.44, -10.71, 25.77)
+CAPTURE Quest_Coral_3_3m.png habitat=The Wreck target=Living coral | 2 actualDistance=2.999999 focus=(-4.16, -18.38, 62.43)
+CAPTURE Quest_Coral_3_9m.png habitat=The Wreck target=Living coral | 2 actualDistance=9.000001 focus=(-4.16, -18.38, 62.43)
+CAPTURE Quest_Coral_3_22m.png habitat=The Wreck target=Living coral | 2 actualDistance=22.26035 focus=(-4.16, -18.38, 62.43)
+CAPTURE Quest_Coral_4_3m.png habitat=Twilight Drift target=Quest far coral silhouette actualDistance=4.585019 focus=(9.00, -29.24, 86.00)
+CAPTURE Quest_Coral_4_9m.png habitat=Twilight Drift target=Quest far coral silhouette actualDistance=11.12165 focus=(9.00, -29.24, 86.00)
+CAPTURE Quest_Coral_4_22m.png habitat=Twilight Drift target=Quest far coral silhouette actualDistance=26.32412 focus=(9.00, -29.24, 86.00)
+NO LOCAL CORAL The Trench; habitat overview captured instead
+CAPTURE Quest_Coral_5_3m.png habitat=The Trench target=habitat overview actualDistance=3.000003 focus=(0.00, -48.00, 128.00)
+CAPTURE Quest_Coral_5_9m.png habitat=The Trench target=habitat overview actualDistance=9.000001 focus=(0.00, -48.00, 128.00)
+CAPTURE Quest_Coral_5_22m.png habitat=The Trench target=habitat overview actualDistance=23.98142 focus=(0.00, -48.00, 128.00)
+CAPTURE Quest_Coral_6_3m.png habitat=Jellyfish Drift target=Secale_LOD2 actualDistance=3.000003 focus=(-6.99, -23.50, 178.00)
+CAPTURE Quest_Coral_6_9m.png habitat=Jellyfish Drift target=Secale_LOD2 actualDistance=8.999994 focus=(-6.99, -23.50, 178.00)
+CAPTURE Quest_Coral_6_22m.png habitat=Jellyfish Drift target=Secale_LOD2 actualDistance=21.99999 focus=(-6.99, -23.50, 178.00)
+CAPTURE Quest_Coral_7_3m.png habitat=Open Water Drift target=Secale_LOD1 actualDistance=3.304573 focus=(7.00, -17.50, 186.00)
+CAPTURE Quest_Coral_7_9m.png habitat=Open Water Drift target=Secale_LOD1 actualDistance=8.999994 focus=(7.00, -17.50, 186.00)
+CAPTURE Quest_Coral_7_22m.png habitat=Open Water Drift target=Secale_LOD1 actualDistance=22.00001 focus=(7.00, -17.50, 186.00)
+CAPTURE Quest_Coral_8_3m.png habitat=Wreck & Rays target=Quest shadow silhouette actualDistance=3.000003 focus=(-3.88, -8.61, 225.29)
+CAPTURE Quest_Coral_8_9m.png habitat=Wreck & Rays target=Quest shadow silhouette actualDistance=8.999994 focus=(-3.88, -8.61, 225.29)
+CAPTURE Quest_Coral_8_22m.png habitat=Wreck & Rays target=Quest shadow silhouette actualDistance=22.00001 focus=(-3.88, -8.61, 225.29)

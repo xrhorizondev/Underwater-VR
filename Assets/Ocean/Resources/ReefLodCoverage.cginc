@@ -1,11 +1,24 @@
-// Complementary four-sample masks retain opaque depth writes during a LOD blend.
-// The small spatial offset gives sixteen coverage levels without animated noise.
-uint ReefPositiveMask(float coverage,float2 pixel){
- uint2 p=(uint2)pixel;
- float threshold=(((p.x&1u)*2u+(p.y&1u))+.5f)*.25f;
- float samples=saturate(coverage)*4;
- uint count=(uint)floor(samples)+(frac(samples)>threshold?1u:0u);
- uint mask=(1u<<count)-1u;
- uint shift=(p.x^p.y)&3u;return ((mask<<shift)|(mask>>(4u-shift)))&15u;
+// Complementary coverage for the actual eye-target MSAA sample count.
+// No animated noise; the small fixed pattern supplies sub-sample fade steps.
+float _ReefMsaaSamples;
+uint ReefSampleCount(){
+#if defined(REEF_MSAA_8)
+ return 8u;
+#elif defined(REEF_MSAA_2)
+ return 2u;
+#elif defined(REEF_MSAA_1)
+ return 1u;
+#else
+ return 4u;
+#endif
 }
-uint ReefLodMask(float fade,float2 pixel){uint mask=ReefPositiveMask(abs(fade),pixel);return fade>0?mask:(15u^mask);}
+uint ReefFullMask(){return (1u<<ReefSampleCount())-1u;}
+uint ReefPositiveMask(float coverage,float2 pixel){
+ uint samples=ReefSampleCount();uint2 p=(uint2)pixel;
+ float threshold=(((p.x&1u)*2u+(p.y&1u))+.5f)*.25f;
+ float amount=saturate(coverage)*samples;
+ uint count=(uint)floor(amount)+(frac(amount)>threshold?1u:0u);
+ uint mask=(1u<<count)-1u,shift=(p.x^p.y)&(samples-1u);
+ return ((mask<<shift)|(mask>>(samples-shift)))&ReefFullMask();
+}
+uint ReefLodMask(float fade,float2 pixel){uint mask=ReefPositiveMask(abs(fade),pixel);return fade>0?mask:(ReefFullMask()^mask);}

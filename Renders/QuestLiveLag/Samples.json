@@ -1,0 +1,738 @@
+[
+  {
+    "fps": 17.0,
+    "target": 72.0,
+    "period": 97.0,
+    "stale": 55.0,
+    "appMs": 47.58,
+    "combinedMs": 67.5
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 94.0,
+    "stale": 61.0,
+    "appMs": 46.28,
+    "combinedMs": 69.9
+  },
+  {
+    "fps": 17.0,
+    "target": 72.0,
+    "period": 100.0,
+    "stale": 57.0,
+    "appMs": 55.01,
+    "combinedMs": 78.3
+  },
+  {
+    "fps": 15.0,
+    "target": 72.0,
+    "period": 107.0,
+    "stale": 59.0,
+    "appMs": 44.54,
+    "combinedMs": 71.23
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 95.0,
+    "stale": 57.0,
+    "appMs": 43.9,
+    "combinedMs": 60.49
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 86.0,
+    "stale": 53.0,
+    "appMs": 45.8,
+    "combinedMs": 58.86
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 85.0,
+    "stale": 54.0,
+    "appMs": 31.34,
+    "combinedMs": 55.86
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 75.0,
+    "stale": 57.0,
+    "appMs": 46.95,
+    "combinedMs": 65.37
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 89.0,
+    "stale": 56.0,
+    "appMs": 46.17,
+    "combinedMs": 66.46
+  },
+  {
+    "fps": 17.0,
+    "target": 72.0,
+    "period": 88.0,
+    "stale": 55.0,
+    "appMs": 39.26,
+    "combinedMs": 54.45
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 84.0,
+    "stale": 61.0,
+    "appMs": 40.18,
+    "combinedMs": 62.21
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 84.0,
+    "stale": 54.0,
+    "appMs": 45.67,
+    "combinedMs": 55.89
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 84.0,
+    "stale": 56.0,
+    "appMs": 45.74,
+    "combinedMs": 61.81
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 85.0,
+    "stale": 55.0,
+    "appMs": 44.57,
+    "combinedMs": 63.89
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 84.0,
+    "stale": 54.0,
+    "appMs": 41.63,
+    "combinedMs": 57.64
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 81.0,
+    "stale": 54.0,
+    "appMs": 46.09,
+    "combinedMs": 58.41
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 85.0,
+    "stale": 55.0,
+    "appMs": 44.85,
+    "combinedMs": 62.98
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 87.0,
+    "stale": 55.0,
+    "appMs": 44.3,
+    "combinedMs": 62.25
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 85.0,
+    "stale": 56.0,
+    "appMs": 36.55,
+    "combinedMs": 48.98
+  },
+  {
+    "fps": 21.0,
+    "target": 72.0,
+    "period": 73.0,
+    "stale": 52.0,
+    "appMs": 42.48,
+    "combinedMs": 47.17
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 80.0,
+    "stale": 54.0,
+    "appMs": 44.02,
+    "combinedMs": 60.49
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 83.0,
+    "stale": 55.0,
+    "appMs": 40.0,
+    "combinedMs": 57.78
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 82.0,
+    "stale": 54.0,
+    "appMs": 39.23,
+    "combinedMs": 53.62
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 80.0,
+    "stale": 54.0,
+    "appMs": 40.4,
+    "combinedMs": 55.34
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 78.0,
+    "stale": 53.0,
+    "appMs": 35.99,
+    "combinedMs": 50.96
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 72.0,
+    "stale": 53.0,
+    "appMs": 32.17,
+    "combinedMs": 45.48
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 71.0,
+    "stale": 54.0,
+    "appMs": 33.64,
+    "combinedMs": 48.38
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 73.0,
+    "stale": 54.0,
+    "appMs": 42.78,
+    "combinedMs": 56.05
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 84.0,
+    "stale": 56.0,
+    "appMs": 42.29,
+    "combinedMs": 59.36
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 81.0,
+    "stale": 55.0,
+    "appMs": 38.86,
+    "combinedMs": 53.97
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 77.0,
+    "stale": 54.0,
+    "appMs": 39.4,
+    "combinedMs": 54.23
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 76.0,
+    "stale": 55.0,
+    "appMs": 34.28,
+    "combinedMs": 46.55
+  },
+  {
+    "fps": 17.0,
+    "target": 72.0,
+    "period": 71.0,
+    "stale": 56.0,
+    "appMs": 33.32,
+    "combinedMs": 45.46
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 71.0,
+    "stale": 57.0,
+    "appMs": 32.51,
+    "combinedMs": 45.46
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 71.0,
+    "stale": 55.0,
+    "appMs": 32.16,
+    "combinedMs": 45.46
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 70.0,
+    "stale": 57.0,
+    "appMs": 30.4,
+    "combinedMs": 44.28
+  },
+  {
+    "fps": 17.0,
+    "target": 72.0,
+    "period": 71.0,
+    "stale": 56.0,
+    "appMs": 29.64,
+    "combinedMs": 44.09
+  },
+  {
+    "fps": 17.0,
+    "target": 72.0,
+    "period": 70.0,
+    "stale": 55.0,
+    "appMs": 31.48,
+    "combinedMs": 44.59
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 67.0,
+    "stale": 57.0,
+    "appMs": 31.12,
+    "combinedMs": 41.33
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 66.0,
+    "stale": 55.0,
+    "appMs": 30.82,
+    "combinedMs": 38.92
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 66.0,
+    "stale": 56.0,
+    "appMs": 27.88,
+    "combinedMs": 41.36
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 65.0,
+    "stale": 54.0,
+    "appMs": 28.24,
+    "combinedMs": 39.28
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 65.0,
+    "stale": 55.0,
+    "appMs": 27.85,
+    "combinedMs": 39.08
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 64.0,
+    "stale": 55.0,
+    "appMs": 27.68,
+    "combinedMs": 38.76
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 64.0,
+    "stale": 55.0,
+    "appMs": 27.69,
+    "combinedMs": 39.85
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 63.0,
+    "stale": 56.0,
+    "appMs": 27.82,
+    "combinedMs": 40.93
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 62.0,
+    "stale": 56.0,
+    "appMs": 28.09,
+    "combinedMs": 39.89
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 63.0,
+    "stale": 56.0,
+    "appMs": 27.79,
+    "combinedMs": 39.87
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 64.0,
+    "stale": 55.0,
+    "appMs": 27.68,
+    "combinedMs": 39.17
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 64.0,
+    "stale": 56.0,
+    "appMs": 27.95,
+    "combinedMs": 39.48
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 63.0,
+    "stale": 56.0,
+    "appMs": 27.77,
+    "combinedMs": 38.77
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 64.0,
+    "stale": 55.0,
+    "appMs": 27.79,
+    "combinedMs": 39.85
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 64.0,
+    "stale": 55.0,
+    "appMs": 27.93,
+    "combinedMs": 39.25
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 65.0,
+    "stale": 58.0,
+    "appMs": 27.93,
+    "combinedMs": 39.53
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 63.0,
+    "stale": 56.0,
+    "appMs": 28.65,
+    "combinedMs": 40.36
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 66.0,
+    "stale": 55.0,
+    "appMs": 29.82,
+    "combinedMs": 41.09
+  },
+  {
+    "fps": 18.0,
+    "target": 72.0,
+    "period": 65.0,
+    "stale": 56.0,
+    "appMs": 28.58,
+    "combinedMs": 40.6
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 66.0,
+    "stale": 55.0,
+    "appMs": 27.5,
+    "combinedMs": 39.18
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 64.0,
+    "stale": 54.0,
+    "appMs": 28.59,
+    "combinedMs": 39.45
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 65.0,
+    "stale": 55.0,
+    "appMs": 28.45,
+    "combinedMs": 39.43
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 64.0,
+    "stale": 54.0,
+    "appMs": 28.2,
+    "combinedMs": 38.9
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 64.0,
+    "stale": 55.0,
+    "appMs": 28.92,
+    "combinedMs": 40.39
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 66.0,
+    "stale": 57.0,
+    "appMs": 30.05,
+    "combinedMs": 42.47
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 66.0,
+    "stale": 55.0,
+    "appMs": 29.02,
+    "combinedMs": 39.87
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 66.0,
+    "stale": 54.0,
+    "appMs": 29.31,
+    "combinedMs": 41.33
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 66.0,
+    "stale": 55.0,
+    "appMs": 28.92,
+    "combinedMs": 38.59
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 68.0,
+    "stale": 55.0,
+    "appMs": 36.28,
+    "combinedMs": 45.65
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 68.0,
+    "stale": 54.0,
+    "appMs": 37.37,
+    "combinedMs": 45.65
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 72.0,
+    "stale": 54.0,
+    "appMs": 35.37,
+    "combinedMs": 46.75
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 69.0,
+    "stale": 53.0,
+    "appMs": 31.99,
+    "combinedMs": 43.85
+  },
+  {
+    "fps": 19.0,
+    "target": 72.0,
+    "period": 65.0,
+    "stale": 53.0,
+    "appMs": 29.22,
+    "combinedMs": 39.86
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 63.0,
+    "stale": 53.0,
+    "appMs": 26.09,
+    "combinedMs": 36.59
+  },
+  {
+    "fps": 23.0,
+    "target": 72.0,
+    "period": 60.0,
+    "stale": 51.0,
+    "appMs": 32.87,
+    "combinedMs": 34.39
+  },
+  {
+    "fps": 21.0,
+    "target": 72.0,
+    "period": 63.0,
+    "stale": 56.0,
+    "appMs": 28.86,
+    "combinedMs": 43.16
+  },
+  {
+    "fps": 22.0,
+    "target": 72.0,
+    "period": 66.0,
+    "stale": 52.0,
+    "appMs": 32.28,
+    "combinedMs": 41.89
+  },
+  {
+    "fps": 22.0,
+    "target": 72.0,
+    "period": 66.0,
+    "stale": 51.0,
+    "appMs": 34.48,
+    "combinedMs": 43.73
+  },
+  {
+    "fps": 21.0,
+    "target": 72.0,
+    "period": 70.0,
+    "stale": 55.0,
+    "appMs": 36.99,
+    "combinedMs": 46.61
+  },
+  {
+    "fps": 21.0,
+    "target": 72.0,
+    "period": 73.0,
+    "stale": 52.0,
+    "appMs": 38.51,
+    "combinedMs": 50.05
+  },
+  {
+    "fps": 21.0,
+    "target": 72.0,
+    "period": 77.0,
+    "stale": 54.0,
+    "appMs": 40.14,
+    "combinedMs": 52.77
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 80.0,
+    "stale": 54.0,
+    "appMs": 41.09,
+    "combinedMs": 56.12
+  },
+  {
+    "fps": 21.0,
+    "target": 72.0,
+    "period": 77.0,
+    "stale": 54.0,
+    "appMs": 45.54,
+    "combinedMs": 46.89
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 78.0,
+    "stale": 54.0,
+    "appMs": 38.79,
+    "combinedMs": 55.51
+  },
+  {
+    "fps": 21.0,
+    "target": 72.0,
+    "period": 77.0,
+    "stale": 52.0,
+    "appMs": 36.13,
+    "combinedMs": 47.49
+  },
+  {
+    "fps": 21.0,
+    "target": 72.0,
+    "period": 76.0,
+    "stale": 53.0,
+    "appMs": 41.07,
+    "combinedMs": 52.57
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 78.0,
+    "stale": 54.0,
+    "appMs": 42.06,
+    "combinedMs": 54.97
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 82.0,
+    "stale": 53.0,
+    "appMs": 44.01,
+    "combinedMs": 59.82
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 84.0,
+    "stale": 54.0,
+    "appMs": 43.61,
+    "combinedMs": 60.08
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 83.0,
+    "stale": 54.0,
+    "appMs": 42.98,
+    "combinedMs": 58.61
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 83.0,
+    "stale": 54.0,
+    "appMs": 42.51,
+    "combinedMs": 57.93
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 82.0,
+    "stale": 53.0,
+    "appMs": 41.79,
+    "combinedMs": 56.23
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 80.0,
+    "stale": 53.0,
+    "appMs": 39.46,
+    "combinedMs": 53.46
+  },
+  {
+    "fps": 20.0,
+    "target": 72.0,
+    "period": 78.0,
+    "stale": 54.0,
+    "appMs": 39.21,
+    "combinedMs": 54.68
+  }
+]

@@ -13,22 +13,31 @@ Shader "Underwater/Living Fish Skin" {
  }
  SubShader { Tags {"RenderType"="Opaque"} Cull Off
  CGPROGRAM
- #pragma surface surf Standard fullforwardshadows vertex:vert addshadow
+ #pragma surface surf Standard fullforwardshadows vertex:vert addshadow dithercrossfade
+ #pragma multi_compile _ LOD_FADE_CROSSFADE
  #pragma target 3.0
+ #pragma multi_compile_instancing
+ #include "UnityCG.cginc"
  sampler2D _MainTex,_BumpMap;
- fixed4 _Color,_BioEmission;float _ReefLight;float _Species;float _Pattern;float _TailPhase,_TailAmplitude,_TurnBend,_Grouper;
+ fixed4 _Color,_BioEmission;float _ReefLight;float _Species;float _Pattern;float _Grouper;
+ UNITY_INSTANCING_BUFFER_START(ReefSwim)
+ UNITY_DEFINE_INSTANCED_PROP(float,_TailPhase)
+ UNITY_DEFINE_INSTANCED_PROP(float,_TailAmplitude)
+ UNITY_DEFINE_INSTANCED_PROP(float,_TurnBend)
+ UNITY_INSTANCING_BUFFER_END(ReefSwim)
  #include "FishSurfaceEyes.cginc"
- struct Input {float2 uv_MainTex;float2 uv_BumpMap;float3 viewDir;float3 bodyPosition;float eyePart;float sideFacing;};
- void vert(inout appdata_full v,out Input o){UNITY_INITIALIZE_OUTPUT(Input,o);o.bodyPosition=v.vertex.xyz;o.eyePart=v.texcoord1.x;o.sideFacing=abs(v.normal.x);
+ #include "ReefSpecularAA.cginc"
+ struct Input {float2 uv_MainTex;float2 uv_BumpMap;float3 viewDir;float3 bodyPosition;float eyePart;float sideFacing;float3 worldNormal;INTERNAL_DATA};
+ void vert(inout appdata_full v,out Input o){UNITY_SETUP_INSTANCE_ID(v);UNITY_INITIALIZE_OUTPUT(Input,o);float tailPhase=UNITY_ACCESS_INSTANCED_PROP(ReefSwim,_TailPhase),tailAmplitude=UNITY_ACCESS_INSTANCED_PROP(ReefSwim,_TailAmplitude),turnBend=UNITY_ACCESS_INSTANCED_PROP(ReefSwim,_TurnBend);o.bodyPosition=v.vertex.xyz;o.eyePart=v.texcoord1.x;o.sideFacing=abs(v.normal.x);
   // Canonical mesh: head +Z, tail -Z, length 1 metre. Head and eyes remain stable.
   float tail=saturate((.28-v.vertex.z)/.78);
   float envelope=tail*tail;
-  float phase=_TailPhase+tail*3.4;
-  v.vertex.x+=sin(phase)*envelope*_TailAmplitude+envelope*_TurnBend;
-  float derivative=-(2*tail*sin(phase)+3.4*envelope*cos(phase))*_TailAmplitude/.78;
+  float phase=tailPhase+tail*3.4;
+  v.vertex.x+=sin(phase)*envelope*tailAmplitude+envelope*turnBend;
+  float derivative=-(2*tail*sin(phase)+3.4*envelope*cos(phase))*tailAmplitude/.78;
   v.normal.z-=derivative*v.normal.x;
   float fin=smoothstep(.045,.11,abs(v.vertex.x))*(1-smoothstep(.3,.5,abs(v.vertex.z)));
-  v.vertex.y+=sin(_TailPhase*.65+v.vertex.z*12)*fin*.008;
+  v.vertex.y+=sin(tailPhase*.65+v.vertex.z*12)*fin*.008;
   v.normal=normalize(v.normal);
  }
  void surf(Input IN,inout SurfaceOutputStandard o){
@@ -56,10 +65,10 @@ Shader "Underwater/Living Fish Skin" {
   float4 eye=ReefSurfaceEye(IN.bodyPosition,IN.sideFacing);o.Albedo=lerp(o.Albedo,eye.rgb,eye.a);o.Normal=lerp(o.Normal,float3(0,0,1),eye.a);o.Smoothness=lerp(o.Smoothness,.72,eye.a);
   // Art-directed bounced water light keeps coloration legible on the shaded side.
   o.Emission=o.Albedo*float3(.3,.34,.38)*_ReefLight+_BioEmission.rgb*(IN.eyePart>.5?0:.3+lifted*.7);
+  o.Smoothness=ReefFilteredSmoothness(o.Smoothness,WorldNormalVector(IN,o.Normal));
   o.Occlusion=1;o.Alpha=1;
  }
  ENDCG
  }
  FallBack "Standard"
 }
-

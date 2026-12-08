@@ -1,0 +1,2 @@
+remote=True startClear=False hasSeabedSupport=False moved=0
+remote=False startClear=True hasSeabedSupport=True moved=0.08216739

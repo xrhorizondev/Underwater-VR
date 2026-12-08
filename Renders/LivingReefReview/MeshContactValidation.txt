@@ -1,0 +1,8 @@
+Lyretail anthias: four mesh-surface snaps; both hands, moving follow, curl, release and escape passed.
+Sergeant major: four mesh-surface snaps; both hands, moving follow, curl, release and escape passed.
+Blue tang: four mesh-surface snaps; both hands, moving follow, curl, release and escape passed.
+Yellow tang: four mesh-surface snaps; both hands, moving follow, curl, release and escape passed.
+Copperband butterflyfish: four mesh-surface snaps; both hands, moving follow, curl, release and escape passed.
+Royal gramma: four mesh-surface snaps; both hands, moving follow, curl, release and escape passed.
+Clownfish: four mesh-surface snaps; both hands, moving follow, curl, release and escape passed.
+Cases=56 fishInstances=227 maxAnchorGap=6.103772E-05 m maxRenderedPalmSeparation=5.230821E-05 m. Headset confirmation pending.

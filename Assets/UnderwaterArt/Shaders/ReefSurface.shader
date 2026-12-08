@@ -43,7 +43,7 @@ Shader "Underwater/Reef Surface" {
    // Water attenuates warm light with view distance; preserve nearby reef colors.
    o.Albedo*=exp(-float3(.022,.007,.002)*waterPath);
    float footprint=max(length(ddx(IN.uv_BumpMap)*_BumpMap_TexelSize.zw),length(ddy(IN.uv_BumpMap)*_BumpMap_TexelSize.zw));half normalFilter=rsqrt(1+max(0,footprint-1)*.75);
-   o.Normal=UnpackScaleNormal(tex2Dbias(_BumpMap,float4(IN.uv_BumpMap,0,detailBias)),_BumpScale*normalFilter);
+   o.Normal=_WorldMapping>.5?float3(0,0,1):UnpackScaleNormal(tex2Dbias(_BumpMap,float4(IN.uv_BumpMap,0,detailBias)),_BumpScale*normalFilter);
    o.Occlusion=lerp(.45,1,tex2D(_OcclusionMap,IN.uv_OcclusionMap).r)*lerp(.6,1,IN.color.a);
    o.Smoothness=_Glossiness;o.Metallic=0;o.Alpha=1;
    float2 uv=IN.worldPos.xz*.23+IN.worldPos.y*.08;

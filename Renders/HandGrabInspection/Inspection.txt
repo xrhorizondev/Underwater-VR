@@ -1,0 +1,225 @@
+Blue tang left=True snap=Left flank restToPoseCrossings=35 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Blue tang left=True snap=Right flank restToPoseCrossings=22 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Blue tang left=True snap=Belly restToPoseCrossings=14 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000001 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Blue tang left=True snap=Upper body restToPoseCrossings=7 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Blue tang left=False snap=Left flank restToPoseCrossings=21 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Blue tang left=False snap=Right flank restToPoseCrossings=35 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Blue tang left=False snap=Belly restToPoseCrossings=10 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Blue tang left=False snap=Upper body restToPoseCrossings=22 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Clownfish left=True snap=Left flank restToPoseCrossings=37 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Clownfish left=True snap=Right flank restToPoseCrossings=19 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Clownfish left=True snap=Belly restToPoseCrossings=15 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000001 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Clownfish left=True snap=Upper body restToPoseCrossings=4 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Clownfish left=False snap=Left flank restToPoseCrossings=20 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Clownfish left=False snap=Right flank restToPoseCrossings=36 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Clownfish left=False snap=Belly restToPoseCrossings=11 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Clownfish left=False snap=Upper body restToPoseCrossings=16 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Copperband butterflyfish left=True snap=Left flank restToPoseCrossings=60 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Copperband butterflyfish left=True snap=Right flank restToPoseCrossings=51 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Copperband butterflyfish left=True snap=Belly restToPoseCrossings=38 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Copperband butterflyfish left=True snap=Upper body restToPoseCrossings=38 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Copperband butterflyfish left=False snap=Left flank restToPoseCrossings=51 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Copperband butterflyfish left=False snap=Right flank restToPoseCrossings=58 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Copperband butterflyfish left=False snap=Belly restToPoseCrossings=60 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Copperband butterflyfish left=False snap=Upper body restToPoseCrossings=44 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Lyretail anthias left=True snap=Left flank restToPoseCrossings=40 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Lyretail anthias left=True snap=Right flank restToPoseCrossings=30 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Lyretail anthias left=True snap=Belly restToPoseCrossings=27 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Lyretail anthias left=True snap=Upper body restToPoseCrossings=10 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Lyretail anthias left=False snap=Left flank restToPoseCrossings=29 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Lyretail anthias left=False snap=Right flank restToPoseCrossings=40 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Lyretail anthias left=False snap=Belly restToPoseCrossings=28 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Lyretail anthias left=False snap=Upper body restToPoseCrossings=20 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Royal gramma left=True snap=Left flank restToPoseCrossings=50 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Royal gramma left=True snap=Right flank restToPoseCrossings=29 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Royal gramma left=True snap=Belly restToPoseCrossings=30 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Royal gramma left=True snap=Upper body restToPoseCrossings=29 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Royal gramma left=False snap=Left flank restToPoseCrossings=29 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Royal gramma left=False snap=Right flank restToPoseCrossings=44 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Royal gramma left=False snap=Belly restToPoseCrossings=14 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Royal gramma left=False snap=Upper body restToPoseCrossings=28 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Sergeant major left=True snap=Left flank restToPoseCrossings=35 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Sergeant major left=True snap=Right flank restToPoseCrossings=18 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Sergeant major left=True snap=Belly restToPoseCrossings=17 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Sergeant major left=True snap=Upper body restToPoseCrossings=6 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Sergeant major left=False snap=Left flank restToPoseCrossings=19 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Sergeant major left=False snap=Right flank restToPoseCrossings=32 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Sergeant major left=False snap=Belly restToPoseCrossings=11 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Sergeant major left=False snap=Upper body restToPoseCrossings=16 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Yellow tang left=True snap=Left flank restToPoseCrossings=60 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Yellow tang left=True snap=Right flank restToPoseCrossings=50 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Yellow tang left=True snap=Belly restToPoseCrossings=24 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Yellow tang left=True snap=Upper body restToPoseCrossings=40 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Yellow tang left=False snap=Left flank restToPoseCrossings=49 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Yellow tang left=False snap=Right flank restToPoseCrossings=58 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Yellow tang left=False snap=Belly restToPoseCrossings=67 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000001 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+Yellow tang left=False snap=Upper body restToPoseCrossings=41 insideFingerVertices=0 insideDigits=0,0,0,0,0,0 maxInsideDepth=0.000000 palmGap=0.000000 tipError=0.000000
+  movingFrame=5 crossingVertices=0 insideFingerVertices=0
+  movingFrame=15 crossingVertices=0 insideFingerVertices=0
+  movingFrame=23 crossingVertices=0 insideFingerVertices=0
+cases=56 crossings=0 interiors=0 worstTipError=7.450581E-09 worstPalmGap=7.460266E-07

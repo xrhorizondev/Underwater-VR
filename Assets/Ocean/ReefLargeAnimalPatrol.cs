@@ -94,7 +94,7 @@ public sealed class ReefLargeAnimalPatrol:MonoBehaviour {
   }
   return false;
  }
- public void Step(float dt){
+ public void Step(float dt){using var metric=ReefWorkMetrics.Measure(ReefWorkMetrics.Work.Patrol);
   Initialize();if(dt<=0)return;
   if(AvoidHead(dt))return;
   if(varied){routeTimer-=dt;if(routeTimer<=0)ChooseRoute();}

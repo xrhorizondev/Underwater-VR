@@ -42,7 +42,7 @@ public static class ContactFitValidation {
  }
  public static void AssertIntact(ScubaGlove glove){
   var skin=glove.GetComponentInChildren<SkinnedMeshRenderer>();var rest=skin.sharedMesh.vertices;var mesh=new Mesh();skin.BakeMesh(mesh);var posed=mesh.vertices;var triangles=mesh.triangles;
-  for(int i=0;i<triangles.Length;i+=3)for(int k=0;k<3;k++){int a=triangles[i+k],b=triangles[i+(k+1)%3];float length=Vector3.Distance(rest[a],rest[b]),now=Vector3.Distance(posed[a],posed[b]);if(float.IsNaN(now)||now>.01f&&length>.0001f&&now/length>2.5f)throw new Exception("Grab distorts glove anatomy");}UnityEngine.Object.DestroyImmediate(mesh);
+  for(int i=0;i<triangles.Length;i+=3)for(int k=0;k<3;k++){int a=triangles[i+k],b=triangles[i+(k+1)%3];float length=Vector3.Distance(rest[a],rest[b]),now=Vector3.Distance(posed[a],posed[b]);if(float.IsNaN(now)||now>.01f&&length>.0001f&&now/length>2.5f)throw new Exception("Grab distorts glove anatomy edge="+a+","+b+" rest="+length+" posed="+now+" from="+rest[a]+" to="+rest[b]);}UnityEngine.Object.DestroyImmediate(mesh);
  }
  public static void Capture(){
   EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");System.IO.Directory.CreateDirectory("Renders/ContactFit");var diver=UnityEngine.Object.FindFirstObjectByType<Diver>();var camera=Camera.main;

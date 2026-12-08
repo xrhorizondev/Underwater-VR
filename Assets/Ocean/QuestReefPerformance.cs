@@ -15,7 +15,7 @@ public class QuestReefPerformance:MonoBehaviour {
   while(Time.realtimeSinceStartup<displayDeadline){
    SubsystemManager.GetSubsystems(displays);bool applied=false;
    foreach(var display in displays)if(display.running&&display.GetRenderPassCount()>0){display.SetMSAALevel(Samples);applied=true;msaaApplied=true;}
-   if(applied){yield return null;yield return null;foreach(var display in displays)if(display.running&&display.GetRenderPassCount()>0){display.GetRenderPass(0,out var pass);var target=display.GetRenderTextureForRenderPass(0);Debug.Log("REEF_XR_MSAA requested="+Samples+" renderPassSamples="+pass.renderTargetDesc.msaaSamples+" textureSamples="+(target?target.antiAliasing:0));}break;}
+   if(applied){yield return null;yield return null;foreach(var display in displays)if(display.running&&display.GetRenderPassCount()>0){display.GetRenderPass(0,out var pass);var target=display.GetRenderTextureForRenderPass(0);ReefCoverageSettings.SetSamples(target?target.antiAliasing:pass.renderTargetDesc.msaaSamples);Debug.Log("REEF_XR_MSAA requested="+Samples+" renderPassSamples="+pass.renderTargetDesc.msaaSamples+" textureSamples="+(target?target.antiAliasing:0));}break;}
    yield return new WaitForSecondsRealtime(.25f);
   }
   if(!msaaApplied)Debug.LogWarning("Quest XR display did not become ready for MSAA configuration.");
@@ -34,20 +34,40 @@ public class QuestReefPerformance:MonoBehaviour {
  void Awake(){
   // Match the baseline Quest display cadence; stereo FOV stays runtime-owned.
   Application.targetFrameRate=72;
-  UnityEngine.XR.XRSettings.eyeTextureResolutionScale=EyeResolution;QualitySettings.antiAliasing=Samples;QualitySettings.shadows=ShadowQuality.HardOnly;QualitySettings.shadowResolution=ShadowResolution.Medium;QualitySettings.shadowDistance=14;QualitySettings.shadowCascades=0;QualitySettings.pixelLightCount=1;QualitySettings.lodBias=1.15f;QualitySettings.maximumLODLevel=0;QualitySettings.vSyncCount=0;QualitySettings.realtimeReflectionProbes=false;
+  ReefCoverageSettings.SetSamples(Samples);Shader.SetGlobalFloat("_ReefFanPixelRadius",.6f);
+  UnityEngine.XR.XRSettings.eyeTextureResolutionScale=EyeResolution;QualitySettings.antiAliasing=Samples;QualitySettings.shadows=ShadowQuality.All;QualitySettings.shadowResolution=ShadowResolution.High;QualitySettings.shadowDistance=10;QualitySettings.shadowCascades=0;QualitySettings.pixelLightCount=1;QualitySettings.lodBias=1.15f;QualitySettings.maximumLODLevel=0;QualitySettings.vSyncCount=0;QualitySettings.realtimeReflectionProbes=false;
   Shader.SetGlobalFloat("_ReefShadowDistance",QualitySettings.shadowDistance);
-  if(RenderSettings.sun){RenderSettings.sun.shadows=LightShadows.Hard;RenderSettings.sun.shadowCustomResolution=1024;}
+  if(RenderSettings.sun){RenderSettings.sun.shadows=LightShadows.Soft;RenderSettings.sun.shadowCustomResolution=2048;}
   QualitySettings.globalTextureMipmapLimit=0;QualitySettings.anisotropicFiltering=AnisotropicFiltering.ForceEnable;
   QualitySettings.streamingMipmapsActive=true;QualitySettings.streamingMipmapsMemoryBudget=256;
-  view=Camera.main;if(view){view.allowHDR=false;view.allowMSAA=true;view.farClipPlane=160;var optics=view.GetComponent<ReefOptics>();if(optics)optics.enabled=false;view.depthTextureMode=DepthTextureMode.None;}
+  view=Camera.main;if(view){view.allowHDR=false;view.allowMSAA=true;view.farClipPlane=90;var optics=view.GetComponent<ReefOptics>();if(optics)optics.enabled=false;view.depthTextureMode=DepthTextureMode.None;}
   // Mobile material conversion is performed by QuestReefBuild, before the APK
   // is written. Do not scan thousands of renderers or swap shaders on entry.
   // Unity culls against the stereo camera frustum and far plane, including the first frame after a teleport.
   bool measureTravel=ShouldMeasureHabitatTravel();
-  bool measureFrames=measureTravel||ConsumeFrameTestRequest();
+  bool measureBudget=ShouldMeasureBudget();
+  bool measureClarity=ShouldMeasureClarity();
+  bool measureFrames=measureTravel||measureBudget||measureClarity||ConsumeFrameTestRequest();
+  if(measureFrames&&!GetComponent<ReefWorkMetrics>())gameObject.AddComponent<ReefWorkMetrics>();
   if(measureFrames&&!GetComponent<ReefFrameMetrics>())gameObject.AddComponent<ReefFrameMetrics>();
   if(measureFrames){Debug.Log("REEF_DIAGNOSTICS travelRequested="+measureTravel);Debug.Log("REEF_VISUAL_QUALITY eyeScale="+UnityEngine.XR.XRSettings.eyeTextureResolutionScale+" MSAA="+QualitySettings.antiAliasing+" mipLimit="+QualitySettings.globalTextureMipmapLimit+" anisotropic="+QualitySettings.anisotropicFiltering);}
   if(measureTravel)StartCoroutine(MeasureHabitatTravel());
+  if(measureBudget)gameObject.AddComponent<ReefBudgetExperiment>();
+  if(measureClarity)gameObject.AddComponent<ReefClarityExperiment>();
+ }
+ static bool ShouldMeasureClarity(){
+#if UNITY_ANDROID && !UNITY_EDITOR
+  using var player=new AndroidJavaClass("com.unity3d.player.UnityPlayer");using var activity=player.GetStatic<AndroidJavaObject>("currentActivity");using var intent=activity.Call<AndroidJavaObject>("getIntent");return intent.Call<bool>("getBooleanExtra","reefClarityTest",false);
+#else
+  return false;
+#endif
+ }
+ static bool ShouldMeasureBudget(){
+#if UNITY_ANDROID && !UNITY_EDITOR
+  using var player=new AndroidJavaClass("com.unity3d.player.UnityPlayer");using var activity=player.GetStatic<AndroidJavaObject>("currentActivity");using var intent=activity.Call<AndroidJavaObject>("getIntent");return intent.Call<bool>("getBooleanExtra","reefBudgetTest",false);
+#else
+  return false;
+#endif
  }
  static bool ConsumeFrameTestRequest(){
 #if UNITY_ANDROID && !UNITY_EDITOR
@@ -71,8 +91,11 @@ public class QuestReefPerformance:MonoBehaviour {
  }
  System.Collections.IEnumerator MeasureHabitatTravel(){
   yield return new WaitForSecondsRealtime(8);
+  float readyDeadline=Time.realtimeSinceStartup+45;while(!ReefDiagnosticExploration.RenderingReady()&&Time.realtimeSinceStartup<readyDeadline)yield return new WaitForSecondsRealtime(.25f);
+  if(!ReefDiagnosticExploration.RenderingReady()){Debug.LogWarning("REEF_TRAVEL unavailable: XR is not rendering; no FPS result.");yield break;}
   var motor=FindFirstObjectByType<DiverCollisionMotor>();
   if(!motor)yield break;
+  using var exploration=new ReefDiagnosticExploration();
   Vector3 start=motor.transform.position;
   for(int i=0;i<OceanWorld.Centers.Length;i++){
    if(!motor.TryTeleport(OceanWorld.Centers[i])){Debug.Log("REEF_TRAVEL blocked="+i);continue;}
@@ -81,6 +104,7 @@ public class QuestReefPerformance:MonoBehaviour {
    float worst=0;
    while(Time.realtimeSinceStartup<end){
     yield return null;
+    if(!ReefDiagnosticExploration.RenderingReady()){Debug.LogWarning("REEF_TRAVEL interrupted: XR stopped rendering; discarded habitat="+i);motor.TryTeleport(start);yield break;}
     float ms=Time.unscaledDeltaTime*1000;
     frames++;
     if(ms>27.8f)slow++;

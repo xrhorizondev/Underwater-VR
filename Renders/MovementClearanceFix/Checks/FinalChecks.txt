@@ -1,0 +1,8 @@
+PASS Performance simulation cadence
+FAIL Ray movement, isolated touch and palm grip System.Exception: Expected 24 clear teleport shells; blocked=1
+  at Underwater.Editor.ReefDayOne.Validate () [0x004bf] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDayOne.cs:90 
+  at Underwater.Editor.ReefDayTwo.Validate () [0x00311] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDayTwo.cs:102 
+  at Underwater.Editor.ReefCorrections.Validate () [0x003c3] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefCorrections.cs:102 
+  at Underwater.Editor.ReefFollowupValidation.Run () [0x000de] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefFollowupValidation.cs:13 
+  at Underwater.Editor.MovementFinalChecks+<>c.<Run>b__0_2 () [0x00000] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\MovementFinalChecks.cs:1 
+  at Underwater.Editor.MovementFinalChecks.<Run>g__Check|0_0 (System.String name, System.Action test, Underwater.Editor.MovementFinalChecks+<>c__DisplayClass0_0& ) [0x00000] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\MovementFinalChecks.cs:1 

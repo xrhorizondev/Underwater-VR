@@ -1,0 +1,8 @@
+hz=30 phase=swim minViewerDistance=2.221313 fish=(1000.00, -20.00, 997.80) viewer=(1000.00, -20.00, 1000.02)
+hz=30 phase=stop minViewerDistance=1.669887 fish=(1001.42, -20.12, 1010.84) viewer=(1000.00, -20.00, 1011.70)
+hz=30 phase=look-right minViewerDistance=0.9145879 fish=(1000.59, -20.12, 1012.39) viewer=(1000.00, -20.00, 1011.70)
+hz=30 phase=resume minViewerDistance=0.2686402 fish=(1001.12, -20.10, 1011.46) viewer=(1001.06, -20.00, 1011.70)
+hz=72 phase=swim minViewerDistance=2.208984 fish=(1000.00, -20.00, 997.80) viewer=(1000.00, -20.00, 1000.01)
+hz=72 phase=stop minViewerDistance=1.670509 fish=(1001.41, -20.12, 1010.82) viewer=(1000.00, -20.00, 1011.71)
+hz=72 phase=look-right minViewerDistance=0.9108696 fish=(1000.58, -20.12, 1012.40) viewer=(1000.00, -20.00, 1011.71)
+hz=72 phase=resume minViewerDistance=0.2600012 fish=(1001.13, -20.10, 1011.48) viewer=(1001.06, -20.00, 1011.71)

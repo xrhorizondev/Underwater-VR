@@ -1,0 +1,38 @@
+Implemented changes:
+- Minimum simulation envelope is 110 m for ordinary creatures, beyond Quest's 90 m far plane; large animal range remains 200 m.
+- Octopus beyond 24 m uses subtle, independent bone idle without crawl navigation or recurring sand queries. Nearby planted arms retain contact; middle-arm and mantle motion continue at rest.
+- Distant schools use low-effort tail animation without full flocking/navigation. Both paths share TailPhase.
+- Removed separate 48 m stingray and SeaLife cutoffs.
+- Imported clips receive position-derived starting phases when no authored phase exists.
+- Relaxed idle hands and contact/thickness-dependent precision and wrap curl preserve existing per-species grab anchors and tracked wrist roots.
+- Cuff includes recessed neoprene backing and revised rim normals.
+
+Verification:
+- Runtime C# compilation using installed Unity 6000.4.5f1 references: exit 0.
+- Editor C# compilation including LivingReefReview: exit 0.
+- Existing Unity API deprecation warnings remain.
+- Targeted changed-file whitespace check: passed.
+- Static scene inventory: 227 grabbable fish, no Animator components. See StaticInventory.txt.
+- Unity batch review: exit 1 before project initialization; no runtime tests or captures executed. See Logs/LivingReefReview.log.
+- Toolkit ValidateOnly printed success but produced no reports; it is NOT counted as a validation pass.
+- ADB could not start/connect to its server; headset testing and Quest 3 FPS are NOT verified.
+
+Next available Unity check:
+-executeMethod Underwater.Editor.LivingReefReview.Run
+This inventories each creature and exercises each grabbable instance with both hands; existing HandContactRevision additionally checks side/belly/along-body contacts, rotation follow and release.
+No scene, model or creature texture assets were modified by this task. Existing workspace changes were preserved.
+
+Resumed device validation, 2026-12-07:
+- Connected and authorized headset identifies as Quest 2, serial omitted.
+- Isolated Unity editor review exited 0: 454 individual grips (227 fish, both hands), 168 contact/follow/release cases, octopus distant idle moved bones without moving its actor.
+- Mesh-surface grip suite exited 0: 56 cases across seven species and four anchors; all 227 instances match mesh-surface profiles. Maximum moving anchor gap 0.00006104 m; maximum rendered palm separation 0.00005231 m.
+- Relaxed idle, trigger/grip response, and all 8 habitat destinations passed.
+- Tests were updated to expect relaxed idle curl (10% index, 16% other fingers) instead of zero curl.
+- APK build and headset run pending.
+
+Device result:
+- APK build succeeded (Unity process exit 0), Android manifest and ARM64 artifacts passed; cryptographic APK signature verification exit 0.
+- Installed and launched successfully on connected Quest 2; user confirmed the underwater scene.
+- Stereo capture confirms rendered scene. User-requested 60.002-second recording saved as QuestUserTest-20261207.mp4.
+- Post-recording frame samples at Sunlit Reef had p95 frame intervals of 36-40 ms with head turns; stable 72 Hz NOT achieved on Quest 2. Quest 3 performance remains unverified.
+- Full per-creature in-headset and grab/wrist comfort review remains incomplete. The app is left running for the user.

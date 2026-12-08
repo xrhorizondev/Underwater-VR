@@ -1,0 +1,8 @@
+zone=1 teleport=True time=0
+zone=2 teleport=True time=8.008613
+zone=3 teleport=True time=16.00322
+zone=4 teleport=True time=24.00191
+zone=5 teleport=True time=32.00364
+zone=6 teleport=True time=40.01145
+zone=7 teleport=True time=48.01195
+zone=8 teleport=True time=56.01153

@@ -6,6 +6,7 @@ Shader "Hidden/Reef Coverage Validation" {
  #pragma fragment frag
  #pragma multi_compile _ LOD_FADE_CROSSFADE
  #include "UnityCG.cginc"
+ #pragma multi_compile _ REEF_MSAA_8 REEF_MSAA_2 REEF_MSAA_1
  #include "../Resources/ReefLodCoverage.cginc"
  float _Fade,_Native;
  struct Fragment {float4 color:SV_Target;uint coverage:SV_Coverage;};

@@ -9,7 +9,7 @@ public sealed class StingraySwimmer:MonoBehaviour {
  public bool SafeBodyTouch(Vector3 world){var p=transform.InverseTransformPoint(world);float depth=p.z>=0?.64f:.54f;return p.x*p.x/(.96f*.96f)+p.z*p.z/(depth*depth)<=1&&Mathf.Abs(p.y-.04f)<.28f;}
  public void Initialize(){if(ready)return;ready=true;body=GetComponent<ReefSphereBody>();skin=GetComponent<Renderer>();block=new MaterialPropertyBlock();center=transform.position+transform.right*radius;}
  void Start(){Initialize();}
- void Update(){var d=Diver.Instance;if(d&&d.MenuOpen)return;if(Application.platform==RuntimePlatform.Android&&d&&(transform.position-d.transform.position).sqrMagnitude>48*48)return;Step(Mathf.Min(Time.deltaTime,.05f),d&&(SafeBodyTouch(d.LeftFingertip)||SafeBodyTouch(d.RightFingertip)));}
+ void Update(){var d=Diver.Instance;if(d&&d.MenuOpen)return;if(!ReefSimulationRange.Active(transform))return;Step(Mathf.Min(Time.deltaTime,.05f),d&&(SafeBodyTouch(d.LeftFingertip)||SafeBodyTouch(d.RightFingertip)));}
  public void Step(float dt)=>Step(dt,false);
  public void Step(float dt,bool safeTouch){
   Initialize();clock+=dt;TouchResponse=Mathf.MoveTowards(TouchResponse,safeTouch?1:0,dt*(safeTouch?2:.65f));

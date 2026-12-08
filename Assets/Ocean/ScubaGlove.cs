@@ -8,12 +8,14 @@ namespace Underwater {
         Mesh mesh;
         Transform controllerFit;
         public Transform Wrist=>controllerFit;
+        public bool LeftHand{get;private set;}
         Material material;
         Vector3 fitPosition;Vector3[] restVertices,triggerDelta,gripDelta,holdDelta;int[][] fingerVertices;
-        SeaLife contactFish,ownFish;float contactScale=1,visibleTrigger,visibleGrip,visibleHold,poseStep=.12f;
+        SeaLife contactFish,ownFish;float visibleTrigger,visibleGrip,visibleHold,poseStep=.12f;
 
         public static ScubaGlove Create(Transform rig, bool left) {
             var glove = new GameObject(left ? "Left glove" : "Right glove").AddComponent<ScubaGlove>();
+            glove.LeftHand=left;
             glove.transform.SetParent(rig,false);
             var visual = new GameObject("Swimmer hand").transform;
             glove.controllerFit=new GameObject("Controller hand fit").transform;
@@ -43,8 +45,17 @@ namespace Underwater {
         public Vector3 PalmCenterPosition=>palmSpace?palmSpace.TransformPoint(palmCenter):transform.position;
         public Vector3 PalmPosition=>gripAnchor?gripAnchor.position:palmSpace?palmSpace.TransformPoint(palmCenter):transform.position;
         Vector3 tipPoint,tipTrigger,tipGrip,tipHold;float triggerPose,gripPose,holdPose,holdBlend,holdClosure=1;
-        SeaLife posedFish;
-        public Vector3 FingertipPosition=>palmSpace?palmSpace.TransformPoint(tipPoint+tipTrigger*visibleTrigger+tipGrip*visibleGrip+tipHold*visibleHold):transform.position;
+        SeaLife posedFish;float holdIndex=.65f,holdWrap=.68f;
+        readonly float[] fingerRetraction=new float[5];
+        readonly float[] targetRetraction=new float[5];
+        FishGripSurface gripSurface;float[] contactNeed;
+        Vector3[][][] digitPose;float[][] contactEffect;Vector3[] thumbSlope;
+        Vector3[][] thumbOpen,thumbClosed;Vector3[] thumbOffset;float[] thumbCosts,thumbWeights;int thumbTarget;bool thumbOffsetActive;
+        SeaLife lastFitFish;Vector3 lastFitPose;Matrix4x4 lastFitMatrix;float nextFit;
+        int tipIndex,contactFrame=-1;float[][] fingerWeights;bool[] fingerPoint;
+        public Vector3 FingertipPosition{
+            get{if(!palmSpace)return transform.position;var point=tipPoint+tipTrigger*visibleTrigger+tipGrip*visibleGrip+tipHold*visibleHold+thumbOffset[tipIndex];for(int f=0;f<5;f++)point-=DigitDelta(f,tipIndex)*fingerRetraction[f];return palmSpace.TransformPoint(point);}
+        }
         public float HoldingPoseWeight=>holdPose;
         Transform gripAnchor;
         public Transform GripAnchor=>gripAnchor?gripAnchor:transform;
@@ -107,20 +118,55 @@ namespace Underwater {
                 var triangles=new System.Collections.Generic.List<int>(indices);
                 for(int ring=0;ring<2;ring++)for(int k=0;k<32;k++){
                     int v=rimStart+ring*32+k,source=handVertexCount+k;var radial=new Vector3(vertices[source].x,vertices[source].y,0).normalized;
-                    vertices[v]=vertices[source]-radial*.003f+Vector3.forward*(ring*.006f);normals[v]=-radial;uv[v]=uv[source];colors[v]=new Color(1,1,0,1);
+                    vertices[v]=vertices[source]-radial*.003f+Vector3.forward*(ring*.006f);normals[v]=ring==0?Vector3.back:-radial;uv[v]=uv[source];colors[v]=new Color(1,1,0,1);
                     int a=ring==0?source:rimStart+k,b=ring==0?handVertexCount+(k+1)%32:rimStart+(k+1)%32,c=v,d=rimStart+ring*32+(k+1)%32;
                     triangles.Add(a);triangles.Add(c);triangles.Add(b);triangles.Add(b);triangles.Add(c);triangles.Add(d);
                 }
-                indices=triangles.ToArray();count+=64;
+                // Back the open forearm with recessed neoprene, so the seabed cannot show through it.
+                int center=count+64;
+                System.Array.Resize(ref vertices,center+1);System.Array.Resize(ref normals,center+1);System.Array.Resize(ref uv,center+1);System.Array.Resize(ref colors,center+1);
+                System.Array.Resize(ref trigger,center+1);System.Array.Resize(ref grip,center+1);System.Array.Resize(ref hold,center+1);
+                for(int pose=0;pose<3;pose++){var n=poseNormals[pose];System.Array.Resize(ref n,center+1);poseNormals[pose]=n;}
+                for(int k=0;k<32;k++)vertices[center]+=vertices[rimStart+32+k]/32;
+                normals[center]=Vector3.back;colors[center]=new Color(1,1,0,1);
+                for(int k=0;k<32;k++){
+                    int a=rimStart+32+k,b=rimStart+32+(k+1)%32;
+                    if(Vector3.Cross(vertices[a]-vertices[center],vertices[b]-vertices[center]).z<0){triangles.Add(center);triangles.Add(a);triangles.Add(b);}
+                    else {triangles.Add(center);triangles.Add(b);triangles.Add(a);}
+                }
+                indices=triangles.ToArray();count=center+1;
             }
             restVertices=vertices;triggerDelta=trigger;gripDelta=grip;holdDelta=hold;
             var groups=new System.Collections.Generic.List<int>[5];for(int i=0;i<5;i++)groups[i]=new System.Collections.Generic.List<int>();
             for(int i=0;i<System.BitConverter.ToInt32(labels,0);i++)if(labels[i+4]>0)groups[labels[i+4]-1].Add(i);
+            fingerPoint=new bool[count];for(int i=0;i<handVertexCount;i++)fingerPoint[i]=labels[i+4]>0;
             fingerVertices=new int[5][];for(int i=0;i<5;i++)fingerVertices[i]=groups[i].ToArray();
+            // Use original skin weights and each digit's actual joint contribution.
+            // Label-based smoothing can make one finger deform its neighbour.
+            var rawDigits=new Vector3[5][];fingerWeights=new float[5][];
+            for(int f=0;f<5;f++){rawDigits[f]=new Vector3[count];fingerWeights[f]=new float[count];}
+            using(var digitReader=new BinaryReader(new MemoryStream(Resources.Load<TextAsset>(left?"GloveLeftDigits":"GloveRightDigits").bytes))){
+                int sourceCount=digitReader.ReadInt32();if(sourceCount!=handVertexCount)throw new System.InvalidOperationException("Digit pose vertex count mismatch");
+                for(int v=0;v<sourceCount;v++)for(int f=0;f<5;f++){fingerWeights[f][v]=digitReader.ReadSingle();rawDigits[f][v]=Vector(digitReader);}
+            }
+            digitPose=new Vector3[5][][];contactEffect=new float[5][];
+            for(int f=0;f<5;f++){digitPose[f]=new Vector3[3][];for(int pose=0;pose<3;pose++)digitPose[f][pose]=new Vector3[count];contactEffect[f]=new float[count];}
+            for(int v=0;v<count;v++){
+                float sum=0;for(int f=0;f<5;f++)sum+=fingerWeights[f][v];if(sum<.000001f)continue;
+                var rawGrip=rawDigits[1][v]+rawDigits[2][v]+rawDigits[3][v]+rawDigits[4][v];
+                var residualTrigger=trigger[v]-rawDigits[0][v];var residualGrip=grip[v]-rawGrip;var residualHold=hold[v]-rawDigits[0][v]*.65f-rawGrip*.68f;
+                for(int f=0;f<5;f++){
+                    float share=fingerWeights[f][v]/sum;fingerWeights[f][v]=share;
+                    digitPose[f][0][v]=(f==0?rawDigits[f][v]:Vector3.zero)+residualTrigger*share;
+                    digitPose[f][1][v]=(f==0?Vector3.zero:rawDigits[f][v])+residualGrip*share;
+                    digitPose[f][2][v]=rawDigits[f][v]*(f==0?.65f:.68f)+residualHold*share;
+                }
+            }
+            contactNeed=new float[count];thumbSlope=new Vector3[count];
             mesh=new Mesh {name="Fitted dive glove",vertices=vertices,normals=normals,uv=uv,colors=colors,triangles=indices};
             var fabric=new Vector2[count];for(int i=0;i<count;i++)fabric[i]=new Vector2(i<open.Length?open[i].x:vertices[i].x,i<open.Length?open[i].z:vertices[i].z);mesh.uv2=fabric;
             mesh.RecalculateBounds();palmSpace=visual;
-            int tip=0;for(int i=1;i<handVertexCount;i++)if(vertices[i].z>vertices[tip].z)tip=i;tipPoint=vertices[tip];tipTrigger=trigger[tip];tipGrip=grip[tip];
+            int tip=0;for(int i=1;i<handVertexCount;i++)if(vertices[i].z>vertices[tip].z)tip=i;tipPoint=vertices[tip];tipTrigger=trigger[tip];tipGrip=grip[tip];tipIndex=tip;
             gripAnchor=new GameObject("Palm fish grip").transform;gripAnchor.SetParent(visual,false);
             var palmSamples=new System.Collections.Generic.List<float>();for(int i=0;i<vertices.Length;i++)if(Mathf.Abs(vertices[i].x-palmCenter.x)<.035f&&vertices[i].z>-.045f&&vertices[i].z<.02f&&normals[i].y<-.4f)palmSamples.Add(vertices[i].y);
             palmSamples.Sort();float palmY=palmSamples.Count>0?palmSamples[palmSamples.Count/3]:palmCenter.y-.025f;
@@ -128,11 +174,40 @@ namespace Underwater {
             // neighboring vertices from a curved palm pad.
             palmY=PalmSurfaceY(vertices,indices,palmCenter.x,-.015f,palmY);
             gripAnchor.localPosition=new Vector3(palmCenter.x,palmY,-.015f);
+            // The thenar pad protrudes beyond the palm's central hollow. Seat the
+            // fish on that real flesh support, otherwise even an open thumb starts
+            // inside the fish before any curl is applied.
+            int support=-1;
+            for(int v=0;v<handVertexCount;v++)if(vertices[v].z>-.055f&&vertices[v].z<0&&Mathf.Abs(vertices[v].x-palmCenter.x)<.035f&&normals[v].y<-.25f&&(support<0||vertices[v].y<vertices[support].y))support=v;
+            if(support>=0)gripAnchor.localPosition=vertices[support];
             gripAnchor.localRotation=Quaternion.LookRotation(Vector3.forward,Vector3.down);
             mesh.AddBlendShapeFrame("Index trigger",100,trigger,poseNormals[0],null);
             mesh.AddBlendShapeFrame("Grip",100,grip,poseNormals[1],null);
             // A soft opposing-thumb hold, rather than a fully clenched fist.
             tipHold=hold[tip];mesh.AddBlendShapeFrame("Fish hold",100,hold,poseNormals[2],null);
+            // Independent inverse pose channels let each finger stop at the fish,
+            // while preserving the authored curl trajectory and normal changes.
+            for(int finger=0;finger<5;finger++)for(int pose=0;pose<3;pose++){
+                var delta=new Vector3[count];var normalDelta=new Vector3[count];
+                for(int v=0;v<count;v++){delta[v]=-digitPose[finger][pose][v];normalDelta[v]=-poseNormals[pose][v]*fingerWeights[finger][v];}
+                mesh.AddBlendShapeFrame("Contact "+finger+" "+pose,100,delta,normalDelta,null);
+            }
+            using(var thumbReader=new BinaryReader(new MemoryStream(Resources.Load<TextAsset>(left?"GloveLeftOpposition":"GloveRightOpposition").bytes))){
+                int sourceCount=thumbReader.ReadInt32(),posesCount=thumbReader.ReadInt32();if(sourceCount!=handVertexCount)throw new System.InvalidOperationException("Thumb pose vertex count mismatch");
+                thumbOpen=new Vector3[posesCount][];thumbClosed=new Vector3[posesCount][];thumbCosts=new float[posesCount];thumbWeights=new float[posesCount];thumbOffset=new Vector3[count];
+                var oppositionProbe=new Mesh{vertices=vertices,triangles=indices};
+                for(int pose=0;pose<posesCount;pose++){
+                    thumbCosts[pose]=thumbReader.ReadSingle();
+                    for(int closed=0;closed<2;closed++){
+                        var delta=new Vector3[count];for(int v=0;v<sourceCount;v++)delta[v]=Vector(thumbReader);
+                        if(closed==0)thumbOpen[pose]=delta;else thumbClosed[pose]=delta;
+                        var target=new Vector3[count];for(int v=0;v<count;v++)target[v]=vertices[v]+delta[v];oppositionProbe.vertices=target;oppositionProbe.RecalculateNormals();var targetNormals=oppositionProbe.normals;SmoothSeams(vertices,targetNormals,handVertexCount);for(int v=0;v<count;v++)targetNormals[v]-=normals[v];
+                        if(thumbCosts[pose]==0)System.Array.Clear(targetNormals,0,targetNormals.Length);
+                        mesh.AddBlendShapeFrame("Thumb CMC "+pose+" "+closed,100,delta,targetNormals,null);
+                    }
+                }
+                if(Application.isPlaying)Destroy(oppositionProbe);else DestroyImmediate(oppositionProbe);
+            }
             skin=visual.gameObject.AddComponent<SkinnedMeshRenderer>();
             skin.sharedMesh=mesh;skin.localBounds=new Bounds(Vector3.zero,Vector3.one*.45f);
             var tropical=Resources.Load<Material>("TropicalDiveGlove");
@@ -141,25 +216,32 @@ namespace Underwater {
             skin.allowOcclusionWhenDynamic=false;skin.updateWhenOffscreen=true;
         }
 
-        public void Animate(float trigger,float grip,float dt,SeaLife heldFish=null) {
+        public void Animate(float trigger,float grip,float dt,SeaLife heldFish=null) {using var metric=ReefWorkMetrics.Measure(ReefWorkMetrics.Work.Glove);
             poseStep=Mathf.Max(0,dt)*8;
             ownFish=heldFish&&heldFish.IsHeld?heldFish:null;
             bool holding=heldFish&&heldFish.IsHeld;
             if(holding&&posedFish!=heldFish){
-                posedFish=heldFish;var touch=heldFish.GetComponent<FishTouchBody>();
+                posedFish=heldFish;var touch=heldFish.GetComponent<FishTouchBody>();gripSurface=FishGripSurface.For(heldFish);
                 var size=touch?Vector3.Scale(touch.bodyBounds.size,heldFish.transform.lossyScale):Vector3.one*.08f;
                 float thickness=heldFish.HasGrabSnap?heldFish.HeldThickness:Mathf.Min(Mathf.Abs(size.x),Mathf.Abs(size.y));
                 holdClosure=Mathf.Lerp(1,.45f,Mathf.InverseLerp(.06f,.28f,thickness));
+                // Independently shape the precision finger and opposing-thumb wrap.
+                float broad=Mathf.InverseLerp(.045f,.18f,thickness);
+                float along=touch?Mathf.Abs(heldFish.transform.InverseTransformPoint(heldFish.HeldContactPosition).z-touch.GripCenter.z)/Mathf.Max(.025f,touch.GripRadii.z):0;
+                holdIndex=Mathf.Lerp(.82f,.32f,broad)*Mathf.Lerp(1,.85f,Mathf.Clamp01(along));
+                holdWrap=Mathf.Lerp(.74f,.40f,broad);
             }
-            if(!holding)posedFish=null;
+            if(!holding){posedFish=null;gripSurface=null;}
             holdBlend=Mathf.MoveTowards(holdBlend,holding?1:0,Mathf.Max(0,dt)*8);
-            SetPose(0,trigger*(1-holdBlend),dt);SetPose(1,grip*(1-holdBlend),dt);SetPose(2,holdBlend*holdClosure,dt);
+            SetPose(0,Mathf.Lerp(.10f,1,Mathf.Clamp01(trigger))*(1-holdBlend)+holdBlend*Mathf.Max(0,holdIndex-.65f*holdClosure),dt);
+            SetPose(1,Mathf.Lerp(.16f,1,Mathf.Clamp01(grip))*(1-holdBlend)+holdBlend*Mathf.Max(0,holdWrap-.68f*holdClosure),dt);
+            SetPose(2,holdBlend*holdClosure,dt);
         }
         void SetPose(int index,float value,float dt) {
             float previous=(index==0?triggerPose:index==1?gripPose:holdPose)*100;
             float next=Mathf.MoveTowards(previous,Mathf.Clamp01(value)*100,dt*700);
             if(index==0)triggerPose=next*.01f;else if(index==1)gripPose=next*.01f;else holdPose=next*.01f;
-            skin.SetBlendShapeWeight(index,next);
+            if(Mathf.Abs(next-previous)>.0001f)skin.SetBlendShapeWeight(index,next);
         }
         static void SmoothSeams(Vector3[] positions,Vector3[] normals,int count){
             var sums=new System.Collections.Generic.Dictionary<Vector3Int,Vector3>();
@@ -177,16 +259,75 @@ namespace Underwater {
         }
         public void SetContactFish(SeaLife fish){contactFish=fish;}
         void LateUpdate(){ResolveContact();}
+        Vector3 DigitDelta(int finger,int vertex)=>digitPose[finger][0][vertex]*visibleTrigger+digitPose[finger][1][vertex]*visibleGrip+digitPose[finger][2][vertex]*visibleHold;
         public void ResolveContact(){
-            controllerFit.localPosition=fitPosition;
-            // Fish thickness already adjusts the authored holding curl. A coarse
-            // contact volume must not cancel every finger at the first knuckle contact.
-            contactScale=1;
-            visibleTrigger=triggerPose*contactScale;visibleGrip=gripPose*contactScale;visibleHold=holdPose*contactScale;
-            skin.SetBlendShapeWeight(0,visibleTrigger*100);skin.SetBlendShapeWeight(1,visibleGrip*100);skin.SetBlendShapeWeight(2,visibleHold*100);
+            using var metric=ReefWorkMetrics.Measure(ReefWorkMetrics.Work.Glove);
+            controllerFit.localPosition=fitPosition;visibleTrigger=triggerPose;visibleGrip=gripPose;visibleHold=holdPose;
+            float step=Application.isPlaying&&contactFrame==Time.frameCount?0:poseStep;contactFrame=Time.frameCount;
+            var coefficients=new Vector3(visibleTrigger,visibleGrip,visibleHold);var toFish=ownFish?ownFish.transform.worldToLocalMatrix*palmSpace.localToWorldMatrix:Matrix4x4.identity;
+            bool fit=lastFitFish!=ownFish||(coefficients-lastFitPose).sqrMagnitude>.000225f||Time.unscaledTime>=nextFit;
+            if(ownFish&&!fit)for(int row=0;row<3;row++)for(int col=0;col<4;col++)if(Mathf.Abs(toFish[row,col]-lastFitMatrix[row,col])>(col==3?.002f:.007f))fit=true;
+            float curl=Mathf.Clamp01(visibleGrip+visibleHold*.68f);
+            if(fit){
+                thumbTarget=0;
+                if(ownFish&&gripSurface!=null){float best=float.PositiveInfinity;
+                    for(int pose=0;pose<thumbCosts.Length;pose++){
+                        if(thumbCosts[pose]>=best)continue;float score=thumbCosts[pose];
+                        foreach(int v in fingerVertices[4]){
+                            var point=restVertices[v]+triggerDelta[v]*visibleTrigger+gripDelta[v]*visibleGrip+holdDelta[v]*visibleHold;
+                            for(int f=0;f<5;f++)point-=DigitDelta(f,v)*fingerRetraction[f];
+                            point+=Vector3.Lerp(thumbOpen[pose][v],thumbClosed[pose][v],curl*(1-fingerRetraction[4]))*holdBlend;
+                            if(gripSurface.Contains(toFish.MultiplyPoint3x4(point)))score+=1000000;
+                            if(gripSurface.Contains(toFish.MultiplyPoint3x4(restVertices[v]+thumbOpen[pose][v]*holdBlend)))score+=1000000;
+                            if(score>best)break;
+                        }
+                        if(score<best){best=score;thumbTarget=pose;}
+                    }
+                }
+            }
+            bool changed=false;for(int pose=0;pose<thumbWeights.Length;pose++){float next=Mathf.MoveTowards(thumbWeights[pose],ownFish&&pose==thumbTarget?1:0,step);changed|=Mathf.Abs(next-thumbWeights[pose])>.00001f;thumbWeights[pose]=next;}
+            fit|=changed;
+            if(fit){
+                lastFitFish=ownFish;lastFitPose=coefficients;lastFitMatrix=toFish;nextFit=Time.unscaledTime+.1f;System.Array.Clear(targetRetraction,0,5);System.Array.Clear(contactNeed,0,contactNeed.Length);
+                if(ownFish&&gripSurface!=null){
+                    var normalToWorld=ownFish.transform.worldToLocalMatrix.transpose;var normalToHand=palmSpace.localToWorldMatrix.transpose;
+                    for(int v=0;v<restVertices.Length;v++){
+                        var cmc=Vector3.zero;var slope=Vector3.zero;
+                        for(int pose=0;pose<thumbWeights.Length;pose++)if(thumbWeights[pose]>.00001f&&thumbCosts[pose]>0){float weight=thumbWeights[pose]*holdBlend;cmc+=Vector3.Lerp(thumbOpen[pose][v],thumbClosed[pose][v],curl)*weight;slope+=(thumbClosed[pose][v]-thumbOpen[pose][v])*curl*weight;}
+                        thumbSlope[v]=slope;
+                        var desired=restVertices[v]+triggerDelta[v]*visibleTrigger+gripDelta[v]*visibleGrip+holdDelta[v]*visibleHold+cmc;var open=desired;
+                        for(int f=0;f<5;f++)open-=DigitDelta(f,v)+(f==4?slope:Vector3.zero);
+                        var from=toFish.MultiplyPoint3x4(open);var to=toFish.MultiplyPoint3x4(desired);
+                        if(!gripSurface.Raycast(from,to,out float hit,out var normal))continue;
+                        var worldNormal=normalToWorld.MultiplyVector(normal).normalized;if(Vector3.Dot(ownFish.transform.TransformVector(to-from),worldNormal)>0)continue;
+                        var handNormal=normalToHand.MultiplyVector(worldNormal);var hitWorld=ownFish.transform.TransformPoint(Vector3.Lerp(from,to,hit));float required=.0015f-Vector3.Dot(palmSpace.TransformPoint(desired)-hitWorld,worldNormal),capacity=0;
+                        for(int f=0;f<5;f++){float effect=-Vector3.Dot(DigitDelta(f,v)+(f==4?slope:Vector3.zero),handNormal);contactEffect[f][v]=effect;capacity+=effect;}
+                        contactNeed[v]=Mathf.Max(0,Mathf.Min(required,capacity-.00001f));
+                    }
+                    ProjectContact(targetRetraction);
+                }
+            }
+            for(int f=0;f<5;f++)fingerRetraction[f]=targetRetraction[f]>fingerRetraction[f]?targetRetraction[f]:Mathf.MoveTowards(fingerRetraction[f],targetRetraction[f],step*.5f);
+            if(ownFish&&gripSurface!=null)ProjectContact(fingerRetraction);
+            for(int f=0;f<5;f++){float r=fingerRetraction[f]*100;skin.SetBlendShapeWeight(3+f*3,visibleTrigger*r);skin.SetBlendShapeWeight(4+f*3,visibleGrip*r);skin.SetBlendShapeWeight(5+f*3,visibleHold*r);}
+            float effectiveCurl=curl*(1-fingerRetraction[4]);bool active=false;
+            for(int pose=0;pose<thumbWeights.Length;pose++){float weight=thumbWeights[pose]*holdBlend;skin.SetBlendShapeWeight(18+pose*2,weight*(1-effectiveCurl)*100);skin.SetBlendShapeWeight(19+pose*2,weight*effectiveCurl*100);if(weight>.00001f&&thumbCosts[pose]>0)active=true;}
+            if(active)for(int v=0;v<thumbOffset.Length;v++){var offset=Vector3.zero;for(int pose=0;pose<thumbWeights.Length;pose++)if(thumbWeights[pose]>.00001f&&thumbCosts[pose]>0)offset+=Vector3.Lerp(thumbOpen[pose][v],thumbClosed[pose][v],effectiveCurl)*thumbWeights[pose]*holdBlend;thumbOffset[v]=offset;}
+            else if(thumbOffsetActive)System.Array.Clear(thumbOffset,0,thumbOffset.Length);thumbOffsetActive=active;
         }
-        static bool InEllipsoid(Vector3 p,Vector3 r)=>p.x*p.x/(r.x*r.x)+p.y*p.y/(r.y*r.y)+p.z*p.z/(r.z*r.z)<1;
-        public int PenetratingVertices(FishTouchBody body){int count=0;var baked=new Mesh();skin.BakeMesh(baked);foreach(var p in baked.vertices)if(body.InsideGrip(palmSpace.TransformPoint(p),-.0005f))count++;if(Application.isPlaying)Destroy(baked);else DestroyImmediate(baked);return count;}
+        void ProjectContact(float[] retraction){
+            for(int pass=0;pass<16;pass++){
+                float worst=0;
+                for(int v=0;v<contactNeed.Length;v++)if(contactNeed[v]>0){
+                    float current=0,denominator=0;for(int f=0;f<5;f++){float a=contactEffect[f][v];current+=a*retraction[f];if(a>0&&retraction[f]<.99999f)denominator+=a*a;}
+                    float missing=contactNeed[v]-current;worst=Mathf.Max(worst,missing);if(missing<.00001f||denominator<1e-12f)continue;
+                    for(int f=0;f<5;f++)if(contactEffect[f][v]>0)retraction[f]=Mathf.Min(1,retraction[f]+missing*contactEffect[f][v]/denominator);
+                }
+                if(worst<.00001f)return;
+            }
+            for(int v=0;v<contactNeed.Length;v++)if(contactNeed[v]>0){float value=0;for(int f=0;f<5;f++)value+=contactEffect[f][v]*retraction[f];if(contactNeed[v]-value>.0001f){for(int f=0;f<5;f++)retraction[f]=1;return;}}
+        }
+        public int PenetratingVertices(FishTouchBody body,bool fitted=true,bool fingersOnly=false){int shapes=skin.sharedMesh.blendShapeCount-3;var saved=new float[shapes];if(!fitted)for(int i=0;i<shapes;i++){saved[i]=skin.GetBlendShapeWeight(i+3);skin.SetBlendShapeWeight(i+3,0);}int count=0;var baked=new Mesh();skin.BakeMesh(baked);var bakedPoints=baked.vertices;for(int i=0;i<bakedPoints.Length;i++)if((!fingersOnly||fingerPoint[i])&&body.InsideGrip(palmSpace.TransformPoint(bakedPoints[i]),-.0005f))count++;if(Application.isPlaying)Destroy(baked);else DestroyImmediate(baked);if(!fitted)for(int i=0;i<shapes;i++)skin.SetBlendShapeWeight(i+3,saved[i]);return count;}
         void OnDestroy(){if(Application.isPlaying){if(mesh)Destroy(mesh);if(material)Destroy(material);}else{if(mesh)DestroyImmediate(mesh);if(material)DestroyImmediate(material);}}
     }
 }

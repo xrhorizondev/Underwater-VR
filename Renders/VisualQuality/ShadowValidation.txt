@@ -1,0 +1,5 @@
+Mobile material conversion tested. Soft directional shadows, 2048 sun map, 14m distance with last 4m fade, no cascades.
+Eye resolution scale: 0.85; MSAA: 4.
+Shadow-darkened pixels: 139369
+Mesh shadow casters: 2639
+Shader render passed; device frame timings require focused/worn headset.

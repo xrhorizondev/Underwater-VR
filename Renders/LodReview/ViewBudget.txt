@@ -1,0 +1,1 @@
+64 habitat views, single-camera frustum triangle estimate including both meshes in fade bands; shadows and occlusion excluded. Full=191888688, selected=35951402, reduction=81.3%. This is not measured headset GPU time.

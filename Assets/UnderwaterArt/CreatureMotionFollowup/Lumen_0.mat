@@ -33,7 +33,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _BodyGloss: 0.12
+    - _BodyGloss: 0.18
     - _Copperband: 0
     - _Cull: 0
     - _EyeGloss: 0.45

@@ -1,0 +1,11 @@
+12-07 11:19:05.285 10752 10779 I Unity   : REEF_BUDGET begin=without_shadows time=19.71064 viewport=1 shadows=Disable far=90
+12-07 11:19:10.318 10752 10779 I Unity   : REEF_BUDGET result=without_shadows fps=29.21 frames=147 seconds=5.033 worstMs=36.36
+12-07 11:19:11.323 10752 10779 I Unity   : REEF_BUDGET begin=schools_paused time=25.74899 viewport=1 shadows=All far=90
+12-07 11:19:16.344 10752 10779 I Unity   : REEF_BUDGET result=schools_paused fps=27.68 frames=139 seconds=5.021 worstMs=40.28
+12-07 11:19:17.365 10752 10779 I Unity   : REEF_BUDGET begin=without_animal_rendering time=31.79146 viewport=1 shadows=All far=90
+12-07 11:19:22.380 10752 10779 I Unity   : REEF_BUDGET result=without_animal_rendering fps=35.89 frames=180 seconds=5.015 worstMs=30.14
+12-07 11:19:23.407 10752 10779 I Unity   : REEF_BUDGET begin=reduced_pixel_load time=37.83282 viewport=0.7001634 shadows=All far=90
+12-07 11:19:28.413 10752 10779 I Unity   : REEF_BUDGET result=reduced_pixel_load fps=31.36 frames=157 seconds=5.006 worstMs=35.46
+12-07 11:19:29.439 10752 10779 I Unity   : REEF_BUDGET begin=short_view_distance time=43.86489 viewport=1 shadows=All far=45
+12-07 11:19:34.443 10752 10779 I Unity   : REEF_BUDGET result=short_view_distance fps=32.57 frames=163 seconds=5.004 worstMs=33.42
+12-07 11:19:34.444 10752 10779 I Unity   : REEF_BUDGET complete restored=true

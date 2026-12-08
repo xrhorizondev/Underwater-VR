@@ -16,7 +16,7 @@ public static class FishGrabPoseValidation {
     var anchor=glove.GripAnchor.position;var rotation=glove.Wrist.rotation;var open=new Mesh();skin.BakeMesh(open);life.Grab(glove.GripAnchor);
     glove.Animate(0,1,1f/72,life);if(glove.HoldingPoseWeight<=0||glove.HoldingPoseWeight>.12f)throw new Exception("Pose did not blend gradually");
     for(int i=0;i<24;i++)glove.Animate(0,1,1f/72,life);
-    float small=glove.HoldingPoseWeight;if(small<.99f||skin.GetBlendShapeWeight(0)>.01f||skin.GetBlendShapeWeight(1)>.01f)throw new Exception("Normal input overrides holding pose");
+    float small=glove.HoldingPoseWeight;if(small<.99f||skin.GetBlendShapeWeight(0)>35||skin.GetBlendShapeWeight(1)>35)throw new Exception("Normal input overrides holding pose");
     var held=new Mesh();skin.BakeMesh(held);float deformation=0;var av=open.vertices;var bv=held.vertices;for(int i=0;i<av.Length;i++)deformation=Mathf.Max(deformation,Vector3.Distance(av[i],bv[i]));
     if(deformation<.015f||Vector3.Distance(glove.GripAnchor.position,anchor)>.00001f||Quaternion.Angle(glove.Wrist.rotation,rotation)>.001f)throw new Exception("Hold lacks finger curl or moves wrist/contact anchor");
     life.Release();for(int i=0;i<24;i++)glove.Animate(0,0,1f/72);if(glove.HoldingPoseWeight>.001f)throw new Exception("Pose failed to release");

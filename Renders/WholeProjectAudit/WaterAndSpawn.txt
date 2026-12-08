@@ -1,0 +1,4 @@
+Tracked origin poses passed=24/24
+PASS swim ceiling headY=6.5
+PASS tracked ceiling headY=6.5
+PASS above-water teleport rejected

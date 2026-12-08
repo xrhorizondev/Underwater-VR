@@ -31,10 +31,22 @@ Material:
         m_Texture: {fileID: 2800000, guid: 279ec0e3c41b483418fe3983705e245a, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RoughnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _BumpScale: 1
     - _Cull: 0
-    - _Glossiness: 0.5
+    - _Glossiness: 0.3
+    - _OcclusionStrength: 0.45
+    - _SmoothnessScale: 0.65
+    - _UseRoughnessMap: 0
     m_Colors:
     - _Color: {r: 0.8, g: 0.8, b: 0.8, a: 1}
   m_BuildTextureStacks: []

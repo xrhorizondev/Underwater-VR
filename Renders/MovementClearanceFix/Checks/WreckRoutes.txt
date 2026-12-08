@@ -1,0 +1,99 @@
+x=-2 height=2.5 clear=16/25 blockers=Continuous seabed 2,Scanned Secale | Smithsonian,Porous reef outcrop,Exposed hull rib
+x=-2 height=2.75 clear=21/25 blockers=Continuous seabed 2,Scanned Secale | Smithsonian,Porous reef outcrop
+x=-2 height=3 clear=21/25 blockers=Scanned Secale | Smithsonian,Porous reef outcrop
+x=-2 height=3.25 clear=21/25 blockers=Scanned Secale | Smithsonian,Porous reef outcrop
+x=-2 height=3.5 clear=21/25 blockers=Scanned Secale | Smithsonian,Porous reef outcrop
+x=-2 height=3.75 clear=21/25 blockers=Scanned Secale | Smithsonian,Porous reef outcrop
+x=-2 height=4 clear=21/25 blockers=Scanned Secale | Smithsonian
+x=-2 height=4.25 clear=21/25 blockers=Scanned Secale | Smithsonian
+x=-2 height=4.5 clear=21/25 blockers=Scanned Secale | Smithsonian
+x=-2 height=4.75 clear=25/25 blockers=
+x=-2 height=5 clear=25/25 blockers=
+x=-1.5 height=2.5 clear=20/25 blockers=Continuous seabed 2,Scanned Secale | Smithsonian,Porous reef outcrop
+x=-1.5 height=2.75 clear=22/25 blockers=Continuous seabed 2,Scanned Secale | Smithsonian,Porous reef outcrop
+x=-1.5 height=3 clear=22/25 blockers=Scanned Secale | Smithsonian,Porous reef outcrop
+x=-1.5 height=3.25 clear=22/25 blockers=Scanned Secale | Smithsonian,Porous reef outcrop
+x=-1.5 height=3.5 clear=22/25 blockers=Scanned Secale | Smithsonian,Porous reef outcrop
+x=-1.5 height=3.75 clear=23/25 blockers=Scanned Secale | Smithsonian
+x=-1.5 height=4 clear=23/25 blockers=Scanned Secale | Smithsonian
+x=-1.5 height=4.25 clear=20/25 blockers=Scanned Secale | Smithsonian,Living coral | 4
+x=-1.5 height=4.5 clear=21/25 blockers=Living coral | 4
+x=-1.5 height=4.75 clear=21/25 blockers=Living coral | 4
+x=-1.5 height=5 clear=25/25 blockers=
+x=-1 height=2.5 clear=12/25 blockers=Continuous seabed 2,Porous reef outcrop,Living coral | 4,Living coral | 3
+x=-1 height=2.75 clear=16/25 blockers=Continuous seabed 2,Porous reef outcrop,Living coral | 4
+x=-1 height=3 clear=18/25 blockers=Living coral | 4,Porous reef outcrop
+x=-1 height=3.25 clear=19/25 blockers=Living coral | 4,Porous reef outcrop
+x=-1 height=3.5 clear=21/25 blockers=Living coral | 4
+x=-1 height=3.75 clear=21/25 blockers=Living coral | 4
+x=-1 height=4 clear=21/25 blockers=Living coral | 4
+x=-1 height=4.25 clear=21/25 blockers=Living coral | 4
+x=-1 height=4.5 clear=21/25 blockers=Living coral | 4
+x=-1 height=4.75 clear=21/25 blockers=Living coral | 4
+x=-1 height=5 clear=21/25 blockers=Living coral | 4
+x=-0.5 height=2.5 clear=8/25 blockers=Continuous seabed 2,Living coral | 4,Porous reef outcrop,Living coral | 3
+x=-0.5 height=2.75 clear=9/25 blockers=Continuous seabed 2,Living coral | 4,Porous reef outcrop,Living coral | 3
+x=-0.5 height=3 clear=15/25 blockers=Living coral | 4,Porous reef outcrop
+x=-0.5 height=3.25 clear=18/25 blockers=Porous reef outcrop,Living coral | 4
+x=-0.5 height=3.5 clear=18/25 blockers=Living coral | 4,Porous reef outcrop
+x=-0.5 height=3.75 clear=18/25 blockers=Porous reef outcrop,Living coral | 4
+x=-0.5 height=4 clear=20/25 blockers=Porous reef outcrop,Living coral | 4
+x=-0.5 height=4.25 clear=21/25 blockers=Living coral | 4
+x=-0.5 height=4.5 clear=21/25 blockers=Living coral | 4
+x=-0.5 height=4.75 clear=21/25 blockers=Living coral | 4
+x=-0.5 height=5 clear=21/25 blockers=Living coral | 4
+x=0 height=2.5 clear=4/25 blockers=Living coral | 4,Continuous seabed 2,Porous reef outcrop,Living coral | 3,Living coral | 1
+x=0 height=2.75 clear=6/25 blockers=Living coral | 4,Porous reef outcrop,Continuous seabed 2,Living coral | 3,Living coral | 1
+x=0 height=3 clear=12/25 blockers=Living coral | 4,Porous reef outcrop
+x=0 height=3.25 clear=14/25 blockers=Porous reef outcrop,Living coral | 4
+x=0 height=3.5 clear=16/25 blockers=Porous reef outcrop,Living coral | 4
+x=0 height=3.75 clear=17/25 blockers=Porous reef outcrop,Living coral | 4
+x=0 height=4 clear=17/25 blockers=Porous reef outcrop,Living coral | 4,Living coral | 2
+x=0 height=4.25 clear=18/25 blockers=Porous reef outcrop,Living coral | 4,Living coral | 2
+x=0 height=4.5 clear=20/25 blockers=Porous reef outcrop,Living coral | 4
+x=0 height=4.75 clear=20/25 blockers=Scanned Secale | Smithsonian,Living coral | 4
+x=0 height=5 clear=21/25 blockers=Living coral | 4
+x=0.5 height=2.5 clear=7/25 blockers=Continuous seabed 2,Porous reef outcrop,Living coral | 4,Living coral | 2,Living coral | 1
+x=0.5 height=2.75 clear=6/25 blockers=Porous reef outcrop,Continuous seabed 2,Living coral | 4,Living coral | 2,Living coral | 1
+x=0.5 height=3 clear=11/25 blockers=Porous reef outcrop,Living coral | 4,Living coral | 2
+x=0.5 height=3.25 clear=12/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=0.5 height=3.5 clear=14/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=0.5 height=3.75 clear=15/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=0.5 height=4 clear=15/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=0.5 height=4.25 clear=16/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=0.5 height=4.5 clear=16/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=0.5 height=4.75 clear=19/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4
+x=0.5 height=5 clear=19/25 blockers=Scanned Secale | Smithsonian,Living coral | 4
+x=1 height=2.5 clear=10/25 blockers=Porous reef outcrop,Continuous seabed 2,Living coral | 4,Living coral | 2,Living coral | 1
+x=1 height=2.75 clear=7/25 blockers=Porous reef outcrop,Continuous seabed 2,Living coral | 4,Living coral | 2,Living coral | 1
+x=1 height=3 clear=7/25 blockers=Porous reef outcrop,Living coral | 4,Living coral | 2,Living coral | 1
+x=1 height=3.25 clear=13/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1 height=3.5 clear=13/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1 height=3.75 clear=14/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1 height=4 clear=15/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1 height=4.25 clear=18/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1 height=4.5 clear=19/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1 height=4.75 clear=21/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 2
+x=1 height=5 clear=23/25 blockers=Scanned Secale | Smithsonian
+x=1.5 height=2.5 clear=5/25 blockers=Porous reef outcrop,Continuous seabed 2,Living coral | 4,Exposed hull rib,Living coral | 2,Living coral | 1
+x=1.5 height=2.75 clear=9/25 blockers=Porous reef outcrop,Continuous seabed 2,Living coral | 4,Living coral | 2,Living coral | 1
+x=1.5 height=3 clear=10/25 blockers=Porous reef outcrop,Living coral | 4,Living coral | 2,Living coral | 1
+x=1.5 height=3.25 clear=13/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1.5 height=3.5 clear=14/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1.5 height=3.75 clear=14/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1.5 height=4 clear=16/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1.5 height=4.25 clear=19/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1.5 height=4.5 clear=19/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1.5 height=4.75 clear=19/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=1.5 height=5 clear=23/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian
+x=2 height=2.5 clear=2/25 blockers=Porous reef outcrop,Continuous seabed 2,Living coral | 4,Broken hull plank,Exposed hull rib,Living coral | 2,Living coral | 1
+x=2 height=2.75 clear=2/25 blockers=Porous reef outcrop,Continuous seabed 2,Broken hull plank,Exposed hull rib,Living coral | 4,Living coral | 2,Living coral | 1
+x=2 height=3 clear=2/25 blockers=Porous reef outcrop,Exposed hull rib,Living coral | 4,Broken hull plank,Living coral | 2,Living coral | 1
+x=2 height=3.25 clear=5/25 blockers=Porous reef outcrop,Exposed hull rib,Living coral | 4,Broken hull plank,Living coral | 2
+x=2 height=3.5 clear=8/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Exposed hull rib,Living coral | 4,Living coral | 2
+x=2 height=3.75 clear=16/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=2 height=4 clear=19/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=2 height=4.25 clear=21/25 blockers=Porous reef outcrop,Scanned Secale | Smithsonian,Living coral | 4,Living coral | 2
+x=2 height=4.5 clear=22/25 blockers=Porous reef outcrop,Living coral | 4
+x=2 height=4.75 clear=23/25 blockers=Porous reef outcrop,Living coral | 4
+x=2 height=5 clear=24/25 blockers=Porous reef outcrop

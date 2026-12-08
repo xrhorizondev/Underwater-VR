@@ -31,6 +31,7 @@ Material:
     m_Floats:
     - _Kind: 2
     - _TailPhase: 0
+    - _VertexColors: 0
     m_Colors:
     - _Color: {r: 0.35, g: 0.44, b: 0.46, a: 1}
   m_BuildTextureStacks: []

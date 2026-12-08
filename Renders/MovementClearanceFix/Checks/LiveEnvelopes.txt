@@ -1,0 +1,21 @@
+Live seconds=32.18992 samples=7 skinnedParts=20
+envelopeExcessMetres=3.452149 localPoseMotion=0.01637515 Moray in wreck stern opening | Supplied moray skin
+envelopeExcessMetres=0 localPoseMotion=0.07795561 Comb jelly | CombJelly_Reduced
+envelopeExcessMetres=0 localPoseMotion=0.9102609 Loggerhead sea turtle | LoggerheadTurtle_Body
+envelopeExcessMetres=0 localPoseMotion=0.03496711 Loggerhead sea turtle | LoggerheadTurtle_Eyes
+envelopeExcessMetres=0 localPoseMotion=0.8735648 Wreck dolphin 3 | Mesh
+envelopeExcessMetres=0 localPoseMotion=0.56156 Wreck dolphin 1 | Mesh
+envelopeExcessMetres=0 localPoseMotion=0.09180917 Box jelly | Object_7
+envelopeExcessMetres=0 localPoseMotion=0.0717173 Box jelly | Object_8
+envelopeExcessMetres=0 localPoseMotion=0.0717173 Box jelly | Object_9
+envelopeExcessMetres=0 localPoseMotion=0.03925632 Box jelly | Object_10
+envelopeExcessMetres=0 localPoseMotion=1.590493 Manta ray gliding over the reef | MantaRay_Body
+envelopeExcessMetres=0 localPoseMotion=0.1320406 Calm wreck grouper | Grouper skeletal visual
+envelopeExcessMetres=0 localPoseMotion=0.8343299 Giant squid distant silhouette | ReferenceSquidVisual
+envelopeExcessMetres=0 localPoseMotion=0.6047891 Distant reef shark | white-shark_body
+envelopeExcessMetres=0 localPoseMotion=0.06355202 Distant reef shark | white-shark_eyes.003
+envelopeExcessMetres=0 localPoseMotion=0.06077996 Distant reef shark | white-shark_tooth-bottom.001
+envelopeExcessMetres=0 localPoseMotion=0.0615451 Distant reef shark | white-shark_tooth-top.001
+envelopeExcessMetres=0 localPoseMotion=0.1299581 Calm finale grouper | Grouper skeletal visual
+envelopeExcessMetres=0 localPoseMotion=0.1806248 Lionfish | Selected right corner lionfish
+envelopeExcessMetres=0 localPoseMotion=0.9683861 Wreck dolphin 2 | Mesh

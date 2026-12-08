@@ -1,0 +1,19 @@
+Moon jelly | Moon jelly @ (-4.17, -27.02, 171.01) | Porous reef outcrop maxDepth=0.1644048 occurrences=1
+Moon jelly | Moon jelly @ (-4.13, -26.85, 171.36) | Porous reef outcrop maxDepth=0.1602952 occurrences=1
+Moon jelly | Moon jelly @ (-4.01, -26.95, 170.70) | Porous reef outcrop maxDepth=0.1566717 occurrences=1
+Octopus | Day 3 rocky octopus @ (-2.92, -11.42, 33.92) | Continuous seabed 1 maxDepth=0.1168756 occurrences=6
+Octopus | Day 3 rocky octopus @ (-2.92, -11.42, 33.92) | Grounded gap limestone maxDepth=0.08761075 occurrences=3
+Comb jelly | Comb jelly @ (4.14, -30.12, 96.85) | Porous reef outcrop maxDepth=0.08278985 occurrences=1
+Octopus | Day 3 rocky octopus @ (-2.49, -11.47, 34.49) | Continuous seabed 1 maxDepth=0.0812745 occurrences=3
+Box jelly | Box jelly @ (8.00, -30.00, 165.00) | Porous reef outcrop maxDepth=0.0669862 occurrences=3
+Octopus | Day 3 rocky octopus @ (-2.16, -11.38, 32.97) | Continuous seabed 1 maxDepth=0.06268036 occurrences=1
+Comb jelly | Comb jelly @ (8.25, -28.39, 89.44) | Porous reef outcrop maxDepth=0.05319804 occurrences=3
+Octopus | Day 3 rocky octopus @ (-2.92, -11.42, 33.92) | Octopus resting sand support maxDepth=0.05088073 occurrences=5
+Octopus | Day 3 rocky octopus @ (-2.16, -11.38, 32.97) | Grounded gap limestone maxDepth=0.05023915 occurrences=4
+Octopus | Day 3 rocky octopus @ (-1.90, -11.49, 34.88) | Continuous seabed 1 maxDepth=0.04574728 occurrences=1
+Octopus | Day 3 rocky octopus @ (-1.40, -11.58, 33.00) | Octopus resting sand support maxDepth=0.03878486 occurrences=7
+Octopus | Day 3 rocky octopus @ (-0.88, -11.49, 34.28) | Continuous seabed 1 maxDepth=0.0302167 occurrences=2
+Box jelly | Box jelly @ (5.58, -29.57, 163.66) | Porous reef outcrop maxDepth=0.02620244 occurrences=1
+Octopus | Day 3 rocky octopus @ (-2.49, -11.47, 34.49) | Octopus resting sand support maxDepth=0.02605207 occurrences=1
+Octopus | Day 3 rocky octopus @ (-2.16, -11.38, 32.97) | Octopus resting sand support maxDepth=0.02519203 occurrences=4
+Moon jelly | Moon jelly @ (7.94, -27.57, 169.56) | Porous reef outcrop maxDepth=0.02495699 occurrences=1

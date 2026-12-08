@@ -1,0 +1,1 @@
+Brain coral material repaired for 188 renderers. Original render meshes, colliders, LODs and authored spawn preserved. New continuous spherical ridge field baked to 2048-square albedo/normal maps; periodic longitude and continuous poles. Gentler normal strength 0.3, natural tissue contrast. Mipmapped trilinear anisotropy 8, Android ASTC4x4.

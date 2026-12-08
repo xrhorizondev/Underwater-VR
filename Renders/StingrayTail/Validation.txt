@@ -1,0 +1,2 @@
+Three stingrays share repaired mesh: Assets/UnderwaterArt/CreatureMotionFix/StingrayRecessedEyes.asset
+Body, eyes, UVs and existing normals preserved. Tail replaced with closed 49-ring, 20-sided tapered geometry. Root recessed at z=-0.40; tip remains z=-1.85. Scene placement, colliders and tail warning unchanged. Four shader stroke phases rendered.

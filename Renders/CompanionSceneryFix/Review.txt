@@ -1,0 +1,21 @@
+Companion spacing and scenery geometry repair - 2026-12-05
+
+Companion spacing
+Added bounded radial station keeping that accounts for viewer swimming velocity. The fish retains gradual turning, trailing, front hover, camera-facing hover and smooth teleport recovery. It does not teleport to a safety radius or move the diver.
+Regression minimum viewer distances: 1.275312m at 30Hz; 1.264359m at 72Hz; 1.281846m with 80ms frame steps. All exceed the existing 1m minimum. Maximum visual turn stayed below 34 degrees/second. Speed remains capped at 1.5m/s. A 0.15mm assertion tolerance accounts for float position rounding at the synthetic test's 1000m coordinates.
+
+Duplicate scenery
+Removed one exactly duplicated East stitched sand object, after verifying identical mesh, transform and material and no collider/children on the duplicate.
+Removed 14,816 duplicate non-degenerate faces from opaque reef meshes (25,422 redundant/degenerate triangles removed in total). Cleaned meshes retain source vertex attributes, normals, UVs and bounds; only redundant triangle indices are removed. Scene renderers reference the derived clean assets.
+Added position-based face deduplication to non-skinned scenery simplification, including coincident UV seam vertices. Updated rock generation to select the scenery cleanup path and added a final cleanup after Quest LOD generation.
+Validated opaque reef duplicate face counts: source 0, Quest-converted scene 0. Shadow-only proxy renderers remain intentional. The unrelated imported anchor's opposing faces were outside this reef cleanup scope.
+All 4,703 colliders remained serialized-identical. Collision regression and all eight habitat destinations passed.
+Five habitat renders generated; close reef and open-water scenery views reviewed for visible regression.
+
+Validation
+Unity 6000.4.5f1 isolated run: exit 0.
+Companion movement/comfort regressions: passed at 30Hz, 72Hz and 80ms steps.
+Source and Quest reef geometry audits: passed, zero duplicate non-degenerate faces.
+Shader checks: passed.
+No APK or Quest hardware performance measurement was performed.
+The wreck-route and moray-envelope issues from the earlier audit were not part of these requested repairs.

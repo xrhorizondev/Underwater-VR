@@ -1,0 +1,896 @@
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.99, 25.32, 77.66) spatialFade=20%
+Plants_-2_17 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Resting stingray levels=3 surfaceDistances=(9.70, 24.24, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_8_-7 levels=2 surfaceDistances=(21.04, 40.92, 97.92) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_8_3 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.66, 24.89, 77.44) spatialFade=20%
+Corals on Rocks_-9_12 levels=2 surfaceDistances=(13.87, 27.83, 78.92) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.44, 23.25, 76.62) spatialFade=20%
+Corals on Rocks_2_-1 levels=2 surfaceDistances=(16.00, 36.00, 84.05) spatialFade=20%
+Rocks_-4_-2 levels=2 surfaceDistances=(19.48, 38.69, 95.69) spatialFade=20%
+Rocks_-6_-2 levels=2 surfaceDistances=(17.10, 35.29, 92.29) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.19, 24.26, 77.13) spatialFade=20%
+Plants_-1_14 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Plants_7_16 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.99, 25.32, 77.66) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.13, 22.85, 76.42) spatialFade=20%
+Plants_5_-6 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.51, 24.68, 77.34) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.19, 24.26, 77.13) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.25, 25.67, 77.84) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.11, 24.14, 77.07) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.84, 25.12, 77.56) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.13, 22.84, 76.42) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.57, 23.43, 76.71) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.55, 24.73, 77.37) spatialFade=20%
+Plants_-5_7 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Corals on Rocks_-4_8 levels=2 surfaceDistances=(14.00, 28.00, 79.00) spatialFade=20%
+Corals on Rocks_-5_7 levels=2 surfaceDistances=(14.55, 28.73, 79.37) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.22, 24.29, 77.14) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.50, 24.66, 77.33) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.86, 23.81, 76.90) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.24, 22.98, 76.49) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.27, 23.03, 76.51) spatialFade=20%
+Plants_3_10 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.98, 25.30, 77.65) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.00, 24.00, 77.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.10, 24.14, 77.07) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.08, 17.71, 65.00) spatialFade=20%
+Rocks_5_2 levels=2 surfaceDistances=(18.86, 37.80, 94.80) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.27, 25.69, 77.85) spatialFade=20%
+Rocks_1_17 levels=2 surfaceDistances=(16.86, 34.94, 91.94) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.99, 23.99, 77.00) spatialFade=20%
+Rocks_7_-6 levels=2 surfaceDistances=(19.70, 39.01, 96.01) spatialFade=20%
+Rocks_6_-7 levels=2 surfaceDistances=(21.14, 41.05, 98.05) spatialFade=20%
+Rocks_-7_11 levels=2 surfaceDistances=(19.08, 38.12, 95.12) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_8_7 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.85, 25.14, 77.57) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.69, 23.59, 76.79) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.58, 23.43, 76.72) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.49, 24.66, 77.33) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.27, 24.36, 77.18) spatialFade=20%
+Plants_-2_-8 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_2_-2 levels=2 surfaceDistances=(20.55, 40.22, 97.22) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.58, 22.11, 76.06) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.25, 25.66, 77.83) spatialFade=20%
+Corals on Rocks_-8_12 levels=2 surfaceDistances=(16.00, 32.62, 81.31) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_3_19 levels=2 surfaceDistances=(16.00, 36.00, 86.33) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_5_11 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.07, 24.09, 77.05) spatialFade=20%
+Rocks_4_19 levels=2 surfaceDistances=(19.93, 39.33, 96.33) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.09, 22.79, 76.39) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.12, 25.49, 77.75) spatialFade=20%
+Plants_3_-5 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.75, 24.99, 77.50) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.69, 23.59, 76.79) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.62, 22.16, 76.08) spatialFade=20%
+Rocks_-6_8 levels=2 surfaceDistances=(20.01, 39.44, 96.44) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.40, 25.86, 77.93) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.25, 24.33, 77.17) spatialFade=20%
+Rocks_-6_11 levels=2 surfaceDistances=(15.75, 33.35, 90.35) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-2_1 levels=2 surfaceDistances=(18.45, 37.22, 94.22) spatialFade=20%
+Plants_-3_3 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.33, 25.77, 77.89) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.59, 24.79, 77.39) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.71, 24.95, 77.47) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.95, 25.26, 77.63) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.72, 22.30, 76.15) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.10, 22.80, 76.40) spatialFade=20%
+Rocks_8_14 levels=2 surfaceDistances=(19.41, 38.59, 95.59) spatialFade=20%
+Corals on Rocks_-7_-3 levels=2 surfaceDistances=(16.00, 34.64, 82.32) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.84, 23.79, 76.90) spatialFade=20%
+Rocks_-9_4 levels=2 surfaceDistances=(16.98, 35.11, 92.11) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.79, 23.73, 76.86) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.31, 25.74, 77.87) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.46, 24.62, 77.31) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.49, 23.33, 76.66) spatialFade=20%
+Supplied moray skin levels=3 surfaceDistances=(8.83, 22.08, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.89, 25.18, 77.59) spatialFade=20%
+Rocks_5_11 levels=2 surfaceDistances=(17.20, 35.43, 92.43) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.93, 25.24, 77.62) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.67, 22.22, 76.11) spatialFade=20%
+Rocks_-8_11 levels=2 surfaceDistances=(17.84, 36.35, 93.35) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.17, 25.56, 77.78) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-5_-2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_-6_-2 levels=2 surfaceDistances=(13.47, 27.29, 78.65) spatialFade=20%
+Plants_7_-6 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.67, 23.57, 76.78) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.63, 24.85, 77.42) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.23, 24.31, 77.15) spatialFade=20%
+Plants_6_-7 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.14, 24.19, 77.10) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.93, 22.57, 76.29) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.64, 23.52, 76.76) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.72, 24.96, 77.48) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.85, 23.80, 76.90) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.85, 25.14, 77.57) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_5_11 levels=2 surfaceDistances=(13.68, 27.58, 78.79) spatialFade=20%
+Plants_-9_-5 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.33, 23.11, 76.55) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.82, 23.76, 76.88) spatialFade=20%
+Rocks_-4_-3 levels=2 surfaceDistances=(17.68, 36.11, 93.11) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.45, 24.60, 77.30) spatialFade=20%
+Rocks_-1_16 levels=2 surfaceDistances=(16.21, 34.01, 91.01) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian | infill 4 levels=3 surfaceDistances=(10.25, 23.01, 76.50) spatialFade=20%
+Corals on Rocks_-4_-6 levels=2 surfaceDistances=(15.26, 29.68, 79.84) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_3_19 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.86, 23.81, 76.91) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.15, 25.53, 77.77) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.77, 23.69, 76.84) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-4_8 levels=2 surfaceDistances=(18.50, 37.28, 94.28) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-6_6 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.27, 22.00, 76.00) spatialFade=20%
+Resting stingray levels=3 surfaceDistances=(9.70, 24.24, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.12, 22.83, 76.41) spatialFade=20%
+Corals on Rocks_-1_17 levels=2 surfaceDistances=(16.00, 36.00, 86.58) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.40, 24.53, 77.26) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.61, 23.47, 76.74) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.38, 24.51, 77.26) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.84, 22.45, 76.23) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.62, 24.82, 77.41) spatialFade=20%
+Corals on Rocks_2_8 levels=2 surfaceDistances=(16.00, 33.89, 81.94) spatialFade=20%
+Rocks_-3_5 levels=2 surfaceDistances=(18.54, 37.34, 94.34) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.79, 22.38, 76.19) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Rocks_7_9 levels=2 surfaceDistances=(18.77, 37.67, 94.67) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.95, 25.26, 77.63) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_-7_1 levels=2 surfaceDistances=(13.77, 27.70, 78.85) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.55, 23.40, 76.70) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.80, 25.06, 77.53) spatialFade=20%
+Rocks_7_8 levels=2 surfaceDistances=(18.78, 37.68, 94.68) spatialFade=20%
+Rocks_-9_-7 levels=2 surfaceDistances=(20.51, 40.16, 97.16) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_4_-6 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.51, 24.68, 77.34) spatialFade=20%
+Rocks_3_-3 levels=2 surfaceDistances=(17.45, 35.79, 92.79) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.64, 23.53, 76.76) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.28, 23.05, 76.52) spatialFade=20%
+Plants_-9_17 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.14, 24.18, 77.09) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.46, 23.28, 76.64) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-3_5 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.25, 23.00, 76.50) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_1_-8 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.20, 24.26, 77.13) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.83, 23.77, 76.89) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.42, 23.22, 76.61) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.43, 25.91, 77.95) spatialFade=20%
+Rocks_-5_-2 levels=2 surfaceDistances=(20.53, 40.18, 97.18) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.19, 25.59, 77.79) spatialFade=20%
+Plants_-3_4 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.48, 23.31, 76.66) spatialFade=20%
+Rocks_-7_1 levels=2 surfaceDistances=(15.91, 33.58, 90.58) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-3_-8 levels=2 surfaceDistances=(17.97, 36.53, 93.53) spatialFade=20%
+Rocks_-3_1 levels=2 surfaceDistances=(20.26, 39.80, 96.80) spatialFade=20%
+Corals on Rocks_8_7 levels=2 surfaceDistances=(13.23, 26.97, 78.49) spatialFade=20%
+Rocks_5_-7 levels=2 surfaceDistances=(18.07, 36.67, 93.67) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-7_1 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.12, 22.83, 76.41) spatialFade=20%
+Corals on Rocks_3_2 levels=2 surfaceDistances=(16.00, 32.20, 81.10) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-6_-5 levels=2 surfaceDistances=(19.20, 38.28, 95.28) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.10, 22.79, 76.40) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_4_18 levels=2 surfaceDistances=(20.96, 40.79, 97.79) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.55, 26.06, 78.03) spatialFade=20%
+Rocks_1_16 levels=2 surfaceDistances=(19.16, 38.23, 95.23) spatialFade=20%
+Rocks_-7_3 levels=2 surfaceDistances=(15.93, 33.61, 90.61) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_3_-3 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_0_13 levels=2 surfaceDistances=(15.22, 29.63, 79.81) spatialFade=20%
+Rocks_-8_1 levels=2 surfaceDistances=(18.35, 37.08, 94.08) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.28, 23.03, 76.52) spatialFade=20%
+Scanned Secale | Smithsonian | infill 1 levels=3 surfaceDistances=(9.23, 22.00, 76.00) spatialFade=20%
+Plants_-8_17 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.86, 23.82, 76.91) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_5_7 levels=2 surfaceDistances=(16.00, 36.00, 84.73) spatialFade=20%
+Corals on Rocks_1_16 levels=2 surfaceDistances=(16.00, 36.00, 83.33) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.69, 23.58, 76.79) spatialFade=20%
+Corals on Rocks_-3_5 levels=2 surfaceDistances=(16.00, 34.92, 82.46) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.60, 23.47, 76.74) spatialFade=20%
+Corals on Rocks_-8_1 levels=2 surfaceDistances=(16.00, 36.00, 83.64) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.97, 22.63, 76.31) spatialFade=20%
+Rocks_7_16 levels=2 surfaceDistances=(17.33, 35.62, 92.62) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.97, 25.29, 77.64) spatialFade=20%
+Plants_-9_-7 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.77, 25.02, 77.51) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.01, 25.34, 77.67) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.77, 25.03, 77.51) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.60, 23.47, 76.74) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.18, 24.24, 77.12) spatialFade=20%
+Rocks_2_8 levels=2 surfaceDistances=(17.76, 36.22, 93.22) spatialFade=20%
+Plants_-9_12 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.16, 24.21, 77.10) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_2_1 levels=2 surfaceDistances=(14.69, 28.93, 79.46) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.31, 23.08, 76.54) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.16, 24.21, 77.10) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.30, 25.73, 77.86) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.04, 22.72, 76.36) spatialFade=20%
+Corals on Rocks_5_-7 levels=2 surfaceDistances=(16.00, 30.99, 80.49) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.08, 24.11, 77.05) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.39, 24.52, 77.26) spatialFade=20%
+Rocks_-8_17 levels=2 surfaceDistances=(18.75, 37.65, 94.65) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.69, 24.92, 77.46) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.48, 23.31, 76.65) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.95, 22.60, 76.30) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.37, 24.49, 77.25) spatialFade=20%
+Corals on Rocks_3_-3 levels=2 surfaceDistances=(10.84, 23.78, 76.89) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.18, 24.24, 77.12) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.01, 24.02, 77.01) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_8_2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.54, 23.39, 76.70) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.11, 25.48, 77.74) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-6_8 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Corals on Rocks_3_-5 levels=2 surfaceDistances=(16.00, 32.61, 81.31) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.92, 22.55, 76.28) spatialFade=20%
+Plants_-8_2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_8_-6 levels=2 surfaceDistances=(18.90, 37.86, 94.86) spatialFade=20%
+Corals on Rocks_-3_1 levels=2 surfaceDistances=(16.00, 30.70, 80.35) spatialFade=20%
+Plants_-9_4 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_-6_6 levels=2 surfaceDistances=(18.88, 37.83, 94.83) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_-9_17 levels=2 surfaceDistances=(12.58, 26.11, 78.05) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.20, 24.26, 77.13) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_0_-6 levels=2 surfaceDistances=(15.31, 29.75, 79.87) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Rocks_3_2 levels=2 surfaceDistances=(17.31, 35.59, 92.59) spatialFade=20%
+Rocks_-9_5 levels=2 surfaceDistances=(17.99, 36.55, 93.55) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_4_-6 levels=2 surfaceDistances=(14.96, 29.28, 79.64) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-9_17 levels=2 surfaceDistances=(16.19, 33.98, 90.98) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-5_6 levels=2 surfaceDistances=(18.20, 36.85, 93.85) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.44, 23.25, 76.62) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.37, 24.49, 77.24) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian | infill 2 levels=3 surfaceDistances=(10.35, 23.14, 76.57) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_2_10 levels=2 surfaceDistances=(15.85, 33.51, 90.51) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian | infill 0 levels=3 surfaceDistances=(9.60, 22.14, 76.07) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.69, 24.92, 77.46) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.89, 23.85, 76.92) spatialFade=20%
+Selected right corner lionfish levels=3 surfaceDistances=(8.68, 21.70, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.17, 25.56, 77.78) spatialFade=20%
+Rocks_-3_4 levels=2 surfaceDistances=(19.30, 38.43, 95.43) spatialFade=20%
+Rocks_8_7 levels=2 surfaceDistances=(19.95, 39.35, 96.35) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.94, 23.92, 76.96) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-8_2 levels=2 surfaceDistances=(16.82, 34.89, 91.89) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.48, 24.64, 77.32) spatialFade=20%
+Plants_6_3 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.78, 25.04, 77.52) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_7_9 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.37, 25.83, 77.91) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.85, 25.14, 77.57) spatialFade=20%
+Plants_-5_6 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_2_10 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-1_-6 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_5_12 levels=2 surfaceDistances=(18.94, 37.91, 94.91) spatialFade=20%
+Mesh levels=3 surfaceDistances=(13.09, 32.72, 65.44) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.00, 24.00, 77.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.57, 22.10, 76.05) spatialFade=20%
+Plants_-2_1 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian | infill 3 levels=3 surfaceDistances=(9.95, 22.59, 76.30) spatialFade=20%
+Corals on Rocks_8_17 levels=2 surfaceDistances=(14.12, 28.16, 79.08) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-3_2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.95, 23.93, 76.97) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.29, 23.06, 76.53) spatialFade=20%
+Corals on Rocks_1_-2 levels=2 surfaceDistances=(16.00, 31.06, 80.53) spatialFade=20%
+Plants_-2_-3 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.37, 23.16, 76.58) spatialFade=20%
+Plants_-4_10 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Plants_1_16 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.90, 22.53, 76.27) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.41, 24.55, 77.27) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.75, 23.66, 76.83) spatialFade=20%
+Corals on Rocks_-3_4 levels=2 surfaceDistances=(16.00, 33.22, 81.61) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.35, 25.79, 77.90) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.14, 24.18, 77.09) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.84, 23.78, 76.89) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-8_12 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_0_-6 levels=2 surfaceDistances=(18.47, 37.24, 94.24) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.01, 22.67, 76.34) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.37, 23.15, 76.58) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.21, 24.28, 77.14) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_-2_1 levels=2 surfaceDistances=(16.00, 31.82, 80.91) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.12, 22.83, 76.41) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.75, 23.67, 76.84) spatialFade=20%
+Plants_8_-6 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-9_9 levels=2 surfaceDistances=(17.81, 36.30, 93.30) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.93, 23.91, 76.95) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.59, 22.12, 76.06) spatialFade=20%
+Plants_-8_1 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.83, 23.77, 76.88) spatialFade=20%
+Plants_-4_-6 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Plants_8_-7 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_0_-6 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Corals on Rocks_8_-6 levels=2 surfaceDistances=(11.15, 24.21, 77.10) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.93, 23.90, 76.95) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_0_-2 levels=2 surfaceDistances=(19.97, 39.39, 96.39) spatialFade=20%
+Rocks_3_9 levels=2 surfaceDistances=(20.23, 39.76, 96.76) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.57, 23.43, 76.72) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.66, 23.55, 76.77) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.13, 24.17, 77.08) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.00, 22.67, 76.33) spatialFade=20%
+Rocks_-5_3 levels=2 surfaceDistances=(20.51, 40.16, 97.16) spatialFade=20%
+Plants_4_19 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.29, 23.05, 76.53) spatialFade=20%
+Rocks_-2_-8 levels=2 surfaceDistances=(22.81, 43.44, 100.00) spatialFade=20%
+Plants_-1_17 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.66, 24.88, 77.44) spatialFade=20%
+Corals on Rocks_1_-8 levels=2 surfaceDistances=(16.00, 30.79, 80.39) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.18, 24.24, 77.12) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_-8_-5 levels=2 surfaceDistances=(16.00, 36.00, 84.15) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.11, 24.15, 77.08) spatialFade=20%
+Rocks_-4_10 levels=2 surfaceDistances=(14.70, 31.85, 88.85) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.23, 22.98, 76.49) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.03, 22.71, 76.35) spatialFade=20%
+Plants_-7_-5 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.64, 24.86, 77.43) spatialFade=20%
+Plants_7_8 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Corals on Rocks_8_16 levels=2 surfaceDistances=(16.00, 36.00, 83.76) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.26, 24.35, 77.18) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.99, 23.99, 77.00) spatialFade=20%
+Corals on Rocks_-1_13 levels=2 surfaceDistances=(13.30, 27.06, 78.53) spatialFade=20%
+Corals on Rocks_8_4 levels=2 surfaceDistances=(12.57, 26.09, 78.05) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.32, 24.43, 77.21) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_-2_17 levels=2 surfaceDistances=(16.00, 31.19, 80.60) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.42, 24.56, 77.28) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.97, 25.29, 77.65) spatialFade=20%
+Rocks_-8_12 levels=2 surfaceDistances=(19.27, 38.38, 95.38) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.28, 25.70, 77.85) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.89, 25.19, 77.59) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.84, 25.12, 77.56) spatialFade=20%
+Rocks_3_-5 levels=2 surfaceDistances=(17.29, 35.55, 92.55) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-1_-5 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.01, 25.34, 77.67) spatialFade=20%
+Corals on Rocks_-1_-6 levels=2 surfaceDistances=(14.62, 28.83, 79.42) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.31, 22.00, 76.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.59, 24.78, 77.39) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.98, 23.98, 76.99) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-3_2 levels=2 surfaceDistances=(20.77, 40.53, 97.53) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.70, 22.27, 76.14) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.59, 23.45, 76.73) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.83, 22.44, 76.22) spatialFade=20%
+Corals on Rocks_2_-2 levels=2 surfaceDistances=(16.00, 30.94, 80.47) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.16, 22.88, 76.44) spatialFade=20%
+Plants_8_17 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_-2_16 levels=2 surfaceDistances=(16.49, 34.42, 91.42) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.07, 22.77, 76.38) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.94, 22.58, 76.29) spatialFade=20%
+Corals on Rocks_-6_11 levels=2 surfaceDistances=(13.36, 27.15, 78.58) spatialFade=20%
+Plants_8_4 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_8_13 levels=2 surfaceDistances=(20.64, 40.34, 97.34) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_3_9 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.80, 23.74, 76.87) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.61, 23.48, 76.74) spatialFade=20%
+Scanned Secale | Smithsonian | infill 7 levels=3 surfaceDistances=(10.35, 23.14, 76.57) spatialFade=20%
+Plants_-3_-8 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.25, 23.00, 76.50) spatialFade=20%
+Plants_-9_5 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.17, 25.56, 77.78) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.96, 22.61, 76.31) spatialFade=20%
+Plants_5_2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.40, 23.20, 76.60) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.20, 22.93, 76.46) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.33, 23.11, 76.56) spatialFade=20%
+Rocks_-1_17 levels=2 surfaceDistances=(19.46, 38.65, 95.65) spatialFade=20%
+Rocks_-6_12 levels=2 surfaceDistances=(14.00, 30.86, 87.86) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_2_10 levels=2 surfaceDistances=(16.00, 33.11, 81.55) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-3_3 levels=2 surfaceDistances=(19.71, 39.01, 96.01) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_8_3 levels=2 surfaceDistances=(22.68, 43.25, 100.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.40, 23.21, 76.60) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.82, 22.43, 76.22) spatialFade=20%
+Rocks_-4_-6 levels=2 surfaceDistances=(15.49, 32.98, 89.98) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.80, 25.07, 77.53) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_2_2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.80, 23.73, 76.86) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.85, 25.13, 77.57) spatialFade=20%
+Rocks_-1_-6 levels=2 surfaceDistances=(16.31, 34.15, 91.15) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.13, 22.84, 76.42) spatialFade=20%
+Plants_2_8 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.58, 22.10, 76.05) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.40, 24.53, 77.27) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.72, 22.30, 76.15) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.96, 25.28, 77.64) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.37, 24.49, 77.24) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.26, 24.34, 77.17) spatialFade=20%
+Rocks_-6_7 levels=2 surfaceDistances=(19.58, 38.83, 95.83) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.25, 25.67, 77.83) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+white-shark_tooth-top.001 levels=3 surfaceDistances=(7.78, 19.46, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.26, 23.02, 76.51) spatialFade=20%
+Plants_6_8 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.91, 23.88, 76.94) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.10, 25.46, 77.73) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.54, 23.39, 76.70) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.07, 25.43, 77.72) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.41, 24.55, 77.28) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_-9_-7 levels=2 surfaceDistances=(16.00, 36.00, 86.09) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_8_2 levels=2 surfaceDistances=(16.00, 36.00, 87.55) spatialFade=20%
+Plants_2_-1 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-9_12 levels=2 surfaceDistances=(18.00, 36.58, 93.58) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.32, 23.09, 76.54) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-9_-5 levels=2 surfaceDistances=(20.75, 40.50, 97.50) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.34, 24.45, 77.23) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.53, 23.38, 76.69) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.61, 24.81, 77.40) spatialFade=20%
+Rocks_8_16 levels=2 surfaceDistances=(17.86, 36.37, 93.37) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.14, 22.85, 76.43) spatialFade=20%
+Rocks_-2_-3 levels=2 surfaceDistances=(20.79, 40.55, 97.55) spatialFade=20%
+Corals on Rocks_8_-7 levels=2 surfaceDistances=(16.00, 36.00, 87.63) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.43, 25.90, 77.95) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.93, 23.90, 76.95) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_-7_3 levels=2 surfaceDistances=(15.38, 29.84, 79.92) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_0_-3 levels=2 surfaceDistances=(18.41, 37.16, 94.16) spatialFade=20%
+Rocks_2_1 levels=2 surfaceDistances=(18.10, 36.72, 93.72) spatialFade=20%
+Rocks_8_17 levels=2 surfaceDistances=(21.41, 41.44, 98.44) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.27, 25.69, 77.84) spatialFade=20%
+Scanned Secale | Smithsonian | infill 6 levels=3 surfaceDistances=(9.77, 22.35, 76.18) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.44, 25.92, 77.96) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.97, 22.62, 76.31) spatialFade=20%
+Plants_6_2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.23, 24.31, 77.15) spatialFade=20%
+Plants_2_1 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.03, 25.37, 77.68) spatialFade=20%
+Plants_-7_3 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_8_2 levels=2 surfaceDistances=(21.43, 41.47, 98.47) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.67, 23.57, 76.78) spatialFade=20%
+Corals on Rocks_-7_-5 levels=2 surfaceDistances=(15.64, 30.18, 80.09) spatialFade=20%
+white-shark_tooth-bottom.001 levels=3 surfaceDistances=(7.62, 19.05, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.47, 24.62, 77.31) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Octopus_Mesh levels=3 surfaceDistances=(18.00, 45.00, 90.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.32, 23.10, 76.55) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_5_18 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Plants_5_7 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Corals on Rocks_-5_6 levels=2 surfaceDistances=(16.00, 34.62, 82.31) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.25, 24.33, 77.16) spatialFade=20%
+Rocks_2_-1 levels=2 surfaceDistances=(19.46, 38.66, 95.66) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.41, 24.54, 77.27) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.40, 23.20, 76.60) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.94, 23.92, 76.96) spatialFade=20%
+Corals on Rocks_0_-3 levels=2 surfaceDistances=(16.00, 36.00, 84.31) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.66, 23.55, 76.77) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.10, 22.80, 76.40) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.87, 22.49, 76.24) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.77, 25.03, 77.52) spatialFade=20%
+Plants_-8_11 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Plants_-8_-5 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_6_3 levels=2 surfaceDistances=(18.29, 36.99, 93.99) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Corals on Rocks_3_9 levels=2 surfaceDistances=(12.87, 26.50, 78.25) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.06, 24.09, 77.04) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.26, 23.02, 76.51) spatialFade=20%
+Corals on Rocks_7_8 levels=2 surfaceDistances=(16.00, 34.88, 82.44) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.68, 24.91, 77.45) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.44, 24.58, 77.29) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.14, 22.86, 76.43) spatialFade=20%
+Rocks_8_4 levels=2 surfaceDistances=(16.13, 33.90, 90.90) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.36, 24.48, 77.24) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.70, 23.61, 76.80) spatialFade=20%
+Scanned Secale | Smithsonian | infill 5 levels=3 surfaceDistances=(9.46, 22.00, 76.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.48, 25.97, 77.98) spatialFade=20%
+Plants_1_17 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.38, 24.51, 77.26) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.61, 26.14, 78.07) spatialFade=20%
+Plants_8_13 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.69, 23.59, 76.79) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.29, 23.05, 76.53) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.79, 25.05, 77.53) spatialFade=20%
+Plants_4_18 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.92, 25.22, 77.61) spatialFade=20%
+Plants_-6_11 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_-2_17 levels=2 surfaceDistances=(20.18, 39.69, 96.69) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.34, 23.12, 76.56) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.08, 22.77, 76.38) spatialFade=20%
+Plants_5_12 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.89, 25.18, 77.59) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.76, 23.68, 76.84) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.52, 23.36, 76.68) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_5_18 levels=2 surfaceDistances=(16.00, 36.00, 83.63) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_0_-3 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-4_8 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_-1_14 levels=2 surfaceDistances=(18.70, 37.57, 94.57) spatialFade=20%
+Corals on Rocks_-6_7 levels=2 surfaceDistances=(16.00, 35.57, 82.79) spatialFade=20%
+Corals on Rocks_-5_-2 levels=2 surfaceDistances=(16.00, 36.00, 86.68) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.06, 24.08, 77.04) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.04, 24.05, 77.03) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.79, 25.06, 77.53) spatialFade=20%
+Mesh levels=3 surfaceDistances=(13.05, 32.61, 65.23) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.87, 22.50, 76.25) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian | infill 9 levels=3 surfaceDistances=(9.00, 22.00, 76.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.96, 25.28, 77.64) spatialFade=20%
+Plants_3_2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_1_-2 levels=2 surfaceDistances=(17.89, 36.41, 93.41) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.43, 23.24, 76.62) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.22, 24.30, 77.15) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_-6_12 levels=2 surfaceDistances=(11.93, 25.24, 77.62) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.18, 22.91, 76.46) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.06, 24.08, 77.04) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.78, 23.71, 76.86) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.37, 23.17, 76.58) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.96, 22.61, 76.31) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-1_13 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.92, 22.56, 76.28) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.82, 23.76, 76.88) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.06, 22.75, 76.37) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.32, 24.42, 77.21) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.57, 23.43, 76.71) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.39, 24.52, 77.26) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.01, 24.01, 77.00) spatialFade=20%
+Plants_-2_-2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.41, 23.21, 76.61) spatialFade=20%
+Rocks_-9_-4 levels=2 surfaceDistances=(18.78, 37.68, 94.68) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Resting stingray levels=3 surfaceDistances=(9.70, 24.24, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.31, 23.08, 76.54) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.14, 22.86, 76.43) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.42, 23.22, 76.61) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.59, 23.46, 76.73) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.88, 25.18, 77.59) spatialFade=20%
+Plants_-2_9 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_-7_-3 levels=2 surfaceDistances=(19.00, 38.00, 95.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.10, 22.80, 76.40) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.25, 23.01, 76.50) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.49, 23.32, 76.66) spatialFade=20%
+Rocks_3_19 levels=2 surfaceDistances=(21.43, 41.47, 98.47) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.99, 25.32, 77.66) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_5_7 levels=2 surfaceDistances=(20.03, 39.47, 96.47) spatialFade=20%
+Plants_2_-2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.77, 22.37, 76.18) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.15, 25.53, 77.77) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.18, 24.24, 77.12) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.68, 23.58, 76.79) spatialFade=20%
+Plants_-9_-4 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_6_8 levels=2 surfaceDistances=(18.33, 37.05, 94.05) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.01, 24.02, 77.01) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.44, 23.25, 76.62) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_0_13 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Corals on Rocks_-3_-8 levels=2 surfaceDistances=(16.00, 36.00, 83.34) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.42, 23.23, 76.61) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.77, 25.02, 77.51) spatialFade=20%
+Rocks_5_-6 levels=2 surfaceDistances=(18.68, 37.54, 94.54) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.07, 24.09, 77.05) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-6_-2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.76, 23.68, 76.84) spatialFade=20%
+white-shark_body levels=3 surfaceDistances=(18.00, 45.00, 90.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.52, 22.02, 76.01) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+CombJelly_Reduced levels=3 surfaceDistances=(7.69, 19.22, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_8_14 levels=2 surfaceDistances=(11.12, 24.16, 77.08) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.28, 24.37, 77.18) spatialFade=20%
+Rocks_-5_7 levels=2 surfaceDistances=(18.86, 37.81, 94.81) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-6_-5 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Corals on Rocks_-9_5 levels=2 surfaceDistances=(16.00, 34.06, 82.03) spatialFade=20%
+Rocks_-2_-2 levels=2 surfaceDistances=(17.52, 35.88, 92.88) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.94, 22.58, 76.29) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_7_-6 levels=2 surfaceDistances=(15.72, 30.29, 80.15) spatialFade=20%
+Plants_-3_1 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Mesh levels=3 surfaceDistances=(13.05, 32.61, 65.23) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_1_12 levels=2 surfaceDistances=(13.37, 29.96, 86.96) spatialFade=20%
+Plants_8_14 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.33, 23.11, 76.55) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.42, 24.56, 77.28) spatialFade=20%
+Rocks_-8_-5 levels=2 surfaceDistances=(18.94, 37.91, 94.91) spatialFade=20%
+Corals on Rocks_-4_-2 levels=2 surfaceDistances=(16.00, 32.24, 81.12) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.17, 22.00, 76.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_4_-6 levels=2 surfaceDistances=(18.20, 36.86, 93.86) spatialFade=20%
+Corals on Rocks_-2_9 levels=2 surfaceDistances=(14.22, 28.29, 79.15) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.03, 22.71, 76.36) spatialFade=20%
+Corals on Rocks_8_3 levels=2 surfaceDistances=(16.00, 36.00, 87.54) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.99, 23.99, 77.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.49, 24.66, 77.33) spatialFade=20%
+Corals on Rocks_1_12 levels=2 surfaceDistances=(12.39, 25.85, 77.92) spatialFade=20%
+Plants_-9_9 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.05, 22.74, 76.37) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.11, 25.48, 77.74) spatialFade=20%
+Rocks_2_2 levels=2 surfaceDistances=(18.19, 36.84, 93.84) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.27, 24.37, 77.18) spatialFade=20%
+Plants_0_-2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.97, 23.96, 76.98) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-7_11 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.95, 22.60, 76.30) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.90, 23.87, 76.93) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.61, 23.48, 76.74) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.42, 23.23, 76.61) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.18, 22.90, 76.45) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.39, 23.19, 76.60) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.95, 22.60, 76.30) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.74, 23.66, 76.83) spatialFade=20%
+Plants_-5_3 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Corals on Rocks_-8_2 levels=2 surfaceDistances=(13.54, 27.39, 78.69) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_6_3 levels=2 surfaceDistances=(16.00, 36.00, 84.41) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.07, 25.42, 77.71) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.89, 25.19, 77.59) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-2_16 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.98, 25.31, 77.66) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.60, 22.14, 76.07) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.48, 23.31, 76.65) spatialFade=20%
+Rocks_1_-8 levels=2 surfaceDistances=(19.69, 38.99, 95.99) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.55, 24.73, 77.37) spatialFade=20%
+Rocks_3_10 levels=2 surfaceDistances=(20.52, 40.17, 97.17) spatialFade=20%
+Scanned Secale | Smithsonian | infill 10 levels=3 surfaceDistances=(10.34, 23.12, 76.56) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_-1_-5 levels=2 surfaceDistances=(16.00, 36.00, 85.35) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.83, 25.11, 77.55) spatialFade=20%
+Rocks_-8_10 levels=2 surfaceDistances=(19.83, 39.18, 96.18) spatialFade=20%
+Rocks_5_18 levels=2 surfaceDistances=(18.97, 37.95, 94.95) spatialFade=20%
+Corals on Rocks_-9_9 levels=2 surfaceDistances=(13.04, 26.72, 78.36) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.49, 23.33, 76.66) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.40, 24.53, 77.27) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.80, 25.07, 77.53) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_5_-7 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Plants_8_1 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.66, 24.89, 77.44) spatialFade=20%
+Plants_-4_-3 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.74, 22.33, 76.16) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.78, 23.70, 76.85) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.14, 25.52, 77.76) spatialFade=20%
+Rocks_6_2 levels=2 surfaceDistances=(20.59, 40.27, 97.27) spatialFade=20%
+Rocks_8_1 levels=2 surfaceDistances=(20.19, 39.70, 96.70) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.97, 22.63, 76.31) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.36, 24.48, 77.24) spatialFade=20%
+Plants_4_-5 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Corals on Rocks_5_-6 levels=2 surfaceDistances=(16.00, 33.84, 81.92) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.30, 23.07, 76.53) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.43, 24.58, 77.29) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Corals on Rocks_4_-5 levels=2 surfaceDistances=(12.36, 25.81, 77.90) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.65, 24.86, 77.43) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian | infill 8 levels=3 surfaceDistances=(10.93, 23.90, 76.95) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.05, 24.06, 77.03) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.25, 24.34, 77.17) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.49, 22.00, 76.00) spatialFade=20%
+Rocks_-1_-5 levels=2 surfaceDistances=(23.69, 44.71, 100.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.60, 23.46, 76.73) spatialFade=20%
+Corals on Rocks_5_2 levels=2 surfaceDistances=(16.00, 36.00, 84.27) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.72, 23.62, 76.81) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.30, 25.74, 77.87) spatialFade=20%
+Plants_-6_7 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Rocks_4_-5 levels=2 surfaceDistances=(18.26, 36.94, 93.94) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-6_12 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(11.03, 24.04, 77.02) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-4_-2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Sergeant major levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Plants_-1_16 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Plants_8_16 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.74, 23.65, 76.82) spatialFade=20%
+Corals on Rocks_-8_11 levels=2 surfaceDistances=(15.87, 30.49, 80.25) spatialFade=20%
+Plants_-7_-3 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.63, 23.51, 76.75) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(12.62, 26.16, 78.08) spatialFade=20%
+Plants_1_12 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Blue tang levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.19, 22.92, 76.46) spatialFade=20%
+Scanned Secale | Smithsonian | infill 11 levels=3 surfaceDistances=(10.65, 23.53, 76.77) spatialFade=20%
+Plants_1_-2 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Lyretail anthias levels=3 surfaceDistances=(7.00, 17.50, 65.00) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(9.91, 22.54, 76.27) spatialFade=20%
+Corals on Rocks_-8_10 levels=2 surfaceDistances=(12.60, 26.14, 78.07) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.28, 23.04, 76.52) spatialFade=20%
+Corals on Rocks_-7_11 levels=2 surfaceDistances=(16.00, 31.88, 80.94) spatialFade=20%
+Rocks_-7_-5 levels=2 surfaceDistances=(20.91, 40.72, 97.72) spatialFade=20%
+Plants_-8_10 levels=1 surfaceDistances=(10.00, 24.00, 70.00) spatialFade=20%
+Rocks_0_13 levels=2 surfaceDistances=(19.29, 38.42, 95.42) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.45, 23.26, 76.63) spatialFade=20%
+Scanned Secale | Smithsonian levels=3 surfaceDistances=(10.41, 23.21, 76.60) spatialFade=20%

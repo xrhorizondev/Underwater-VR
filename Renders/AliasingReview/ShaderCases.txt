@@ -1,0 +1,5 @@
+original success=False
+no_thin_vertex success=False
+no_width_coverage success=True
+constant_sample_count success=True
+no_vertex_no_coverage success=True

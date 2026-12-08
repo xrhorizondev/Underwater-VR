@@ -1,0 +1,2 @@
+PASS requested=4 actual=4, 31 complementary phases, worst uncovered fraction=0, worst fade error=0.03321075
+PASS requested=8 actual=8, 31 complementary phases, worst uncovered fraction=0, worst fade error=0.001960754

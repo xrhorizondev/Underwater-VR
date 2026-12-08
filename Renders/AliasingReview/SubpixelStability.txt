@@ -1,0 +1,4 @@
+distance=6 filtered=False samples=32 energyMean=122.2626 energyCV=0.002878
+distance=6 filtered=True samples=32 energyMean=124.3536 energyCV=0.003300
+distance=12 filtered=False samples=32 energyMean=33.0469 energyCV=0.017741
+distance=12 filtered=True samples=32 energyMean=27.6657 energyCV=0.005444

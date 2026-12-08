@@ -41,14 +41,16 @@ public sealed class JellyDrift:MonoBehaviour {
   }
   goal=Home;retarget=3;
  }
- float TopOffset()=>ground?Mathf.Max(0,ground.animatedBody.max.y*Mathf.Abs(transform.lossyScale.y)):body?body.radius:.5f;
+ float TopOffset()=>ground?Mathf.Max(0,(body&&body.Space?body.Space.envelope:ground.animatedBody).max.y*Mathf.Abs(transform.lossyScale.y)):body?body.radius:.5f;
  public void Step(float dt){
   Initialize();if(dt<=0||!body)return;clock+=dt;retarget-=dt;
   if(retarget<=0||Vector3.Distance(goal,transform.position)<.5f||stalled>1.5f){PickGoal();stalled=0;}
   var direction=(goal-transform.position).normalized;
+
   if(direction.sqrMagnitude<.01f)return;
   direction=navigation.Direction(transform,body,direction,targetSpeed,dt,true);
   if(Vector3.Distance(transform.position,Home)>radius+.5f)direction=(Home-transform.position).normalized;
+  if(body.Space)direction=body.Space.Avoid(direction*targetSpeed,dt).normalized;
   float pulse=.85f+.15f*Mathf.Sin(clock*AnimationRate*2+AnimationPhase*Mathf.PI*2);
   velocity=Vector3.MoveTowards(velocity,direction*targetSpeed*pulse,dt*.08f);
   var delta=velocity*dt;
@@ -62,7 +64,8 @@ public sealed class JellyDrift:MonoBehaviour {
   stalled=ActualSpeed<targetSpeed*.08f?stalled+dt:0;
   navigation.RecordMovement(Vector3.Distance(old,transform.position),targetSpeed*dt,dt);
   var flat=Vector3.ProjectOnPlane(velocity,Vector3.up);
-  if(flat.sqrMagnitude>.0001f){var rotation=transform.rotation;transform.rotation=Quaternion.RotateTowards(rotation,Quaternion.LookRotation(flat),dt*5);if(!body.Clear(transform.position))transform.rotation=rotation;}
+  if(flat.sqrMagnitude>.0001f)ReefSwimHeading.TryRotate(transform,body,Quaternion.RotateTowards(transform.rotation,Quaternion.LookRotation(flat),dt*5));
+  if(body.Space)body.Space.Record(transform.position-old,dt);
  }
  void Start(){Initialize();}
  void Update(){var diver=Diver.Instance;if(diver&&diver.MenuOpen||!ReefSimulationRange.Active(transform))return;Step(Mathf.Min(Time.deltaTime,.05f));}

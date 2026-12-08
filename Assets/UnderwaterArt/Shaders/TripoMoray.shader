@@ -9,8 +9,9 @@ Shader "Underwater/Tripo Moray PBR" {
  SubShader {
   Tags {"RenderType"="Opaque"} LOD 200
   CGPROGRAM
-  #pragma surface surf Standard fullforwardshadows
-  #pragma target 3.0
+  #pragma surface surf Standard fullforwardshadows dithercrossfade
+  #pragma multi_compile _ LOD_FADE_CROSSFADE
+ #pragma target 3.0
   #pragma multi_compile_instancing
   #include "UnityStandardUtils.cginc"
   sampler2D _MainTex,_BumpMap,_OrmMap;fixed4 _Color;half _BumpScale;

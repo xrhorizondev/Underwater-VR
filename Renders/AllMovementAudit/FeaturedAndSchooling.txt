@@ -1,0 +1,51 @@
+Schooling fish=227 schools=14 seconds=60 maxTurn=61.12777 maxStep=0.02461867 longestStationary=0.8333336 penetrations=0 backwards=0 minTravel=4.130326
+Anglerfish | Anglerfish seconds=60 travel=10.02529 maxTurn=11.95812 longestStationary=0
+Stingray | Resting stingray seconds=60 travel=19.18334 maxTurn=22.48947 longestStationary=0
+Anglerfish | Anglerfish seconds=60 travel=9.92125 maxTurn=20.08187 longestStationary=0
+Turtle | Loggerhead sea turtle seconds=60 travel=11.43029 maxTurn=10.01894 longestStationary=0
+  playback rest=0 swim=0.7201669
+Anglerfish | Anglerfish seconds=60 travel=9.669334 maxTurn=20.77158 longestStationary=0
+Anglerfish | Anglerfish seconds=60 travel=9.595913 maxTurn=20.33459 longestStationary=0
+Anglerfish | Anglerfish seconds=60 travel=10.00295 maxTurn=11.56889 longestStationary=0
+Anglerfish | Anglerfish seconds=60 travel=9.606328 maxTurn=20.09064 longestStationary=0
+Moray | Moray in wreck stern opening seconds=60 travel=1.58604 maxTurn=0 longestStationary=42.96635
+Grouper | Calm wreck grouper seconds=60 travel=14.6351 maxTurn=16.01276 longestStationary=0
+Turtle | Loggerhead sea turtle seconds=60 travel=11.43048 maxTurn=10.01894 longestStationary=0
+  playback rest=0 swim=0.7199676
+Dolphin | Wreck dolphin 2 seconds=60 travel=88.88586 maxTurn=15.83582 longestStationary=0
+  playback rest=0 swim=1.000015
+  playback rest=0 swim=0.9999764
+Anglerfish | Anglerfish seconds=60 travel=10.00952 maxTurn=11.62962 longestStationary=0
+Dolphin | Wreck dolphin 3 seconds=60 travel=19.45559 maxTurn=15.97973 longestStationary=46.86629
+  playback rest=0 swim=1.00001
+  playback rest=0 swim=1.00001
+Stingray | Resting stingray seconds=60 travel=19.19989 maxTurn=22.05458 longestStationary=0
+Stingray | Resting stingray seconds=60 travel=16.79226 maxTurn=22.48947 longestStationary=0.7666669
+Dolphin | Wreck dolphin 1 seconds=60 travel=10.07558 maxTurn=11.52313 longestStationary=53.19953
+  playback rest=0 swim=0.999996
+  playback rest=0 swim=0.9999787
+Manta | Manta ray gliding over the reef seconds=60 travel=25.19946 maxTurn=3.800064 longestStationary=0
+  playback rest=0 swim=0.7199985
+Anglerfish | Anglerfish seconds=60 travel=10.00123 maxTurn=12.08993 longestStationary=0
+Anglerfish | Anglerfish seconds=60 travel=10.02232 maxTurn=11.86943 longestStationary=0
+Anglerfish | Anglerfish seconds=60 travel=9.986387 maxTurn=11.89906 longestStationary=0
+Lionfish | Lionfish seconds=60 travel=11.51067 maxTurn=30.48767 longestStationary=0
+Lumen | Lumen seconds=60 travel=25.95407 maxTurn=34.06699 longestStationary=3.633331
+Anglerfish | Anglerfish seconds=60 travel=9.620744 maxTurn=20.7631 longestStationary=0
+Reef shark | Distant reef shark seconds=60 travel=63.00126 maxTurn=7.244233 longestStationary=0
+  playback rest=0 swim=1.000127
+  playback rest=0 swim=0.5200661
+Grouper | Calm finale grouper seconds=60 travel=9.365054 maxTurn=20.21298 longestStationary=0
+Anglerfish | Anglerfish seconds=60 travel=9.705184 maxTurn=20.04676 longestStationary=0
+Clip=Manta swim with fixed curled face fins duration=24 loopPosition=0 loopDegrees=0
+Clip=Swim duration=4 loopPosition=0 loopDegrees=0
+Clip=Scene duration=24 loopPosition=0 loopDegrees=0
+Clip=Shark relaxed progressive swim duration=2.1 loopPosition=0 loopDegrees=0
+Clip=Uploaded_Dolphin_Original_Swim duration=1.25125 loopPosition=0 loopDegrees=0
+Clip=Scene duration=3.5 loopPosition=0 loopDegrees=0
+Clip=Uploaded_Dolphin_Original_Swim duration=1.25125 loopPosition=0 loopDegrees=0
+Clip=Uploaded_Dolphin_Original_Swim duration=1.25125 loopPosition=0 loopDegrees=0
+Clip=Scene duration=3.5 loopPosition=0 loopDegrees=0
+Clip=Dolphin_Coordinated_Swim duration=2 loopPosition=0 loopDegrees=0
+Clip=Dolphin_Coordinated_Swim duration=2 loopPosition=0 loopDegrees=0
+Clip=Dolphin_Coordinated_Swim duration=2 loopPosition=0 loopDegrees=0

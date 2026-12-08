@@ -45,7 +45,7 @@ Material:
     - _Cull: 0
     - _Glossiness: 0.3
     - _OcclusionStrength: 0.45
-    - _SmoothnessScale: 1
+    - _SmoothnessScale: 0.65
     - _UseRoughnessMap: 0
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}

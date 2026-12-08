@@ -32,7 +32,7 @@ public static class ReefFeedbackValidation {
   }
   Diver.Instance=null;Debug.Log("DOLPHIN_CONTACT_RECOVERY_PASSED cases="+cases+" hz="+1/dt);
  }
- static void Coverage(){
+ static void Coverage(){ReefCoverageSettings.SetSamples(4);
   EditorSceneManager.NewScene(NewSceneSetup.EmptyScene);var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/Ocean/Editor/ReefCoverageValidation.shader");if(!shader||ShaderUtil.ShaderHasError(shader))throw new Exception("Coverage validation shader failed");
   var camera=new GameObject("Coverage test camera").AddComponent<Camera>();camera.orthographic=true;camera.orthographicSize=1;camera.transform.position=new Vector3(0,0,-3);camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=Color.black;camera.allowHDR=false;camera.allowMSAA=true;
   var rt=new RenderTexture(64,64,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.Linear){antiAliasing=4};camera.targetTexture=rt;var texture=new Texture2D(64,64,TextureFormat.RGB24,false,true);var previous=RenderTexture.active;
@@ -51,9 +51,8 @@ public static class ReefFeedbackValidation {
   var reef=Resources.Load<Shader>("QuestReef");if(ShaderUtil.ShaderHasError(reef))throw new Exception("Quest reef shader errors");Debug.Log("REEF_MSAA_COVERAGE_PASSED");
  }
  static void Lods(){
-  EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");ReefStableLod.RefreshFadePreference();if(!ReefStableLod.CrossFadeEnabled)throw new Exception("Smooth LOD blend not enabled");int groups=0;
-  foreach(var group in Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None).Where(ReefStableLod.IsVegetation)){ReefStableLod.ConfigureCoral(group);var lods=group.GetLODs();if(ReefStableLod.IsGrass(group)){if(group.fadeMode!=LODFadeMode.None||lods.Any(l=>l.fadeTransitionWidth!=0))throw new Exception("Grass still has noisy screen-door fading");}else foreach(var lod in lods)if(lod.fadeTransitionWidth<=0)throw new Exception("Missing coral LOD blend band");groups++;}
-  File.WriteAllText(Output+"Lods.txt","PASS: "+groups+" vegetation groups; coral keeps native spatial blends, grass uses opaque geometry without screen-door fading.\n");
+  EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");ReefLodReview.ApplyGroups();ReefLodReview.Validate();
+  File.WriteAllText(Output+"Lods.txt","PASS: useful LOD groups retain native spatial cross-fades, including filtered seagrass MSAA coverage. Lightweight meshes remain on their original model.\n");
  }
 }
 }

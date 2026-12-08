@@ -1,0 +1,318 @@
+Species counts: {"Sergeant major":90,"Comb jelly":25,"Blue tang":19,"Anglerfish":12,"Lyretail anthias":109,"Moon jelly":25,"Reef shark":1,"Yellow tang":2,"Ray tail":3,"Box jelly":3,"Clownfish":5,"Manta":1,"Grouper":2,"Stingray":3,"Dolphin":3,"Turtle":2,"Octopus":1,"Royal gramma":1,"Lumen":1,"Fire coral":1,"Copperband butterflyfish":1,"Moray":1,"Lionfish":1}
+Grabbable instances: 227
+Animator components: 0
+Static scene inventory. Runtime checks blocked: Unity exits 1 during licensing/OS initialization.
+No in-headset testing or performance verification completed.
+
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Blue tang | Blue tang | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Distant reef shark | Reef shark | grabbable=false | anchors=0
+Yellow tang | Yellow tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Yellow tang | Yellow tang | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Tail-only caution zone | Ray tail | grabbable=false | anchors=0
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Box jelly | Box jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Blue tang | Blue tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Clownfish | Clownfish | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Clownfish | Clownfish | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Manta ray gliding over the reef | Manta | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Calm wreck grouper | Grouper | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Resting stingray | Stingray | grabbable=false | anchors=0
+Tail-only caution zone | Ray tail | grabbable=false | anchors=0
+Wreck dolphin 3 | Dolphin | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Resting stingray | Stingray | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Loggerhead sea turtle | Turtle | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Tail-only caution zone | Ray tail | grabbable=false | anchors=0
+Resting stingray | Stingray | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Day 3 rocky octopus | Octopus | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Clownfish | Clownfish | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Royal gramma | Royal gramma | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Clownfish | Clownfish | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Clownfish | Clownfish | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lumen | Lumen | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Box jelly | Box jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Blue tang | Blue tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+1417929919 | Fire coral | grabbable=false | anchors=0
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Wreck dolphin 2 | Dolphin | grabbable=false | anchors=0
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Blue tang | Blue tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Calm finale grouper | Grouper | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Copperband butterflyfish | Copperband butterflyfish | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Anglerfish | Anglerfish | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Blue tang | Blue tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Comb jelly | Comb jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Loggerhead sea turtle | Turtle | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moray in wreck stern opening | Moray | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Blue tang | Blue tang | grabbable=true | anchors=4
+Wreck dolphin 1 | Dolphin | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Moon jelly | Moon jelly | grabbable=false | anchors=0
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lionfish | Lionfish | grabbable=false | anchors=0
+Box jelly | Box jelly | grabbable=false | anchors=0
+Sergeant major | Sergeant major | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4
+Lyretail anthias | Lyretail anthias | grabbable=true | anchors=4

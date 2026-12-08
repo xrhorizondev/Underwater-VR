@@ -1,0 +1,3 @@
+COLLIDER_BLOCKS before=3838 after=3838 changed=0 added=0
+ORIGINAL_TRANSFORMS checked=7069 changed=0
+Final authored scene: 896 retained groups; all 3838 original colliders unchanged.

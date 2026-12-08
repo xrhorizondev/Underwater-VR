@@ -106,7 +106,7 @@ public static class ReefCorrections {
   // This fixture is outside the reef's bounded seabed field.
   var clearance=fish.GetComponent<ReefAnimalClearance>();if(clearance)UnityEngine.Object.DestroyImmediate(clearance);
   var hand=new GameObject("Palm pose validation").transform;hand.position=new Vector3(900,2,0);hand.rotation=Quaternion.LookRotation(Vector3.right,Vector3.up);var life=fish.GetComponent<SeaLife>();
-  try{float now=Time.time;var initial=fish.transform.rotation;life.Grab(hand);for(int i=0;i<40;i++)life.StepHeld(1f/72,now+i/72f);if(!life.IsHeld||Quaternion.Angle(initial,fish.transform.rotation)>1.5f||Vector3.Distance(life.HeldContactPosition,hand.position)>.015f)throw new Exception("Fish contact-relative hold failed");life.StepHeld(1f/72,now+2.1f);if(life.IsHeld)throw new Exception("Fish failed two-second escape");}
+  try{float now=Time.time;life.Grab(hand);var initial=hand.rotation*life.HeldRelativeRotation;for(int i=0;i<40;i++)life.StepHeld(1f/72,now+i/72f);if(!life.IsHeld||Quaternion.Angle(initial,fish.transform.rotation)>1.5f||Vector3.Distance(life.HeldContactPosition,hand.position)>.015f)throw new Exception("Fish contact-relative hold failed");life.StepHeld(1f/72,now+2.1f);if(life.IsHeld)throw new Exception("Fish failed two-second escape");}
   finally{UnityEngine.Object.DestroyImmediate(fish);UnityEngine.Object.DestroyImmediate(hand.gameObject);}
  }
  public static void CapturePreviews(){

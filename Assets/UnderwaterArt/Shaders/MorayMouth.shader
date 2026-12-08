@@ -3,8 +3,9 @@ Shader "Underwater/Moray Mouth Lining" {
  SubShader {
   Tags {"RenderType"="Opaque"} Cull Off
   CGPROGRAM
-  #pragma surface surf Standard
-  #pragma target 3.0
+  #pragma surface surf Standard dithercrossfade
+  #pragma multi_compile _ LOD_FADE_CROSSFADE
+ #pragma target 3.0
   #pragma multi_compile_instancing
   fixed4 _Color;
   struct Input {float4 color:COLOR;};

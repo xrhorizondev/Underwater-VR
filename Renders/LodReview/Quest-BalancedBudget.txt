@@ -1,0 +1,587 @@
+--------- beginning of main
+12-07 11:18:44.998 10752 10779 I Unity   : UnityApplication::CreateInstance
+12-07 11:18:44.998 10752 10779 I Unity   : GameActivity Package Version '4.4.0'
+12-07 11:18:44.998 10752 10779 I Unity   : Starting Game Loop
+12-07 11:18:45.005 10752 10779 I Unity   : Handle cmd APP_CMD_START(11)
+12-07 11:18:45.009 10752 10779 I Unity   : Handle cmd APP_CMD_RESUME(12)
+12-07 11:18:45.028 10752 10779 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+12-07 11:18:45.028 10752 10779 I Unity   : Handle cmd APP_CMD_LOST_FOCUS(8)
+12-07 11:18:45.030 10752 10779 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-07 11:18:45.036 10752 10779 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-07 11:18:45.039 10752 10779 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+12-07 11:18:45.041 10752 10779 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+12-07 11:18:45.047 10752 10779 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+12-07 11:18:45.069 10752 10779 I Unity   : SystemInfo CPU = ARM64 FP ASIMD AES, Cores = 3, Memory = 5832mb
+12-07 11:18:45.069 10752 10779 I Unity   : SystemInfo ARM big.LITTLE configuration: 3 big (mask: 0x70), 0 little (mask: 0x0)
+12-07 11:18:45.069 10752 10779 I Unity   : XR UsableCoreMask: 0x70
+12-07 11:18:45.069 10752 10779 I Unity   : ApplicationInfo 'com.XRHorizon.UnderwaterExplorationVR', Version '1.0', Min API Level '32', Target API Level '36'
+12-07 11:18:45.069 10752 10779 I Unity   : Built from '6000.4/staging' branch, Version '6000.4.5f1 (cc83ebd631f8)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+12-07 11:18:45.069 10752 10779 I Unity   : Device Model 'Oculus Quest 2', OS 'Android OS 14 (API 34)'
+12-07 11:18:45.136 10752 10779 I Unity   : Unity memory allocator detected: MetaXRAudio native memory allocations will be tracked.
+12-07 11:18:45.137 10752 10779 I Unity   : Company Name: XR Horizon
+12-07 11:18:45.137 10752 10779 I Unity   : Product Name: Underwater Exploration VR
+12-07 11:18:45.206 10752 10779 I Unity   : [XR] [481843862000] [11:18:45.206][Info   ] Available Layers: (0)
+12-07 11:18:45.369 10752 10779 I Unity   : XRGeneral Settings awakening...
+12-07 11:18:45.369 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:45.369 10752 10779 I Unity   : UnityEngine.XR.Management.XRGeneralSettings:Awake()
+12-07 11:18:45.369 10752 10779 I Unity   : 
+12-07 11:18:45.403 10752 10779 I Unity   : Loading OpenXR loader library at path: openxr_loader
+12-07 11:18:45.403 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:45.403 10752 10779 I Unity   : UnityEngine.XR.OpenXR.OpenXRLoaderBase:LoadOpenXRSymbols()
+12-07 11:18:45.403 10752 10779 I Unity   : UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal()
+12-07 11:18:45.403 10752 10779 I Unity   : UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize()
+12-07 11:18:45.403 10752 10779 I Unity   : UnityEngine.XR.Management.XRManagerSettings:InitializeLoaderSync()
+12-07 11:18:45.403 10752 10779 I Unity   : UnityEngine.XR.Management.XRGeneralSettings:InitXRSDK()
+12-07 11:18:45.403 10752 10779 I Unity   : 
+12-07 11:18:45.404 10752 10779 W Unity   : [XR] XR_META_performance_metrics: Attempted to stop before session ready
+12-07 11:18:45.425 10752 10779 I Unity   : [XR] [481843862000] [11:18:45.425][Info   ] Available Layers: (0)
+12-07 11:18:45.465 10752 10779 I Unity   :     HasWindow = 1, HasFocus = 0
+12-07 11:18:45.465 10752 10779 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+12-07 11:18:45.466 10752 10779 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+12-07 11:18:45.466 10752 10779 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+12-07 11:18:45.466 10752 10779 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-07 11:18:45.466 10752 10779 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-07 11:18:45.466 10752 10779 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-07 11:18:45.600 10752 10779 I Unity   : [XR] [481843862000] [11:18:45.600][Info   ] OpenXRSession::HandleSessionStateChangedEvent: state XR_SESSION_STATE_UNKNOWN->XR_SESSION_STATE_IDLE session=3 time=2791501571685
+12-07 11:18:45.600 10752 10779 I Unity   : [XR] [481843862000] [11:18:45.600][Info   ] OpenXRSession::HandleSessionStateChangedEvent: state XR_SESSION_STATE_IDLE->XR_SESSION_STATE_READY session=3 time=2791504447102
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: Active providers:
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/app/cpu_frametime
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/app/gpu_frametime
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/app/gpu_frametime
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/compositor/gpu_frametime
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/compositor/gpu_frametime
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/device/gpu_utilization
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/device/cpu_utilization_average
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/device/cpu_utilization_worst
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/compositor/dropped_frame_count
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/compositor/dropped_frame_count
+12-07 11:18:45.640 10752 10779 I Unity   : [XR] XR_META_performance_metrics: /perfmetrics_meta/app/motion_to_photon_latency
+12-07 11:18:47.400 10752 10779 W Unity   : Ignoring depth surface store action as it is memoryless
+12-07 11:18:47.453 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.453][Info   ] OpenXRSession::HandleSessionStateChangedEvent: state XR_SESSION_STATE_READY->XR_SESSION_STATE_SYNCHRONIZED session=3 time=2793356264213
+12-07 11:18:47.458 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.458][Info   ] OpenXRSession::HandleSessionStateChangedEvent: state XR_SESSION_STATE_SYNCHRONIZED->XR_SESSION_STATE_VISIBLE session=3 time=2793358992495
+12-07 11:18:47.458 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.458][Info   ] OpenXRSession::HandleSessionStateChangedEvent: state XR_SESSION_STATE_VISIBLE->XR_SESSION_STATE_FOCUSED session=3 time=2793362224370
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] 
+12-07 11:18:47.459 10752 10779 I Unity   : 
+12-07 11:18:47.459 10752 10779 I Unity   : ==== Start Unity OpenXR Diagnostic Report ====
+12-07 11:18:47.459 10752 10779 I Unity   : 
+12-07 11:18:47.459 10752 10779 I Unity   : 
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] ==== Report Reason: System Startup Completed ====
+12-07 11:18:47.459 10752 10779 I Unity   : 
+12-07 11:18:47.459 10752 10779 I Unity   : 
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] ==== OpenXR Settings ====
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] 
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Symmetric Projection: False
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Stereo Rendering Mode: SinglePassInstanced
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Latency Optimization: PrioritizeRendering
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Color Submission Modes: kRenderTextureFormatGroup8888
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Depth Submission Mode: None
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Space Warp Motion Vector Texture Format: RGBA16f
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Optimize Buffer Discards: True
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Multiview Render Regions Optimization Mode: None
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Use OpenXR Predicted Time: False
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Foveated Rendering API: Legacy
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] 
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] ==== OpenXR Provider Info ====
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] 
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Provider Version: 1.16.0-18-gc7a9defb
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] App: Underwater Exploration VR #3118937138
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Engine: 6000.4.5f1 #88101889
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] 
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] ==== Vulkan ====
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] 
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Depth Support Available: Yes
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] 
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Enable: XR_KHR_vulkan_enable2
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] 
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] ==== OpenXR Runtime Info ====
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] 
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ] Available Runtime Extensions: (74)
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_android_create_instance: Version=3
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_android_surface_swapchain: Version=4
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_android_thread_settings: Version=6
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_FB_android_surface_swapchain_create: Version=1
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_opengl_es_enable: Version=10
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_vulkan_enable: Version=10
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_vulkan_enable2: Version=4
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_composition_layer_cube: Version=8
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_composition_layer_cylinder: Version=4
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_composition_layer_equirect: Version=3
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_composition_layer_equirect2: Version=1
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_composition_layer_color_scale_bias: Version=5
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_KHR_composition_layer_depth: Version=6
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_FB_color_space: Version=3
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_EXT_performance_settings: Version=4
+12-07 11:18:47.459 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.459][Info   ]   XR_EXT_hand_tracking: Version=4
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_debug_utils: Version=5
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_display_refresh_rate: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_swapchain_update_state: Version=3
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_swapchain_update_state_opengl_es: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_swapchain_update_state_vulkan: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_swapchain_update_state_android_surface: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_OCULUS_common_reference_spaces: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_composition_layer_image_layout: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_composition_layer_alpha_blend: Version=3
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_composition_layer_inverted_alpha: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_common_events: Version=2
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_hand_tracking_mesh: Version=3
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_hand_tracking_aim: Version=2
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_hand_tracking_capsules: Version=3
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_hand_tracking_microgestures: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_foveation: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_foveation_configuration: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_foveation_vulkan: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_composition_layer_secure_content: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_KHR_convert_timespec_time: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_passthrough_preferences: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_touch_controller_proximity: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_touch_controller_pro: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_touch_controller_plus: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_haptic_amplitude_envelope: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_haptic_pcm: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_spatial_entity_user: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_space_warp: Version=2
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_vulkan_swapchain_create_info: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_composition_layer_settings: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_feature_fidelity: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_composition_layer_depth_test: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_hand_joints_motion_range: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_hand_tracking_data_source: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_hand_tracking_frequency_hint: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_hand_tracking_unextrapolated_poses: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_performance_metrics: Version=2
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_virtual_keyboard: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_detached_controllers: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_MSFT_hand_interaction: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_headset_id: Version=2
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_recommended_layer_resolution: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_active_action_set_priority: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_automatic_layer_filter: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_palm_pose: Version=3
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_simultaneous_hands_and_controllers: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_local_floor: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_hand_interaction: Version=2
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_user_presence: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_KHR_visibility_mask: Version=2
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_LOGITECH_mx_ink_stylus_interaction: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_future: Version=2
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_frame_synthesis: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_stationary_reference_space: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_haptic_parametric: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_tile_properties_hint: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_spatial_container: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_KHR_maintenance1: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] 
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] Available Layers: (0)
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] 
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] Runtime Name: Oculus
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] Runtime Version: 210.164.0
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] 
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] Form factor: XR_FORM_FACTOR_HEAD_MOUNTED_DISPLAY
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] 
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] Runtime extensions enabled: (11)
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_performance_settings: Version=4
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_EXT_user_presence: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_KHR_android_create_instance: Version=3
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_KHR_composition_layer_depth: Version=6
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_KHR_visibility_mask: Version=2
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_KHR_vulkan_enable2: Version=4
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_META_performance_metrics: Version=2
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_foveation: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_foveation_configuration: Version=1
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_FB_swapchain_update_state: Version=3
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_KHR_android_thread_settings: Version=6
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] 
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] Available Reference Spaces: (4)
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_REFERENCE_SPACE_TYPE_LOCAL
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_REFERENCE_SPACE_TYPE_LOCAL_FLOOR
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_REFERENCE_SPACE_TYPE_VIEW
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ]   XR_REFERENCE_SPACE_TYPE_STAGE
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] 
+12-07 11:18:47.460 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] Instance Id  : 0x2
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.460][Info   ] System Id    : 0xcccc0001
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Session Id   : 0x3
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Available View Configuration Types: (1)
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]   XR_VIEW_CONFIGURATION_TYPE_PRIMARY_STEREO (Selected): FovMutable=True
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]     [0]: Recommended: Width=1440, Height=1584, SampleCount=1
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]     [0]:     Maximum: Width=8192, Height=8192, SampleCount=1
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]     [1]: Recommended: Width=1440, Height=1584, SampleCount=1
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]     [1]:     Maximum: Width=8192, Height=8192, SampleCount=1
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Skip Present To Main Screen: Yes
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Available Environment Blend Modes: (1)
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]   XR_ENVIRONMENT_BLEND_MODE_OPAQUE (Selected)
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Features requested to be enabled: (3)
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]   Meta Quest Support: Version=1.0.0, Company="Unity", Extensions="XR_OCULUS_android_initialize_loader"
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]   Oculus Touch Controller Profile: Version=0.0.1, Company="Unity"
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]   XR Performance Settings: Version=1.0.0, Company="Unity", Extensions="XR_EXT_performance_settings"
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Requested feature extensions not supported by runtime: (1)
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]   XR_OCULUS_android_initialize_loader: Feature="Meta Quest Support": Version=1.0.0, Company="Unity"
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] System Properties: Name="Oculus Quest2", VendorId=10291
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] System Graphics Properties: MaxWidth=8192, MaxHeight=8192, MaxLayers=32
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] System Tracking Properties: OrientationTracking=True, PositionTracking=True
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] ==== OpenXR API Spec Version ====
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] XrInstance Created with OpenXR API Version: 1.1.53
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] ==== OpenXR Input ====
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Action Sets (1): 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]   oculustouchcontroller: ActionCount=17
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] ==== OpenXR Swapchain Details ====
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Render Mode: Single Pass Instanced
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Latency Optimization: Prioritize Rendering
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Color Submission Mode: RGBA, 8 bits per channel (LDR)
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Depth Submission Mode: None
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Swapchain Format Preferences: 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    kRenderTextureFormatGroup8888
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] Swapchain Formats: 
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R8G8_SRGB
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ] [c:VK_FORMAT_R8G8B8A8_SRGB]
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R8_UNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R8G8_UNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R8G8B8A8_UNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R8_SNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R8G8_SNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R8G8B8A8_SNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R8_SRGB
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16_UNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16G16_UNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16G16B16A16_UNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16_SNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16G16_SNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16G16B16A16_SNORM
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16_UINT
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16G16_UINT
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16G16B16A16_UINT
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16_SINT
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16G16_SINT
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16G16B16A16_SINT
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16_SFLOAT
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16G16_SFLOAT
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R16G16B16A16_SFLOAT
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R32_SFLOAT
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_R4G4B4A4_UNORM_PACK16
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_A1R5G5B5_UNORM_PACK16
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_A2B10G10R10_UNORM_PACK32
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_B10G11R11_UFLOAT_PACK32
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ETC2_R8G8B8_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ETC2_R8G8B8A1_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ETC2_R8G8B8A8_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ETC2_R8G8B8_SRGB_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ETC2_R8G8B8A1_SRGB_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ETC2_R8G8B8A8_SRGB_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_EAC_R11_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_EAC_R11G11_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_EAC_R11_SNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_EAC_R11G11_SNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ASTC_4x4_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ASTC_5x4_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ASTC_5x5_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ASTC_6x5_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ASTC_6x6_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ASTC_8x5_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ASTC_8x6_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ASTC_8x8_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ASTC_10x5_UNORM_BLOCK
+12-07 11:18:47.461 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.461][Info   ]    VK_FORMAT_ASTC_10x6_UNORM_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_10x8_UNORM_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_10x10_UNORM_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_12x10_UNORM_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_12x12_UNORM_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_4x4_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_5x4_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_5x5_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_6x5_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_6x6_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_8x5_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_8x6_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_8x8_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_10x5_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_10x6_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_10x8_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_10x10_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_12x10_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_ASTC_12x12_SRGB_BLOCK
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_D16_UNORM
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_X8_D24_UNORM_PACK32
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_D32_SFLOAT
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]    VK_FORMAT_D24_UNORM_S8_UINT
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ] Swapchain Views: (2)
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ]   [0]: Width=1440, Height=1584, SampleCount=1
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ] 
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ] ==== Last 20 Events ====
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ] XrEventDataSessionStateChanged: XR_SESSION_STATE_UNKNOWN->XR_SESSION_STATE_IDLE
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ] XrEventDataSessionStateChanged: XR_SESSION_STATE_IDLE->XR_SESSION_STATE_READY
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ] XrEventDataSessionStateChanged: XR_SESSION_STATE_READY->XR_SESSION_STATE_SYNCHRONIZED
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ] XrEventDataSessionStateChanged: XR_SESSION_STATE_SYNCHRONIZED->XR_SESSION_STATE_VISIBLE
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ] XrEventDataSessionStateChanged: XR_SESSION_STATE_VISIBLE->XR_SESSION_STATE_FOCUSED
+12-07 11:18:47.462 10752 10779 I Unity   : [XR] [481843862000] [11:18:47.462][Info   ] 
+12-07 11:18:47.462 10752 10779 I Unity   : 
+12-07 11:18:47.462 10752 10779 I Unity   : ==== End Unity OpenXR Diagnostic Report ====
+12-07 11:18:47.462 10752 10779 I Unity   : 
+12-07 11:18:47.462 10752 10779 I Unity   : 
+12-07 11:18:49.000 10752 10882 I VrApi   : FPS=1/72,Prd=0ms,Tear=0,Early=0,Stale=72,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-4,Fov=0,CPU4/GPU=5/4,1670/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=1804MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=3.38ms,App=0.00ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=0.00ms,LCnt=3(DR0,LM0),GPU%=0.67,CPU%=0.53(W0.55),CFL=12.98/18.39,ICFLp95=16.21,LD=0,SF=0.00,DpuScale=1.00,LP=1,DVFS=0,Preempt=276,PoseAgeP95=0.00
+12-07 11:18:50.000 10752 10882 I VrApi   : FPS=68/72,Prd=53ms,Tear=0,Early=39,Stale=29,Stale2/5/10/max=0/0/1/134,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=3/3,1478/490MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=3.58ms,App=1.99ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=7.72ms,LCnt=4(DR0,LM2),GPU%=0.63,CPU%=0.19(W0.21),CFL=12.88/18.72,ICFLp95=16.62,LD=0,SF=1.00,DpuScale=1.00,LP=1,DVFS=0,Preempt=284,PoseAgeP95=0.00
+12-07 11:18:50.109 10752 10779 I Unity   : Applying Acoustic Propagation Settings: [acoustic model = Automatic], [diffraction = True], 
+12-07 11:18:50.109 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:50.109 10752 10779 I Unity   : MetaXRAcousticSettings:ApplyAllSettings()
+12-07 11:18:50.109 10752 10779 I Unity   : 
+12-07 11:18:50.126 10752 10779 I Unity   : Meta XR Audio Native Interface initialized with Unity plugin
+12-07 11:18:50.126 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:50.126 10752 10779 I Unity   : MetaXRAcousticNativeInterface:FindInterface()
+12-07 11:18:50.126 10752 10779 I Unity   : MetaXRAcousticNativeInterface:get_Interface()
+12-07 11:18:50.126 10752 10779 I Unity   : MetaXRAcousticSettings:ApplyAllSettings()
+12-07 11:18:50.126 10752 10779 I Unity   : 
+12-07 11:18:50.128 10752 10779 I Unity   : Setting spatial voice limit: 16
+12-07 11:18:50.128 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:50.128 10752 10779 I Unity   : MetaXRAudioSource:OnBeforeSceneLoadRuntimeMethod()
+12-07 11:18:50.128 10752 10779 I Unity   : 
+12-07 11:18:50.209 10752 10779 I Unity   : No Meta XR Audio Room found, setting default room
+12-07 11:18:50.209 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:50.209 10752 10779 I Unity   : MetaXRAudioRoomAcousticProperties:CheckSceneHasRoom()
+12-07 11:18:50.209 10752 10779 I Unity   : 
+12-07 11:18:50.217 10752 10779 I Unity   : Meta XR Audio Native Interface initialized with Unity plugin
+12-07 11:18:50.217 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:50.217 10752 10779 I Unity   : MetaXRAudioNativeInterface:FindInterface()
+12-07 11:18:50.217 10752 10779 I Unity   : MetaXRAudioNativeInterface:get_Interface()
+12-07 11:18:50.217 10752 10779 I Unity   : MetaXRAudioRoomAcousticProperties:Update()
+12-07 11:18:50.217 10752 10779 I Unity   : MetaXRAudioRoomAcousticProperties:CheckSceneHasRoom()
+12-07 11:18:50.217 10752 10779 I Unity   : 
+12-07 11:18:50.439 10752 10779 I Unity   : REEF_HEAD_CLEARANCE animals=309 colliders=1613 proximityFade=false
+12-07 11:18:50.439 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:50.439 10752 10779 I Unity   : Underwater.ReefHeadClearance:Initialize()
+12-07 11:18:50.439 10752 10779 I Unity   : Underwater.ReefHeadClearance:CanOccupy(Vector3)
+12-07 11:18:50.439 10752 10779 I Unity   : Underwater.DiverCollisionMotor:TryTeleport(Vector3)
+12-07 11:18:50.439 10752 10779 I Unity   : Underwater.Diver:AlignStartingHeading(InputDevice)
+12-07 11:18:50.439 10752 10779 I Unity   : Underwater.Diver:Update()
+12-07 11:18:50.439 10752 10779 I Unity   : 
+12-07 11:18:50.460 10752 10779 I Unity   : REEF_FIRST_FOCUSED_FRAME time=4.886 loadingBoundaryIntervalMs=14.3 refreshHz=72.0
+12-07 11:18:50.460 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:50.460 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:18:50.460 10752 10779 I Unity   : 
+12-07 11:18:50.460 10752 10779 I Unity   : REEF_MSAA requested=4 xrEyeSamples=4 cameraMSAA=True eyeSize=1440x1584 viewportScale=1
+12-07 11:18:50.460 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:50.460 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:18:50.460 10752 10779 I Unity   : 
+12-07 11:18:50.498 10752 10779 W Unity   : Ignoring depth surface store action as it is memoryless
+12-07 11:18:50.982 10752 10779 I Unity   : REEF_XR_MSAA requested=4 renderPassSamples=4 textureSamples=4
+12-07 11:18:50.982 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:50.982 10752 10779 I Unity   : Underwater.<Start>d__3:MoveNext()
+12-07 11:18:50.982 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:18:50.982 10752 10779 I Unity   : 
+12-07 11:18:50.983 10752 10779 I Unity   : REEF_PERFORMANCE_HINTS cpu=true gpu=true level=SustainedHigh
+12-07 11:18:50.983 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:50.983 10752 10779 I Unity   : Underwater.<Start>d__3:MoveNext()
+12-07 11:18:50.983 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:18:50.983 10752 10779 I Unity   : 
+12-07 11:18:51.000 10752 10882 I VrApi   : FPS=72/72,Prd=40ms,Tear=0,Early=31,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=2/2,1478/490MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=4.71ms,App=2.92ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=2.45ms,LCnt=4(DR0,LM2),GPU%=0.43,CPU%=0.09(W0.11),CFL=13.37/18.63,ICFLp95=16.42,LD=0,SF=1.00,DpuScale=1.00,LP=1,DVFS=0,Preempt=234,PoseAgeP95=0.00
+12-07 11:18:52.000 10752 10882 I VrApi   : FPS=48/72,Prd=37ms,Tear=0,Early=0,Stale=1,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1478/490MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=3.66ms,App=38.93ms,GD=0.53ms,SPC=0.00ms,CPU&GPU=2.46ms,LCnt=5(DR0,LM3),GPU%=0.49,CPU%=0.34(W0.45),CFL=13.27/18.82,ICFLp95=16.67,LD=0,SF=1.00,DpuScale=1.00,LP=1,DVFS=0,Preempt=144,PoseAgeP95=0.00
+12-07 11:18:53.000 10752 10882 I VrApi   : FPS=22/72,Prd=70ms,Tear=0,Early=0,Stale=72,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/5,1478/490MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=2.77ms,App=25.42ms,GD=0.43ms,SPC=0.00ms,CPU&GPU=44.84ms,LCnt=4(DR0,LM2),GPU%=0.80,CPU%=0.34(W0.43),CFL=13.79/19.54,ICFLp95=17.16,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=245,PoseAgeP95=0.00
+12-07 11:18:54.000 10752 10882 I VrApi   : FPS=29/72,Prd=71ms,Tear=0,Early=10,Stale=51,Stale2/5/10/max=14/1/1/85,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/5,1478/490MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=1.59ms,App=28.48ms,GD=0.43ms,SPC=0.00ms,CPU&GPU=45.30ms,LCnt=2(DR19,LM2),GPU%=0.91,CPU%=0.37(W0.42),CFL=14.38/19.60,ICFLp95=17.49,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=427,PoseAgeP95=0.00
+12-07 11:18:55.000 10752 10882 I VrApi   : FPS=29/72,Prd=70ms,Tear=0,Early=0,Stale=43,Stale2/5/10/max=14/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/5,1478/490MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=1.60ms,App=28.12ms,GD=0.42ms,SPC=0.00ms,CPU&GPU=44.09ms,LCnt=2(DR72,LM2),GPU%=0.96,CPU%=0.37(W0.53),CFL=13.60/19.25,ICFLp95=16.99,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=433,PoseAgeP95=0.00
+12-07 11:18:55.186 10752 10779 I Unity   : REEF_WORK sampledFrames=15 SpaceAvoidMs=0.80 calls=1980 SpaceLimitMs=0.31 calls=2077 SpaceRotationMs=0.66 calls=1995 GroundMs=0.42 calls=15571 BodyMoveMs=1.95 calls=2077 HeadMs=0.63 calls=30 LODMs=0.53 calls=27945 PatrolMs=0.13 calls=60 AnimationMs=0.52 calls=75 SchoolMs=4.94 calls=90 GloveMs=0.00 calls=30 MotorMs=0.12 calls=15
+12-07 11:18:55.186 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:55.186 10752 10779 I Unity   : Underwater.ReefWorkMetrics:LateUpdate()
+12-07 11:18:55.186 10752 10779 I Unity   : 
+12-07 11:18:55.257 10752 10779 I Unity   : REEF_FRAMES time=9.7 zone=0 frames=120 p95MsCeil=47 worstMs=861.3 refreshHz=72.0 intervalOverBudget=120 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=80.8 gpuWorstMs=0.0 xrGpuRawWorst=38.930 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-07 11:18:55.257 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:55.257 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:18:55.257 10752 10779 I Unity   : 
+12-07 11:18:55.257 10752 10779 I Unity   : REEF_DRAW triangles=1743116 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-07 11:18:55.257 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:55.257 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:18:55.257 10752 10779 I Unity   : 
+12-07 11:18:55.257 10752 10779 I Unity   : REEF_LOD_NATIVE predictedNear=159 predictedMid=682 predictedFar=587 predictedCulled=435 inSpatialBand=266
+12-07 11:18:55.257 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:55.257 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:18:55.257 10752 10779 I Unity   : 
+12-07 11:18:56.000 10752 10882 I VrApi   : FPS=30/72,Prd=67ms,Tear=0,Early=2,Stale=43,Stale2/5/10/max=14/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/5,1478/490MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=0.98ms,App=26.59ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=39.61ms,LCnt=2(DR72,LM2),GPU%=0.97,CPU%=0.37(W0.47),CFL=12.98/18.37,ICFLp95=16.19,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=432,PoseAgeP95=0.00
+12-07 11:18:57.000 10752 10882 I VrApi   : FPS=30/72,Prd=69ms,Tear=0,Early=2,Stale=43,Stale2/5/10/max=12/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1478/490MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=1.04ms,App=30.63ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=42.12ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.36(W0.58),CFL=12.85/18.50,ICFLp95=16.29,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=376,PoseAgeP95=0.00
+12-07 11:18:58.000 10752 10882 I VrApi   : FPS=30/72,Prd=68ms,Tear=0,Early=3,Stale=42,Stale2/5/10/max=14/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1478/490MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=1.04ms,App=30.77ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=42.61ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.35(W0.52),CFL=12.92/18.15,ICFLp95=16.04,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=287,PoseAgeP95=0.00
+12-07 11:18:59.000 10752 10882 I VrApi   : FPS=30/72,Prd=67ms,Tear=0,Early=3,Stale=43,Stale2/5/10/max=12/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1478/490MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=1.02ms,App=30.29ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=42.00ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.35(W0.52),CFL=12.66/18.08,ICFLp95=15.75,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:18:59.264 10752 10779 I Unity   : REEF_BUDGET begin=baseline time=13.68995 viewport=1 shadows=All far=90
+12-07 11:18:59.264 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:18:59.264 10752 10779 I Unity   : Underwater.<Phase>d__11:MoveNext()
+12-07 11:18:59.264 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:18:59.264 10752 10779 I Unity   : 
+12-07 11:19:00.000 10752 10882 I VrApi   : FPS=24/72,Prd=70ms,Tear=0,Early=1,Stale=43,Stale2/5/10/max=13/0/0/4,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2419/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=1.02ms,App=32.22ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=44.73ms,LCnt=1(DR72,LM0),GPU%=0.90,CPU%=0.37(W0.45),CFL=12.49/17.62,ICFLp95=15.56,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:00.202 10752 10779 I Unity   : REEF_WORK sampledFrames=17 SpaceAvoidMs=0.13 calls=2388 SpaceLimitMs=0.34 calls=2491 SpaceRotationMs=0.68 calls=2405 GroundMs=0.45 calls=19215 BodyMoveMs=1.99 calls=2491 HeadMs=0.57 calls=34 LODMs=0.68 calls=31671 PatrolMs=0.13 calls=74 AnimationMs=0.51 calls=91 SchoolMs=4.55 calls=108 GloveMs=0.00 calls=34 MotorMs=0.12 calls=17
+12-07 11:19:00.202 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:00.202 10752 10779 I Unity   : Underwater.ReefWorkMetrics:LateUpdate()
+12-07 11:19:00.202 10752 10779 I Unity   : 
+12-07 11:19:00.267 10752 10779 I Unity   : REEF_FRAMES time=14.7 zone=0 frames=140 p95MsCeil=38 worstMs=102.5 refreshHz=72.0 intervalOverBudget=140 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=102.5 gpuWorstMs=0.0 xrGpuRawWorst=32.217 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-07 11:19:00.267 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:00.267 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:00.267 10752 10779 I Unity   : 
+12-07 11:19:00.267 10752 10779 I Unity   : REEF_DRAW triangles=1737172 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-07 11:19:00.267 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:00.267 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:00.267 10752 10779 I Unity   : 
+12-07 11:19:00.267 10752 10779 I Unity   : REEF_LOD_NATIVE predictedNear=217 predictedMid=723 predictedFar=514 predictedCulled=409 inSpatialBand=276
+12-07 11:19:00.267 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:00.267 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:00.267 10752 10779 I Unity   : 
+12-07 11:19:01.000 10752 10882 I VrApi   : FPS=28/72,Prd=70ms,Tear=0,Early=7,Stale=53,Stale2/5/10/max=9/0/1/24,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2419/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=1.02ms,App=31.13ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=45.67ms,LCnt=1(DR72,LM0),GPU%=0.96,CPU%=0.37(W0.54),CFL=12.36/17.65,ICFLp95=15.42,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=246,PoseAgeP95=0.00
+12-07 11:19:02.000 10752 10882 I VrApi   : FPS=28/72,Prd=70ms,Tear=0,Early=0,Stale=44,Stale2/5/10/max=16/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2419/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=1.01ms,App=31.27ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=46.45ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.38(W0.44),CFL=12.56/17.78,ICFLp95=15.54,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:03.000 10752 10882 I VrApi   : FPS=28/72,Prd=71ms,Tear=0,Early=1,Stale=44,Stale2/5/10/max=16/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2419/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=1.01ms,App=32.56ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=45.45ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.37(W0.47),CFL=12.39/17.58,ICFLp95=15.40,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:04.000 10752 10882 I VrApi   : FPS=29/72,Prd=71ms,Tear=0,Early=2,Stale=45,Stale2/5/10/max=16/0/0/4,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2419/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=39.7C/0.0C,TW=1.01ms,App=32.15ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=45.84ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.36(W0.56),CFL=12.33/17.68,ICFLp95=15.29,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:04.280 10752 10779 I Unity   : REEF_BUDGET result=baseline fps=27.91 frames=140 seconds=5.016 worstMs=37.76
+12-07 11:19:04.280 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:04.280 10752 10779 I Unity   : Underwater.<Phase>d__11:MoveNext()
+12-07 11:19:04.280 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:19:04.280 10752 10779 I Unity   : 
+12-07 11:19:05.000 10752 10882 I VrApi   : FPS=28/72,Prd=70ms,Tear=0,Early=3,Stale=44,Stale2/5/10/max=16/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2419/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=40.0C/0.0C,TW=1.02ms,App=32.35ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=45.95ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.38(W0.54),CFL=12.19/17.87,ICFLp95=15.26,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:05.216 10752 10779 I Unity   : REEF_WORK sampledFrames=18 SpaceAvoidMs=0.14 calls=2808 SpaceLimitMs=0.34 calls=2916 SpaceRotationMs=0.72 calls=2826 GroundMs=0.48 calls=22820 BodyMoveMs=2.02 calls=2916 HeadMs=0.51 calls=36 LODMs=0.59 calls=33534 PatrolMs=0.15 calls=90 AnimationMs=0.60 calls=108 SchoolMs=4.64 calls=126 GloveMs=0.00 calls=36 MotorMs=0.12 calls=18
+12-07 11:19:05.216 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:05.216 10752 10779 I Unity   : Underwater.ReefWorkMetrics:LateUpdate()
+12-07 11:19:05.216 10752 10779 I Unity   : 
+12-07 11:19:05.285 10752 10779 I Unity   : REEF_BUDGET begin=without_shadows time=19.71064 viewport=1 shadows=Disable far=90
+12-07 11:19:05.285 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:05.285 10752 10779 I Unity   : Underwater.<Phase>d__11:MoveNext()
+12-07 11:19:05.285 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:19:05.285 10752 10779 I Unity   : 
+12-07 11:19:05.285 10752 10779 I Unity   : REEF_FRAMES time=19.7 zone=0 frames=141 p95MsCeil=38 worstMs=37.8 refreshHz=72.0 intervalOverBudget=141 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=37.8 gpuWorstMs=0.0 xrGpuRawWorst=32.561 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-07 11:19:05.285 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:05.285 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:05.285 10752 10779 I Unity   : 
+12-07 11:19:05.285 10752 10779 I Unity   : REEF_DRAW triangles=1731577 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-07 11:19:05.285 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:05.285 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:05.285 10752 10779 I Unity   : 
+12-07 11:19:05.286 10752 10779 I Unity   : REEF_LOD_NATIVE predictedNear=217 predictedMid=722 predictedFar=516 predictedCulled=408 inSpatialBand=283
+12-07 11:19:05.286 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:05.286 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:05.286 10752 10779 I Unity   : 
+12-07 11:19:06.000 10752 10882 I VrApi   : FPS=29/72,Prd=68ms,Tear=0,Early=1,Stale=44,Stale2/5/10/max=16/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2419/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=2462MB,PLS=0,Temp=40.0C/0.0C,TW=1.01ms,App=30.95ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=42.21ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.38(W0.54),CFL=12.12/17.90,ICFLp95=15.13,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:07.020 10752 10882 I VrApi   : FPS=29/72,Prd=68ms,Tear=0,Early=1,Stale=43,Stale2/5/10/max=14/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2419/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.2C/0.0C,TW=1.01ms,App=30.88ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=42.21ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.36(W0.54),CFL=12.12/17.48,ICFLp95=15.22,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=289,PoseAgeP95=0.00
+12-07 11:19:08.000 10752 10882 I VrApi   : FPS=30/72,Prd=67ms,Tear=0,Early=0,Stale=43,Stale2/5/10/max=14/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2419/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.2C/0.0C,TW=1.02ms,App=31.01ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=43.22ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.35(W0.48),CFL=12.18/17.73,ICFLp95=15.26,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:09.000 10752 10882 I VrApi   : FPS=30/72,Prd=67ms,Tear=0,Early=0,Stale=43,Stale2/5/10/max=14/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2419/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.2C/0.0C,TW=1.01ms,App=30.77ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=43.99ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.36(W0.64),CFL=12.34/17.60,ICFLp95=15.30,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=287,PoseAgeP95=0.00
+12-07 11:19:10.000 10752 10882 I VrApi   : FPS=30/72,Prd=67ms,Tear=0,Early=0,Stale=43,Stale2/5/10/max=13/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1958/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.2C/0.0C,TW=1.02ms,App=31.44ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=42.65ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.36(W0.56),CFL=12.17/17.46,ICFLp95=15.24,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:10.255 10752 10779 I Unity   : REEF_WORK sampledFrames=18 SpaceAvoidMs=0.15 calls=2808 SpaceLimitMs=0.37 calls=2923 SpaceRotationMs=0.75 calls=2826 GroundMs=0.51 calls=22852 BodyMoveMs=2.13 calls=2917 HeadMs=0.52 calls=36 LODMs=0.55 calls=33534 PatrolMs=0.21 calls=90 AnimationMs=0.59 calls=108 SchoolMs=4.86 calls=126 GloveMs=0.00 calls=36 MotorMs=0.12 calls=18
+12-07 11:19:10.255 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:10.255 10752 10779 I Unity   : Underwater.ReefWorkMetrics:LateUpdate()
+12-07 11:19:10.255 10752 10779 I Unity   : 
+12-07 11:19:10.318 10752 10779 I Unity   : REEF_BUDGET result=without_shadows fps=29.21 frames=147 seconds=5.033 worstMs=36.36
+12-07 11:19:10.318 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:10.318 10752 10779 I Unity   : Underwater.<Phase>d__11:MoveNext()
+12-07 11:19:10.318 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:19:10.318 10752 10779 I Unity   : 
+12-07 11:19:10.318 10752 10779 I Unity   : REEF_FRAMES time=24.7 zone=0 frames=147 p95MsCeil=36 worstMs=36.4 refreshHz=72.0 intervalOverBudget=147 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=36.4 gpuWorstMs=0.0 xrGpuRawWorst=31.443 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-07 11:19:10.318 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:10.318 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:10.318 10752 10779 I Unity   : 
+12-07 11:19:10.319 10752 10779 I Unity   : REEF_DRAW triangles=1570131 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-07 11:19:10.319 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:10.319 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:10.319 10752 10779 I Unity   : 
+12-07 11:19:10.319 10752 10779 I Unity   : REEF_LOD_NATIVE predictedNear=216 predictedMid=723 predictedFar=515 predictedCulled=409 inSpatialBand=284
+12-07 11:19:10.319 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:10.319 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:10.319 10752 10779 I Unity   : 
+12-07 11:19:11.000 10752 10882 I VrApi   : FPS=30/72,Prd=67ms,Tear=0,Early=1,Stale=43,Stale2/5/10/max=13/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1958/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.2C/0.0C,TW=1.02ms,App=30.75ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=42.25ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.35(W0.40),CFL=12.04/17.49,ICFLp95=15.18,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=289,PoseAgeP95=0.00
+12-07 11:19:11.323 10752 10779 I Unity   : REEF_BUDGET begin=schools_paused time=25.74899 viewport=1 shadows=All far=90
+12-07 11:19:11.323 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:11.323 10752 10779 I Unity   : Underwater.<Phase>d__11:MoveNext()
+12-07 11:19:11.323 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:19:11.323 10752 10779 I Unity   : 
+12-07 11:19:12.000 10752 10882 I VrApi   : FPS=30/72,Prd=67ms,Tear=0,Early=1,Stale=42,Stale2/5/10/max=14/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1958/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.2C/0.0C,TW=1.01ms,App=32.53ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=43.82ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.35(W0.49),CFL=12.13/17.68,ICFLp95=15.20,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=287,PoseAgeP95=0.00
+12-07 11:19:13.000 10752 10882 I VrApi   : FPS=28/72,Prd=72ms,Tear=0,Early=0,Stale=46,Stale2/5/10/max=15/0/0/4,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1958/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.2C/0.0C,TW=1.00ms,App=33.33ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=48.77ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.37(W0.49),CFL=12.13/17.74,ICFLp95=15.14,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=289,PoseAgeP95=0.00
+12-07 11:19:14.000 10752 10882 I VrApi   : FPS=28/72,Prd=72ms,Tear=0,Early=2,Stale=45,Stale2/5/10/max=17/0/0/4,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1958/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.2C/0.0C,TW=1.03ms,App=32.34ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=48.93ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.37(W0.41),CFL=12.16/17.61,ICFLp95=15.21,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:15.000 10752 10882 I VrApi   : FPS=28/72,Prd=72ms,Tear=0,Early=1,Stale=45,Stale2/5/10/max=16/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1958/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.2C/0.0C,TW=1.02ms,App=32.39ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=48.96ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.38(W0.46),CFL=12.08/17.83,ICFLp95=15.23,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=287,PoseAgeP95=0.00
+12-07 11:19:15.263 10752 10779 I Unity   : REEF_WORK sampledFrames=18 SpaceAvoidMs=0.01 calls=173 SpaceLimitMs=0.03 calls=281 SpaceRotationMs=0.07 calls=191 GroundMs=0.10 calls=2455 BodyMoveMs=0.23 calls=281 HeadMs=0.60 calls=36 LODMs=0.69 calls=33534 PatrolMs=0.31 calls=90 AnimationMs=0.74 calls=108 SchoolMs=0.26 calls=7 GloveMs=0.00 calls=36 MotorMs=0.13 calls=18
+12-07 11:19:15.263 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:15.263 10752 10779 I Unity   : Underwater.ReefWorkMetrics:LateUpdate()
+12-07 11:19:15.263 10752 10779 I Unity   : 
+12-07 11:19:15.339 10752 10779 I Unity   : REEF_FRAMES time=29.8 zone=0 frames=139 p95MsCeil=39 worstMs=40.3 refreshHz=72.0 intervalOverBudget=139 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=40.3 gpuWorstMs=0.0 xrGpuRawWorst=33.326 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-07 11:19:15.339 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:15.339 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:15.339 10752 10779 I Unity   : 
+12-07 11:19:15.339 10752 10779 I Unity   : REEF_DRAW triangles=1711528 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-07 11:19:15.339 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:15.339 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:15.339 10752 10779 I Unity   : 
+12-07 11:19:15.339 10752 10779 I Unity   : REEF_LOD_NATIVE predictedNear=216 predictedMid=723 predictedFar=516 predictedCulled=408 inSpatialBand=285
+12-07 11:19:15.339 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:15.339 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:15.339 10752 10779 I Unity   : 
+12-07 11:19:16.000 10752 10882 I VrApi   : FPS=28/72,Prd=72ms,Tear=0,Early=3,Stale=44,Stale2/5/10/max=17/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1958/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=1.02ms,App=32.28ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=47.34ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.37(W0.54),CFL=12.01/17.76,ICFLp95=15.13,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=289,PoseAgeP95=0.00
+12-07 11:19:16.344 10752 10779 I Unity   : REEF_BUDGET result=schools_paused fps=27.68 frames=139 seconds=5.021 worstMs=40.28
+12-07 11:19:16.344 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:16.344 10752 10779 I Unity   : Underwater.<Phase>d__11:MoveNext()
+12-07 11:19:16.344 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:19:16.344 10752 10779 I Unity   : 
+12-07 11:19:17.000 10752 10882 I VrApi   : FPS=28/72,Prd=71ms,Tear=0,Early=1,Stale=44,Stale2/5/10/max=17/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1958/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=1.00ms,App=32.80ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=47.65ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.37(W0.50),CFL=12.08/17.69,ICFLp95=15.11,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=287,PoseAgeP95=0.00
+12-07 11:19:17.365 10752 10779 I Unity   : REEF_BUDGET begin=without_animal_rendering time=31.79146 viewport=1 shadows=All far=90
+12-07 11:19:17.365 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:17.365 10752 10779 I Unity   : Underwater.<Phase>d__11:MoveNext()
+12-07 11:19:17.365 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:19:17.365 10752 10779 I Unity   : 
+12-07 11:19:18.000 10752 10882 I VrApi   : FPS=28/72,Prd=72ms,Tear=0,Early=1,Stale=44,Stale2/5/10/max=16/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1958/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=1.02ms,App=24.23ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=48.05ms,LCnt=1(DR72,LM0),GPU%=0.97,CPU%=0.38(W0.56),CFL=12.17/17.62,ICFLp95=15.30,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=289,PoseAgeP95=0.00
+12-07 11:19:19.000 10752 10882 I VrApi   : FPS=34/72,Prd=61ms,Tear=0,Early=2,Stale=39,Stale2/5/10/max=6/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,1958/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=1.01ms,App=25.29ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=34.59ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.35(W0.38),CFL=12.16/17.55,ICFLp95=15.24,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=283,PoseAgeP95=0.00
+12-07 11:19:20.000 10752 10882 I VrApi   : FPS=36/72,Prd=62ms,Tear=0,Early=0,Stale=36,Stale2/5/10/max=0/0/0/1,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2150/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=1.02ms,App=25.35ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=34.05ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.33(W0.41),CFL=12.12/17.47,ICFLp95=15.19,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:20.293 10752 10779 I Unity   : REEF_WORK sampledFrames=21 SpaceAvoidMs=0.94 calls=2656 SpaceLimitMs=0.30 calls=2786 SpaceRotationMs=0.56 calls=2677 GroundMs=0.42 calls=21513 BodyMoveMs=1.72 calls=2786 HeadMs=0.47 calls=42 LODMs=1.14 calls=39123 PatrolMs=0.20 calls=105 AnimationMs=0.64 calls=126 SchoolMs=4.42 calls=119 GloveMs=0.00 calls=42 MotorMs=0.11 calls=21
+12-07 11:19:20.293 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:20.293 10752 10779 I Unity   : Underwater.ReefWorkMetrics:LateUpdate()
+12-07 11:19:20.293 10752 10779 I Unity   : 
+12-07 11:19:20.340 10752 10779 I Unity   : REEF_FRAMES time=34.8 zone=0 frames=170 p95MsCeil=37 worstMs=38.5 refreshHz=72.0 intervalOverBudget=170 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=38.5 gpuWorstMs=0.0 xrGpuRawWorst=32.804 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-07 11:19:20.340 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:20.340 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:20.340 10752 10779 I Unity   : 
+12-07 11:19:20.340 10752 10779 I Unity   : REEF_DRAW triangles=1698714 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-07 11:19:20.340 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:20.340 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:20.340 10752 10779 I Unity   : 
+12-07 11:19:20.340 10752 10779 I Unity   : REEF_LOD_NATIVE predictedNear=216 predictedMid=724 predictedFar=516 predictedCulled=407 inSpatialBand=287
+12-07 11:19:20.340 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:20.340 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:20.340 10752 10779 I Unity   : 
+12-07 11:19:21.000 10752 10882 I VrApi   : FPS=36/72,Prd=60ms,Tear=0,Early=0,Stale=36,Stale2/5/10/max=0/0/0/1,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2150/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=1.02ms,App=25.59ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=33.70ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.36(W0.50),CFL=11.98/17.33,ICFLp95=15.04,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:22.000 10752 10882 I VrApi   : FPS=36/72,Prd=60ms,Tear=0,Early=0,Stale=36,Stale2/5/10/max=0/0/0/1,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2150/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=1.04ms,App=24.74ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=33.99ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.35(W0.39),CFL=12.07/17.14,ICFLp95=15.09,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:22.380 10752 10779 I Unity   : REEF_BUDGET result=without_animal_rendering fps=35.89 frames=180 seconds=5.015 worstMs=30.14
+12-07 11:19:22.380 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:22.380 10752 10779 I Unity   : Underwater.<Phase>d__11:MoveNext()
+12-07 11:19:22.380 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:19:22.380 10752 10779 I Unity   : 
+12-07 11:19:23.000 10752 10882 I VrApi   : FPS=36/72,Prd=60ms,Tear=0,Early=0,Stale=36,Stale2/5/10/max=0/0/0/1,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2150/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=1.02ms,App=25.22ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=33.98ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.33(W0.56),CFL=12.03/17.23,ICFLp95=15.07,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:23.407 10752 10779 I Unity   : REEF_BUDGET begin=reduced_pixel_load time=37.83282 viewport=0.7001634 shadows=All far=90
+12-07 11:19:23.407 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:23.407 10752 10779 I Unity   : Underwater.<Phase>d__11:MoveNext()
+12-07 11:19:23.407 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:19:23.407 10752 10779 I Unity   : 
+12-07 11:19:24.000 10752 10882 I VrApi   : FPS=36/72,Prd=61ms,Tear=0,Early=0,Stale=36,Stale2/5/10/max=0/0/0/1,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2150/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=0.92ms,App=30.03ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=33.73ms,LCnt=1(DR72,LM0),GPU%=0.97,CPU%=0.36(W0.42),CFL=12.06/17.02,ICFLp95=14.96,LD=0,SF=0.85,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:25.000 10752 10882 I VrApi   : FPS=31/72,Prd=67ms,Tear=0,Early=5,Stale=46,Stale2/5/10/max=7/0/1/14,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2150/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=0.92ms,App=29.16ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=42.52ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.38(W0.46),CFL=12.15/17.96,ICFLp95=15.56,LD=0,SF=0.59,DpuScale=1.00,LP=1,DVFS=0,Preempt=284,PoseAgeP95=0.00
+12-07 11:19:25.305 10752 10779 I Unity   : REEF_WORK sampledFrames=21 SpaceAvoidMs=0.78 calls=3276 SpaceLimitMs=0.35 calls=3413 SpaceRotationMs=0.63 calls=3297 GroundMs=0.48 calls=26920 BodyMoveMs=1.94 calls=3413 HeadMs=0.44 calls=42 LODMs=0.70 calls=39123 PatrolMs=0.17 calls=105 AnimationMs=0.57 calls=126 SchoolMs=4.79 calls=147 GloveMs=0.00 calls=42 MotorMs=0.10 calls=21
+12-07 11:19:25.305 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:25.305 10752 10779 I Unity   : Underwater.ReefWorkMetrics:LateUpdate()
+12-07 11:19:25.305 10752 10779 I Unity   : 
+12-07 11:19:25.378 10752 10779 I Unity   : REEF_FRAMES time=39.8 zone=0 frames=165 p95MsCeil=34 worstMs=47.6 refreshHz=72.0 intervalOverBudget=165 turnFrames=0 turnMissedIntervals=0 mainThreadWorstMs=47.6 gpuWorstMs=0.0 xrGpuRawWorst=30.030 mainThreadTimingAvailable=True gpuTimingAvailable=False
+12-07 11:19:25.378 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:25.378 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:25.378 10752 10779 I Unity   : 
+12-07 11:19:25.378 10752 10779 I Unity   : REEF_DRAW triangles=1674843 drawCalls=0 nativeLod=true crossFadeEnabled=True countersAvailable=False
+12-07 11:19:25.378 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:25.378 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:25.378 10752 10779 I Unity   : 
+12-07 11:19:25.378 10752 10779 I Unity   : REEF_LOD_NATIVE predictedNear=216 predictedMid=724 predictedFar=515 predictedCulled=408 inSpatialBand=277
+12-07 11:19:25.378 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:25.378 10752 10779 I Unity   : Underwater.ReefFrameMetrics:LateUpdate()
+12-07 11:19:25.378 10752 10779 I Unity   : 
+12-07 11:19:26.000 10752 10882 I VrApi   : FPS=31/72,Prd=66ms,Tear=0,Early=1,Stale=41,Stale2/5/10/max=10/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2150/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=0.93ms,App=28.85ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=41.97ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.38(W0.63),CFL=12.49/17.91,ICFLp95=15.56,LD=0,SF=0.59,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:27.000 10752 10882 I VrApi   : FPS=32/72,Prd=67ms,Tear=0,Early=0,Stale=41,Stale2/5/10/max=9/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2150/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1925MB,PLS=0,Temp=40.0C/0.0C,TW=0.92ms,App=27.96ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=41.46ms,LCnt=1(DR72,LM0),GPU%=0.98,CPU%=0.37(W0.60),CFL=12.52/17.91,ICFLp95=15.57,LD=0,SF=0.59,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:28.021 10752 10882 I VrApi   : FPS=32/72,Prd=67ms,Tear=0,Early=4,Stale=41,Stale2/5/10/max=9/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2150/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1910MB,PLS=0,Temp=40.0C/0.0C,TW=0.93ms,App=28.55ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=40.87ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.39(W0.46),CFL=12.38/18.13,ICFLp95=15.46,LD=0,SF=0.59,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00
+12-07 11:19:28.413 10752 10779 I Unity   : REEF_BUDGET result=reduced_pixel_load fps=31.36 frames=157 seconds=5.006 worstMs=35.46
+12-07 11:19:28.413 10752 10779 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-07 11:19:28.413 10752 10779 I Unity   : Underwater.<Phase>d__11:MoveNext()
+12-07 11:19:28.413 10752 10779 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-07 11:19:28.413 10752 10779 I Unity   : 
+12-07 11:19:29.000 10752 10882 I VrApi   : FPS=32/72,Prd=67ms,Tear=0,Early=5,Stale=40,Stale2/5/10/max=9/0/0/2,VSnc=1,Lat=-4,Fov=3,CPU4/GPU=5/4,2150/525MHz,OC=FF,TA=0/70/70,SP=N/N/N,Mem=2092MHz,Free=1910MB,PLS=0,Temp=40.2C/0.0C,TW=0.93ms,App=29.91ms,GD=0.00ms,SPC=0.00ms,CPU&GPU=40.57ms,LCnt=1(DR72,LM0),GPU%=0.99,CPU%=0.39(W0.48),CFL=12.53/17.76,ICFLp95=15.56,LD=0,SF=0.59,DpuScale=1.00,LP=1,DVFS=0,Preempt=288,PoseAgeP95=0.00

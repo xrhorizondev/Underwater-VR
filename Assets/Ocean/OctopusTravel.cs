@@ -4,6 +4,7 @@ namespace Underwater {
 public sealed class OctopusTravel:MonoBehaviour {
  public float Travelled {get;private set;}public int InkBursts {get;private set;}
  public float crawlSeconds=8,restSeconds=5,approachRange=1.6f;
+ public Bounds obstacleEnvelope;
  public bool Resting{get;private set;}public int RestCount{get;private set;}public int EscapeCount{get;private set;}
  public float RestRemaining=>Resting?Mathf.Max(0,restUntil-clock):0;
  public int ApproachCount{get;private set;}
@@ -22,10 +23,11 @@ public sealed class OctopusTravel:MonoBehaviour {
   envelope=new Bounds(body?body.centerOffset:Vector3.up*.2f,Vector3.one*.4f);
   if(ground&&ground.supports!=null)foreach(var p in ground.supports){envelope.Encapsulate(p);envelope.Encapsulate(p+new Vector3(ground.footCell,0,ground.footCell));}
   foreach(var point in crawl.ContactPoints)envelope.Encapsulate(transform.InverseTransformPoint(point));envelope.Encapsulate(body.centerOffset+Vector3.up*body.radius);envelope.Expand(.6f);
+  if(obstacleEnvelope.size.sqrMagnitude>.01f)envelope=obstacleEnvelope;
   moveUntil=Mathf.Max(1,crawlSeconds);ChooseTarget();
  }
  public void Step(float dt,Vector3 source,float contactDistance,float approachDistance=float.PositiveInfinity){
-  Initialize();if(dt<=0||!body||!ground)return;clock+=dt;
+  Initialize();if(dt<=0||!body||!ground)return;clock+=dt;crawl.AdvanceIdle(dt);
   bool contact=contactDistance<.045f;bool hit=contact&&!touching;touching=contact;
   bool approach=Mathf.Min(approachDistance,contactDistance)<approachRange&&clock>=nextApproach;
   if(hit||approach){
@@ -61,7 +63,7 @@ public sealed class OctopusTravel:MonoBehaviour {
  void ChooseTarget(){
   // Visit successive sides of the habitat rather than returning home every turn.
   waypoint++;float angle=waypoint*Mathf.PI/4+.4f;float radius=waypoint%3==0?1.9f:2.3f;
-  for(int i=0;i<12;i++){float a=angle+i*Mathf.PI/6;var p=home+new Vector3(Mathf.Cos(a),0,Mathf.Sin(a))*radius;float height=ground.RequiredHeight(p);if(float.IsInfinity(height))continue;p.y=height;if(!body.Clear(p))continue;target=p;nextTarget=clock+10;return;}
+  for(int band=0;band<4;band++)for(int i=0;i<12;i++){float a=angle+i*Mathf.PI/6;var p=home+new Vector3(Mathf.Cos(a),0,Mathf.Sin(a))*radius*Mathf.Pow(.65f,band);float height=ground.RequiredHeight(p);if(float.IsInfinity(height))continue;p.y=height;if(!body.Clear(p)||!SceneryClear(p))continue;target=p;nextTarget=clock+10;return;}
   target=home;nextTarget=clock+2;
  }
  bool Safe(Vector3 delta){
@@ -69,6 +71,7 @@ public sealed class OctopusTravel:MonoBehaviour {
   // The ground motor lifts before advancing uphill. Rejecting a bank here
   // prevented it from ever starting that lift and forced a back-and-forth path.
   if(float.IsInfinity(required)){BlockedBy="terrain bounds";return false;}
+  if(!SceneryClear(next))return false;
   var sweep=envelope;sweep.center+=transform.position;var end=sweep;end.center+=delta;sweep.Encapsulate(end);sweep.Expand(.05f);
   int count=Physics.OverlapBoxNonAlloc(sweep.center,sweep.extents,nearby,Quaternion.identity,ReefSphereBody.SolidMask,QueryTriggerInteraction.Ignore);
   if(count==nearby.Length){BlockedBy="overlap capacity";return false;}bool rock=false;
@@ -77,6 +80,7 @@ public sealed class OctopusTravel:MonoBehaviour {
   bool clear=crawl.ClearSweep(delta);if(!clear)BlockedBy=crawl.LastObstacle;return clear;
  }
  static bool IsSand(Collider collider){var mesh=collider as MeshCollider;return mesh&&((mesh.sharedMesh&&mesh.sharedMesh.name.IndexOf("seabed",System.StringComparison.OrdinalIgnoreCase)>=0)||collider.name.StartsWith("Continuous seabed")||collider.name=="Octopus resting sand support");}
+ public bool SceneryClear(Vector3 position){var box=obstacleEnvelope.size.sqrMagnitude>.01f?obstacleEnvelope:envelope;if(box.size.sqrMagnitude<.01f)return true;var scale=transform.lossyScale;var ext=Vector3.Scale(box.extents,new Vector3(Mathf.Abs(scale.x),Mathf.Abs(scale.y),Mathf.Abs(scale.z)));int count=Physics.OverlapBoxNonAlloc(position+transform.rotation*Vector3.Scale(box.center,scale),ext,nearby,transform.rotation,ReefSphereBody.SolidMask,QueryTriggerInteraction.Ignore);if(count==nearby.Length)return false;for(int i=0;i<count;i++)if(!IsSand(nearby[i])){BlockedBy=nearby[i].name+" full arm envelope";return false;}return true;}
  void ReleaseInk(){
   if(!Application.isPlaying)return;
   if(!ink){

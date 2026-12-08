@@ -18,6 +18,7 @@ public sealed class ReefImportedAnimation:MonoBehaviour {
  public float BodyFlexAngle{get;private set;}
  public void InitializePlayback(){
   if(ready)return;ready=true;player=GetComponent<Animation>();
+  if(cycleOffset==0)cycleOffset=Mathf.Repeat(transform.position.x*.731f+transform.position.z*.317f+transform.position.y*.193f,1);
   if(distanceClock&&travelActor&&player&&player.clip){
    var dolphin=travelActor.GetComponent<DolphinSwimController>();var marine=travelActor.GetComponent<MarineSwimmer>();
    bool swimmer=dolphin||travelActor.GetComponent<TurtleSwimmer>()||travelActor.GetComponent<OpenWaterShark>()||marine&&marine.isRay;
@@ -53,7 +54,7 @@ public sealed class ReefImportedAnimation:MonoBehaviour {
   CycleTime+=dt*(smooth?(previousRate+CurrentRate)*.5f:CurrentRate);
   SamplePose(dt);
  }
- void SamplePose(float dt){
+ void SamplePose(float dt){using var metric=ReefWorkMetrics.Measure(ReefWorkMetrics.Work.Animation);
   float sampleTime=Mathf.Repeat(CycleTime,player.clip.length);
   if(bodyFlex)bodyFlex.localRotation=bodyBase;if(rearFlex)rearFlex.localRotation=rearBase;if(headFlex)headFlex.localRotation=headBase;
   player.clip.SampleAnimation(gameObject,sampleTime);
@@ -74,7 +75,7 @@ public sealed class ReefImportedAnimation:MonoBehaviour {
  // Locomotion supplies actual travel speed rather than letting a blocked
  // animal keep the same full-speed stroke.
  public void MatchTravel(float metresPerSecond,float referenceSpeed){float rate=Mathf.Max(0,metresPerSecond)/Mathf.Max(.1f,referenceSpeed);desiredRate=exactTravelSync?rate:Mathf.Clamp(rate,minimumTravelRate,1.6f);}
- void Start(){if(distanceClock){InitializePlayback();return;}var animation=GetComponent<Animation>();if(animation&&animation.clip){var state=animation[animation.clip.name];state.speed=speed;animation.wrapMode=WrapMode.Loop;
+ void Start(){InitializePlayback();if(distanceClock){InitializePlayback();return;}var animation=GetComponent<Animation>();if(animation&&animation.clip){var state=animation[animation.clip.name];state.speed=speed;animation.wrapMode=WrapMode.Loop;
  // Keep the compact bone clocks running between habitats. Renderer-based
  // culling can leave a legacy clip frozen at its initial sampled pose.
  animation.cullingType=AnimationCullingType.AlwaysAnimate;animation.Play();state.normalizedTime=cycleOffset;}if(cycleOffset!=0){var block=new MaterialPropertyBlock();foreach(var renderer in GetComponentsInChildren<Renderer>()){renderer.GetPropertyBlock(block);block.SetFloat("_CombPhase",cycleOffset*Mathf.PI*2);renderer.SetPropertyBlock(block);}}}

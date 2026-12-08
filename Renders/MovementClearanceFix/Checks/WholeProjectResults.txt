@@ -1,0 +1,58 @@
+PASS Scene integrity seconds=0.6
+PASS Collision and walls seconds=0.5
+PASS Hands and contact fit seconds=5.2
+PASS Grab latch seconds=1.2
+FAIL Fish holding pose seconds=10.9
+System.Exception: No clear body-sized route through wreck stern
+  at Underwater.Editor.ReefDayFour.ValidatePodAndStern () [0x003cd] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDayFour.cs:61 
+  at Underwater.Editor.ReefDayFour.Validate () [0x00350] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDayFour.cs:52 
+  at Underwater.Editor.ReefCreaturePolish.Validate () [0x00000] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefCreaturePolish.cs:56 
+  at Underwater.Editor.ReefDayFive.Validate () [0x003f9] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDayFive.cs:30 
+  at Underwater.Editor.ReefDaySix.Validate () [0x005fa] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDaySix.cs:38 
+  at Underwater.Editor.DiverRevision.Validate () [0x002b2] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\DiverRevision.cs:54 
+  at Underwater.Editor.FishGrabPoseValidation.Run () [0x0042d] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\FishGrabPoseValidation.cs:29 
+  at Underwater.Editor.WholeProjectAudit+<>c.<Run>b__4_3 () [0x00000] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\WholeProjectAudit.cs:19 
+  at Underwater.Editor.WholeProjectAudit.Check (System.String name, System.Action action) [0x0003a] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\WholeProjectAudit.cs:42 
+PASS Travel and glove clearance seconds=1.3
+FAIL Performance simulation cadence seconds=1.4
+System.Exception: Unstable fish motion: step=0.008331544, pitch=1.901345, turn=59.07929
+  at Underwater.Editor.FishMotionValidation.Run () [0x001dd] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\FishMotionValidation.cs:22 
+  at Underwater.Editor.QuestReefBuild.Performance () [0x00010] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\QuestReefBuild.cs:109 
+  at Underwater.Editor.WholeProjectAudit+<>c.<Run>b__4_5 () [0x00000] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\WholeProjectAudit.cs:21 
+  at Underwater.Editor.WholeProjectAudit.Check (System.String name, System.Action action) [0x0003a] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\WholeProjectAudit.cs:42 
+FAIL Diver and shark seconds=9.0
+System.Exception: No clear body-sized route through wreck stern
+  at Underwater.Editor.ReefDayFour.ValidatePodAndStern () [0x003cd] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDayFour.cs:61 
+  at Underwater.Editor.ReefDayFour.Validate () [0x00350] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDayFour.cs:52 
+  at Underwater.Editor.ReefCreaturePolish.Validate () [0x00000] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefCreaturePolish.cs:56 
+  at Underwater.Editor.ReefDayFive.Validate () [0x003f9] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDayFive.cs:30 
+  at Underwater.Editor.ReefDaySix.Validate () [0x005fa] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDaySix.cs:38 
+  at Underwater.Editor.DiverRevision.Validate () [0x002b2] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\DiverRevision.cs:54 
+  at Underwater.Editor.WholeProjectAudit+<>c.<Run>b__4_6 () [0x00000] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\WholeProjectAudit.cs:22 
+  at Underwater.Editor.WholeProjectAudit.Check (System.String name, System.Action action) [0x0003a] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\WholeProjectAudit.cs:42 
+PASS Warnings and hazards seconds=7.2
+PASS Captions bubbles and sound startup seconds=2.7
+PASS Habitat placement and shark animation seconds=5.2
+PASS Creature inventory seconds=1.1
+PASS Fish movement 60-second simulation seconds=69.6
+FAIL Ray long movement and touch seconds=3.0
+System.Exception: Fish captured surface detached from hand: 0.05396612
+  at Underwater.Editor.ReefFollowupValidation.ValidatePalmGap () [0x0014a] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefFollowupValidation.cs:47 
+  at Underwater.Editor.ReefFollowupValidation.Run () [0x000d9] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefFollowupValidation.cs:13 
+  at Underwater.Editor.WholeProjectAudit+<>c.<Run>b__4_12 () [0x00000] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\WholeProjectAudit.cs:28 
+  at Underwater.Editor.WholeProjectAudit.Check (System.String name, System.Action action) [0x0003a] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\WholeProjectAudit.cs:42 
+PASS Dolphin routes 30 60 72Hz seconds=27.7
+PASS Dolphin and moray body clearance seconds=8.6
+FAIL Companion flow seconds=4.7
+System.Exception: No clear body-sized route through wreck stern
+  at Underwater.Editor.ReefDayFour.ValidatePodAndStern () [0x003cd] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDayFour.cs:61 
+  at Underwater.Editor.ReefDayFour.Validate () [0x00350] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefDayFour.cs:52 
+  at Underwater.Editor.ReefCreaturePolish.Validate () [0x00000] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\ReefCreaturePolish.cs:56 
+  at Underwater.Editor.CompanionFlowValidation.Run () [0x00438] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\CompanionFlowValidation.cs:30 
+  at Underwater.Editor.WholeProjectAudit+<>c.<Run>b__4_15 () [0x00000] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\WholeProjectAudit.cs:31 
+  at Underwater.Editor.WholeProjectAudit.Check (System.String name, System.Action action) [0x0003a] in D:\GIT Project\Underwater-VR\Temp\VisualReviewProject\Assets\Ocean\Editor\WholeProjectAudit.cs:42 
+PASS Turtle tracked head seconds=1.3
+PASS Octopus travel seconds=27.1
+PASS Coral LOD coverage and dolphin contact seconds=6.1
+PASS Recorded audio and spatialization seconds=3.9
+PASS Rock overlap and texture inventory seconds=5.2

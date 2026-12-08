@@ -1,0 +1,17 @@
+Quest 2 automated diagnostic — 2026-12-07
+Build: Builds/QuestVR-2026-12-07-BottleneckCheck/quest.apk
+Rendered Sunlit Reef sample; device stationary, not a physical head-turn validation.
+
+Baseline: 32.12 FPS
+Shadows disabled: 33.66 FPS
+Fish school simulation paused: 31.44 FPS
+Animal rendering disabled: 43.88 FPS
+Viewport scale reduced to 0.70 of baseline: 35.99 FPS
+Far clip reduced from 90m to 45m: 38.33 FPS
+
+All six phases completed. Runtime test settings restored automatically; normal headset proximity control restored after capture.
+All sampled coral distance checks: inconsistent=0 across 632 groups. This checks distance bands, not visual mesh quality.
+
+Interpretation: Rendering animals and scenery is a substantial cost. Pausing school simulation did not improve this view. Removing shadows alone did not resolve the bottleneck. Reduced pixel load helped modestly, consistent with geometry/rendering costs also being material. These short sequential samples do not isolate every contributor, and are not evidence of stable 72 FPS.
+Next optimization target: profile animal geometry/skinning and scenery submission by category, preserving near-detail textures and movement.
+Raw log: Renders/QuestFPSCoral/Bottleneck-Dec7-Retry.txt

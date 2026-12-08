@@ -1,0 +1,30 @@
+Moon jelly @ (-0.40, -31.10, 154.10) <-> Moon jelly @ (-0.30, -31.12, 154.28) maxDepth=0.5737128 samples=1
+Moon jelly @ (-0.45, -31.00, 165.63) <-> Moon jelly @ (-0.52, -31.00, 166.00) maxDepth=0.440417 samples=1
+Moon jelly @ (7.58, -28.16, 166.09) <-> Moon jelly @ (7.85, -27.46, 166.08) maxDepth=0.3902518 samples=1
+Moon jelly @ (-1.07, -28.66, 163.50) <-> Moon jelly @ (-1.50, -29.20, 163.58) maxDepth=0.2818436 samples=1
+Moon jelly @ (2.60, -30.50, 159.04) <-> Moon jelly @ (2.89, -31.25, 158.88) maxDepth=0.276639 samples=1
+Moon jelly @ (-5.51, -27.00, 169.60) <-> Moon jelly @ (-5.05, -26.97, 169.28) maxDepth=0.244143 samples=1
+Turtle @ (0.84, -14.00, 196.86) <-> Sergeant major @ (0.73, -14.16, 196.64) maxDepth=0.2000031 samples=13
+Moon jelly @ (8.67, -27.57, 168.13) <-> Box jelly @ (8.93, -27.65, 167.56) maxDepth=0.1885668 samples=18
+Moon jelly @ (7.94, -27.57, 168.88) <-> Box jelly @ (8.44, -27.97, 168.51) maxDepth=0.1878078 samples=17
+Moon jelly @ (0.00, -31.22, 153.92) <-> Moon jelly @ (-0.62, -31.31, 153.67) maxDepth=0.1349217 samples=1
+Turtle @ (1.00, -14.00, 196.00) <-> Sergeant major @ (1.01, -14.00, 195.35) maxDepth=0.1303003 samples=6
+Turtle @ (0.83, -14.00, 197.82) <-> Sergeant major @ (0.79, -13.81, 198.36) maxDepth=0.117499 samples=16
+Moon jelly @ (-5.47, -27.01, 169.26) <-> Moon jelly @ (-4.92, -26.96, 169.70) maxDepth=0.07936728 samples=1
+Lyretail anthias @ (3.24, -6.83, 39.87) <-> Lyretail anthias @ (3.25, -6.80, 39.82) maxDepth=0.06546278 samples=1
+Lyretail anthias @ (-1.22, 0.57, 6.63) <-> Lyretail anthias @ (-1.31, 0.51, 6.67) maxDepth=0.06546098 samples=2
+Lyretail anthias @ (0.08, 0.81, 14.01) <-> Lyretail anthias @ (0.15, 0.79, 14.07) maxDepth=0.05762278 samples=2
+Sergeant major @ (8.22, 2.33, 22.94) <-> Sergeant major @ (8.28, 2.29, 22.87) maxDepth=0.04903088 samples=1
+Comb jelly @ (-4.24, -30.29, 91.21) <-> Comb jelly @ (-4.20, -30.43, 91.68) maxDepth=0.04816673 samples=2
+Grouper @ (-1.36, -16.54, 65.42) <-> Lyretail anthias @ (-1.80, -16.35, 64.91) maxDepth=0.04054801 samples=1
+Turtle @ (0.83, -14.00, 197.82) <-> Sergeant major @ (0.30, -14.03, 198.17) maxDepth=0.0389317 samples=6
+Moon jelly @ (7.94, -27.57, 167.93) <-> Moon jelly @ (8.67, -27.57, 168.13) maxDepth=0.03271827 samples=1
+Sergeant major @ (8.73, 2.04, 19.27) <-> Sergeant major @ (8.76, 2.05, 19.21) maxDepth=0.03123884 samples=3
+Moon jelly @ (-0.64, -31.35, 153.97) <-> Moon jelly @ (-0.74, -31.55, 153.26) maxDepth=0.03003949 samples=1
+Sergeant major @ (7.93, 2.29, 22.84) <-> Sergeant major @ (7.84, 2.25, 22.80) maxDepth=0.02562222 samples=3
+Sergeant major @ (-3.66, -13.91, 195.15) <-> Sergeant major @ (-3.52, -13.89, 195.27) maxDepth=0.02363408 samples=1
+Sergeant major @ (3.11, 1.90, 15.24) <-> Sergeant major @ (3.08, 1.94, 15.16) maxDepth=0.01824296 samples=1
+Sergeant major @ (1.25, -13.74, 198.40) <-> Turtle @ (0.83, -14.00, 197.82) maxDepth=0.01620463 samples=1
+Sergeant major @ (8.04, 2.02, 22.99) <-> Sergeant major @ (8.06, 1.92, 22.92) maxDepth=0.015759 samples=1
+Sergeant major @ (0.88, -13.57, 199.23) <-> Turtle @ (0.86, -14.00, 198.77) maxDepth=0.01105037 samples=1
+Blue tang @ (-2.39, -0.33, 5.77) <-> Blue tang @ (-2.41, -0.33, 5.66) maxDepth=0.01056219 samples=1

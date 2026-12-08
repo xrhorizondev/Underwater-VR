@@ -1,0 +1,22 @@
+Octopus | Day 3 rocky octopus @ (-2.93, -11.36, 33.92) | Continuous seabed 1 maxDepth=0.241621 occurrences=6
+Moon jelly | Moon jelly @ (-4.09, -26.84, 171.36) | Porous reef outcrop maxDepth=0.1585498 occurrences=1
+Moon jelly | Moon jelly @ (-3.97, -26.95, 170.73) | Porous reef outcrop maxDepth=0.1551248 occurrences=1
+Moon jelly | Moon jelly @ (-4.19, -27.02, 170.97) | Porous reef outcrop maxDepth=0.1329753 occurrences=1
+Octopus | Day 3 rocky octopus @ (-2.93, -11.36, 33.92) | Grounded gap limestone maxDepth=0.1213982 occurrences=5
+Octopus | Day 3 rocky octopus @ (-2.44, -11.45, 34.56) | Continuous seabed 1 maxDepth=0.09730002 occurrences=3
+Octopus | Day 3 rocky octopus @ (-2.44, -11.45, 34.56) | Grounded gap limestone maxDepth=0.07507551 occurrences=2
+Comb jelly | Comb jelly @ (7.64, -28.74, 89.48) | Porous reef outcrop maxDepth=0.06889986 occurrences=2
+Box jelly | Box jelly @ (8.00, -30.00, 165.00) | Porous reef outcrop maxDepth=0.0669862 occurrences=3
+Comb jelly | Comb jelly @ (4.15, -30.10, 96.93) | Porous reef outcrop maxDepth=0.05550515 occurrences=3
+Octopus | Day 3 rocky octopus @ (-2.24, -11.37, 33.09) | Grounded gap limestone maxDepth=0.05312901 occurrences=3
+Comb jelly | Comb jelly @ (8.57, -28.74, 88.70) | Porous reef outcrop maxDepth=0.05275952 occurrences=2
+Octopus | Day 3 rocky octopus @ (-2.24, -11.37, 33.09) | Octopus resting sand support maxDepth=0.04319505 occurrences=2
+Octopus | Day 3 rocky octopus @ (-2.93, -11.36, 33.92) | Octopus resting sand support maxDepth=0.03960269 occurrences=5
+Octopus | Day 3 rocky octopus @ (-1.40, -11.58, 33.00) | Octopus resting sand support maxDepth=0.03878486 occurrences=7
+Octopus | Day 3 rocky octopus @ (-1.06, -11.31, 32.71) | Octopus resting sand support maxDepth=0.03311208 occurrences=4
+Octopus | Day 3 rocky octopus @ (-0.88, -11.49, 34.28) | Continuous seabed 1 maxDepth=0.0304432 occurrences=2
+Box jelly | Box jelly @ (5.64, -29.57, 163.76) | Porous reef outcrop maxDepth=0.03010857 occurrences=1
+Octopus | Day 3 rocky octopus @ (-1.83, -11.47, 34.84) | Continuous seabed 1 maxDepth=0.02910996 occurrences=2
+Moon jelly | Moon jelly @ (7.94, -27.57, 169.56) | Porous reef outcrop maxDepth=0.02515351 occurrences=1
+Comb jelly | Comb jelly @ (3.71, -30.30, 95.86) | Porous reef outcrop maxDepth=0.02373227 occurrences=1
+Octopus | Day 3 rocky octopus @ (-2.44, -11.45, 34.56) | Octopus resting sand support maxDepth=0.01964162 occurrences=2

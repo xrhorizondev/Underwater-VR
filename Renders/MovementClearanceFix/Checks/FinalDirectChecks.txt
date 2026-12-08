@@ -1,0 +1,2 @@
+PASS isolated fish touch, left/right palm grip and contact-relative holding
+PASS 227 schooling fish and 27 featured animals, 60 seconds, original movement assertions

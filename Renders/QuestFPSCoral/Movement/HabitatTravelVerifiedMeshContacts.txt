@@ -1,0 +1,5 @@
+Octopus actor=53452 at=(-0.44, -11.97, 37.25) solid=Continuous seabed 1 intersectingMeshVertices=0 maximumVerticalDepth=0 point=(0.00, 0.00, 0.00)
+Octopus actor=53452 at=(0.87, -12.00, 37.00) solid=Continuous seabed 1 intersectingMeshVertices=0 maximumVerticalDepth=0 point=(0.00, 0.00, 0.00)
+Octopus actor=53452 at=(1.25, -11.90, 36.47) solid=Continuous seabed 1 intersectingMeshVertices=0 maximumVerticalDepth=0 point=(0.00, 0.00, 0.00)
+Octopus actor=53452 at=(0.33, -12.04, 37.33) solid=Continuous seabed 1 intersectingMeshVertices=0 maximumVerticalDepth=0 point=(0.00, 0.00, 0.00)
+Octopus actor=53452 at=(1.24, -11.85, 36.48) solid=Continuous seabed 1 intersectingMeshVertices=0 maximumVerticalDepth=0 point=(0.00, 0.00, 0.00)

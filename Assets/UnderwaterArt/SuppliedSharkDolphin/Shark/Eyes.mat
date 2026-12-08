@@ -43,7 +43,7 @@ Material:
     m_Floats:
     - _BumpScale: 1
     - _Cull: 0
-    - _Glossiness: 0.55
+    - _Glossiness: 0.72
     - _OcclusionStrength: 0.45
     - _SmoothnessScale: 1
     - _UseRoughnessMap: 0

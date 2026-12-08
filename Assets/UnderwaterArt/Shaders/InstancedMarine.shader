@@ -32,7 +32,7 @@ Shader "Underwater/Instanced Marine" {
     UNITY_DEFINE_INSTANCED_PROP(float,_TurnBend)
    UNITY_INSTANCING_BUFFER_END(Fish)
    struct appdata {float4 vertex:POSITION;float3 normal:NORMAL;float2 uv:TEXCOORD0;UNITY_VERTEX_INPUT_INSTANCE_ID};
-   struct v2f {float4 pos:SV_POSITION;float2 uv:TEXCOORD0;fixed3 light:TEXCOORD1;UNITY_FOG_COORDS(2) float3 body:TEXCOORD3;float glint:TEXCOORD4;float sideFacing:TEXCOORD5;UNITY_VERTEX_OUTPUT_STEREO};
+   struct v2f {float4 pos:SV_POSITION;float2 uv:TEXCOORD0;fixed3 light:TEXCOORD1;UNITY_FOG_COORDS(2) float3 body:TEXCOORD3;float3 normal:TEXCOORD4;float3 world:TEXCOORD6;float sideFacing:TEXCOORD5;UNITY_VERTEX_OUTPUT_STEREO};
    v2f vert(appdata v){
     UNITY_SETUP_INSTANCE_ID(v);v2f o;UNITY_INITIALIZE_OUTPUT(v2f,o);UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(o);
     o.body=v.vertex.xyz;o.sideFacing=abs(v.normal.x);
@@ -46,14 +46,15 @@ Shader "Underwater/Instanced Marine" {
     float3 normal=UnityObjectToWorldNormal(normalize(v.normal));float diffuse=saturate(dot(normal,_WorldSpaceLightPos0.xyz));
     o.light=UNITY_LIGHTMODEL_AMBIENT.rgb+_LightColor0.rgb*(.10+.65*diffuse)+float3(.12,.16,.2)*_ReefLight;
     o.light=max(o.light,_FillLight*float3(.85,.95,1));
-    float3 viewer=normalize(_WorldSpaceCameraPos-mul(unity_ObjectToWorld,v.vertex).xyz);o.glint=pow(saturate(dot(normal,normalize(viewer+_WorldSpaceLightPos0.xyz))),32);
+    o.normal=normal;o.world=mul(unity_ObjectToWorld,v.vertex).xyz;
     UNITY_TRANSFER_FOG(o,o.pos);return o;
    }
    fixed4 frag(v2f i):SV_Target {UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(i);fixed4 c=tex2D(_MainTex,i.uv)*_Color;
     if(_Copperband>.5){float blue=smoothstep(.015,.12,c.b-max(c.r,c.g*.85));float yellow=smoothstep(.05,.25,min(c.r,c.g)-c.b);float silver=dot(c.rgb,float3(.25,.45,.3));c.rgb=lerp(c.rgb,silver.xxx,blue);c.rgb=lerp(c.rgb,c.rgb*float3(1,.56,.22),yellow);}
     float4 pattern=ReefSurfaceEye(i.body,i.sideFacing);c.rgb=lerp(c.rgb,pattern.rgb,pattern.a);
     float dark=1-smoothstep(.025,.16,dot(c.rgb,float3(.21,.72,.07)));float eye=dark*smoothstep(.12,.24,i.body.z)*smoothstep(-.005,.035,i.body.y);
-    c.rgb=c.rgb*i.light+i.glint*lerp(_BodyGloss,_EyeGloss,eye)*_ReefLight;c.a=1;UNITY_APPLY_FOG(i.fogCoord,c);return c;}
+    float3 n=normalize(i.normal);float3 viewer=normalize(_WorldSpaceCameraPos-i.world);float glint=pow(saturate(dot(n,normalize(viewer+_WorldSpaceLightPos0.xyz))),24);
+    c.rgb=c.rgb*i.light+glint*lerp(_BodyGloss,_EyeGloss,eye)*_LightColor0.rgb;c.a=1;UNITY_APPLY_FOG(i.fogCoord,c);return c;}
    ENDCG
   }
  }

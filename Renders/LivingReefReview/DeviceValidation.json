@@ -1,0 +1,72 @@
+{
+  "device": "Quest 2",
+  "build": "QuestVR-2026-12-07-LivingReef",
+  "installed": true,
+  "signatureVerified": true,
+  "sceneConfirmedByUser": true,
+  "stereoRecordingCaptured": true,
+  "editorIndividualGrips": 454,
+  "meshSurfaceCases": 56,
+  "contactFollowReleaseCases": 168,
+  "headsetTestedAllCreatures": false,
+  "quest3PerformanceVerified": false,
+  "quest2Stable72Hz": false,
+  "postRecordingFrameWindows": [
+    {
+      "time": 104.9,
+      "zone": 0,
+      "frames": 139,
+      "p95Ms": 38,
+      "worstMs": 39.7,
+      "turnFrames": 10,
+      "missedTurns": 10
+    },
+    {
+      "time": 110,
+      "zone": 0,
+      "frames": 142,
+      "p95Ms": 37,
+      "worstMs": 37.8,
+      "turnFrames": 29,
+      "missedTurns": 29
+    },
+    {
+      "time": 115,
+      "zone": 0,
+      "frames": 168,
+      "p95Ms": 40,
+      "worstMs": 41.9,
+      "turnFrames": 46,
+      "missedTurns": 46
+    },
+    {
+      "time": 120,
+      "zone": 0,
+      "frames": 159,
+      "p95Ms": 39,
+      "worstMs": 46.5,
+      "turnFrames": 95,
+      "missedTurns": 95
+    },
+    {
+      "time": 125,
+      "zone": 0,
+      "frames": 169,
+      "p95Ms": 36,
+      "worstMs": 39.5,
+      "turnFrames": 52,
+      "missedTurns": 52
+    }
+  ],
+  "userRequestedRecording": {
+    "path": "Renders/LivingReefReview/QuestUserTest-20261207.mp4",
+    "durationSeconds": 60.002367,
+    "bytes": 47301524,
+    "observed": [
+      "Stereo underwater scene",
+      "Wreck fish and dolphin",
+      "Octopus approached from farther away to close range"
+    ],
+    "fullGrabAndWristReviewCompleted": false
+  }
+}

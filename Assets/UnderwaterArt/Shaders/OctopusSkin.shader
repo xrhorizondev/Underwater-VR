@@ -2,7 +2,8 @@ Shader "Underwater/Octopus Skin" {
  Properties {_MainTex("Skin palette",2D)="white"{} _Imported("Imported anatomy",Float)=0 _PreparedMesh("Prepared skinned mesh",Float)=0 _Motion("Arm response",Float)=0 _Phase("Arm phase",Float)=0 _Color("Skin tint",Color)=(.45,.29,.19,1)}
  SubShader {Tags {"RenderType"="Opaque"} Cull Off
  CGPROGRAM
- #pragma surface surf Standard fullforwardshadows vertex:vert addshadow
+ #pragma surface surf Standard fullforwardshadows vertex:vert addshadow dithercrossfade
+ #pragma multi_compile _ LOD_FADE_CROSSFADE
  #pragma target 3.0
  sampler2D _MainTex;float _PreparedMesh;
  float4 _Color;float _Motion,_Phase,_ReefLight;

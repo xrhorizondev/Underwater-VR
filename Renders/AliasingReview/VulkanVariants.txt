@@ -1,0 +1,1 @@
+PASS 36 Vulkan Android variants: 4x/8x coverage, stereo/mono, instancing and LOD fades, thin fan and ordinary reef/grass.

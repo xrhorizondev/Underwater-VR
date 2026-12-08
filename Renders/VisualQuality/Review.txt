@@ -1,0 +1,23 @@
+Visual quality corrections - 2026-12-05
+
+Rock textures and overlap
+Checked 2,445 scenery renderers and all 11 referenced texture assets, including every LOD. Enabled trilinear mipmaps, anisotropy 8 and a conservative +0.25 mip bias. Android scenery textures use up to 2048 and ASTC 4x4. Corrected UV normal lighting on world-mapped rocks. Exact coincident mesh/transform/material instance audit found 0 duplicates; intentional intersecting reef clusters were preserved. Removed unconditional Quest replacement of authored near rock meshes.
+
+Fish shadows
+Quest uses filtered soft sun shadows, a 2048 map, 14m shadow distance and no cascades. Shadow render comparison passed: 139,369 darkened pixels, 2,639 mesh casters. Unity exit 0. Actual headset shadow quality and GPU cost still need device verification.
+
+Coral appearance
+Rendered and visually reviewed all eight habitat views and representative scanned coral LOD0-3. Source and Quest shader checks passed. No placement changes were made.
+
+Fish reflections
+Replaced vertex glints with per-pixel highlights for Instanced Marine. Adjusted fish body sheen and kept higher eye gloss; enabled static reflection-probe sampling for classified fish renderers in the scene and Quest conversion. Disabled specular/reflection suppression flags on these fish materials. Authored species textures, roughness maps and animation shaders remain.
+
+Rock and coral LOD
+Checked 651 source scenery LOD groups and 1,499 Quest scenery LOD groups for descending thresholds, valid renderer references and renderer uniqueness across levels. Recalculated source scenery bounds and applied existing metre-based transition budgets. Captured representative rock LOD0-2 and coral LOD0-3. Near authored rock geometry now survives Quest conversion.
+
+Validation
+Unity 6000.4.5f1 isolated-project scene/render audit: exit 0.
+Unity filtered shadow render check: exit 0.
+Scene collision regression: passed.
+Local build toolkit installation validation: passed.
+Quest ValidateOnly did not pass: isolated project active target is StandaloneWindows64, whereas profile requires Android. Target was left unchanged. The toolkit launcher also has a Windows GUI-process exit-code handling issue. No APK was built and no headset frame-rate claim is made.

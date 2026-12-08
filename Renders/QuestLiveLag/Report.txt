@@ -1,0 +1,9 @@
+Quest 2 live lag check - 2026-12-05, approximately 17:00 IST
+App: com.XRHorizon.UnderwaterExplorationVR, running PID 12299
+The user's test was not restarted, teleported, reconfigured or interrupted.
+
+92 VrApi samples: FPS minimum 15, average 19.08, maximum 23 against a 72 Hz target. Repeated/stale frames averaged 54.82 per reporting interval. This confirms a substantial frame-rate problem on the installed APK, not just a subjective movement impression.
+One live thread-load snapshot showed Unity Main Thread at 96.2% of one CPU core. This points to substantial main-thread pressure; it does not identify the exact C#/physics/render-submission hotspot. GPU cost may also contribute and has not been isolated.
+Android thermal status was 0 (no reported thermal throttling). No app fatal exception or ANR was found in the captured sample. Unrelated system-process exceptions are not counted as app errors.
+Evidence: DeviceLog.txt and Samples.json. The historical Editor movement passes and successful APK build do not establish on-device frame-rate performance.
+No performance repair or replacement APK has been applied during this live check.

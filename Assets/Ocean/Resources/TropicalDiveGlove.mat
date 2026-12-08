@@ -28,9 +28,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints: []
-    m_Floats: []
+    m_Floats:
+    - _PrintStrength: 0
     m_Colors:
-    - _BackColor: {r: 0.025, g: 0.57, b: 0.72, a: 1}
+    - _BackColor: {r: 0.025, g: 0.23, b: 0.27, a: 1}
+    - _AccentColor: {r: 0.7, g: 0.33, b: 0.055, a: 1}
     - _PalmColor: {r: 0.055, g: 0.065, b: 0.072, a: 1}
     - _TrimColor: {r: 0.025, g: 0.03, b: 0.035, a: 1}
   m_BuildTextureStacks: []

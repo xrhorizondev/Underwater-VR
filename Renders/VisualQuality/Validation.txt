@@ -1,0 +1,2162 @@
+TEXTURE Assets/UnderwaterArt/Scans/Secale_scan.png trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+TEXTURE Assets/UnderwaterArt/Textures/LivingCoral_normal.png trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_diff_2k.jpg trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_nor_gl_2k.jpg trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_ao_2k.jpg trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+TEXTURE Assets/UnderwaterArt/Textures/LivingCoral_albedo.png trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+TEXTURE Assets/UnderwaterArt/Textures/BrainCoral_albedo.png trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+TEXTURE Assets/UnderwaterArt/Textures/BrainCoral_normal.png trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_diff_2k.jpg trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_nor_gl_2k.jpg trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_arm_2k.jpg trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15263,0.07818,0.03174
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09389,0.04765,0.01923
+Source LOD Rocks_-7_1 levels=2 thresholds=0.23256,0.03101
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13541,0.06917,0.02803
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13565,0.06929,0.02808
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16265,0.08344,0.03391
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09945,0.05051,0.02040
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_5_-7 levels=2 thresholds=0.24000,0.04818
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16792,0.08622,0.03506
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16948,0.08704,0.03539
+Source LOD Rocks_-9_-5 levels=2 thresholds=0.24000,0.06500
+Source LOD Rocks_8_7 levels=2 thresholds=0.24000,0.06308
+Source LOD Rocks_8_3 levels=2 thresholds=0.24000,0.06500
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09878,0.05017,0.02026
+Source LOD Corals on Rocks_-7_-3 levels=2 thresholds=0.49511,0.11301
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09151,0.04642,0.01873
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13217,0.06748,0.02734
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16330,0.08379,0.03405
+Source LOD Rocks_-6_6 levels=2 thresholds=0.24000,0.05462
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13652,0.06975,0.02827
+Source LOD Corals on Rocks_-7_3 levels=2 thresholds=0.35054,0.07684
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14651,0.07497,0.03042
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11533,0.05872,0.02375
+Source LOD Corals on Rocks_1_-2 levels=2 thresholds=0.38890,0.08615
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11433,0.05820,0.02354
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10534,0.05355,0.02164
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_4_-6 levels=2 thresholds=0.24000,0.04922
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15116,0.07741,0.03142
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13485,0.06888,0.02791
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09037,0.04583,0.01849
+Source LOD Corals on Rocks_-4_-2 levels=2 thresholds=0.42487,0.09507
+Source LOD Scanned Secale | Smithsonian | infill 7 levels=3 thresholds=0.09493,0.04818,0.01945
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15690,0.08042,0.03266
+Source LOD Corals on Rocks_5_11 levels=2 thresholds=0.27701,0.05952
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14728,0.07537,0.03058
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08251,0.04179,0.01685
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13565,0.06929,0.02808
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_1_-2 levels=2 thresholds=0.24000,0.04671
+Source LOD Scanned Secale | Smithsonian | infill 0 levels=3 thresholds=0.08340,0.04225,0.01704
+Source LOD Rocks_-7_3 levels=2 thresholds=0.23760,0.03168
+Source LOD Rocks_3_10 levels=2 thresholds=0.24000,0.06500
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16530,0.08484,0.03449
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_-4_-6 levels=2 thresholds=0.20746,0.02766
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09324,0.04731,0.01909
+Source LOD Corals on Rocks_-7_-5 levels=2 thresholds=0.36425,0.08015
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09177,0.04655,0.01878
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13378,0.06832,0.02768
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13032,0.06652,0.02694
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09581,0.04863,0.01963
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_3_19 levels=2 thresholds=0.70663,0.17164
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17636,0.09068,0.03690
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09862,0.05008,0.02022
+Source LOD Rocks_5_-6 levels=2 thresholds=0.24000,0.05300
+Source LOD Corals on Rocks_-4_-6 levels=2 thresholds=0.34563,0.07566
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15636,0.08014,0.03254
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10873,0.05530,0.02235
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09123,0.04628,0.01867
+Source LOD Rocks_2_2 levels=2 thresholds=0.24000,0.04909
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09437,0.04789,0.01933
+Source LOD Rocks_0_-3 levels=2 thresholds=0.24000,0.05089
+Source LOD Rocks_4_-5 levels=2 thresholds=0.24000,0.04964
+Source LOD Rocks_-3_5 levels=2 thresholds=0.24000,0.05189
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10012,0.05086,0.02054
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17653,0.09077,0.03694
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_-2_1 levels=2 thresholds=0.41209,0.09188
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11050,0.05622,0.02273
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11906,0.06066,0.02454
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17163,0.08818,0.03587
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16883,0.08670,0.03525
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09174,0.04654,0.01878
+Source LOD Scanned Secale | Smithsonian | infill 2 levels=3 thresholds=0.11325,0.05764,0.02331
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09977,0.05068,0.02046
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14242,0.07283,0.02954
+Source LOD Corals on Rocks_-8_-5 levels=2 thresholds=0.59565,0.13997
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11922,0.06074,0.02458
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14702,0.07524,0.03052
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09789,0.04970,0.02007
+Source LOD Grounded gap limestone levels=1 thresholds=0.00842
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12734,0.06496,0.02631
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16436,0.08435,0.03428
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15742,0.08069,0.03277
+Source LOD Rocks_-7_11 levels=2 thresholds=0.24000,0.05621
+Source LOD Corals on Rocks_-1_13 levels=2 thresholds=0.25965,0.05554
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15745,0.08071,0.03278
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12377,0.06311,0.02555
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08690,0.04405,0.01777
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15314,0.07844,0.03185
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16727,0.08588,0.03491
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09964,0.05061,0.02044
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.06197,0.03129,0.01259
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08123,0.04114,0.01658
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14594,0.07467,0.03029
+Source LOD Rocks_-2_1 levels=2 thresholds=0.24000,0.05152
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13807,0.07056,0.02860
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07765,0.03930,0.01584
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09210,0.04672,0.01885
+Source LOD Rocks_8_17 levels=2 thresholds=0.24000,0.06500
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10894,0.05541,0.02240
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11726,0.05972,0.02416
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16499,0.08468,0.03442
+Source LOD Corals on Rocks_-3_3 levels=2 thresholds=0.55600,0.12915
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10025,0.05092,0.02056
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15283,0.07828,0.03178
+Source LOD Grounded gap limestone levels=1 thresholds=0.00773
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_-8_1 levels=2 thresholds=0.56872,0.13259
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_-8_12 levels=2 thresholds=0.24000,0.05768
+Source LOD Scanned Secale | Smithsonian | infill 6 levels=3 thresholds=0.07741,0.03918,0.01579
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11038,0.05616,0.02270
+Source LOD Grounded gap limestone levels=1 thresholds=0.00898
+Source LOD Rocks_-8_-5 levels=2 thresholds=0.24000,0.05504
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10815,0.05501,0.02223
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12542,0.06396,0.02590
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10844,0.05515,0.02229
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10998,0.05595,0.02262
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12278,0.06259,0.02533
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15693,0.08044,0.03267
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15037,0.07699,0.03125
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08580,0.04348,0.01754
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16144,0.08281,0.03365
+Source LOD Rocks_-5_-2 levels=2 thresholds=0.24000,0.06500
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08528,0.04322,0.01743
+Source LOD Corals on Rocks_-9_4 levels=2 thresholds=0.37329,0.08234
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10372,0.05271,0.02130
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11190,0.05694,0.02302
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15585,0.07987,0.03243
+Source LOD Rocks_6_3 levels=2 thresholds=0.24000,0.04993
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08645,0.04382,0.01767
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07884,0.03991,0.01609
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15385,0.07882,0.03200
+Source LOD Scanned Secale | Smithsonian | infill 4 levels=3 thresholds=0.10277,0.05223,0.02110
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_5_18 levels=2 thresholds=0.24000,0.05530
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14240,0.07282,0.02953
+Source LOD Rocks_2_-1 levels=2 thresholds=0.24000,0.05922
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13678,0.06988,0.02832
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_-9_5 levels=2 thresholds=0.47851,0.10870
+Source LOD Rocks_-8_11 levels=2 thresholds=0.24000,0.04636
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13287,0.06784,0.02749
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13167,0.06722,0.02723
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11471,0.05840,0.02362
+Source LOD Corals on Rocks_8_-6 levels=2 thresholds=0.15987,0.03330
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08326,0.04218,0.01701
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15116,0.07741,0.03142
+Source LOD Rocks_5_11 levels=2 thresholds=0.24000,0.04129
+Source LOD Rocks_4_18 levels=2 thresholds=0.24000,0.06500
+Source LOD Rocks_6_2 levels=2 thresholds=0.24000,0.06500
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10238,0.05202,0.02101
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07100,0.03590,0.01446
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16233,0.08328,0.03384
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17243,0.08860,0.03604
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10530,0.05353,0.02163
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10875,0.05532,0.02236
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07785,0.03940,0.01588
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11783,0.06002,0.02428
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11530,0.05870,0.02374
+Source LOD Corals on Rocks_-2_9 levels=2 thresholds=0.30217,0.06537
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12992,0.06631,0.02686
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_3_-3 levels=2 thresholds=0.14446,0.02997
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15650,0.08021,0.03257
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08454,0.04284,0.01727
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13457,0.06873,0.02785
+Source LOD Corals on Rocks_8_4 levels=2 thresholds=0.22650,0.04802
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13008,0.06639,0.02689
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08469,0.04291,0.01730
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11844,0.06034,0.02441
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13298,0.06790,0.02751
+Source LOD Corals on Rocks_3_9 levels=2 thresholds=0.24073,0.05123
+Source LOD Corals on Rocks_5_-6 levels=2 thresholds=0.47193,0.10701
+Source LOD Corals on Rocks_8_-7 levels=2 thresholds=0.76801,0.19009
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00866
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16700,0.08574,0.03485
+Source LOD Rocks_-8_2 levels=2 thresholds=0.24000,0.03828
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15865,0.08134,0.03304
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11680,0.05949,0.02406
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08681,0.04400,0.01775
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11627,0.05921,0.02395
+Source LOD Corals on Rocks_5_18 levels=2 thresholds=0.56801,0.13240
+Source LOD Rocks_6_8 levels=2 thresholds=0.24000,0.05025
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10299,0.05234,0.02114
+Source LOD Corals on Rocks_5_7 levels=2 thresholds=0.62640,0.14853
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11284,0.05743,0.02322
+Source LOD Rocks_-8_17 levels=2 thresholds=0.24000,0.05359
+Source LOD Rocks_-6_7 levels=2 thresholds=0.24000,0.06025
+Source LOD Rocks_-9_12 levels=2 thresholds=0.24000,0.04766
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11095,0.05646,0.02282
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_8_2 levels=2 thresholds=0.24000,0.06500
+Source LOD Rocks_-5_6 levels=2 thresholds=0.24000,0.04919
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13743,0.07022,0.02846
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15457,0.07920,0.03216
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14368,0.07349,0.02981
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16550,0.08495,0.03453
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_-9_9 levels=2 thresholds=0.24000,0.04610
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10537,0.05357,0.02164
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14419,0.07376,0.02992
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_-4_8 levels=2 thresholds=0.24000,0.05158
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13479,0.06884,0.02790
+Source LOD Grounded gap limestone levels=1 thresholds=0.00863
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13939,0.07125,0.02888
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13154,0.06715,0.02720
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13063,0.06667,0.02701
+Source LOD Corals on Rocks_8_17 levels=2 thresholds=0.29631,0.06400
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15155,0.07761,0.03150
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian | infill 11 levels=3 thresholds=0.11265,0.05733,0.02318
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16053,0.08233,0.03345
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08814,0.04469,0.01803
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08155,0.04130,0.01665
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10076,0.05119,0.02067
+Source LOD Rocks_-9_-4 levels=2 thresholds=0.24000,0.05380
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14189,0.07256,0.02942
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17504,0.08998,0.03661
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10259,0.05213,0.02106
+Source LOD Corals on Rocks_1_12 levels=2 thresholds=0.22106,0.04680
+Source LOD Rocks_1_12 levels=2 thresholds=0.08160,0.01088
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_-3_2 levels=2 thresholds=0.24000,0.06500
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10374,0.05273,0.02130
+Source LOD Corals on Rocks_-6_12 levels=2 thresholds=0.19676,0.04139
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16323,0.08375,0.03404
+Source LOD Corals on Rocks_3_-5 levels=2 thresholds=0.43590,0.09784
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07664,0.03878,0.01563
+Source LOD Rocks_8_13 levels=2 thresholds=0.24000,0.06500
+Source LOD Corals on Rocks_-3_5 levels=2 thresholds=0.50321,0.11512
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14669,0.07507,0.03046
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10781,0.05483,0.02216
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17142,0.08807,0.03582
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13992,0.07152,0.02900
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17437,0.08962,0.03646
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13047,0.06659,0.02697
+Source LOD Corals on Rocks_-3_1 levels=2 thresholds=0.37927,0.08380
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11950,0.06089,0.02464
+Source LOD Rocks_-9_5 levels=2 thresholds=0.24000,0.04750
+Source LOD Corals on Rocks_-7_11 levels=2 thresholds=0.41372,0.09229
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10991,0.05591,0.02260
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12424,0.06335,0.02564
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09503,0.04823,0.01947
+Source LOD Rocks_-3_-8 levels=2 thresholds=0.24000,0.04738
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11355,0.05780,0.02337
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09260,0.04698,0.01896
+Source LOD Corals on Rocks_-7_1 levels=2 thresholds=0.28090,0.06042
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13784,0.07044,0.02855
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13153,0.06714,0.02720
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11727,0.05973,0.02416
+Source LOD Corals on Rocks_-5_6 levels=2 thresholds=0.49444,0.11283
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14502,0.07419,0.03010
+Source LOD Rocks_-2_-2 levels=2 thresholds=0.24000,0.04378
+Source LOD Corals on Rocks_6_8 levels=2 thresholds=0.42347,0.09472
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13712,0.07006,0.02840
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09884,0.05020,0.02027
+Source LOD Rocks_7_8 levels=2 thresholds=0.24000,0.05379
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14146,0.07233,0.02933
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12096,0.06165,0.02495
+Source LOD Corals on Rocks_8_16 levels=2 thresholds=0.57488,0.13427
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15663,0.08028,0.03260
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12348,0.06296,0.02548
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13236,0.06758,0.02738
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16185,0.08302,0.03373
+Source LOD Rocks_-4_-2 levels=2 thresholds=0.24000,0.05937
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12931,0.06599,0.02673
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16008,0.08209,0.03335
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08779,0.04450,0.01795
+Source LOD Rocks_0_13 levels=2 thresholds=0.24000,0.05786
+Source LOD Rocks_-1_17 levels=2 thresholds=0.24000,0.05924
+Source LOD Rocks_2_10 levels=2 thresholds=0.22940,0.03059
+Source LOD Corals on Rocks_-4_-3 levels=2 thresholds=0.25690,0.05491
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15588,0.07988,0.03244
+Source LOD Rocks_-2_-3 levels=2 thresholds=0.24000,0.06500
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09139,0.04636,0.01871
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11518,0.05865,0.02372
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09733,0.04942,0.01995
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_-2_-2 levels=2 thresholds=0.49581,0.11319
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08610,0.04364,0.01760
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09413,0.04777,0.01928
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_1_16 levels=2 thresholds=0.55212,0.12810
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12380,0.06312,0.02555
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15539,0.07963,0.03233
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11491,0.05851,0.02366
+Source LOD Rocks_2_-2 levels=2 thresholds=0.24000,0.06500
+Source LOD Rocks_-4_-3 levels=2 thresholds=0.24000,0.04504
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13961,0.07136,0.02893
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13750,0.07026,0.02848
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11263,0.05732,0.02318
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17519,0.09006,0.03664
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11427,0.05817,0.02352
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_-3_3 levels=2 thresholds=0.24000,0.06117
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10824,0.05505,0.02225
+Source LOD Corals on Rocks_2_10 levels=2 thresholds=0.45059,0.10156
+Source LOD Corals on Rocks_1_-8 levels=2 thresholds=0.38074,0.08416
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09322,0.04730,0.01909
+Source LOD Corals on Rocks_-8_11 levels=2 thresholds=0.37114,0.08182
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15951,0.08180,0.03323
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11985,0.06107,0.02471
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12034,0.06132,0.02481
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11173,0.05686,0.02299
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15926,0.08166,0.03317
+Source LOD Corals on Rocks_8_3 levels=2 thresholds=0.76380,0.18881
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_1_-8 levels=2 thresholds=0.24000,0.06105
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13821,0.07063,0.02863
+Source LOD Rocks_7_-6 levels=2 thresholds=0.24000,0.06114
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17506,0.08999,0.03661
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17700,0.09102,0.03704
+Source LOD Rocks_8_14 levels=2 thresholds=0.24000,0.05882
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11185,0.05692,0.02301
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11045,0.05619,0.02272
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14157,0.07239,0.02935
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16033,0.08222,0.03340
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16789,0.08621,0.03505
+Source LOD Corals on Rocks_0_-3 levels=2 thresholds=0.60430,0.14236
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_-5_7 levels=2 thresholds=0.24000,0.05471
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13382,0.06834,0.02769
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12227,0.06233,0.02522
+Source LOD Rocks_-6_12 levels=2 thresholds=0.11927,0.01590
+Source LOD Corals on Rocks_-5_7 levels=2 thresholds=0.31504,0.06839
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07997,0.04049,0.01632
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13331,0.06807,0.02758
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15285,0.07830,0.03178
+Source LOD Corals on Rocks_-8_10 levels=2 thresholds=0.22809,0.04838
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17661,0.09081,0.03695
+Source LOD Rocks_-3_4 levels=2 thresholds=0.24000,0.05793
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_-2_9 levels=2 thresholds=0.17120,0.02283
+Source LOD Corals on Rocks_7_8 levels=2 thresholds=0.50197,0.11480
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16875,0.08666,0.03524
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11542,0.05877,0.02377
+Source LOD Rocks_3_-5 levels=2 thresholds=0.24000,0.04197
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15725,0.08060,0.03274
+Source LOD Rocks_8_-7 levels=2 thresholds=0.24000,0.06500
+Source LOD Rocks_8_-6 levels=2 thresholds=0.24000,0.05478
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17303,0.08892,0.03617
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_2_1 levels=2 thresholds=0.24000,0.04845
+Source LOD Corals on Rocks_-2_16 levels=2 thresholds=0.41637,0.09295
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15792,0.08096,0.03288
+Source LOD Corals on Rocks_-1_17 levels=2 thresholds=0.72158,0.17607
+Source LOD Scanned Secale | Smithsonian | infill 9 levels=3 thresholds=0.03982,0.02004,0.00804
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.06597,0.03333,0.01342
+Source LOD Scanned Secale | Smithsonian | infill 10 levels=3 thresholds=0.09543,0.04844,0.01955
+Source LOD Grounded gap limestone levels=1 thresholds=0.00894
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16989,0.08726,0.03548
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08185,0.04146,0.01671
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17521,0.09007,0.03665
+Source LOD Rocks_-6_11 levels=2 thresholds=0.22300,0.02973
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15162,0.07765,0.03152
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11753,0.05986,0.02422
+Source LOD Rocks_-8_1 levels=2 thresholds=0.24000,0.05043
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14885,0.07620,0.03092
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13895,0.07102,0.02879
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10644,0.05412,0.02187
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09006,0.04567,0.01843
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12159,0.06197,0.02508
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10153,0.05158,0.02083
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15339,0.07858,0.03190
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11435,0.05821,0.02354
+Source LOD Rocks_5_2 levels=2 thresholds=0.24000,0.05445
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16661,0.08553,0.03477
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17035,0.08750,0.03559
+Source LOD Corals on Rocks_2_-1 levels=2 thresholds=0.59049,0.13855
+Source LOD Grounded gap limestone levels=1 thresholds=0.00831
+Source LOD Rocks_-3_1 levels=2 thresholds=0.24000,0.06500
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09982,0.05070,0.02047
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10884,0.05536,0.02238
+Source LOD Corals on Rocks_-9_9 levels=2 thresholds=0.24788,0.05285
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.06813,0.03443,0.01386
+Source LOD Corals on Rocks_-6_-2 levels=2 thresholds=0.26736,0.05730
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12398,0.06322,0.02559
+Source LOD Grounded gap limestone levels=1 thresholds=0.00859
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_1_16 levels=2 thresholds=0.24000,0.05740
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16257,0.08340,0.03389
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian | infill 1 levels=3 thresholds=0.04923,0.02481,0.00997
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10884,0.05536,0.02238
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12255,0.06247,0.02528
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00882
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11132,0.05664,0.02290
+Source LOD Rocks_-8_10 levels=2 thresholds=0.24000,0.06212
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10636,0.05408,0.02185
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15231,0.07801,0.03167
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12863,0.06563,0.02658
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10569,0.05373,0.02171
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14087,0.07202,0.02920
+Source LOD Corals on Rocks_-5_-2 levels=2 thresholds=0.72343,0.17662
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_7_16 levels=2 thresholds=0.24000,0.04232
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10865,0.05526,0.02234
+Source LOD Corals on Rocks_-4_10 levels=2 thresholds=0.16951,0.03540
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_2_8 levels=2 thresholds=0.47346,0.10740
+Source LOD Corals on Rocks_4_-6 levels=2 thresholds=0.33444,0.07299
+Source LOD Corals on Rocks_-9_-7 levels=2 thresholds=0.69457,0.16810
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11746,0.05983,0.02420
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09319,0.04728,0.01908
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11773,0.05997,0.02426
+Source LOD Corals on Rocks_-2_17 levels=2 thresholds=0.39284,0.08712
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09000,0.04564,0.01841
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12626,0.06440,0.02607
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08891,0.04508,0.01819
+Source LOD Scanned Secale | Smithsonian | infill 5 levels=3 thresholds=0.05859,0.02956,0.01189
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian | infill 8 levels=3 thresholds=0.12191,0.06214,0.02515
+Source LOD Rocks_-9_17 levels=2 thresholds=0.24000,0.03325
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12474,0.06361,0.02575
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09427,0.04784,0.01931
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07150,0.03615,0.01456
+Source LOD Corals on Rocks_-8_12 levels=2 thresholds=0.43604,0.09787
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11126,0.05661,0.02289
+Source LOD Corals on Rocks_3_2 levels=2 thresholds=0.42339,0.09470
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07620,0.03856,0.01554
+Source LOD Rocks_8_16 levels=2 thresholds=0.24000,0.04652
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15588,0.07988,0.03244
+Source LOD Rocks_6_-7 levels=2 thresholds=0.24000,0.06500
+Source LOD Corals on Rocks_2_1 levels=2 thresholds=0.32137,0.06989
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13502,0.06897,0.02795
+Source LOD Scanned Secale | Smithsonian | infill 3 levels=3 thresholds=0.07699,0.03897,0.01570
+Source LOD Rocks_5_7 levels=2 thresholds=0.24000,0.06372
+Source LOD Rocks_0_-6 levels=2 thresholds=0.24000,0.05133
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08621,0.04369,0.01762
+Source LOD Rocks_3_-3 levels=2 thresholds=0.24000,0.04389
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09854,0.05004,0.02020
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15715,0.08055,0.03271
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14892,0.07624,0.03094
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09054,0.04592,0.01853
+Source LOD Rocks_-2_16 levels=2 thresholds=0.24000,0.03572
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12210,0.06224,0.02519
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08978,0.04553,0.01837
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15600,0.07995,0.03247
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_5_12 levels=2 thresholds=0.24000,0.05545
+Source LOD Rocks_8_4 levels=2 thresholds=0.24000,0.03276
+Source LOD Rocks_-7_-5 levels=2 thresholds=0.24000,0.06500
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07987,0.04044,0.01630
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16972,0.08717,0.03545
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16267,0.08346,0.03391
+Source LOD Corals on Rocks_-3_-8 levels=2 thresholds=0.55203,0.12808
+Source LOD Corals on Rocks_-6_11 levels=2 thresholds=0.26261,0.05621
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17004,0.08734,0.03552
+Source LOD Corals on Rocks_4_-5 levels=2 thresholds=0.21685,0.04586
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10956,0.05574,0.02253
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11804,0.06013,0.02433
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09146,0.04639,0.01872
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07985,0.04043,0.01629
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15989,0.08199,0.03331
+Source LOD Rocks_-9_4 levels=2 thresholds=0.24000,0.03950
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_5_12 levels=2 thresholds=0.34308,0.07505
+Source LOD Corals on Rocks_-9_17 levels=2 thresholds=0.22696,0.04812
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14776,0.07563,0.03069
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16041,0.08226,0.03342
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17079,0.08774,0.03568
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17303,0.08892,0.03617
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13599,0.06947,0.02816
+Source LOD Rocks_-1_14 levels=2 thresholds=0.24000,0.05315
+Source LOD Rocks_-5_3 levels=2 thresholds=0.24000,0.06500
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07373,0.03729,0.01502
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16734,0.08592,0.03493
+Source LOD Rocks_-1_-6 levels=2 thresholds=0.24000,0.03441
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17288,0.08884,0.03614
+Source LOD Rocks_3_19 levels=2 thresholds=0.24000,0.06500
+Source LOD Rocks_-1_13 levels=2 thresholds=0.16727,0.02230
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08502,0.04308,0.01737
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16972,0.08717,0.03545
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08955,0.04541,0.01832
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09477,0.04810,0.01941
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13547,0.06920,0.02804
+Source LOD Rocks_-1_-5 levels=2 thresholds=0.24000,0.06500
+Source LOD Grounded gap limestone levels=1 thresholds=0.00894
+Source LOD Rocks_3_2 levels=2 thresholds=0.24000,0.04214
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15586,0.07987,0.03243
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11302,0.05753,0.02326
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15501,0.07943,0.03225
+Source LOD Corals on Rocks_-9_12 levels=2 thresholds=0.28541,0.06147
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07743,0.03919,0.01579
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10800,0.05493,0.02220
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12029,0.06130,0.02480
+Source LOD Corals on Rocks_-1_-6 levels=2 thresholds=0.31840,0.06918
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12065,0.06148,0.02488
+Source LOD Rocks_-2_-8 levels=2 thresholds=0.24000,0.06500
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07903,0.04001,0.01613
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17133,0.08802,0.03580
+Source LOD Corals on Rocks_8_14 levels=2 thresholds=0.15820,0.03294
+Source LOD Rocks_2_8 levels=2 thresholds=0.24000,0.04570
+Source LOD Corals on Rocks_-1_-5 levels=2 thresholds=0.65806,0.15752
+Source LOD Corals on Rocks_-4_8 levels=2 thresholds=0.29084,0.06273
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10901,0.05545,0.02241
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15376,0.07877,0.03198
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15294,0.07834,0.03180
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13900,0.07104,0.02880
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16561,0.08501,0.03455
+Source LOD Corals on Rocks_5_2 levels=2 thresholds=0.60230,0.14181
+Source LOD Rocks_1_17 levels=2 thresholds=0.24000,0.03856
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14864,0.07609,0.03088
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08069,0.04086,0.01647
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08964,0.04546,0.01834
+Source LOD Rocks_3_9 levels=2 thresholds=0.24000,0.06500
+Source LOD Corals on Rocks_6_3 levels=2 thresholds=0.60962,0.14384
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16064,0.08239,0.03347
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08475,0.04294,0.01732
+Source LOD Grounded gap limestone levels=1 thresholds=0.00899
+Source LOD Rocks_7_9 levels=2 thresholds=0.24000,0.05370
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07867,0.03982,0.01605
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.16412,0.08422,0.03423
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_-1_16 levels=2 thresholds=0.24000,0.03349
+Source LOD Rocks_-6_-5 levels=2 thresholds=0.24000,0.05714
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11478,0.05844,0.02363
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12732,0.06495,0.02630
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12095,0.06164,0.02494
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13563,0.06928,0.02808
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17202,0.08839,0.03595
+Source LOD Rocks_-9_-7 levels=2 thresholds=0.24000,0.06500
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08418,0.04265,0.01720
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_8_1 levels=2 thresholds=0.24000,0.06500
+Source LOD Grounded gap limestone levels=1 thresholds=0.00859
+Source LOD Rocks_-7_-3 levels=2 thresholds=0.24000,0.05555
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15962,0.08185,0.03325
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08051,0.04077,0.01643
+Source LOD Corals on Rocks_8_2 levels=2 thresholds=0.76454,0.18903
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13170,0.06723,0.02724
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10659,0.05420,0.02190
+Source LOD Corals on Rocks_8_13 levels=2 thresholds=0.63221,0.15017
+Source LOD Corals on Rocks_-8_2 levels=2 thresholds=0.27050,0.05802
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13338,0.06811,0.02760
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09180,0.04657,0.01879
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11201,0.05700,0.02305
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10458,0.05316,0.02148
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08717,0.04419,0.01782
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10722,0.05453,0.02204
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12713,0.06485,0.02626
+Source LOD Rocks_-6_-2 levels=2 thresholds=0.24000,0.04051
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.05888,0.02972,0.01195
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13245,0.06762,0.02740
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.07933,0.04016,0.01619
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17655,0.09078,0.03694
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11607,0.05911,0.02391
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15843,0.08122,0.03299
+Source LOD Corals on Rocks_2_-2 levels=2 thresholds=0.38506,0.08521
+Source LOD Rocks_-6_8 levels=2 thresholds=0.24000,0.06355
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Rocks_4_19 levels=2 thresholds=0.24000,0.06295
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13609,0.06952,0.02818
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10209,0.05187,0.02095
+Source LOD Corals on Rocks_7_-6 levels=2 thresholds=0.36490,0.08030
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11682,0.05950,0.02407
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10490,0.05333,0.02155
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.12346,0.06294,0.02548
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.08575,0.04346,0.01753
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15409,0.07894,0.03205
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_5_-7 levels=2 thresholds=0.38657,0.08558
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13998,0.07155,0.02901
+Source LOD Rocks_-4_10 levels=2 thresholds=0.16058,0.02141
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10893,0.05541,0.02240
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.10280,0.05224,0.02110
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09471,0.04807,0.01940
+Source LOD Corals on Rocks_-3_4 levels=2 thresholds=0.45391,0.10240
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13840,0.07073,0.02867
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.09076,0.04603,0.01857
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15794,0.08097,0.03289
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.11948,0.06087,0.02463
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.13492,0.06891,0.02793
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.06290,0.03176,0.01278
+Source LOD Corals on Rocks_0_-6 levels=2 thresholds=0.34791,0.07621
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.15116,0.07741,0.03142
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.06113,0.03086,0.01241
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.14014,0.07164,0.02905
+Source LOD Corals on Rocks_0_13 levels=2 thresholds=0.34460,0.07542
+Source LOD Rocks_0_-2 levels=2 thresholds=0.24000,0.06328
+Source LOD Rocks_-2_17 levels=2 thresholds=0.24000,0.06492
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.06355,0.03209,0.01292
+Source LOD Scanned Secale | Smithsonian levels=3 thresholds=0.17090,0.08779,0.03571
+Source LOD Corals on Rocks_8_7 levels=2 thresholds=0.25880,0.05534
+Source LOD Grounded gap limestone levels=1 thresholds=0.00910
+Source LOD Corals on Rocks_-6_7 levels=2 thresholds=0.52309,0.12035
+Scenery renderers=2445 textures=11 coincident instances removed=0
+Quest LOD Living coral | 4 levels=2 thresholds=0.13041,0.02696
+Quest LOD Living coral | 3 levels=2 thresholds=0.26541,0.05685
+Quest LOD Living coral | 3 levels=2 thresholds=0.19675,0.04139
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41216,0.19730,0.06186
+Quest LOD Rocks_-7_1 levels=2 thresholds=0.23256,0.03101
+Quest LOD Living coral | 2 levels=2 thresholds=0.10244,0.02103
+Quest LOD Living coral | 1 levels=2 thresholds=0.16160,0.03368
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13565,0.06929,0.04417,0.02808
+Quest LOD Living coral | 4 levels=2 thresholds=0.09985,0.02048
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16265,0.08344,0.05329,0.03391
+Quest LOD Living coral | 4 levels=2 thresholds=0.11733,0.02418
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 4 levels=2 thresholds=0.09558,0.01958
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.60769,0.30193,0.09698
+Quest LOD Living coral | 3 levels=2 thresholds=0.12552,0.02592
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.10807,0.02221
+Quest LOD Porous reef outcrop levels=3 thresholds=0.61878,0.30811,0.09911
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16792,0.08622,0.05508,0.03506
+Quest LOD Porous reef outcrop levels=3 thresholds=0.49443,0.24037,0.07611
+Quest LOD Porous reef outcrop levels=3 thresholds=0.59789,0.29650,0.09512
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16948,0.08704,0.05561,0.03539
+Quest LOD Living coral | 3 levels=2 thresholds=0.19090,0.04009
+Quest LOD Rocks_8_7 levels=2 thresholds=0.24000,0.06308
+Quest LOD Living coral | 3 levels=2 thresholds=0.17294,0.03615
+Quest LOD Porous reef outcrop levels=3 thresholds=0.59486,0.29482,0.09454
+Quest LOD Living coral | 4 levels=2 thresholds=0.07405,0.01509
+Quest LOD Porous reef outcrop levels=3 thresholds=0.51559,0.25168,0.07990
+Quest LOD Living coral | 3 levels=2 thresholds=0.12975,0.02682
+Quest LOD Living coral | 1 levels=2 thresholds=0.14918,0.03099
+Quest LOD Living coral | 1 levels=2 thresholds=0.11185,0.02301
+Quest LOD Living coral | 4 levels=2 thresholds=0.10261,0.02106
+Quest LOD Living coral | 3 levels=2 thresholds=0.12340,0.02546
+Quest LOD Living coral | 4 levels=2 thresholds=0.07069,0.01439
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09151,0.04642,0.02952,0.01873
+Quest LOD Living coral | 4 levels=2 thresholds=0.07520,0.01533
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16330,0.08379,0.05351,0.03405
+Quest LOD Rocks_-6_6 levels=2 thresholds=0.24000,0.05462
+Quest LOD Living coral | 1 levels=2 thresholds=0.13544,0.02804
+Quest LOD Corals on Rocks_-7_3 levels=2 thresholds=0.35054,0.07684
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11533,0.05872,0.03739,0.02375
+Quest LOD Corals on Rocks_1_-2 levels=2 thresholds=0.38890,0.08615
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11433,0.05820,0.03706,0.02354
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Rocks_4_-6 levels=2 thresholds=0.24000,0.04922
+Quest LOD Living coral | 1 levels=2 thresholds=0.18207,0.03815
+Quest LOD Porous reef outcrop levels=3 thresholds=0.70073,0.35456,0.11531
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15116,0.07741,0.04939,0.03142
+Quest LOD Living coral | 2 levels=2 thresholds=0.17412,0.03641
+Quest LOD Living coral | 4 levels=2 thresholds=0.11456,0.02359
+Quest LOD Living coral | 3 levels=2 thresholds=0.09795,0.02008
+Quest LOD Living coral | 3 levels=2 thresholds=0.08635,0.01765
+Quest LOD Porous reef outcrop levels=3 thresholds=0.51461,0.25115,0.07972
+Quest LOD Porous reef outcrop levels=3 thresholds=0.73519,0.37455,0.12239
+Quest LOD Scanned Secale | Smithsonian | infill 7 levels=4 thresholds=0.09493,0.04818,0.03064,0.01945
+Quest LOD Porous reef outcrop levels=3 thresholds=0.44611,0.21491,0.06765
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15690,0.08042,0.05134,0.03266
+Quest LOD Corals on Rocks_5_11 levels=2 thresholds=0.27701,0.05952
+Quest LOD Porous reef outcrop levels=3 thresholds=0.79149,0.40780,0.13432
+Quest LOD Living coral | 3 levels=2 thresholds=0.09661,0.01980
+Quest LOD Living coral | 2 levels=2 thresholds=0.17814,0.03729
+Quest LOD Porous reef outcrop levels=3 thresholds=0.43744,0.21039,0.06616
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14728,0.07537,0.04809,0.03058
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08251,0.04179,0.02656,0.01685
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13565,0.06929,0.04418,0.02808
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian | infill 0 levels=4 thresholds=0.08340,0.04225,0.02685,0.01704
+Quest LOD Living coral | 2 levels=2 thresholds=0.17455,0.03650
+Quest LOD Living coral | 1 levels=2 thresholds=0.13068,0.02702
+Quest LOD Rocks_-7_3 levels=2 thresholds=0.23760,0.03168
+Quest LOD Rocks_3_10 levels=2 thresholds=0.24000,0.06500
+Quest LOD Porous reef outcrop levels=3 thresholds=0.45159,0.21778,0.06860
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.37401,0.17777,0.05549
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41628,0.19942,0.06256
+Quest LOD Living coral | 3 levels=2 thresholds=0.07177,0.01462
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16530,0.08484,0.05419,0.03449
+Quest LOD Porous reef outcrop levels=3 thresholds=0.36963,0.17554,0.05477
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.27060,0.12619,0.03893
+Quest LOD Rocks_-4_-6 levels=2 thresholds=0.20746,0.02766
+Quest LOD Porous reef outcrop levels=3 thresholds=0.29397,0.13768,0.04259
+Quest LOD Porous reef outcrop levels=3 thresholds=0.27709,0.12937,0.03994
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09177,0.04655,0.02960,0.01878
+Quest LOD Living coral | 1 levels=2 thresholds=0.14011,0.02904
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13032,0.06652,0.04239,0.02694
+Quest LOD Living coral | 4 levels=2 thresholds=0.07993,0.01631
+Quest LOD Living coral | 2 levels=2 thresholds=0.14107,0.02924
+Quest LOD Porous reef outcrop levels=3 thresholds=0.38575,0.18375,0.05743
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 2 levels=2 thresholds=0.16728,0.03492
+Quest LOD Living coral | 4 levels=2 thresholds=0.09177,0.01878
+Quest LOD Living coral | 2 levels=2 thresholds=0.09025,0.01847
+Quest LOD Rocks_5_-6 levels=2 thresholds=0.24000,0.05300
+Quest LOD Porous reef outcrop levels=3 thresholds=0.57556,0.28420,0.09091
+Quest LOD Porous reef outcrop levels=3 thresholds=0.49824,0.24240,0.07679
+Quest LOD Living coral | 2 levels=2 thresholds=0.16062,0.03347
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09123,0.04628,0.02942,0.01867
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10873,0.05530,0.03520,0.02235
+Quest LOD Living coral | 2 levels=2 thresholds=0.18481,0.03875
+Quest LOD Living coral | 4 levels=2 thresholds=0.08791,0.01798
+Quest LOD Living coral | 2 levels=2 thresholds=0.17653,0.03693
+Quest LOD Rocks_2_2 levels=2 thresholds=0.24000,0.04909
+Quest LOD Living coral | 1 levels=2 thresholds=0.19979,0.04206
+Quest LOD Porous reef outcrop levels=3 thresholds=0.58899,0.29158,0.09343
+Quest LOD Rocks_0_-3 levels=2 thresholds=0.24000,0.05089
+Quest LOD Rocks_-3_5 levels=2 thresholds=0.24000,0.05189
+Quest LOD Living coral | 4 levels=2 thresholds=0.12404,0.02560
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10012,0.05086,0.03235,0.02054
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17653,0.09077,0.05801,0.03694
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.47765,0.23148,0.07315
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11906,0.06066,0.03863,0.02454
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17163,0.08818,0.05634,0.03587
+Quest LOD Porous reef outcrop levels=3 thresholds=0.59716,0.29610,0.09498
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09174,0.04654,0.02959,0.01878
+Quest LOD Porous reef outcrop levels=3 thresholds=0.61258,0.30465,0.09792
+Quest LOD Living coral | 4 levels=2 thresholds=0.08250,0.01685
+Quest LOD Porous reef outcrop levels=3 thresholds=0.27466,0.12818,0.03956
+Quest LOD Porous reef outcrop levels=3 thresholds=0.57838,0.28575,0.09144
+Quest LOD Living coral | 4 levels=2 thresholds=0.06272,0.01274
+Quest LOD Living coral | 1 levels=2 thresholds=0.18438,0.03866
+Quest LOD Porous reef outcrop levels=3 thresholds=0.68145,0.34350,0.11142
+Quest LOD Corals on Rocks_-8_-5 levels=2 thresholds=0.59565,0.13997
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11922,0.06074,0.03868,0.02458
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14702,0.07524,0.04800,0.03052
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09789,0.04970,0.03162,0.02007
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12734,0.06496,0.04139,0.02631
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16436,0.08435,0.05387,0.03428
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15314,0.07844,0.05006,0.03185
+Quest LOD Rocks_-7_11 levels=2 thresholds=0.24000,0.05621
+Quest LOD Corals on Rocks_-1_13 levels=2 thresholds=0.25965,0.05554
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08123,0.04114,0.02614,0.01658
+Quest LOD Porous reef outcrop levels=3 thresholds=0.52697,0.25779,0.08196
+Quest LOD Living coral | 4 levels=2 thresholds=0.07706,0.01572
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16727,0.08588,0.05486,0.03491
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.06197,0.03129,0.01986,0.01259
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13807,0.07056,0.04499,0.02860
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07765,0.03930,0.02497,0.01584
+Quest LOD Living coral | 1 levels=2 thresholds=0.16858,0.03520
+Quest LOD Living coral | 4 levels=2 thresholds=0.12013,0.02477
+Quest LOD Porous reef outcrop levels=3 thresholds=0.29969,0.14050,0.04349
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11726,0.05972,0.03803,0.02416
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41856,0.20060,0.06294
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55612,0.27357,0.08729
+Quest LOD Living coral | 3 levels=2 thresholds=0.18119,0.03796
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10025,0.05092,0.03239,0.02056
+Quest LOD Living coral | 4 levels=2 thresholds=0.06971,0.01419
+Quest LOD Porous reef outcrop levels=3 thresholds=0.58578,0.28981,0.09283
+Quest LOD Living coral | 1 levels=2 thresholds=0.18205,0.03815
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Rocks_-8_12 levels=2 thresholds=0.24000,0.05768
+Quest LOD Living coral | 2 levels=2 thresholds=0.08201,0.01675
+Quest LOD Scanned Secale | Smithsonian | infill 6 levels=4 thresholds=0.07741,0.03918,0.02489,0.01579
+Quest LOD Porous reef outcrop levels=3 thresholds=0.74718,0.38157,0.12489
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 2 levels=2 thresholds=0.14323,0.02971
+Quest LOD Porous reef outcrop levels=3 thresholds=0.25179,0.11702,0.03603
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00898
+Quest LOD Rocks_-8_-5 levels=2 thresholds=0.24000,0.05504
+Quest LOD Porous reef outcrop levels=3 thresholds=0.31899,0.15008,0.04655
+Quest LOD Porous reef outcrop levels=3 thresholds=0.49229,0.23924,0.07573
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10815,0.05501,0.03501,0.02223
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12542,0.06396,0.04075,0.02590
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12278,0.06259,0.03987,0.02533
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15693,0.08044,0.05135,0.03267
+Quest LOD Living coral | 1 levels=2 thresholds=0.17011,0.03553
+Quest LOD Living coral | 2 levels=2 thresholds=0.15837,0.03298
+Quest LOD Porous reef outcrop levels=3 thresholds=0.26024,0.12113,0.03733
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08580,0.04348,0.02764,0.01754
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16144,0.08281,0.05288,0.03365
+Quest LOD Living coral | 2 levels=2 thresholds=0.11558,0.02380
+Quest LOD Living coral | 4 levels=2 thresholds=0.11113,0.02286
+Quest LOD Living coral | 1 levels=2 thresholds=0.13617,0.02819
+Quest LOD Rocks_-5_-2 levels=2 thresholds=0.24000,0.06500
+Quest LOD Porous reef outcrop levels=3 thresholds=0.44812,0.21596,0.06800
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08528,0.04322,0.02747,0.01743
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34768,0.16445,0.05118
+Quest LOD Porous reef outcrop levels=3 thresholds=0.44050,0.21199,0.06669
+Quest LOD Porous reef outcrop levels=3 thresholds=0.31951,0.15034,0.04664
+Quest LOD Living coral | 2 levels=2 thresholds=0.15411,0.03206
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10372,0.05271,0.03354,0.02130
+Quest LOD Living coral | 4 levels=2 thresholds=0.05676,0.01152
+Quest LOD Living coral | 4 levels=2 thresholds=0.07649,0.01560
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11190,0.05694,0.03625,0.02302
+Quest LOD Rocks_6_3 levels=2 thresholds=0.24000,0.04993
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07884,0.03991,0.02536,0.01609
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15385,0.07882,0.05030,0.03200
+Quest LOD Porous reef outcrop levels=3 thresholds=0.42045,0.20158,0.06326
+Quest LOD Living coral | 3 levels=2 thresholds=0.15704,0.03269
+Quest LOD Porous reef outcrop levels=3 thresholds=0.32444,0.15280,0.04743
+Quest LOD Living coral | 1 levels=2 thresholds=0.16496,0.03441
+Quest LOD Porous reef outcrop levels=3 thresholds=0.26065,0.12133,0.03739
+Quest LOD Scanned Secale | Smithsonian | infill 4 levels=4 thresholds=0.10277,0.05223,0.03323,0.02110
+Quest LOD Porous reef outcrop levels=3 thresholds=0.56637,0.27916,0.08919
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.09504,0.01947
+Quest LOD Living coral | 3 levels=2 thresholds=0.18034,0.03777
+Quest LOD Rocks_5_18 levels=2 thresholds=0.24000,0.05530
+Quest LOD Living coral | 2 levels=2 thresholds=0.17979,0.03765
+Quest LOD Living coral | 3 levels=2 thresholds=0.17264,0.03609
+Quest LOD Porous reef outcrop levels=3 thresholds=0.52228,0.25526,0.08111
+Quest LOD Rocks_2_-1 levels=2 thresholds=0.24000,0.05922
+Quest LOD Porous reef outcrop levels=3 thresholds=0.53277,0.26091,0.08301
+Quest LOD Living coral | 3 levels=2 thresholds=0.09612,0.01970
+Quest LOD Living coral | 4 levels=2 thresholds=0.10765,0.02213
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13678,0.06988,0.04455,0.02832
+Quest LOD Corals on Rocks_-9_5 levels=2 thresholds=0.47851,0.10870
+Quest LOD Porous reef outcrop levels=3 thresholds=0.63633,0.31793,0.10251
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13167,0.06722,0.04284,0.02723
+Quest LOD Living coral | 1 levels=2 thresholds=0.20239,0.04263
+Quest LOD Corals on Rocks_8_-6 levels=2 thresholds=0.15987,0.03330
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08326,0.04218,0.02681,0.01701
+Quest LOD Living coral | 2 levels=2 thresholds=0.16283,0.03395
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15116,0.07741,0.04939,0.03142
+Quest LOD Living coral | 3 levels=2 thresholds=0.12842,0.02654
+Quest LOD Porous reef outcrop levels=3 thresholds=0.49104,0.23857,0.07551
+Quest LOD Rocks_5_11 levels=2 thresholds=0.24000,0.04129
+Quest LOD Rocks_6_2 levels=2 thresholds=0.24000,0.06500
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54702,0.26862,0.08562
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17243,0.08860,0.05661,0.03604
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11530,0.05870,0.03738,0.02374
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10875,0.05532,0.03521,0.02236
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07785,0.03940,0.02504,0.01588
+Quest LOD Living coral | 4 levels=2 thresholds=0.12081,0.02491
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08469,0.04291,0.02728,0.01730
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15650,0.08021,0.05120,0.03257
+Quest LOD Corals on Rocks_8_4 levels=2 thresholds=0.22650,0.04802
+Quest LOD Living coral | 2 levels=2 thresholds=0.12448,0.02570
+Quest LOD Living coral | 1 levels=2 thresholds=0.08885,0.01817
+Quest LOD Porous reef outcrop levels=3 thresholds=0.36409,0.17274,0.05386
+Quest LOD Corals on Rocks_3_9 levels=2 thresholds=0.24073,0.05123
+Quest LOD Living coral | 2 levels=2 thresholds=0.13777,0.02854
+Quest LOD Corals on Rocks_5_-6 levels=2 thresholds=0.47193,0.10701
+Quest LOD Porous reef outcrop levels=3 thresholds=0.45871,0.22151,0.06984
+Quest LOD Living coral | 2 levels=2 thresholds=0.15301,0.03182
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16700,0.08574,0.05476,0.03485
+Quest LOD Living coral | 3 levels=2 thresholds=0.09053,0.01853
+Quest LOD Living coral | 3 levels=2 thresholds=0.18437,0.03866
+Quest LOD Living coral | 2 levels=2 thresholds=0.13095,0.02708
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11680,0.05949,0.03788,0.02406
+Quest LOD Living coral | 2 levels=2 thresholds=0.09847,0.02019
+Quest LOD Living coral | 1 levels=2 thresholds=0.14179,0.02940
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08681,0.04400,0.02797,0.01775
+Quest LOD Porous reef outcrop levels=3 thresholds=0.62716,0.31279,0.10073
+Quest LOD Porous reef outcrop levels=3 thresholds=0.59409,0.29440,0.09440
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11627,0.05921,0.03770,0.02395
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11284,0.05743,0.03656,0.02322
+Quest LOD Living coral | 2 levels=2 thresholds=0.16534,0.03449
+Quest LOD Rocks_-8_17 levels=2 thresholds=0.24000,0.05359
+Quest LOD Rocks_-9_12 levels=2 thresholds=0.24000,0.04766
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Photogrammetry | weathered reef bed 2 levels=3 thresholds=0.02753,0.01383,0.00475
+Quest LOD Living coral | 4 levels=2 thresholds=0.09861,0.02022
+Quest LOD Rocks_-5_6 levels=2 thresholds=0.24000,0.04919
+Quest LOD Porous reef outcrop levels=3 thresholds=0.39588,0.18893,0.05912
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13743,0.07022,0.04477,0.02846
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15457,0.07920,0.05055,0.03216
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16550,0.08495,0.05425,0.03453
+Quest LOD Living coral | 1 levels=2 thresholds=0.12940,0.02674
+Quest LOD Living coral | 3 levels=2 thresholds=0.10371,0.02129
+Quest LOD Living coral | 1 levels=2 thresholds=0.20053,0.04222
+Quest LOD Porous reef outcrop levels=3 thresholds=0.71062,0.36027,0.11733
+Quest LOD Porous reef outcrop levels=3 thresholds=0.60041,0.29790,0.09560
+Quest LOD Living coral | 3 levels=2 thresholds=0.07734,0.01577
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10537,0.05357,0.03409,0.02164
+Quest LOD Rocks_-4_8 levels=2 thresholds=0.24000,0.05158
+Quest LOD Porous reef outcrop levels=3 thresholds=0.42301,0.20290,0.06370
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00863
+Quest LOD Porous reef outcrop levels=3 thresholds=0.51904,0.25352,0.08052
+Quest LOD Living coral | 4 levels=2 thresholds=0.12614,0.02605
+Quest LOD Porous reef outcrop levels=3 thresholds=0.65487,0.32838,0.10614
+Quest LOD Living coral | 3 levels=2 thresholds=0.26782,0.05741
+Quest LOD Porous reef outcrop levels=3 thresholds=0.57734,0.28518,0.09124
+Quest LOD Living coral | 3 levels=2 thresholds=0.15606,0.03248
+Quest LOD Porous reef outcrop levels=3 thresholds=0.56016,0.27577,0.08804
+Quest LOD Scanned Secale | Smithsonian | infill 11 levels=4 thresholds=0.11265,0.05733,0.03650,0.02318
+Quest LOD Porous reef outcrop levels=3 thresholds=0.56718,0.27961,0.08935
+Quest LOD Living coral | 2 levels=2 thresholds=0.17025,0.03556
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16053,0.08233,0.05257,0.03345
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08155,0.04130,0.02625,0.01665
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 4 levels=2 thresholds=0.05739,0.01165
+Quest LOD Living coral | 1 levels=2 thresholds=0.19044,0.03999
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14189,0.07256,0.04627,0.02942
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17504,0.08998,0.05750,0.03661
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10259,0.05213,0.03317,0.02106
+Quest LOD Porous reef outcrop levels=3 thresholds=0.50919,0.24825,0.07875
+Quest LOD Porous reef outcrop levels=3 thresholds=0.33518,0.15817,0.04915
+Quest LOD Rocks_1_12 levels=2 thresholds=0.08160,0.01088
+Quest LOD Living coral | 4 levels=2 thresholds=0.09351,0.01915
+Quest LOD Living coral | 4 levels=2 thresholds=0.07216,0.01470
+Quest LOD Rocks_-3_2 levels=2 thresholds=0.24000,0.06500
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10374,0.05273,0.03355,0.02130
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07664,0.03878,0.02464,0.01563
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17142,0.08807,0.05627,0.03582
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13992,0.07152,0.04561,0.02900
+Quest LOD Living coral | 4 levels=2 thresholds=0.11514,0.02371
+Quest LOD Living coral | 2 levels=2 thresholds=0.16397,0.03419
+Quest LOD Living coral | 2 levels=2 thresholds=0.15944,0.03321
+Quest LOD Living coral | 4 levels=2 thresholds=0.06156,0.01250
+Quest LOD Corals on Rocks_-3_1 levels=2 thresholds=0.37927,0.08380
+Quest LOD Porous reef outcrop levels=3 thresholds=0.67803,0.34154,0.11073
+Quest LOD Living coral | 1 levels=2 thresholds=0.16569,0.03457
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11950,0.06089,0.03878,0.02464
+Quest LOD Rocks_-9_5 levels=2 thresholds=0.24000,0.04750
+Quest LOD Corals on Rocks_-7_11 levels=2 thresholds=0.41372,0.09229
+Quest LOD Living coral | 2 levels=2 thresholds=0.13018,0.02691
+Quest LOD Living coral | 1 levels=2 thresholds=0.15104,0.03139
+Quest LOD Living coral | 2 levels=2 thresholds=0.17511,0.03663
+Quest LOD Porous reef outcrop levels=3 thresholds=0.50844,0.24784,0.07861
+Quest LOD Rocks_-3_-8 levels=2 thresholds=0.24000,0.04738
+Quest LOD Living coral | 3 levels=2 thresholds=0.15423,0.03208
+Quest LOD Living coral | 1 levels=2 thresholds=0.14443,0.02997
+Quest LOD Living coral | 4 levels=2 thresholds=0.09466,0.01939
+Quest LOD Living coral | 1 levels=2 thresholds=0.09195,0.01882
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34101,0.16110,0.05009
+Quest LOD Porous reef outcrop levels=3 thresholds=0.38586,0.18380,0.05745
+Quest LOD Living coral | 2 levels=2 thresholds=0.17098,0.03572
+Quest LOD Living coral | 3 levels=2 thresholds=0.06467,0.01315
+Quest LOD Living coral | 2 levels=2 thresholds=0.10431,0.02142
+Quest LOD Porous reef outcrop levels=3 thresholds=0.58472,0.28923,0.09263
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13153,0.06714,0.04280,0.02720
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11727,0.05973,0.03804,0.02416
+Quest LOD Living coral | 1 levels=2 thresholds=0.18442,0.03867
+Quest LOD Porous reef outcrop levels=3 thresholds=0.38904,0.18543,0.05798
+Quest LOD Porous reef outcrop levels=3 thresholds=0.32639,0.15378,0.04774
+Quest LOD Corals on Rocks_-5_6 levels=2 thresholds=0.49444,0.11283
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14502,0.07419,0.04733,0.03010
+Quest LOD Corals on Rocks_6_8 levels=2 thresholds=0.42347,0.09472
+Quest LOD Rocks_7_8 levels=2 thresholds=0.24000,0.05379
+Quest LOD Living coral | 4 levels=2 thresholds=0.11808,0.02433
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.47168,0.22833,0.07210
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14146,0.07233,0.04613,0.02933
+Quest LOD Living coral | 4 levels=2 thresholds=0.06274,0.01275
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.64286,0.32160,0.10378
+Quest LOD Living coral | 2 levels=2 thresholds=0.10433,0.02142
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55171,0.27117,0.08648
+Quest LOD Porous reef outcrop levels=3 thresholds=0.63539,0.31740,0.10232
+Quest LOD Living coral | 2 levels=2 thresholds=0.12462,0.02573
+Quest LOD Living coral | 2 levels=2 thresholds=0.09878,0.02026
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12348,0.06296,0.04011,0.02548
+Quest LOD Living coral | 3 levels=2 thresholds=0.06027,0.01224
+Quest LOD Living coral | 2 levels=2 thresholds=0.14259,0.02957
+Quest LOD Porous reef outcrop levels=3 thresholds=0.30872,0.14498,0.04492
+Quest LOD Porous reef outcrop levels=3 thresholds=0.74413,0.37978,0.12425
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16185,0.08302,0.05301,0.03373
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12931,0.06599,0.04205,0.02673
+Quest LOD Living coral | 3 levels=2 thresholds=0.07556,0.01540
+Quest LOD Living coral | 1 levels=2 thresholds=0.10430,0.02142
+Quest LOD Living coral | 3 levels=2 thresholds=0.24865,0.05303
+Quest LOD Rocks_-1_17 levels=2 thresholds=0.24000,0.05924
+Quest LOD Rocks_2_10 levels=2 thresholds=0.22940,0.03059
+Quest LOD Living coral | 1 levels=2 thresholds=0.09977,0.02046
+Quest LOD Corals on Rocks_-4_-3 levels=2 thresholds=0.25690,0.05491
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09139,0.04636,0.02948,0.01871
+Quest LOD Living coral | 2 levels=2 thresholds=0.16135,0.03363
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11518,0.05865,0.03734,0.02372
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09733,0.04942,0.03143,0.01995
+Quest LOD Living coral | 3 levels=2 thresholds=0.14242,0.02953
+Quest LOD Living coral | 3 levels=2 thresholds=0.18249,0.03824
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.15314,0.03185
+Quest LOD Living coral | 2 levels=2 thresholds=0.17561,0.03673
+Quest LOD Living coral | 1 levels=2 thresholds=0.17231,0.03601
+Quest LOD Living coral | 3 levels=2 thresholds=0.21117,0.04459
+Quest LOD Living coral | 3 levels=2 thresholds=0.06564,0.01335
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08610,0.04364,0.02774,0.01760
+Quest LOD Living coral | 4 levels=2 thresholds=0.06361,0.01293
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09413,0.04777,0.03038,0.01928
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15539,0.07963,0.05083,0.03233
+Quest LOD Corals on Rocks_1_16 levels=2 thresholds=0.55212,0.12810
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12380,0.06312,0.04021,0.02555
+Quest LOD Living coral | 2 levels=2 thresholds=0.12970,0.02681
+Quest LOD Porous reef outcrop levels=3 thresholds=0.37938,0.18050,0.05638
+Quest LOD Living coral | 4 levels=2 thresholds=0.09095,0.01861
+Quest LOD Porous reef outcrop levels=3 thresholds=0.47099,0.22797,0.07198
+Quest LOD Living coral | 2 levels=2 thresholds=0.07642,0.01558
+Quest LOD Porous reef outcrop levels=3 thresholds=0.31802,0.14960,0.04640
+Quest LOD Porous reef outcrop levels=3 thresholds=0.76007,0.38915,0.12761
+Quest LOD Living coral | 1 levels=2 thresholds=0.10844,0.02229
+Quest LOD Living coral | 1 levels=2 thresholds=0.18935,0.03975
+Quest LOD Porous reef outcrop levels=3 thresholds=0.75594,0.38671,0.12673
+Quest LOD Rocks_-3_3 levels=2 thresholds=0.24000,0.06117
+Quest LOD Living coral | 3 levels=2 thresholds=0.09007,0.01843
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10824,0.05505,0.03504,0.02225
+Quest LOD Corals on Rocks_2_10 levels=2 thresholds=0.45059,0.10156
+Quest LOD Porous reef outcrop levels=3 thresholds=0.38982,0.18583,0.05811
+Quest LOD Living coral | 3 levels=2 thresholds=0.08383,0.01713
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09322,0.04730,0.03008,0.01909
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11985,0.06107,0.03890,0.02471
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12034,0.06132,0.03906,0.02481
+Quest LOD Living coral | 4 levels=2 thresholds=0.10536,0.02164
+Quest LOD Living coral | 4 levels=2 thresholds=0.09601,0.01967
+Quest LOD Porous reef outcrop levels=3 thresholds=0.37568,0.17861,0.05576
+Quest LOD Porous reef outcrop levels=3 thresholds=0.39356,0.18774,0.05873
+Quest LOD Porous reef outcrop levels=3 thresholds=0.72426,0.36818,0.12013
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15926,0.08166,0.05214,0.03317
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41733,0.19996,0.06273
+Quest LOD Living coral | 4 levels=2 thresholds=0.06035,0.01225
+Quest LOD Living coral | 3 levels=2 thresholds=0.08507,0.01738
+Quest LOD Living coral | 3 levels=2 thresholds=0.18558,0.03892
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Rocks_1_-8 levels=2 thresholds=0.24000,0.06105
+Quest LOD Living coral | 2 levels=2 thresholds=0.13806,0.02860
+Quest LOD Rocks_7_-6 levels=2 thresholds=0.24000,0.06114
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17506,0.08999,0.05751,0.03661
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17700,0.09102,0.05817,0.03704
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16033,0.08222,0.05250,0.03340
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.61410,0.30550,0.09821
+Quest LOD Porous reef outcrop levels=3 thresholds=0.28571,0.13361,0.04129
+Quest LOD Porous reef outcrop levels=3 thresholds=0.68885,0.34773,0.11291
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.50708,0.24712,0.07837
+Quest LOD Living coral | 4 levels=2 thresholds=0.07802,0.01591
+Quest LOD Rocks_-5_7 levels=2 thresholds=0.24000,0.05471
+Quest LOD Living coral | 2 levels=2 thresholds=0.09691,0.01986
+Quest LOD Living coral | 3 levels=2 thresholds=0.20980,0.04428
+Quest LOD Living coral | 3 levels=2 thresholds=0.27595,0.05928
+Quest LOD Living coral | 4 levels=2 thresholds=0.07680,0.01566
+Quest LOD Living coral | 3 levels=2 thresholds=0.06065,0.01232
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54199,0.26590,0.08470
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.63755,0.31861,0.10274
+Quest LOD Rocks_-6_12 levels=2 thresholds=0.11927,0.01590
+Quest LOD Corals on Rocks_-5_7 levels=2 thresholds=0.31504,0.06839
+Quest LOD Living coral | 4 levels=2 thresholds=0.05819,0.01181
+Quest LOD Living coral | 4 levels=2 thresholds=0.12101,0.02496
+Quest LOD Living coral | 4 levels=2 thresholds=0.05751,0.01167
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13331,0.06807,0.04339,0.02758
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15285,0.07830,0.04997,0.03178
+Quest LOD Living coral | 1 levels=2 thresholds=0.16155,0.03367
+Quest LOD Living coral | 4 levels=2 thresholds=0.10156,0.02084
+Quest LOD Living coral | 2 levels=2 thresholds=0.11576,0.02384
+Quest LOD Porous reef outcrop levels=3 thresholds=0.62514,0.31166,0.10034
+Quest LOD Porous reef outcrop levels=3 thresholds=0.72216,0.36696,0.11969
+Quest LOD Corals on Rocks_-8_10 levels=2 thresholds=0.22809,0.04838
+Quest LOD Porous reef outcrop levels=3 thresholds=0.28940,0.13543,0.04187
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17661,0.09081,0.05804,0.03695
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55547,0.27322,0.08717
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16875,0.08666,0.05536,0.03524
+Quest LOD Porous reef outcrop levels=3 thresholds=0.76121,0.38982,0.12785
+Quest LOD Porous reef outcrop levels=3 thresholds=0.40288,0.19252,0.06029
+Quest LOD Photogrammetry | weathered reef bed 3 levels=3 thresholds=0.02753,0.01383,0.00475
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55550,0.27323,0.08718
+Quest LOD Living coral | 4 levels=2 thresholds=0.06928,0.01410
+Quest LOD Living coral | 1 levels=2 thresholds=0.18897,0.03967
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41941,0.20104,0.06309
+Quest LOD Living coral | 3 levels=2 thresholds=0.17126,0.03578
+Quest LOD Rocks_8_-7 levels=2 thresholds=0.24000,0.06500
+Quest LOD Rocks_8_-6 levels=2 thresholds=0.24000,0.05478
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17303,0.08892,0.05682,0.03617
+Quest LOD Porous reef outcrop levels=3 thresholds=0.43922,0.21132,0.06647
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.36508,0.17324,0.05402
+Quest LOD Living coral | 3 levels=2 thresholds=0.22326,0.04729
+Quest LOD Living coral | 2 levels=2 thresholds=0.15759,0.03281
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46521,0.22492,0.07097
+Quest LOD Living coral | 4 levels=2 thresholds=0.07206,0.01468
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15792,0.08096,0.05168,0.03288
+Quest LOD Living coral | 3 levels=2 thresholds=0.14006,0.02903
+Quest LOD Scanned Secale | Smithsonian | infill 9 levels=4 thresholds=0.03982,0.02004,0.01270,0.00804
+Quest LOD Living coral | 3 levels=2 thresholds=0.09495,0.01945
+Quest LOD Living coral | 3 levels=2 thresholds=0.09308,0.01906
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08185,0.04146,0.02634,0.01671
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17521,0.09007,0.05756,0.03665
+Quest LOD Porous reef outcrop levels=3 thresholds=0.48731,0.23659,0.07485
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15162,0.07765,0.04955,0.03152
+Quest LOD Living coral | 3 levels=2 thresholds=0.21155,0.04467
+Quest LOD Living coral | 2 levels=2 thresholds=0.15860,0.03303
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11753,0.05986,0.03812,0.02422
+Quest LOD Living coral | 2 levels=2 thresholds=0.17252,0.03606
+Quest LOD Rocks_-8_1 levels=2 thresholds=0.24000,0.05043
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14885,0.07620,0.04862,0.03092
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13895,0.07102,0.04529,0.02879
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10644,0.05412,0.03444,0.02187
+Quest LOD Living coral | 1 levels=2 thresholds=0.12756,0.02635
+Quest LOD Porous reef outcrop levels=3 thresholds=0.28418,0.13286,0.04105
+Quest LOD Porous reef outcrop levels=3 thresholds=0.45844,0.22136,0.06979
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09006,0.04567,0.02904,0.01843
+Quest LOD Living coral | 1 levels=2 thresholds=0.11660,0.02402
+Quest LOD Porous reef outcrop levels=3 thresholds=0.56890,0.28055,0.08967
+Quest LOD Living coral | 3 levels=2 thresholds=0.11289,0.02323
+Quest LOD Living coral | 3 levels=2 thresholds=0.19421,0.04082
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12159,0.06197,0.03948,0.02508
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.40611,0.19418,0.06084
+Quest LOD Living coral | 1 levels=2 thresholds=0.20871,0.04404
+Quest LOD Porous reef outcrop levels=3 thresholds=0.47282,0.22893,0.07230
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10153,0.05158,0.03282,0.02083
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11435,0.05821,0.03707,0.02354
+Quest LOD Rocks_5_2 levels=2 thresholds=0.24000,0.05445
+Quest LOD Living coral | 2 levels=2 thresholds=0.15636,0.03254
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16661,0.08553,0.05463,0.03477
+Quest LOD Living coral | 4 levels=2 thresholds=0.11229,0.02311
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17035,0.08750,0.05590,0.03559
+Quest LOD Living coral | 2 levels=2 thresholds=0.14368,0.02981
+Quest LOD Porous reef outcrop levels=3 thresholds=0.63350,0.31634,0.10196
+Quest LOD Porous reef outcrop levels=3 thresholds=0.65457,0.32821,0.10608
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09982,0.05070,0.03225,0.02047
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10884,0.05536,0.03524,0.02238
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.06813,0.03443,0.02186,0.01386
+Quest LOD Living coral | 4 levels=2 thresholds=0.05871,0.01192
+Quest LOD Living coral | 2 levels=2 thresholds=0.14038,0.02910
+Quest LOD Living coral | 1 levels=2 thresholds=0.18468,0.03872
+Quest LOD Porous reef outcrop levels=3 thresholds=0.49374,0.24001,0.07599
+Quest LOD Living coral | 2 levels=2 thresholds=0.11730,0.02417
+Quest LOD Living coral | 4 levels=2 thresholds=0.10367,0.02128
+Quest LOD Living coral | 3 levels=2 thresholds=0.16836,0.03515
+Quest LOD Living coral | 3 levels=2 thresholds=0.13319,0.02755
+Quest LOD Living coral | 4 levels=2 thresholds=0.07710,0.01572
+Quest LOD Living coral | 2 levels=2 thresholds=0.08942,0.01829
+Quest LOD Scanned Secale | Smithsonian | infill 1 levels=4 thresholds=0.04923,0.02481,0.01573,0.00997
+Quest LOD Living coral | 1 levels=2 thresholds=0.20687,0.04363
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12255,0.06247,0.03980,0.02528
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15231,0.07801,0.04978,0.03167
+Quest LOD Rocks_-8_10 levels=2 thresholds=0.24000,0.06212
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10636,0.05408,0.03442,0.02185
+Quest LOD Living coral | 3 levels=2 thresholds=0.16207,0.03378
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10569,0.05373,0.03420,0.02171
+Quest LOD Living coral | 4 levels=2 thresholds=0.08303,0.01696
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14087,0.07202,0.04593,0.02920
+Quest LOD Living coral | 4 levels=2 thresholds=0.07536,0.01536
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 2 levels=2 thresholds=0.15210,0.03162
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10865,0.05526,0.03517,0.02234
+Quest LOD Living coral | 4 levels=2 thresholds=0.07723,0.01575
+Quest LOD Living coral | 4 levels=2 thresholds=0.10962,0.02254
+Quest LOD Porous reef outcrop levels=3 thresholds=0.53003,0.25944,0.08251
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.09649,0.01977
+Quest LOD Corals on Rocks_2_8 levels=2 thresholds=0.47346,0.10740
+Quest LOD Corals on Rocks_-9_-7 levels=2 thresholds=0.69457,0.16810
+Quest LOD Porous reef outcrop levels=3 thresholds=0.70864,0.35913,0.11692
+Quest LOD Porous reef outcrop levels=3 thresholds=0.52296,0.25563,0.08123
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11746,0.05983,0.03810,0.02420
+Quest LOD Living coral | 3 levels=2 thresholds=0.17893,0.03746
+Quest LOD Living coral | 1 levels=2 thresholds=0.13450,0.02784
+Quest LOD Porous reef outcrop levels=3 thresholds=0.45151,0.21774,0.06859
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.08152,0.01664
+Quest LOD Porous reef outcrop levels=3 thresholds=0.29119,0.13631,0.04215
+Quest LOD Living coral | 2 levels=2 thresholds=0.18482,0.03875
+Quest LOD Living coral | 1 levels=2 thresholds=0.11885,0.02450
+Quest LOD Corals on Rocks_-2_17 levels=2 thresholds=0.39284,0.08712
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09000,0.04564,0.02902,0.01841
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08891,0.04508,0.02866,0.01819
+Quest LOD Living coral | 3 levels=2 thresholds=0.08274,0.01690
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.83435,0.43362,0.14372
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12474,0.06361,0.04053,0.02575
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11126,0.05661,0.03604,0.02289
+Quest LOD Living coral | 1 levels=2 thresholds=0.18653,0.03913
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Corals on Rocks_2_1 levels=2 thresholds=0.32137,0.06989
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13502,0.06897,0.04397,0.02795
+Quest LOD Porous reef outcrop levels=3 thresholds=0.31495,0.14807,0.04591
+Quest LOD Rocks_5_7 levels=2 thresholds=0.24000,0.06372
+Quest LOD Rocks_0_-6 levels=2 thresholds=0.24000,0.05133
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08621,0.04369,0.02777,0.01762
+Quest LOD Living coral | 4 levels=2 thresholds=0.08270,0.01689
+Quest LOD Living coral | 1 levels=2 thresholds=0.16445,0.03430
+Quest LOD Porous reef outcrop levels=3 thresholds=0.48502,0.23538,0.07445
+Quest LOD Living coral | 3 levels=2 thresholds=0.11030,0.02269
+Quest LOD Living coral | 1 levels=2 thresholds=0.19686,0.04141
+Quest LOD Living coral | 3 levels=2 thresholds=0.20630,0.04350
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46017,0.22227,0.07009
+Quest LOD Porous reef outcrop levels=3 thresholds=0.58297,0.28827,0.09230
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09854,0.05004,0.03183,0.02020
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15715,0.08055,0.05142,0.03271
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14892,0.07624,0.04864,0.03094
+Quest LOD Porous reef outcrop levels=3 thresholds=0.63464,0.31698,0.10218
+Quest LOD Living coral | 3 levels=2 thresholds=0.12252,0.02528
+Quest LOD Photogrammetry | weathered reef bed 1 levels=3 thresholds=0.02753,0.01383,0.00475
+Quest LOD Rocks_-2_16 levels=2 thresholds=0.24000,0.03572
+Quest LOD Living coral | 1 levels=2 thresholds=0.10619,0.02182
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15600,0.07995,0.05103,0.03247
+Quest LOD Porous reef outcrop levels=3 thresholds=0.39371,0.18782,0.05876
+Quest LOD Rocks_5_12 levels=2 thresholds=0.24000,0.05545
+Quest LOD Rocks_8_4 levels=2 thresholds=0.24000,0.03276
+Quest LOD Rocks_-7_-5 levels=2 thresholds=0.24000,0.06500
+Quest LOD Living coral | 1 levels=2 thresholds=0.11102,0.02284
+Quest LOD Living coral | 2 levels=2 thresholds=0.15887,0.03309
+Quest LOD Living coral | 1 levels=2 thresholds=0.11780,0.02427
+Quest LOD Corals on Rocks_-3_-8 levels=2 thresholds=0.55203,0.12808
+Quest LOD Living coral | 2 levels=2 thresholds=0.17552,0.03672
+Quest LOD Living coral | 3 levels=2 thresholds=0.11640,0.02398
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11804,0.06013,0.03829,0.02433
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09146,0.04639,0.02950,0.01872
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07985,0.04043,0.02569,0.01629
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.18958,0.03980
+Quest LOD Corals on Rocks_5_12 levels=2 thresholds=0.34308,0.07505
+Quest LOD Corals on Rocks_-9_17 levels=2 thresholds=0.22696,0.04812
+Quest LOD Living coral | 3 levels=2 thresholds=0.16062,0.03347
+Quest LOD Living coral | 1 levels=2 thresholds=0.15250,0.03171
+Quest LOD Porous reef outcrop levels=3 thresholds=0.56390,0.27781,0.08874
+Quest LOD Porous reef outcrop levels=3 thresholds=0.42041,0.20156,0.06326
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13599,0.06947,0.04429,0.02816
+Quest LOD Rocks_-1_14 levels=2 thresholds=0.24000,0.05315
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16734,0.08592,0.05488,0.03493
+Quest LOD Porous reef outcrop levels=3 thresholds=0.29523,0.13830,0.04278
+Quest LOD Porous reef outcrop levels=3 thresholds=0.39335,0.18763,0.05870
+Quest LOD Living coral | 4 levels=2 thresholds=0.07657,0.01561
+Quest LOD Porous reef outcrop levels=3 thresholds=0.24830,0.11532,0.03549
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08502,0.04308,0.02738,0.01737
+Quest LOD Living coral | 1 levels=2 thresholds=0.17065,0.03565
+Quest LOD Living coral | 4 levels=2 thresholds=0.07247,0.01476
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16972,0.08717,0.05569,0.03545
+Quest LOD Living coral | 1 levels=2 thresholds=0.11228,0.02310
+Quest LOD Living coral | 4 levels=2 thresholds=0.06425,0.01306
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08955,0.04541,0.02887,0.01832
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09477,0.04810,0.03059,0.01941
+Quest LOD Living coral | 1 levels=2 thresholds=0.12330,0.02544
+Quest LOD Living coral | 3 levels=2 thresholds=0.08337,0.01703
+Quest LOD Living coral | 3 levels=2 thresholds=0.09945,0.02040
+Quest LOD Rocks_-1_-5 levels=2 thresholds=0.24000,0.06500
+Quest LOD Rocks_3_2 levels=2 thresholds=0.24000,0.04214
+Quest LOD Living coral | 4 levels=2 thresholds=0.12319,0.02542
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15586,0.07987,0.05098,0.03243
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11302,0.05753,0.03663,0.02326
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15501,0.07943,0.05070,0.03225
+Quest LOD Living coral | 1 levels=2 thresholds=0.17859,0.03739
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10800,0.05493,0.03496,0.02220
+Quest LOD Corals on Rocks_-1_-6 levels=2 thresholds=0.31840,0.06918
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12065,0.06148,0.03916,0.02488
+Quest LOD Porous reef outcrop levels=3 thresholds=0.53514,0.26219,0.08344
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34851,0.16487,0.05131
+Quest LOD Living coral | 1 levels=2 thresholds=0.17859,0.03739
+Quest LOD Porous reef outcrop levels=3 thresholds=0.39241,0.18715,0.05854
+Quest LOD Rocks_-2_-8 levels=2 thresholds=0.24000,0.06500
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17133,0.08802,0.05624,0.03580
+Quest LOD Living coral | 2 levels=2 thresholds=0.10802,0.02220
+Quest LOD Rocks_2_8 levels=2 thresholds=0.24000,0.04570
+Quest LOD Corals on Rocks_-1_-5 levels=2 thresholds=0.65806,0.15752
+Quest LOD Living coral | 3 levels=2 thresholds=0.07224,0.01471
+Quest LOD Porous reef outcrop levels=3 thresholds=0.59448,0.29462,0.09447
+Quest LOD Porous reef outcrop levels=3 thresholds=0.63712,0.31837,0.10266
+Quest LOD Porous reef outcrop levels=3 thresholds=0.39597,0.18897,0.05914
+Quest LOD Living coral | 2 levels=2 thresholds=0.09552,0.01957
+Quest LOD Corals on Rocks_-4_8 levels=2 thresholds=0.29084,0.06273
+Quest LOD Living coral | 2 levels=2 thresholds=0.10526,0.02162
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10901,0.05545,0.03529,0.02241
+Quest LOD Porous reef outcrop levels=3 thresholds=0.27852,0.13007,0.04016
+Quest LOD Living coral | 2 levels=2 thresholds=0.17926,0.03753
+Quest LOD Living coral | 3 levels=2 thresholds=0.20451,0.04310
+Quest LOD Living coral | 1 levels=2 thresholds=0.11536,0.02376
+Quest LOD Living coral | 4 levels=2 thresholds=0.10406,0.02137
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16561,0.08501,0.05429,0.03455
+Quest LOD Living coral | 2 levels=2 thresholds=0.14237,0.02952
+Quest LOD Porous reef outcrop levels=3 thresholds=0.76888,0.39436,0.12947
+Quest LOD Corals on Rocks_5_2 levels=2 thresholds=0.60230,0.14181
+Quest LOD Porous reef outcrop levels=3 thresholds=0.60406,0.29992,0.09629
+Quest LOD Rocks_1_17 levels=2 thresholds=0.24000,0.03856
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14864,0.07609,0.04855,0.03088
+Quest LOD Living coral | 1 levels=2 thresholds=0.17876,0.03742
+Quest LOD Living coral | 4 levels=2 thresholds=0.07065,0.01438
+Quest LOD Living coral | 3 levels=2 thresholds=0.16345,0.03408
+Quest LOD Porous reef outcrop levels=3 thresholds=0.60430,0.30005,0.09634
+Quest LOD Corals on Rocks_6_3 levels=2 thresholds=0.60962,0.14384
+Quest LOD Living coral | 3 levels=2 thresholds=0.22019,0.04660
+Quest LOD Living coral | 2 levels=2 thresholds=0.17373,0.03632
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16064,0.08239,0.05260,0.03347
+Quest LOD Living coral | 3 levels=2 thresholds=0.10683,0.02195
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08475,0.04294,0.02729,0.01732
+Quest LOD Rocks_7_9 levels=2 thresholds=0.24000,0.05370
+Quest LOD Living coral | 4 levels=2 thresholds=0.10733,0.02206
+Quest LOD Living coral | 2 levels=2 thresholds=0.13781,0.02854
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41795,0.20029,0.06284
+Quest LOD Porous reef outcrop levels=3 thresholds=0.72052,0.36600,0.11936
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 4 levels=2 thresholds=0.09611,0.01970
+Quest LOD Living coral | 1 levels=2 thresholds=0.13675,0.02832
+Quest LOD Porous reef outcrop levels=3 thresholds=0.65614,0.32910,0.10639
+Quest LOD Porous reef outcrop levels=3 thresholds=0.67691,0.34091,0.11051
+Quest LOD Living coral | 1 levels=2 thresholds=0.10412,0.02138
+Quest LOD Living coral | 4 levels=2 thresholds=0.08392,0.01714
+Quest LOD Porous reef outcrop levels=3 thresholds=0.36272,0.17204,0.05363
+Quest LOD Rocks_-6_-5 levels=2 thresholds=0.24000,0.05714
+Quest LOD Living coral | 4 levels=2 thresholds=0.12018,0.02478
+Quest LOD Living coral | 2 levels=2 thresholds=0.14847,0.03084
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11478,0.05844,0.03721,0.02363
+Quest LOD Porous reef outcrop levels=3 thresholds=0.40559,0.19392,0.06075
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55043,0.27048,0.08624
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 2 levels=2 thresholds=0.14774,0.03068
+Quest LOD Living coral | 3 levels=2 thresholds=0.11095,0.02282
+Quest LOD Living coral | 2 levels=2 thresholds=0.16961,0.03542
+Quest LOD Porous reef outcrop levels=3 thresholds=0.61923,0.30835,0.09920
+Quest LOD Living coral | 3 levels=2 thresholds=0.09630,0.01973
+Quest LOD Porous reef outcrop levels=3 thresholds=0.42588,0.20439,0.06419
+Quest LOD Living coral | 1 levels=2 thresholds=0.10045,0.02061
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13563,0.06928,0.04417,0.02808
+Quest LOD Living coral | 4 levels=2 thresholds=0.08697,0.01778
+Quest LOD Living coral | 2 levels=2 thresholds=0.12076,0.02490
+Quest LOD Rocks_-9_-7 levels=2 thresholds=0.24000,0.06500
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08418,0.04265,0.02711,0.01720
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54982,0.27015,0.08613
+Quest LOD Porous reef outcrop levels=3 thresholds=0.31864,0.14991,0.04650
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.10446,0.02145
+Quest LOD Rocks_8_1 levels=2 thresholds=0.24000,0.06500
+Quest LOD Rocks_-7_-3 levels=2 thresholds=0.24000,0.05555
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08051,0.04077,0.02591,0.01643
+Quest LOD Corals on Rocks_8_2 levels=2 thresholds=0.76454,0.18903
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13170,0.06723,0.04285,0.02724
+Quest LOD Living coral | 1 levels=2 thresholds=0.18845,0.03955
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34316,0.16218,0.05044
+Quest LOD Porous reef outcrop levels=3 thresholds=0.57767,0.28535,0.09130
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09180,0.04657,0.02961,0.01879
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11201,0.05700,0.03629,0.02305
+Quest LOD Living coral | 1 levels=2 thresholds=0.13691,0.02835
+Quest LOD Porous reef outcrop levels=3 thresholds=0.31079,0.14600,0.04525
+Quest LOD Living coral | 3 levels=2 thresholds=0.11914,0.02456
+Quest LOD Living coral | 2 levels=2 thresholds=0.08355,0.01707
+Quest LOD Living coral | 2 levels=2 thresholds=0.13790,0.02856
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08717,0.04419,0.02809,0.01782
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10722,0.05453,0.03470,0.02204
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12713,0.06485,0.04132,0.02626
+Quest LOD Living coral | 1 levels=2 thresholds=0.12371,0.02553
+Quest LOD Rocks_-6_-2 levels=2 thresholds=0.24000,0.04051
+Quest LOD Porous reef outcrop levels=3 thresholds=0.30112,0.14121,0.04371
+Quest LOD Living coral | 4 levels=2 thresholds=0.12295,0.02537
+Quest LOD Living coral | 4 levels=2 thresholds=0.06772,0.01378
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13245,0.06762,0.04310,0.02740
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07933,0.04016,0.02552,0.01619
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17655,0.09078,0.05802,0.03694
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54764,0.26896,0.08573
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.51288,0.25022,0.07941
+Quest LOD Living coral | 3 levels=2 thresholds=0.08126,0.01659
+Quest LOD Living coral | 2 levels=2 thresholds=0.10136,0.02080
+Quest LOD Living coral | 4 levels=2 thresholds=0.08870,0.01814
+Quest LOD Living coral | 2 levels=2 thresholds=0.14441,0.02996
+Quest LOD Porous reef outcrop levels=3 thresholds=0.39032,0.18608,0.05819
+Quest LOD Living coral | 1 levels=2 thresholds=0.17139,0.03581
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46434,0.22446,0.07082
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10209,0.05187,0.03300,0.02095
+Quest LOD Living coral | 4 levels=2 thresholds=0.05434,0.01102
+Quest LOD Porous reef outcrop levels=3 thresholds=0.57872,0.28593,0.09150
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10490,0.05333,0.03393,0.02155
+Quest LOD Porous reef outcrop levels=3 thresholds=0.33256,0.15686,0.04873
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12346,0.06294,0.04010,0.02548
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08575,0.04346,0.02762,0.01753
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10893,0.05541,0.03527,0.02240
+Quest LOD Living coral | 4 levels=2 thresholds=0.12283,0.02534
+Quest LOD Corals on Rocks_5_-7 levels=2 thresholds=0.38657,0.08558
+Quest LOD Living coral | 1 levels=2 thresholds=0.11040,0.02271
+Quest LOD Porous reef outcrop levels=3 thresholds=0.64374,0.32210,0.10395
+Quest LOD Living coral | 4 levels=2 thresholds=0.05297,0.01074
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09471,0.04807,0.03057,0.01940
+Quest LOD Porous reef outcrop levels=3 thresholds=0.58116,0.28727,0.09196
+Quest LOD Living coral | 1 levels=2 thresholds=0.09100,0.01862
+Quest LOD Porous reef outcrop levels=3 thresholds=0.61372,0.30529,0.09814
+Quest LOD Living coral | 3 levels=2 thresholds=0.17835,0.03733
+Quest LOD Living coral | 1 levels=2 thresholds=0.14509,0.03011
+Quest LOD Porous reef outcrop levels=3 thresholds=0.36898,0.17521,0.05466
+Quest LOD Porous reef outcrop levels=3 thresholds=0.57673,0.28484,0.09113
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09076,0.04603,0.02927,0.01857
+Quest LOD Living coral | 4 levels=2 thresholds=0.07360,0.01500
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15794,0.08097,0.05169,0.03289
+Quest LOD Porous reef outcrop levels=3 thresholds=0.30480,0.14303,0.04430
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11948,0.06087,0.03877,0.02463
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 2 levels=2 thresholds=0.14718,0.03056
+Quest LOD Porous reef outcrop levels=3 thresholds=0.67420,0.33936,0.10997
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.06290,0.03176,0.02016,0.01278
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15116,0.07741,0.04939,0.03142
+Quest LOD Porous reef outcrop levels=3 thresholds=0.24809,0.11522,0.03546
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14014,0.07164,0.04568,0.02905
+Quest LOD Living coral | 3 levels=2 thresholds=0.10945,0.02251
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46502,0.22482,0.07094
+Quest LOD Porous reef outcrop levels=3 thresholds=0.24627,0.11434,0.03518
+Quest LOD Rocks_0_-2 levels=2 thresholds=0.24000,0.06328
+Quest LOD Living coral | 4 levels=2 thresholds=0.11250,0.02315
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.06355,0.03209,0.02037,0.01292
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17090,0.08779,0.05609,0.03571
+Quest LOD Corals on Rocks_8_7 levels=2 thresholds=0.25880,0.05534
+Quest LOD Living coral | 3 levels=2 thresholds=0.15435,0.03211
+Quest LOD Porous reef outcrop levels=3 thresholds=0.30353,0.14240,0.04409
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55158,0.27110,0.08646
+Quest LOD Porous reef outcrop levels=3 thresholds=0.48059,0.23303,0.07366
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15263,0.07818,0.04989,0.03174
+Quest LOD Corals on Rocks_-6_7 levels=2 thresholds=0.52309,0.12035
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41247,0.19746,0.06191
+Quest LOD Porous reef outcrop levels=3 thresholds=0.30462,0.14294,0.04427
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09389,0.04765,0.03030,0.01923
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13541,0.06917,0.04410,0.02803
+Quest LOD Porous reef outcrop levels=3 thresholds=0.33067,0.15591,0.04842
+Quest LOD Living coral | 2 levels=2 thresholds=0.11986,0.02471
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09945,0.05051,0.03213,0.02040
+Quest LOD Living coral | 2 levels=2 thresholds=0.10013,0.02054
+Quest LOD Porous reef outcrop levels=3 thresholds=0.60308,0.29937,0.09610
+Quest LOD Porous reef outcrop levels=3 thresholds=0.73874,0.37662,0.12313
+Quest LOD Rocks_5_-7 levels=2 thresholds=0.24000,0.04818
+Quest LOD Living coral | 3 levels=2 thresholds=0.15559,0.03238
+Quest LOD Living coral | 1 levels=2 thresholds=0.09898,0.02030
+Quest LOD Living coral | 4 levels=2 thresholds=0.06411,0.01303
+Quest LOD Living coral | 3 levels=2 thresholds=0.19888,0.04186
+Quest LOD Rocks_-9_-5 levels=2 thresholds=0.24000,0.06500
+Quest LOD Living coral | 2 levels=2 thresholds=0.10245,0.02103
+Quest LOD Living coral | 1 levels=2 thresholds=0.17611,0.03684
+Quest LOD Porous reef outcrop levels=3 thresholds=0.49118,0.23865,0.07554
+Quest LOD Porous reef outcrop levels=3 thresholds=0.47974,0.23258,0.07351
+Quest LOD Porous reef outcrop levels=3 thresholds=0.44388,0.21375,0.06727
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54224,0.26604,0.08474
+Quest LOD Living coral | 4 levels=2 thresholds=0.11683,0.02407
+Quest LOD Rocks_8_3 levels=2 thresholds=0.24000,0.06500
+Quest LOD Living coral | 4 levels=2 thresholds=0.06297,0.01280
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09878,0.05017,0.03191,0.02026
+Quest LOD Living coral | 3 levels=2 thresholds=0.10545,0.02166
+Quest LOD Living coral | 4 levels=2 thresholds=0.09825,0.02014
+Quest LOD Corals on Rocks_-7_-3 levels=2 thresholds=0.49511,0.11301
+Quest LOD Living coral | 3 levels=2 thresholds=0.13113,0.02711
+Quest LOD Porous reef outcrop levels=3 thresholds=0.50489,0.24595,0.07798
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13217,0.06748,0.04301,0.02734
+Quest LOD Living coral | 1 levels=2 thresholds=0.20531,0.04328
+Quest LOD Porous reef outcrop levels=3 thresholds=0.51052,0.24896,0.07899
+Quest LOD Living coral | 4 levels=2 thresholds=0.08956,0.01832
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13652,0.06975,0.04447,0.02827
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14651,0.07497,0.04783,0.03042
+Quest LOD Porous reef outcrop levels=3 thresholds=0.37503,0.17828,0.05566
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10534,0.05355,0.03408,0.02164
+Quest LOD Porous reef outcrop levels=3 thresholds=0.48111,0.23331,0.07376
+Quest LOD Living coral | 2 levels=2 thresholds=0.08301,0.01695
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41231,0.19737,0.06188
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13485,0.06888,0.04391,0.02791
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09037,0.04583,0.02914,0.01849
+Quest LOD Corals on Rocks_-4_-2 levels=2 thresholds=0.42487,0.09507
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.04614,0.00934
+Quest LOD Living coral | 1 levels=2 thresholds=0.19014,0.03993
+Quest LOD Rocks_1_-2 levels=2 thresholds=0.24000,0.04671
+Quest LOD Living coral | 3 levels=2 thresholds=0.04522,0.00915
+Quest LOD Living coral | 4 levels=2 thresholds=0.06793,0.01382
+Quest LOD Living coral | 3 levels=2 thresholds=0.11046,0.02272
+Quest LOD Porous reef outcrop levels=3 thresholds=0.63583,0.31765,0.10241
+Quest LOD Porous reef outcrop levels=3 thresholds=0.32745,0.15430,0.04791
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09324,0.04731,0.03008,0.01909
+Quest LOD Porous reef outcrop levels=3 thresholds=0.36884,0.17514,0.05464
+Quest LOD Corals on Rocks_-7_-5 levels=2 thresholds=0.36425,0.08015
+Quest LOD Porous reef outcrop levels=3 thresholds=0.28935,0.13540,0.04186
+Quest LOD Living coral | 1 levels=2 thresholds=0.14509,0.03011
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13378,0.06832,0.04355,0.02768
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09581,0.04863,0.03093,0.01963
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Corals on Rocks_3_19 levels=2 thresholds=0.70663,0.17164
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17636,0.09068,0.05795,0.03690
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09862,0.05008,0.03186,0.02022
+Quest LOD Living coral | 1 levels=2 thresholds=0.19213,0.04036
+Quest LOD Corals on Rocks_-4_-6 levels=2 thresholds=0.34563,0.07566
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15636,0.08014,0.05115,0.03254
+Quest LOD Living coral | 3 levels=2 thresholds=0.08335,0.01702
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55281,0.27177,0.08668
+Quest LOD Living coral | 1 levels=2 thresholds=0.16759,0.03498
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09437,0.04789,0.03045,0.01933
+Quest LOD Rocks_4_-5 levels=2 thresholds=0.24000,0.04964
+Quest LOD Living coral | 2 levels=2 thresholds=0.17850,0.03737
+Quest LOD Living coral | 1 levels=2 thresholds=0.09560,0.01959
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11050,0.05622,0.03579,0.02273
+Quest LOD Corals on Rocks_-2_1 levels=2 thresholds=0.41209,0.09188
+Quest LOD Living coral | 3 levels=2 thresholds=0.24846,0.05298
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16883,0.08670,0.05538,0.03525
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.30161,0.14146,0.04379
+Quest LOD Scanned Secale | Smithsonian | infill 2 levels=4 thresholds=0.11325,0.05764,0.03670,0.02331
+Quest LOD Living coral | 3 levels=2 thresholds=0.19153,0.04023
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09977,0.05068,0.03224,0.02046
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14242,0.07283,0.04645,0.02954
+Quest LOD Living coral | 3 levels=2 thresholds=0.07923,0.01617
+Quest LOD Living coral | 1 levels=2 thresholds=0.18190,0.03811
+Quest LOD Living coral | 1 levels=2 thresholds=0.09569,0.01961
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00842
+Quest LOD Living coral | 3 levels=2 thresholds=0.14553,0.03020
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46918,0.22701,0.07166
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15742,0.08069,0.05151,0.03277
+Quest LOD Living coral | 2 levels=2 thresholds=0.18096,0.03791
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15745,0.08071,0.05152,0.03278
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12377,0.06311,0.04020,0.02555
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08690,0.04405,0.02800,0.01777
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34540,0.16330,0.05081
+Quest LOD Living coral | 2 levels=2 thresholds=0.08324,0.01700
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09964,0.05061,0.03219,0.02044
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34665,0.16393,0.05101
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14594,0.07467,0.04764,0.03029
+Quest LOD Rocks_-2_1 levels=2 thresholds=0.24000,0.05152
+Quest LOD Living coral | 1 levels=2 thresholds=0.16226,0.03382
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09210,0.04672,0.02971,0.01885
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10894,0.05541,0.03527,0.02240
+Quest LOD Rocks_8_17 levels=2 thresholds=0.24000,0.06500
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16499,0.08468,0.05408,0.03442
+Quest LOD Living coral | 4 levels=2 thresholds=0.08588,0.01755
+Quest LOD Corals on Rocks_-3_3 levels=2 thresholds=0.55600,0.12915
+Quest LOD Living coral | 2 levels=2 thresholds=0.08414,0.01719
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15283,0.07828,0.04996,0.03178
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41217,0.19730,0.06186
+Quest LOD Living coral | 1 levels=2 thresholds=0.16200,0.03377
+Quest LOD Porous reef outcrop levels=3 thresholds=0.56597,0.27895,0.08912
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00773
+Quest LOD Porous reef outcrop levels=3 thresholds=0.39190,0.18689,0.05846
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Corals on Rocks_-8_1 levels=2 thresholds=0.56872,0.13259
+Quest LOD Living coral | 1 levels=2 thresholds=0.20423,0.04304
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41961,0.20114,0.06312
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11038,0.05616,0.03575,0.02270
+Quest LOD Living coral | 4 levels=2 thresholds=0.08119,0.01657
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34320,0.16220,0.05045
+Quest LOD Porous reef outcrop levels=3 thresholds=0.25029,0.11629,0.03580
+Quest LOD Living coral | 2 levels=2 thresholds=0.08573,0.01752
+Quest LOD Living coral | 2 levels=2 thresholds=0.17586,0.03679
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10844,0.05515,0.03511,0.02229
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10998,0.05595,0.03562,0.02262
+Quest LOD Living coral | 3 levels=2 thresholds=0.18757,0.03936
+Quest LOD Living coral | 3 levels=2 thresholds=0.07398,0.01507
+Quest LOD Living coral | 4 levels=2 thresholds=0.08797,0.01799
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15037,0.07699,0.04913,0.03125
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46887,0.22685,0.07161
+Quest LOD Living coral | 1 levels=2 thresholds=0.10268,0.02108
+Quest LOD Living coral | 1 levels=2 thresholds=0.11837,0.02439
+Quest LOD Corals on Rocks_-9_4 levels=2 thresholds=0.37329,0.08234
+Quest LOD Living coral | 3 levels=2 thresholds=0.15507,0.03226
+Quest LOD Porous reef outcrop levels=3 thresholds=0.62134,0.30953,0.09960
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15585,0.07987,0.05098,0.03243
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08645,0.04382,0.02785,0.01767
+Quest LOD Living coral | 1 levels=2 thresholds=0.11468,0.02361
+Quest LOD Living coral | 4 levels=2 thresholds=0.12986,0.02684
+Quest LOD Living coral | 4 levels=2 thresholds=0.10839,0.02228
+Quest LOD Living coral | 1 levels=2 thresholds=0.09921,0.02035
+Quest LOD Living coral | 2 levels=2 thresholds=0.11412,0.02349
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14240,0.07282,0.04644,0.02953
+Quest LOD Porous reef outcrop levels=3 thresholds=0.71196,0.36105,0.11760
+Quest LOD Porous reef outcrop levels=3 thresholds=0.25360,0.11790,0.03631
+Quest LOD Living coral | 1 levels=2 thresholds=0.13144,0.02718
+Quest LOD Porous reef outcrop levels=3 thresholds=0.61074,0.30363,0.09757
+Quest LOD Living coral | 1 levels=2 thresholds=0.12254,0.02528
+Quest LOD Living coral | 4 levels=2 thresholds=0.07945,0.01621
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Rocks_-8_11 levels=2 thresholds=0.24000,0.04636
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13287,0.06784,0.04324,0.02749
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11471,0.05840,0.03719,0.02362
+Quest LOD Living coral | 4 levels=2 thresholds=0.12370,0.02553
+Quest LOD Photogrammetry | weathered reef bed 0 levels=3 thresholds=0.02753,0.01383,0.00475
+Quest LOD Rocks_4_18 levels=2 thresholds=0.24000,0.06500
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10238,0.05202,0.03310,0.02101
+Quest LOD Porous reef outcrop levels=3 thresholds=0.48290,0.23426,0.07407
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07100,0.03590,0.02280,0.01446
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16233,0.08328,0.05318,0.03384
+Quest LOD Living coral | 4 levels=2 thresholds=0.09936,0.02038
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10530,0.05353,0.03406,0.02163
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11783,0.06002,0.03822,0.02428
+Quest LOD Corals on Rocks_-2_9 levels=2 thresholds=0.30217,0.06537
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12992,0.06631,0.04226,0.02686
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Corals on Rocks_3_-3 levels=2 thresholds=0.14446,0.02997
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13457,0.06873,0.04381,0.02785
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08454,0.04284,0.02723,0.01727
+Quest LOD Living coral | 4 levels=2 thresholds=0.09680,0.01984
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13008,0.06639,0.04231,0.02689
+Quest LOD Living coral | 3 levels=2 thresholds=0.09062,0.01854
+Quest LOD Living coral | 4 levels=2 thresholds=0.13030,0.02694
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11844,0.06034,0.03843,0.02441
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13298,0.06790,0.04328,0.02751
+Quest LOD Porous reef outcrop levels=3 thresholds=0.66043,0.33153,0.10723
+Quest LOD Living coral | 2 levels=2 thresholds=0.12234,0.02524
+Quest LOD Corals on Rocks_8_-7 levels=2 thresholds=0.76801,0.19009
+Quest LOD Living coral | 2 levels=2 thresholds=0.15946,0.03322
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00866
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34753,0.16437,0.05115
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34049,0.16083,0.05001
+Quest LOD Living coral | 4 levels=2 thresholds=0.09156,0.01874
+Quest LOD Rocks_-8_2 levels=2 thresholds=0.24000,0.03828
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15865,0.08134,0.05193,0.03304
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41621,0.19939,0.06254
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55963,0.27549,0.08794
+Quest LOD Porous reef outcrop levels=3 thresholds=0.47845,0.23191,0.07329
+Quest LOD Porous reef outcrop levels=3 thresholds=0.50690,0.24702,0.07834
+Quest LOD Porous reef outcrop levels=3 thresholds=0.48999,0.23802,0.07533
+Quest LOD Corals on Rocks_5_18 levels=2 thresholds=0.56801,0.13240
+Quest LOD Rocks_6_8 levels=2 thresholds=0.24000,0.05025
+Quest LOD Living coral | 1 levels=2 thresholds=0.16619,0.03468
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10299,0.05234,0.03330,0.02114
+Quest LOD Corals on Rocks_5_7 levels=2 thresholds=0.62640,0.14853
+Quest LOD Living coral | 2 levels=2 thresholds=0.15324,0.03187
+Quest LOD Living coral | 1 levels=2 thresholds=0.19981,0.04206
+Quest LOD Porous reef outcrop levels=3 thresholds=0.67234,0.33830,0.10960
+Quest LOD Rocks_-6_7 levels=2 thresholds=0.24000,0.06025
+Quest LOD Living coral | 2 levels=2 thresholds=0.15383,0.03200
+Quest LOD Living coral | 3 levels=2 thresholds=0.23146,0.04914
+Quest LOD Living coral | 2 levels=2 thresholds=0.15918,0.03315
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11095,0.05646,0.03594,0.02282
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34860,0.16491,0.05133
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55870,0.27498,0.08777
+Quest LOD Rocks_8_2 levels=2 thresholds=0.24000,0.06500
+Quest LOD Porous reef outcrop levels=3 thresholds=0.70150,0.35500,0.11547
+Quest LOD Porous reef outcrop levels=3 thresholds=0.44024,0.21185,0.06664
+Quest LOD Porous reef outcrop levels=3 thresholds=0.56289,0.27727,0.08855
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14368,0.07349,0.04688,0.02981
+Quest LOD Porous reef outcrop levels=3 thresholds=0.47763,0.23147,0.07314
+Quest LOD Porous reef outcrop levels=3 thresholds=0.35033,0.16578,0.05161
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Rocks_-9_9 levels=2 thresholds=0.24000,0.04610
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14419,0.07376,0.04705,0.02992
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13479,0.06884,0.04389,0.02790
+Quest LOD Porous reef outcrop levels=3 thresholds=0.66094,0.33182,0.10733
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13939,0.07125,0.04543,0.02888
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46933,0.22709,0.07169
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13154,0.06715,0.04280,0.02720
+Quest LOD Living coral | 4 levels=2 thresholds=0.11453,0.02358
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46971,0.22729,0.07175
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13063,0.06667,0.04249,0.02701
+Quest LOD Corals on Rocks_8_17 levels=2 thresholds=0.29631,0.06400
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15155,0.07761,0.04953,0.03150
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.15382,0.03199
+Quest LOD Porous reef outcrop levels=3 thresholds=0.29701,0.13918,0.04306
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08814,0.04469,0.02841,0.01803
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10076,0.05119,0.03256,0.02067
+Quest LOD Porous reef outcrop levels=3 thresholds=0.50828,0.24776,0.07859
+Quest LOD Rocks_-9_-4 levels=2 thresholds=0.24000,0.05380
+Quest LOD Porous reef outcrop levels=3 thresholds=0.27172,0.12674,0.03911
+Quest LOD Corals on Rocks_1_12 levels=2 thresholds=0.22106,0.04680
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Corals on Rocks_-6_12 levels=2 thresholds=0.19676,0.04139
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16323,0.08375,0.05348,0.03404
+Quest LOD Corals on Rocks_3_-5 levels=2 thresholds=0.43590,0.09784
+Quest LOD Living coral | 1 levels=2 thresholds=0.18370,0.03851
+Quest LOD Rocks_8_13 levels=2 thresholds=0.24000,0.06500
+Quest LOD Porous reef outcrop levels=3 thresholds=0.38862,0.18521,0.05791
+Quest LOD Corals on Rocks_-3_5 levels=2 thresholds=0.50321,0.11512
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14669,0.07507,0.04789,0.03046
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10781,0.05483,0.03490,0.02216
+Quest LOD Living coral | 3 levels=2 thresholds=0.15375,0.03198
+Quest LOD Living coral | 1 levels=2 thresholds=0.16633,0.03471
+Quest LOD Living coral | 2 levels=2 thresholds=0.18212,0.03816
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17437,0.08962,0.05727,0.03646
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13047,0.06659,0.04244,0.02697
+Quest LOD Living coral | 2 levels=2 thresholds=0.13499,0.02794
+Quest LOD Living coral | 3 levels=2 thresholds=0.23730,0.05045
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 4 levels=2 thresholds=0.10309,0.02116
+Quest LOD Porous reef outcrop levels=3 thresholds=0.58081,0.28708,0.09189
+Quest LOD Porous reef outcrop levels=3 thresholds=0.24625,0.11433,0.03518
+Quest LOD Porous reef outcrop levels=3 thresholds=0.70908,0.35938,0.11701
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.07368,0.01501
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10991,0.05591,0.03559,0.02260
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12424,0.06335,0.04036,0.02564
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09503,0.04823,0.03067,0.01947
+Quest LOD Living coral | 4 levels=2 thresholds=0.08750,0.01789
+Quest LOD Porous reef outcrop levels=3 thresholds=0.40274,0.19245,0.06027
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11355,0.05780,0.03680,0.02337
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09260,0.04698,0.02987,0.01896
+Quest LOD Porous reef outcrop levels=3 thresholds=0.39131,0.18659,0.05836
+Quest LOD Living coral | 3 levels=2 thresholds=0.09199,0.01883
+Quest LOD Living coral | 1 levels=2 thresholds=0.10015,0.02054
+Quest LOD Corals on Rocks_-7_1 levels=2 thresholds=0.28090,0.06042
+Quest LOD Living coral | 1 levels=2 thresholds=0.14476,0.03004
+Quest LOD Living coral | 4 levels=2 thresholds=0.11113,0.02286
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 4 levels=2 thresholds=0.06620,0.01346
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13784,0.07044,0.04491,0.02855
+Quest LOD Living coral | 4 levels=2 thresholds=0.07642,0.01558
+Quest LOD Porous reef outcrop levels=3 thresholds=0.45342,0.21873,0.06892
+Quest LOD Living coral | 4 levels=2 thresholds=0.05633,0.01143
+Quest LOD Living coral | 1 levels=2 thresholds=0.09199,0.01883
+Quest LOD Living coral | 2 levels=2 thresholds=0.10590,0.02176
+Quest LOD Living coral | 1 levels=2 thresholds=0.16973,0.03545
+Quest LOD Rocks_-2_-2 levels=2 thresholds=0.24000,0.04378
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13712,0.07006,0.04467,0.02840
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09884,0.05020,0.03193,0.02027
+Quest LOD Porous reef outcrop levels=3 thresholds=0.57820,0.28565,0.09140
+Quest LOD Living coral | 4 levels=2 thresholds=0.12724,0.02628
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12096,0.06165,0.03927,0.02495
+Quest LOD Porous reef outcrop levels=3 thresholds=0.70246,0.35556,0.11566
+Quest LOD Corals on Rocks_8_16 levels=2 thresholds=0.57488,0.13427
+Quest LOD Porous reef outcrop levels=3 thresholds=0.73158,0.37244,0.12164
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15663,0.08028,0.05125,0.03260
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13236,0.06758,0.04307,0.02738
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 1 levels=2 thresholds=0.14989,0.03115
+Quest LOD Porous reef outcrop levels=3 thresholds=0.38556,0.18365,0.05740
+Quest LOD Porous reef outcrop levels=3 thresholds=0.62832,0.31344,0.10095
+Quest LOD Living coral | 4 levels=2 thresholds=0.09033,0.01848
+Quest LOD Rocks_-4_-2 levels=2 thresholds=0.24000,0.05937
+Quest LOD Living coral | 2 levels=2 thresholds=0.11332,0.02333
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16008,0.08209,0.05241,0.03335
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08779,0.04450,0.02829,0.01795
+Quest LOD Rocks_0_13 levels=2 thresholds=0.24000,0.05786
+Quest LOD Living coral | 2 levels=2 thresholds=0.12465,0.02573
+Quest LOD Porous reef outcrop levels=3 thresholds=0.47644,0.23084,0.07293
+Quest LOD Porous reef outcrop levels=3 thresholds=0.75297,0.38497,0.12611
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15588,0.07988,0.05099,0.03244
+Quest LOD Rocks_-2_-3 levels=2 thresholds=0.24000,0.06500
+Quest LOD Porous reef outcrop levels=3 thresholds=0.57191,0.28219,0.09023
+Quest LOD Living coral | 4 levels=2 thresholds=0.07639,0.01558
+Quest LOD Porous reef outcrop levels=3 thresholds=0.66855,0.33614,0.10884
+Quest LOD Living coral | 4 levels=2 thresholds=0.09273,0.01899
+Quest LOD Corals on Rocks_-2_-2 levels=2 thresholds=0.49581,0.11319
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 2 levels=2 thresholds=0.17166,0.03587
+Quest LOD Living coral | 2 levels=2 thresholds=0.12259,0.02529
+Quest LOD Porous reef outcrop levels=3 thresholds=0.30386,0.14257,0.04415
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54614,0.26815,0.08546
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.20956,0.04423
+Quest LOD Living coral | 3 levels=2 thresholds=0.25772,0.05509
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11491,0.05851,0.03725,0.02366
+Quest LOD Rocks_2_-2 levels=2 thresholds=0.24000,0.06500
+Quest LOD Living coral | 2 levels=2 thresholds=0.15337,0.03190
+Quest LOD Living coral | 1 levels=2 thresholds=0.19990,0.04208
+Quest LOD Rocks_-4_-3 levels=2 thresholds=0.24000,0.04504
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 3 levels=2 thresholds=0.06311,0.01282
+Quest LOD Living coral | 3 levels=2 thresholds=0.20335,0.04285
+Quest LOD Porous reef outcrop levels=3 thresholds=0.47014,0.22752,0.07183
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13961,0.07136,0.04550,0.02893
+Quest LOD Porous reef outcrop levels=3 thresholds=0.49510,0.24073,0.07623
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13750,0.07026,0.04480,0.02848
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11263,0.05732,0.03650,0.02318
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17519,0.09006,0.05756,0.03664
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11427,0.05817,0.03704,0.02352
+Quest LOD Living coral | 2 levels=2 thresholds=0.18498,0.03879
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 1 levels=2 thresholds=0.20790,0.04386
+Quest LOD Living coral | 2 levels=2 thresholds=0.12133,0.02502
+Quest LOD Living coral | 1 levels=2 thresholds=0.09450,0.01936
+Quest LOD Corals on Rocks_1_-8 levels=2 thresholds=0.38074,0.08416
+Quest LOD Corals on Rocks_-8_11 levels=2 thresholds=0.37114,0.08182
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15951,0.08180,0.05222,0.03323
+Quest LOD Living coral | 3 levels=2 thresholds=0.08598,0.01757
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11173,0.05686,0.03620,0.02299
+Quest LOD Living coral | 4 levels=2 thresholds=0.09553,0.01957
+Quest LOD Porous reef outcrop levels=3 thresholds=0.75593,0.38671,0.12673
+Quest LOD Porous reef outcrop levels=3 thresholds=0.68557,0.34586,0.11225
+Quest LOD Porous reef outcrop levels=3 thresholds=0.35645,0.16887,0.05260
+Quest LOD Porous reef outcrop levels=3 thresholds=0.33789,0.15953,0.04959
+Quest LOD Corals on Rocks_8_3 levels=2 thresholds=0.76380,0.18881
+Quest LOD Living coral | 2 levels=2 thresholds=0.16505,0.03443
+Quest LOD Porous reef outcrop levels=3 thresholds=0.63468,0.31701,0.10219
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13821,0.07063,0.04503,0.02863
+Quest LOD Living coral | 3 levels=2 thresholds=0.11435,0.02354
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11185,0.05692,0.03624,0.02301
+Quest LOD Rocks_8_14 levels=2 thresholds=0.24000,0.05882
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16789,0.08621,0.05507,0.03505
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11045,0.05619,0.03577,0.02272
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14157,0.07239,0.04616,0.02935
+Quest LOD Corals on Rocks_0_-3 levels=2 thresholds=0.60430,0.14236
+Quest LOD Porous reef outcrop levels=3 thresholds=0.75283,0.38489,0.12608
+Quest LOD Living coral | 1 levels=2 thresholds=0.11123,0.02288
+Quest LOD Living coral | 2 levels=2 thresholds=0.09903,0.02031
+Quest LOD Porous reef outcrop levels=3 thresholds=0.44137,0.21244,0.06684
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13382,0.06834,0.04356,0.02769
+Quest LOD Living coral | 2 levels=2 thresholds=0.14200,0.02944
+Quest LOD Porous reef outcrop levels=3 thresholds=0.32617,0.15366,0.04770
+Quest LOD Porous reef outcrop levels=3 thresholds=0.72657,0.36952,0.12060
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12227,0.06233,0.03970,0.02522
+Quest LOD Living coral | 1 levels=2 thresholds=0.09856,0.02021
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07997,0.04049,0.02573,0.01632
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55918,0.27524,0.08786
+Quest LOD Rocks_-3_4 levels=2 thresholds=0.24000,0.05793
+Quest LOD Living coral | 4 levels=2 thresholds=0.06759,0.01375
+Quest LOD Porous reef outcrop levels=3 thresholds=0.44971,0.21680,0.06828
+Quest LOD Rocks_-2_9 levels=2 thresholds=0.17120,0.02283
+Quest LOD Corals on Rocks_7_8 levels=2 thresholds=0.50197,0.11480
+Quest LOD Living coral | 1 levels=2 thresholds=0.13326,0.02757
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.27641,0.12904,0.03984
+Quest LOD Porous reef outcrop levels=3 thresholds=0.26939,0.12560,0.03875
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11542,0.05877,0.03742,0.02377
+Quest LOD Living coral | 3 levels=2 thresholds=0.22082,0.04674
+Quest LOD Rocks_3_-5 levels=2 thresholds=0.24000,0.04197
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15725,0.08060,0.05145,0.03274
+Quest LOD Porous reef outcrop levels=3 thresholds=0.62375,0.31088,0.10007
+Quest LOD Porous reef outcrop levels=3 thresholds=0.77969,0.40077,0.13178
+Quest LOD Living coral | 2 levels=2 thresholds=0.17782,0.03722
+Quest LOD Living coral | 1 levels=2 thresholds=0.12338,0.02546
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Rocks_2_1 levels=2 thresholds=0.24000,0.04845
+Quest LOD Corals on Rocks_-2_16 levels=2 thresholds=0.41637,0.09295
+Quest LOD Corals on Rocks_-1_17 levels=2 thresholds=0.72158,0.17607
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.06597,0.03333,0.02116,0.01342
+Quest LOD Scanned Secale | Smithsonian | infill 10 levels=4 thresholds=0.09543,0.04844,0.03081,0.01955
+Quest LOD Living coral | 1 levels=2 thresholds=0.13995,0.02900
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00894
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16989,0.08726,0.05575,0.03548
+Quest LOD Porous reef outcrop levels=3 thresholds=0.42595,0.20443,0.06420
+Quest LOD Porous reef outcrop levels=3 thresholds=0.45194,0.21796,0.06866
+Quest LOD Living coral | 4 levels=2 thresholds=0.06862,0.01396
+Quest LOD Rocks_-6_11 levels=2 thresholds=0.22300,0.02973
+Quest LOD Porous reef outcrop levels=3 thresholds=0.45383,0.21895,0.06899
+Quest LOD Living coral | 3 levels=2 thresholds=0.10887,0.02238
+Quest LOD Porous reef outcrop levels=3 thresholds=0.59117,0.29279,0.09385
+Quest LOD Porous reef outcrop levels=3 thresholds=0.32784,0.15450,0.04797
+Quest LOD Porous reef outcrop levels=3 thresholds=0.40241,0.19228,0.06022
+Quest LOD Living coral | 1 levels=2 thresholds=0.09748,0.01998
+Quest LOD Living coral | 3 levels=2 thresholds=0.05060,0.01025
+Quest LOD Living coral | 3 levels=2 thresholds=0.08656,0.01769
+Quest LOD Living coral | 4 levels=2 thresholds=0.12008,0.02476
+Quest LOD Porous reef outcrop levels=3 thresholds=0.53628,0.26281,0.08365
+Quest LOD Porous reef outcrop levels=3 thresholds=0.53860,0.26406,0.08407
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15339,0.07858,0.05015,0.03190
+Quest LOD Porous reef outcrop levels=3 thresholds=0.59372,0.29420,0.09433
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 4 levels=2 thresholds=0.06230,0.01266
+Quest LOD Living coral | 4 levels=2 thresholds=0.11221,0.02309
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54763,0.26896,0.08573
+Quest LOD Living coral | 4 levels=2 thresholds=0.07568,0.01543
+Quest LOD Corals on Rocks_2_-1 levels=2 thresholds=0.59049,0.13855
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00831
+Quest LOD Living coral | 4 levels=2 thresholds=0.06415,0.01304
+Quest LOD Rocks_-3_1 levels=2 thresholds=0.24000,0.06500
+Quest LOD Corals on Rocks_-9_9 levels=2 thresholds=0.24788,0.05285
+Quest LOD Living coral | 2 levels=2 thresholds=0.12545,0.02590
+Quest LOD Living coral | 3 levels=2 thresholds=0.19402,0.04078
+Quest LOD Corals on Rocks_-6_-2 levels=2 thresholds=0.26736,0.05730
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12398,0.06322,0.04027,0.02559
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00859
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Rocks_1_16 levels=2 thresholds=0.24000,0.05740
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16257,0.08340,0.05326,0.03389
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 1 levels=2 thresholds=0.18177,0.03808
+Quest LOD Living coral | 3 levels=2 thresholds=0.08292,0.01693
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10884,0.05536,0.03524,0.02238
+Quest LOD Living coral | 1 levels=2 thresholds=0.14217,0.02948
+Quest LOD Living coral | 4 levels=2 thresholds=0.11537,0.02376
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00882
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11132,0.05664,0.03606,0.02290
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12863,0.06563,0.04182,0.02658
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 1 levels=2 thresholds=0.16723,0.03491
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54617,0.26817,0.08546
+Quest LOD Living coral | 2 levels=2 thresholds=0.15240,0.03169
+Quest LOD Corals on Rocks_-5_-2 levels=2 thresholds=0.72343,0.17662
+Quest LOD Living coral | 2 levels=2 thresholds=0.10691,0.02197
+Quest LOD Living coral | 3 levels=2 thresholds=0.08032,0.01639
+Quest LOD Rocks_7_16 levels=2 thresholds=0.24000,0.04232
+Quest LOD Corals on Rocks_-4_10 levels=2 thresholds=0.16951,0.03540
+Quest LOD Living coral | 3 levels=2 thresholds=0.12949,0.02676
+Quest LOD Porous reef outcrop levels=3 thresholds=0.63792,0.31882,0.10282
+Quest LOD Living coral | 2 levels=2 thresholds=0.11036,0.02270
+Quest LOD Living coral | 1 levels=2 thresholds=0.12209,0.02519
+Quest LOD Corals on Rocks_4_-6 levels=2 thresholds=0.33444,0.07299
+Quest LOD Living coral | 3 levels=2 thresholds=0.18468,0.03872
+Quest LOD Living coral | 4 levels=2 thresholds=0.09542,0.01955
+Quest LOD Living coral | 3 levels=2 thresholds=0.08006,0.01634
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09319,0.04728,0.03007,0.01908
+Quest LOD Living coral | 4 levels=2 thresholds=0.12400,0.02559
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11773,0.05997,0.03819,0.02426
+Quest LOD Living coral | 4 levels=2 thresholds=0.07071,0.01440
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12626,0.06440,0.04103,0.02607
+Quest LOD Living coral | 1 levels=2 thresholds=0.17790,0.03724
+Quest LOD Scanned Secale | Smithsonian | infill 8 levels=4 thresholds=0.12191,0.06214,0.03958,0.02515
+Quest LOD Scanned Secale | Smithsonian | infill 5 levels=4 thresholds=0.05859,0.02956,0.01876,0.01189
+Quest LOD Living coral | 2 levels=2 thresholds=0.15944,0.03321
+Quest LOD Living coral | 4 levels=2 thresholds=0.12300,0.02538
+Quest LOD Rocks_-9_17 levels=2 thresholds=0.24000,0.03325
+Quest LOD Living coral | 2 levels=2 thresholds=0.16941,0.03538
+Quest LOD Living coral | 1 levels=2 thresholds=0.12042,0.02483
+Quest LOD Living coral | 2 levels=2 thresholds=0.11541,0.02377
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09427,0.04784,0.03042,0.01931
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07150,0.03615,0.02296,0.01456
+Quest LOD Living coral | 1 levels=2 thresholds=0.13343,0.02761
+Quest LOD Corals on Rocks_-8_12 levels=2 thresholds=0.43604,0.09787
+Quest LOD Living coral | 1 levels=2 thresholds=0.20140,0.04242
+Quest LOD Corals on Rocks_3_2 levels=2 thresholds=0.42339,0.09470
+Quest LOD Living coral | 4 levels=2 thresholds=0.08109,0.01655
+Quest LOD Living coral | 3 levels=2 thresholds=0.21648,0.04577
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07620,0.03856,0.02450,0.01554
+Quest LOD Rocks_8_16 levels=2 thresholds=0.24000,0.04652
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46175,0.22310,0.07036
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15588,0.07988,0.05099,0.03244
+Quest LOD Rocks_6_-7 levels=2 thresholds=0.24000,0.06500
+Quest LOD Scanned Secale | Smithsonian | infill 3 levels=4 thresholds=0.07699,0.03897,0.02476,0.01570
+Quest LOD Rocks_3_-3 levels=2 thresholds=0.24000,0.04389
+Quest LOD Living coral | 3 levels=2 thresholds=0.08587,0.01755
+Quest LOD Porous reef outcrop levels=3 thresholds=0.57026,0.28129,0.08992
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.09054,0.04592,0.02920,0.01853
+Quest LOD Porous reef outcrop levels=3 thresholds=0.71148,0.36077,0.11750
+Quest LOD Porous reef outcrop levels=3 thresholds=0.48347,0.23456,0.07417
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12210,0.06224,0.03965,0.02519
+Quest LOD Living coral | 2 levels=2 thresholds=0.08541,0.01745
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08978,0.04553,0.02895,0.01837
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07987,0.04044,0.02570,0.01630
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16972,0.08717,0.05569,0.03545
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16267,0.08346,0.05329,0.03391
+Quest LOD Corals on Rocks_-6_11 levels=2 thresholds=0.26261,0.05621
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17004,0.08734,0.05580,0.03552
+Quest LOD Living coral | 3 levels=2 thresholds=0.11985,0.02471
+Quest LOD Corals on Rocks_4_-5 levels=2 thresholds=0.21685,0.04586
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34367,0.16243,0.05052
+Quest LOD Porous reef outcrop levels=3 thresholds=0.52187,0.25504,0.08103
+Quest LOD Porous reef outcrop levels=3 thresholds=0.50821,0.24773,0.07857
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 1 levels=2 thresholds=0.16572,0.03458
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10956,0.05574,0.03548,0.02253
+Quest LOD Porous reef outcrop levels=3 thresholds=0.40481,0.19352,0.06062
+Quest LOD Porous reef outcrop levels=3 thresholds=0.29666,0.13900,0.04301
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15989,0.08199,0.05235,0.03331
+Quest LOD Rocks_-9_4 levels=2 thresholds=0.24000,0.03950
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.14776,0.07563,0.04825,0.03069
+Quest LOD Porous reef outcrop levels=3 thresholds=0.40284,0.19250,0.06029
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16041,0.08226,0.05252,0.03342
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17079,0.08774,0.05605,0.03568
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17303,0.08892,0.05682,0.03617
+Quest LOD Living coral | 2 levels=2 thresholds=0.13145,0.02718
+Quest LOD Porous reef outcrop levels=3 thresholds=0.40170,0.19192,0.06010
+Quest LOD Porous reef outcrop levels=3 thresholds=0.53741,0.26342,0.08386
+Quest LOD Living coral | 3 levels=2 thresholds=0.09287,0.01902
+Quest LOD Rocks_-5_3 levels=2 thresholds=0.24000,0.06500
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07373,0.03729,0.02369,0.01502
+Quest LOD Living coral | 2 levels=2 thresholds=0.11918,0.02457
+Quest LOD Living coral | 4 levels=2 thresholds=0.10662,0.02191
+Quest LOD Rocks_-1_-6 levels=2 thresholds=0.24000,0.03441
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17288,0.08884,0.05677,0.03614
+Quest LOD Rocks_3_19 levels=2 thresholds=0.24000,0.06500
+Quest LOD Porous reef outcrop levels=3 thresholds=0.34081,0.16099,0.05006
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46380,0.22418,0.07072
+Quest LOD Rocks_-1_13 levels=2 thresholds=0.16727,0.02230
+Quest LOD Living coral | 2 levels=2 thresholds=0.09111,0.01865
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46523,0.22493,0.07097
+Quest LOD Living coral | 4 levels=2 thresholds=0.09941,0.02039
+Quest LOD Porous reef outcrop levels=3 thresholds=0.57436,0.28354,0.09069
+Quest LOD Porous reef outcrop levels=3 thresholds=0.37066,0.17606,0.05493
+Quest LOD Porous reef outcrop levels=3 thresholds=0.47213,0.22857,0.07218
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13547,0.06920,0.04412,0.02804
+Quest LOD Porous reef outcrop levels=3 thresholds=0.65940,0.33094,0.10703
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00894
+Quest LOD Porous reef outcrop levels=3 thresholds=0.26225,0.12212,0.03764
+Quest LOD Porous reef outcrop levels=3 thresholds=0.45342,0.21874,0.06892
+Quest LOD Living coral | 2 levels=2 thresholds=0.14403,0.02988
+Quest LOD Corals on Rocks_-9_12 levels=2 thresholds=0.28541,0.06147
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07743,0.03919,0.02490,0.01579
+Quest LOD Porous reef outcrop levels=3 thresholds=0.60261,0.29911,0.09601
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12029,0.06130,0.03904,0.02480
+Quest LOD Porous reef outcrop levels=3 thresholds=0.33804,0.15961,0.04961
+Quest LOD Porous reef outcrop levels=3 thresholds=0.72385,0.36794,0.12004
+Quest LOD Living coral | 1 levels=2 thresholds=0.13002,0.02688
+Quest LOD Living coral | 1 levels=2 thresholds=0.19372,0.04072
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07903,0.04001,0.02542,0.01613
+Quest LOD Living coral | 3 levels=2 thresholds=0.29448,0.06358
+Quest LOD Living coral | 1 levels=2 thresholds=0.12560,0.02593
+Quest LOD Living coral | 2 levels=2 thresholds=0.18248,0.03824
+Quest LOD Corals on Rocks_8_14 levels=2 thresholds=0.15820,0.03294
+Quest LOD Porous reef outcrop levels=3 thresholds=0.25274,0.11748,0.03617
+Quest LOD Living coral | 4 levels=2 thresholds=0.12111,0.02498
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46368,0.22412,0.07070
+Quest LOD Living coral | 3 levels=2 thresholds=0.08478,0.01732
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15376,0.07877,0.05028,0.03198
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15294,0.07834,0.05000,0.03180
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13900,0.07104,0.04530,0.02880
+Quest LOD Living coral | 2 levels=2 thresholds=0.11367,0.02340
+Quest LOD Porous reef outcrop levels=3 thresholds=0.73944,0.37703,0.12328
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.51473,0.25121,0.07975
+Quest LOD Living coral | 1 levels=2 thresholds=0.19032,0.03996
+Quest LOD Porous reef outcrop levels=3 thresholds=0.65254,0.32706,0.10568
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08069,0.04086,0.02596,0.01647
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.08964,0.04546,0.02890,0.01834
+Quest LOD Living coral | 2 levels=2 thresholds=0.10088,0.02070
+Quest LOD Living coral | 3 levels=2 thresholds=0.10172,0.02087
+Quest LOD Rocks_3_9 levels=2 thresholds=0.24000,0.06500
+Quest LOD Porous reef outcrop levels=3 thresholds=0.55399,0.27241,0.08690
+Quest LOD Porous reef outcrop levels=3 thresholds=0.67277,0.33854,0.10968
+Quest LOD Living coral | 4 levels=2 thresholds=0.11052,0.02273
+Quest LOD Living coral | 3 levels=2 thresholds=0.08257,0.01686
+Quest LOD Living coral | 4 levels=2 thresholds=0.08586,0.01755
+Quest LOD Living coral | 4 levels=2 thresholds=0.10866,0.02234
+Quest LOD Porous reef outcrop levels=3 thresholds=0.30072,0.14101,0.04365
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00899
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.07867,0.03982,0.02530,0.01605
+Quest LOD Living coral | 1 levels=2 thresholds=0.15042,0.03126
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.16412,0.08422,0.05378,0.03423
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41222,0.19733,0.06187
+Quest LOD Living coral | 3 levels=2 thresholds=0.20266,0.04269
+Quest LOD Living coral | 2 levels=2 thresholds=0.17330,0.03623
+Quest LOD Porous reef outcrop levels=3 thresholds=0.41459,0.19855,0.06227
+Quest LOD Rocks_-1_16 levels=2 thresholds=0.24000,0.03349
+Quest LOD Living coral | 3 levels=2 thresholds=0.19205,0.04035
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54060,0.26514,0.08444
+Quest LOD Porous reef outcrop levels=3 thresholds=0.69687,0.35234,0.11453
+Quest LOD Living coral | 4 levels=2 thresholds=0.07852,0.01602
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12732,0.06495,0.04139,0.02630
+Quest LOD Porous reef outcrop levels=3 thresholds=0.70000,0.35414,0.11516
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.29896,0.14014,0.04337
+Quest LOD Living coral | 4 levels=2 thresholds=0.05869,0.01191
+Quest LOD Porous reef outcrop levels=3 thresholds=0.46877,0.22680,0.07159
+Quest LOD Porous reef outcrop levels=3 thresholds=0.30473,0.14300,0.04429
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.12095,0.06164,0.03926,0.02494
+Quest LOD Porous reef outcrop levels=3 thresholds=0.36606,0.17373,0.05418
+Quest LOD Porous reef outcrop levels=3 thresholds=0.67006,0.33700,0.10914
+Quest LOD Living coral | 4 levels=2 thresholds=0.09375,0.01920
+Quest LOD Living coral | 2 levels=2 thresholds=0.11928,0.02459
+Quest LOD Living coral | 2 levels=2 thresholds=0.08449,0.01726
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.17202,0.08839,0.05647,0.03595
+Quest LOD Living coral | 3 levels=2 thresholds=0.20704,0.04367
+Quest LOD Living coral | 1 levels=2 thresholds=0.20616,0.04347
+Quest LOD Porous reef outcrop levels=3 thresholds=0.58755,0.29079,0.09316
+Quest LOD Porous reef outcrop levels=3 thresholds=0.51548,0.25161,0.07988
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00859
+Quest LOD Living coral | 4 levels=2 thresholds=0.12208,0.02519
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15962,0.08185,0.05226,0.03325
+Quest LOD Living coral | 1 levels=2 thresholds=0.18726,0.03929
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10659,0.05420,0.03449,0.02190
+Quest LOD Corals on Rocks_8_13 levels=2 thresholds=0.63221,0.15017
+Quest LOD Living coral | 1 levels=2 thresholds=0.19811,0.04169
+Quest LOD Corals on Rocks_-8_2 levels=2 thresholds=0.27050,0.05802
+Quest LOD Living coral | 4 levels=2 thresholds=0.08719,0.01783
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13338,0.06811,0.04342,0.02760
+Quest LOD Living coral | 4 levels=2 thresholds=0.11399,0.02347
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10458,0.05316,0.03383,0.02148
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.05888,0.02972,0.01886,0.01195
+Quest LOD Living coral | 2 levels=2 thresholds=0.18086,0.03788
+Quest LOD Living coral | 2 levels=2 thresholds=0.10705,0.02200
+Quest LOD Living coral | 3 levels=2 thresholds=0.06036,0.01226
+Quest LOD Living coral | 3 levels=2 thresholds=0.04963,0.01005
+Quest LOD Living coral | 3 levels=2 thresholds=0.06268,0.01274
+Quest LOD Porous reef outcrop levels=3 thresholds=0.28484,0.13318,0.04115
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11607,0.05911,0.03764,0.02391
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15843,0.08122,0.05185,0.03299
+Quest LOD Living coral | 3 levels=2 thresholds=0.11166,0.02297
+Quest LOD Corals on Rocks_2_-2 levels=2 thresholds=0.38506,0.08521
+Quest LOD Living coral | 1 levels=2 thresholds=0.14943,0.03104
+Quest LOD Rocks_-6_8 levels=2 thresholds=0.24000,0.06355
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.53990,0.26477,0.08431
+Quest LOD Rocks_4_19 levels=2 thresholds=0.24000,0.06295
+Quest LOD Living coral | 2 levels=2 thresholds=0.16700,0.03485
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13609,0.06952,0.04432,0.02818
+Quest LOD Corals on Rocks_7_-6 levels=2 thresholds=0.36490,0.08030
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.11682,0.05950,0.03789,0.02407
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.15409,0.07894,0.05038,0.03205
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Porous reef outcrop levels=3 thresholds=0.53025,0.25955,0.08255
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13998,0.07155,0.04563,0.02901
+Quest LOD Rocks_-4_10 levels=2 thresholds=0.16058,0.02141
+Quest LOD Living coral | 2 levels=2 thresholds=0.11479,0.02364
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.10280,0.05224,0.03324,0.02110
+Quest LOD Living coral | 3 levels=2 thresholds=0.27402,0.05883
+Quest LOD Porous reef outcrop levels=3 thresholds=0.38344,0.18257,0.05705
+Quest LOD Corals on Rocks_-3_4 levels=2 thresholds=0.45391,0.10240
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13840,0.07073,0.04510,0.02867
+Quest LOD Living coral | 4 levels=2 thresholds=0.10991,0.02260
+Quest LOD Living coral | 2 levels=2 thresholds=0.08944,0.01830
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 1 levels=2 thresholds=0.19419,0.04082
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.13492,0.06891,0.04393,0.02793
+Quest LOD Porous reef outcrop levels=3 thresholds=0.31516,0.14818,0.04594
+Quest LOD Corals on Rocks_0_-6 levels=2 thresholds=0.34791,0.07621
+Quest LOD Scanned Secale | Smithsonian levels=4 thresholds=0.06113,0.03086,0.01959,0.01241
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54028,0.26498,0.08438
+Quest LOD Living coral | 4 levels=2 thresholds=0.09015,0.01845
+Quest LOD Living coral | 4 levels=2 thresholds=0.06164,0.01252
+Quest LOD Porous reef outcrop levels=3 thresholds=0.69893,0.35352,0.11494
+Quest LOD Corals on Rocks_0_13 levels=2 thresholds=0.34460,0.07542
+Quest LOD Porous reef outcrop levels=3 thresholds=0.32930,0.15523,0.04820
+Quest LOD Rocks_-2_17 levels=2 thresholds=0.24000,0.06492
+Quest LOD Porous reef outcrop levels=3 thresholds=0.24796,0.11516,0.03544
+Quest LOD Living coral | 4 levels=2 thresholds=0.09766,0.02002
+Quest LOD Porous reef outcrop levels=3 thresholds=0.54538,0.26773,0.08532
+Quest LOD Living coral | 2 levels=2 thresholds=0.16685,0.03482
+Quest LOD Living coral | 3 levels=2 thresholds=0.10456,0.02147
+Quest LOD Grounded gap limestone levels=1 thresholds=0.00910
+Quest LOD Living coral | 1 levels=2 thresholds=0.11980,0.02470

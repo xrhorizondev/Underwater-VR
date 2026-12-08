@@ -1,0 +1,8 @@
+PASS Schooling and featured animals 60s
+PASS Dolphins 600s at 30/60/72Hz
+PASS Manta and stingrays 360s
+PASS All jellyfish 600s
+PASS Squid 600s
+PASS Actual moray rest and escape
+PASS Octopus crawling at 30/72Hz
+PASS Companion turns and restart

@@ -15,7 +15,7 @@ public sealed class ReefHeadClearance:MonoBehaviour {
   Prepare(transform.position,Vector3.zero);
   Debug.Log("REEF_HEAD_CLEARANCE animals="+animals.Length+" colliders="+surfaceCount+" proximityFade=false");
  }
- void Prepare(Vector3 point,Vector3 delta){
+ void Prepare(Vector3 point,Vector3 delta){using var metric=ReefWorkMetrics.Measure(ReefWorkMetrics.Work.Head);
   bool changed=false;foreach(var animal in animals)if(animal&&animal.enabled)changed|=animal.Prepare(point,delta);
   if(changed)Physics.SyncTransforms();
  }
@@ -28,10 +28,10 @@ public sealed class ReefHeadClearance:MonoBehaviour {
  public float Distance(Vector3 point){Initialize();Prepare(point,Vector3.zero);float nearest=float.PositiveInfinity;foreach(var animal in animals)if(animal&&animal.enabled&&animal.CouldContact(point,Vector3.zero,.3f))foreach(var shape in animal.surfaces)if(shape&&shape.enabled)nearest=Mathf.Min(nearest,Vector3.Distance(point,shape.ClosestPoint(point)));return nearest;}
  // Shared allocation-free segment/bounds test for broad-phase rejection only.
  public static bool SegmentEntry(Bounds box,Vector3 start,Vector3 delta,out float entry){
-  entry=0;float exit=1;
+  entry=0;float exit=1;var minimum=box.min;var maximum=box.max;
   for(int axis=0;axis<3;axis++){
-   if(Mathf.Abs(delta[axis])<.0000001f){if(start[axis]<box.min[axis]||start[axis]>box.max[axis])return false;continue;}
-   float a=(box.min[axis]-start[axis])/delta[axis],b=(box.max[axis]-start[axis])/delta[axis];if(a>b){float swap=a;a=b;b=swap;}entry=Mathf.Max(entry,a);exit=Mathf.Min(exit,b);if(entry>exit)return false;
+   if(Mathf.Abs(delta[axis])<.0000001f){if(start[axis]<minimum[axis]||start[axis]>maximum[axis])return false;continue;}
+   float a=(minimum[axis]-start[axis])/delta[axis],b=(maximum[axis]-start[axis])/delta[axis];if(a>b){float swap=a;a=b;b=swap;}entry=Mathf.Max(entry,a);exit=Mathf.Min(exit,b);if(entry>exit)return false;
   }
   return exit>=0&&entry<=1;
  }

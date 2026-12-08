@@ -1,0 +1,3 @@
+Duplicate seabed objects removed=1
+Source opaque reef duplicate non-degenerate faces before=14816 after=0 collidersPreserved=4703
+Quest opaque reef duplicate non-degenerate faces=0

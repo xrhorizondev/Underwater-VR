@@ -4,9 +4,9 @@ public class SeaLife:MonoBehaviour {
  public string kind; public bool danger,consequence=true,grabbable,observationOnly,stationary;
  public bool proximityEnabled=true,cautionEnabled=true; public AudioClip cautionVoice,reactionVoice;
  bool wasGlowing,hasEncounter;ReefDangerZone dangerZone;public bool IsHeld=>hand;
- ReefSphereBody body;FishAgent swimmer;Vector3 origin,scale,heldContact;Quaternion heldRotation; float reacted=-100,heldUntil,heldAt;Transform hand;Renderer[] renderers;Material[] materials;Color[] colors;
+ ReefSphereBody body;FishAgent swimmer;Vector3 origin,scale,heldContact;Quaternion heldRotation,heldStartRotation; float reacted=-100,heldUntil,heldAt;Transform hand;Renderer[] renderers;Material[] materials;Color[] colors;
  void Start(){hasEncounter=kind.ToLowerInvariant().Contains("jelly")||GetComponent<ReefEncounter>()||GetComponent<ReefCruiser>()||GetComponent<ReefFishFollower>();dangerZone=GetComponent<ReefDangerZone>();body=GetComponent<ReefSphereBody>();swimmer=GetComponent<FishAgent>();origin=transform.position;scale=transform.localScale;renderers=GetComponentsInChildren<Renderer>();materials=new Material[renderers.Length];colors=new Color[renderers.Length];for(int i=0;i<renderers.Length;i++){materials[i]=(danger&&!dangerZone)?renderers[i].material:renderers[i].sharedMaterial;colors[i]=materials[i]&&materials[i].HasProperty("_Color")?materials[i].color:Color.white;}}
- void Update(){if(Application.platform==RuntimePlatform.Android&&!hand&&Diver.Instance&&(transform.position-Diver.Instance.transform.position).sqrMagnitude>48*48)return;if(hand){StepHeld(Mathf.Min(Time.deltaTime,.05f),Time.time);return;}if(swimmer&&!danger)return;
+ void Update(){if(!hand&&!ReefSimulationRange.Active(transform))return;if(hand){StepHeld(Mathf.Min(Time.deltaTime,.05f),Time.time);return;}if(swimmer&&!danger)return;
  if(!hasEncounter&&!swimmer&&!stationary&&kind!="Coral"&&kind!="Fire coral"&&kind!="Ray tail"){
  var target=origin+new Vector3(Mathf.Sin(Time.time*.16f+origin.z)*1.4f,Mathf.Sin(Time.time*.5f+origin.x)*.2f,Mathf.Cos(Time.time*.16f+origin.z)*.7f);
  if(kind=="Lumen"&&Diver.Instance&&Diver.Instance.Zone>=3)target=Diver.Instance.transform.position+Diver.Instance.Head.forward*2+Vector3.up;
@@ -34,11 +34,17 @@ public class SeaLife:MonoBehaviour {
   if(scale.sqrMagnitude<.00001f)scale=transform.localScale;if(!body)body=GetComponent<ReefSphereBody>();
   var touch=GetComponent<FishTouchBody>();var contact=touch?touch.PalmSupport(h.up):h.position;
   heldContact=transform.InverseTransformPoint(contact);heldRotation=Quaternion.Inverse(h.rotation)*transform.rotation;
+  heldStartRotation=heldRotation;
   HasGrabSnap=FishGrabSnaps.Select(this,h,out var snap);HeldSnapName=HasGrabSnap?snap.name:null;HeldThickness=0;
   if(HasGrabSnap){
    heldContact=snap.position;
-   // The snap's inward normal faces the palm; fish length follows the fingers.
-   heldRotation=Quaternion.Inverse(Quaternion.LookRotation(Vector3.forward,-snap.normal));
+   // Seat the selected body surface against the palm.
+   var surface=FishGripSurface.For(this);var normal=surface!=null?surface.NormalAt(snap.position,snap.normal):snap.normal;
+   var lengthAxis=Vector3.ProjectOnPlane(Vector3.forward,normal).normalized;
+   heldRotation=Quaternion.Inverse(Quaternion.LookRotation(lengthAxis,-normal));
+   // Hold the central body across the palm so fingers wrap its girth,
+   // rather than curling lengthwise through the head and belly.
+   var glove=h.GetComponentInParent<ScubaGlove>();if(glove)heldRotation=Quaternion.AngleAxis(glove.LeftHand?-90:90,Vector3.up)*heldRotation;
    HeldThickness=transform.TransformVector(snap.normal*snap.thickness).magnitude;
   }
   hand=h;heldAt=Time.time;heldUntil=heldAt+2;
@@ -47,8 +53,11 @@ public class SeaLife:MonoBehaviour {
   if(!hand)return;if(now>=heldUntil||!hand.gameObject.activeInHierarchy){Release();return;}
   // Follow the selected mesh snap and its authored orientation. Actors without
   // a small-fish profile retain their original relative catch orientation.
-  var pose=hand.rotation*heldRotation*Quaternion.Euler(0,0,Mathf.Sin((now-heldAt)*12)*1.2f);
-  var rotation=Quaternion.Slerp(transform.rotation,pose,1-Mathf.Exp(-dt*24));
+  // Blend the catch in hand space, then follow the grip exactly. Persistent
+  // rotation lag or root wobble tilts the flesh back through stationary fingers.
+  // The existing fin/tail animation still supplies the held animal's motion.
+  float catchBlend=Mathf.SmoothStep(0,1,Mathf.Clamp01((now-heldAt)/.18f));
+  var rotation=hand.rotation*Quaternion.Slerp(heldStartRotation,heldRotation,catchBlend);
   var offset=transform.InverseTransformVector(transform.TransformPoint(heldContact)-transform.position);
   // The grip anchor is already on the visible glove surface. Adding clearance
   // here lifts the fish off the palm; damping this target adds a moving gap.

@@ -1,0 +1,53 @@
+Underwater VR whole-project audit - 2026-12-05
+Unity: 6000.4.5f1. Tested in an isolated copy of the current source project.
+Scope: enabled Underwater_Realistic scene; project script compilation; all 42 project shader assets; interaction, navigation, animal simulation, hazards, audio, LOD geometry; actual desktop Editor Play mode. No gameplay fixes were applied in this audit.
+
+RESULT
+22 editor suites completed: 18 passed, 4 failed. The four failures represent two independent behaviour failures plus an outdated touch test; two suites share the same wreck-route failure. The aggregate runner exits 0 because it deliberately catches failures and writes every result; this is not an all-tests-passed exit code.
+The existing actual-Play animal clearance suite exited 1. A separate 32.05-second live measurement run exited 0 and recorded the envelope mismatch numerically. It measured the issue; it did not repair or declare clearance passed.
+
+CONFIRMED ISSUES, IN PRIORITY ORDER
+1. Wreck swim-through route is obstructed.
+   The existing body-sized route check fails in both FishGrabPoseValidation and DiverRevision through their shared ReefDayFour regression. Independent sampling at 11 local heights from 2.5 to 5.0 found no complete 25-point route. Best result: 21/25 clear. At the highest tested route, samples 5-8 intersect Living coral | 4 on ReefSolid layer 8. Lower routes also hit reef rock and seabed. This confirms the specified straight swim route is blocked; it does not prove all alternative paths around the wreck are blocked.
+   Evidence: WreckRoute.txt. Source: Assets/Ocean/Editor/ReefDayFour.cs, ValidatePodAndStern.
+
+2. Moray animated geometry extends outside its safety envelope.
+   Actual Play mode: Moray in wreck stern opening / Supplied moray skin escapes ReefAnimalClearance. Independent sampling across 32.05 seconds measured maximum excess 3.452149 actor-local units. This is a local-space measurement, NOT 3.45 world metres. All other 19 sampled skinned parts had zero recorded envelope excess. The safety envelope therefore does not cover this moray's live geometry; this can invalidate seabed clearance checks. Actual visible seabed penetration was not established by this measurement alone.
+   Evidence: LiveEnvelopes.txt and existing AnimalSeabedPlayCheck failure. Source: Assets/Ocean/ReefAnimalClearance.cs.
+
+3. Companion comfort spacing fails during direction changes/resuming swimming.
+   Independent reproduction of the project's CompanionFlowValidation movement sequence: after swimming, stopping, looking right and resuming rightward swimming, minimum viewer distance is 0.2686402m at 30Hz and 0.2600012m at 72Hz, against the validator's 1.0m minimum. Looking right while stationary also reaches about 0.91m. This is a steering/comfort-distance failure in the controller test; the synthetic probe does not reproduce all head-contact components on the production Lumen actor, so actual eye intersection is not claimed.
+   Evidence: CompanionFollowup.txt. Source: Assets/Ocean/ReefFishFollower.cs.
+
+4. Duplicate geometry remains in scenery and generated LODs.
+   Source scene contains two enabled East stitched sand objects with identical transform, mesh and material. Confirmed in the source scene serialization, not just the audit heuristic.
+   Source geometry inventory counts 14,820 duplicate non-degenerate faces across unique meshes, including many Rocks_* batches. After Quest conversion/cleanup, 329 remain, predominantly regenerated rock distance meshes (CoastRockScan distance levels include 171 and 34). These are a potential source of wasted geometry and visual shimmer; no claim that every duplicate causes visible z-fighting.
+   The earlier exact rock/coral instance check did not detect duplicate triangle faces within individual meshes or include this sand patch.
+   Quest's 16 additional apparent overlapping instances are shadow-only proxy meshes; those are intentional and are not counted as visible duplicates here.
+   Evidence: GeometryInventory.txt. Source: Assets/Ocean/Editor/ReefClarityAudit.cs and FishDistanceMesh.cs.
+
+TEST / TOOLING DEFECTS
+- ReefFollowupValidation's fish touch test clones a fish at (900,2,0), outside its saved seabed support. ReefAnimalClearance then rejects movement, producing 0m travel. Independent supported-scene test moves 0.08216739m, within the test's 0.04-0.13m allowance. This failure is a bad fixture, not evidence that normal fish touch is broken. The ray simulations before that assertion completed with no four-second stalls.
+- Fish holding-pose checks themselves log passes for both hands. The suite later fails at the unrelated shared wreck-route regression. These should be reported as separate checks to avoid misleading failures.
+- Unity Editor Search indexing throws ArgumentOutOfRangeException during both Play mode starts. Stack traces originate in UnityEditor.Search.SearchDatabase; no corresponding gameplay exception was found. Treat as an editor/indexing problem rather than a deployed-player defect.
+
+WHAT PASSED
+- Scene integrity: one active camera and listener; no missing scripts, broken materials/skins or non-finite transforms.
+- All 42 project shader assets: no import/compiler errors under the current editor target. This does not validate every Android shader variant.
+- Walls, swept fish movement, diver wall sliding, room-scale head collision, blocked teleport and seabed contact.
+- Hand contact, grab latch, hand holding pose (its direct assertions), eight habitat destinations and glove geometry.
+- Tracked spawn alignment: all 24 height/yaw combinations. Swimming/tracked head clamp at Y=6.5; above-water teleport rejected.
+- 227 schooling fish across 14 schools for 60 simulated seconds: zero reef penetrations, zero backwards motion; minimum travel 4.13m.
+- Dolphin 600-second route tests at 30, 60 and 72Hz; stroke/travel synchronization; dolphin and moray body-clearance simulation suite.
+- Turtle tracked-head clearance and octopus travel/crawl validation.
+- Habitat placement/shark animation; warning/hazard suite; creature captions, bubble/sound startup.
+- Coral LOD four-sample coverage blending and dolphin contact response.
+- Eight recorded audio assets, non-silent/unclipped samples, loaded Meta spatializer and bounded environment voices.
+- LOD inventory reported no renderer with multiple owning LOD groups. Duplicate geometry findings above still apply.
+
+LIMITS
+No Quest device was detected by adb. OpenXR reported XR_ERROR_FORM_FACTOR_UNAVAILABLE in desktop Play mode. No APK, Android target build, controller hardware input, stereo headset view, physical audio localization, Quest memory usage or head-turn FPS was tested. The isolated project's active build target is StandaloneWindows64. These results are not a release-ready verdict.
+
+Evidence: Results.txt, Integrity.txt, WreckRoute.txt, CompanionFollowup.txt, TouchFollowup.txt, WaterAndSpawn.txt, Shaders.txt, LiveEnvelopes.txt, GeometryInventory.txt. Reproduction harnesses are under Tools (outside Assets, so they are not compiled into the project).
+
+FOLLOW-UP: Issues 3 (companion comfort) and 4 (duplicate reef/seabed geometry) repaired on 2026-12-05. See ../CompanionSceneryFix/Review.txt and validation outputs. Issues 1 and 2 remain outside this repair scope.

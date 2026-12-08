@@ -1,0 +1,1 @@
+PASS 255 marine LOD render sets, 90 live checks; 19402 advancing swim phases; original meshes stable; shader phases and blend-shape poses match across levels; reversible approach/retreat camera sweep rendered. Desktop Play mode, not physical stereo verification.

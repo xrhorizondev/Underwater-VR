@@ -1,0 +1,402 @@
+Source quality=Ultra mipLimit=0 AA=4 anisotropic=ForceEnable
+OVERLAP Distant seabed extension/East stitched sand (1) vs Distant seabed extension/East stitched sand
+TEXTURE Assets/UnderwaterArt/Textures/FishScan_albedo.png mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=2048/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/Textures/FishScan_normal.png mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=2048/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/Scans/Secale_scan.png mip=True filter=Trilinear aniso=8 bias=0.25 stream=False Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/LivingCoral_normal.png mip=True filter=Trilinear aniso=8 bias=0.25 stream=False Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_diff_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_nor_gl_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_ao_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/BrainCoral_albedo.png mip=True filter=Trilinear aniso=8 bias=0.25 stream=False Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/BrainCoral_normal.png mip=True filter=Trilinear aniso=8 bias=0.25 stream=False Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/LivingCoral_albedo.png mip=True filter=Trilinear aniso=8 bias=0.25 stream=False Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_diff_2k.jpg mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=1024/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_nor_gl_2k.jpg mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=1024/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_ao_2k.jpg mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=1024/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_diff_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_nor_gl_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_arm_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/SuppliedReview/Anchor/Albedo.png mip=True filter=Trilinear aniso=4 bias=0 stream=False Android=2048/AutomaticCompressed
+TEXTURE Assets/UnderwaterArt/HabitatExpansion/Ship/Albedo.png mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=1024/ASTC_6x6
+DUPLICATE_FACES Rocks_-6_8 count=96
+DUPLICATE_FACES Rocks_-2_-3 count=25
+DUPLICATE_FACES Rocks_-7_-3 distance count=14
+DUPLICATE_FACES 2372d80bfe1d17d48b40ed9e6a55094a_Anchored count=272
+DUPLICATE_FACES 16a072a0797e4ee4fb00beb52e4958f3_Anchored count=4
+DUPLICATE_FACES Rocks_-2_-8 count=39
+DUPLICATE_FACES Rocks_-4_-2 count=89
+DUPLICATE_FACES 54e9d27a56dbd9f4d8e9a38fbdcc2b49_Anchored count=272
+DUPLICATE_FACES Rocks_-8_11 count=32
+DUPLICATE_FACES Rocks_1_-8 distance count=11
+DUPLICATE_FACES Rocks_-8_10 distance count=5
+DUPLICATE_FACES Rocks_6_3 count=96
+DUPLICATE_FACES c7c60b8baa0dfb9499ae00e84e72edf6_Anchored count=6
+DUPLICATE_FACES Rocks_2_1 count=44
+DUPLICATE_FACES Rocks_-6_-2 distance count=14
+DUPLICATE_FACES Rocks_-5_3 distance count=9
+DUPLICATE_FACES Rocks_5_-6 count=44
+DUPLICATE_FACES Rocks_3_19 distance count=7
+DUPLICATE_FACES 8c11973882bff024ab3bc3445f0bab1c_Anchored count=136
+DUPLICATE_FACES Rocks_5_11 count=45
+DUPLICATE_FACES Rocks_3_10 distance count=16
+DUPLICATE_FACES Rocks_8_1 count=20
+DUPLICATE_FACES f72712f1a2d828d4488019ac06c189d0_Anchored count=204
+DUPLICATE_FACES Rocks_-7_3 count=20
+DUPLICATE_FACES Rocks_6_2 count=83
+DUPLICATE_FACES Rocks_-9_-4 distance count=15
+DUPLICATE_FACES Rocks_-6_11 count=19
+DUPLICATE_FACES 90c4c80c946502346b72570da30e2416_Anchored count=84
+DUPLICATE_FACES 012379c446c7bcf47841b85dad8536c6_Anchored count=204
+DUPLICATE_FACES Rocks_-7_-5 distance count=11
+DUPLICATE_FACES Rocks_0_13 count=32
+DUPLICATE_FACES 0f6adb134b9de3a4ab84be472926c5ec_Anchored count=4
+DUPLICATE_FACES Rocks_2_-1 count=20
+DUPLICATE_FACES Rocks_-9_17 count=19
+DUPLICATE_FACES Rocks_8_17 distance count=14
+DUPLICATE_FACES Rocks_2_2 distance count=21
+DUPLICATE_FACES 0ad1c8574ae2ce049808172e1ef312e1_Anchored count=56
+DUPLICATE_FACES Rocks_-2_-2 distance count=14
+DUPLICATE_FACES dbcf8f05f07a6c34a845ede415eb372b_Anchored count=272
+DUPLICATE_FACES 836f5617efe22b84ea6b7d0b76227675_Anchored count=112
+DUPLICATE_FACES Rocks_-9_4 distance count=20
+DUPLICATE_FACES Rocks_-7_-3 count=64
+DUPLICATE_FACES 71bdd356ae30f514bba188a1ece0dacc_Anchored count=204
+DUPLICATE_FACES Rocks_2_8 distance count=11
+DUPLICATE_FACES Rocks_5_12 count=96
+DUPLICATE_FACES 5e29c6d730491ac49914775e71912c63_Anchored count=272
+DUPLICATE_FACES df15730d77773974680c3fb6e029e9b7_Anchored count=272
+DUPLICATE_FACES Rocks_-8_12 distance count=17
+DUPLICATE_FACES Rocks_-8_17 count=96
+DUPLICATE_FACES 03e37f6fbdc6955429fb24db01d50dc1_Anchored count=4
+DUPLICATE_FACES Rocks_-4_-3 distance count=5
+DUPLICATE_FACES Rocks_3_9 count=83
+DUPLICATE_FACES Rocks_0_-2 count=96
+DUPLICATE_FACES 7ee52074bdd6d8a40a386571c0db53a2_Anchored count=84
+DUPLICATE_FACES Rocks_-2_1 distance count=7
+DUPLICATE_FACES Rocks_1_12 distance count=3
+DUPLICATE_FACES Rocks_3_2 distance count=6
+DUPLICATE_FACES ef77a803a132e434688ac24d6c6977ca_Anchored count=2
+DUPLICATE_FACES Rocks_3_-5 count=32
+DUPLICATE_FACES 8cd565c6a80f3e547a95f1f0e2581cee_Anchored count=3
+DUPLICATE_FACES Rocks_-3_1 count=45
+DUPLICATE_FACES 48ad72675f96598479518581493578dc_Anchored count=4
+DUPLICATE_FACES 6378c26653d2c5d4ea4ab526ba9396ba_Anchored count=56
+DUPLICATE_FACES Rocks_-6_11 distance count=5
+DUPLICATE_FACES Rocks_-3_4 distance count=9
+DUPLICATE_FACES Rocks_-8_-5 count=96
+DUPLICATE_FACES Rocks_-6_6 count=32
+DUPLICATE_FACES Rocks_4_-6 distance count=8
+DUPLICATE_FACES Rocks_6_8 distance count=16
+DUPLICATE_FACES 69247e218fa74f14db909d7bddc7a047_Anchored count=56
+DUPLICATE_FACES Rocks_6_8 count=77
+DUPLICATE_FACES Rocks_-1_-5 count=45
+DUPLICATE_FACES Rocks_5_2 count=39
+DUPLICATE_FACES Rocks_-5_7 count=76
+DUPLICATE_FACES Rocks_7_16 count=76
+DUPLICATE_FACES Rocks_-2_-3 distance count=3
+DUPLICATE_FACES Rocks_2_-2 distance count=8
+DUPLICATE_FACES Rocks_-8_1 distance count=9
+DUPLICATE_FACES Rocks_-8_2 count=32
+DUPLICATE_FACES ab74b486901a178438b61f8cccb979c8_Anchored count=4
+DUPLICATE_FACES Rocks_-7_3 distance count=6
+DUPLICATE_FACES Rocks_8_13 distance count=7
+DUPLICATE_FACES Rocks_-7_11 count=19
+DUPLICATE_FACES Rocks_2_2 count=96
+DUPLICATE_FACES Rocks_8_14 count=20
+DUPLICATE_FACES Rocks_3_-3 count=32
+DUPLICATE_FACES Rocks_8_-7 count=71
+DUPLICATE_FACES Rocks_-9_4 count=84
+DUPLICATE_FACES 7d8efb9df5f63d34ca3916d25ce68eff_Anchored count=4
+DUPLICATE_FACES 0db1a56792b34d44284e42703f1367bd_Anchored count=84
+DUPLICATE_FACES Rocks_8_-7 distance count=18
+DUPLICATE_FACES 90e7c6f1a870a3548a23273693c06f87_Anchored count=4
+DUPLICATE_FACES ANCHOR(Clone) count=2
+DUPLICATE_FACES cee42bc1c917e444c8a6e685822d44ad_Anchored count=84
+DUPLICATE_FACES Rocks_1_-8 count=39
+DUPLICATE_FACES f8ba4d4cd435a09428bccb12b7e7ee5f_Anchored count=136
+DUPLICATE_FACES Rocks_8_2 distance count=8
+DUPLICATE_FACES 0c676c0f6259ba545a7ff85ff06a1d58_Anchored count=8
+DUPLICATE_FACES 1fba36e4ee70288498f6c64c0f1f096e_Anchored count=6
+DUPLICATE_FACES 79807df25555cc3459dd7a5c142be0ee_Anchored count=8
+DUPLICATE_FACES 1b169998a42c7e7468ff13a950d88ec5_Anchored count=2
+DUPLICATE_FACES Rocks_8_17 count=64
+DUPLICATE_FACES 44df4214e20fc164ea2573b758f481f5_Anchored count=4
+DUPLICATE_FACES Rocks_-4_8 count=32
+DUPLICATE_FACES Rocks_5_18 count=32
+DUPLICATE_FACES Rocks_4_-5 distance count=6
+DUPLICATE_FACES Rocks_1_17 distance count=9
+DUPLICATE_FACES Rocks_-8_10 count=19
+DUPLICATE_FACES 0b75686f724cfb547a15d981c0304f01_Anchored count=4
+DUPLICATE_FACES Rocks_-3_5 distance count=8
+DUPLICATE_FACES Rocks_4_18 distance count=21
+DUPLICATE_FACES Rocks_-6_8 distance count=21
+DUPLICATE_FACES 2e142dee43c8b0343af8ad2a52ba689c_Anchored count=8
+DUPLICATE_FACES Rocks_-9_9 count=77
+DUPLICATE_FACES Rocks_8_14 distance count=6
+DUPLICATE_FACES 38ecb3a0f624f1a42a6d65e4f349cabb_Anchored count=6
+DUPLICATE_FACES 221831d11b6b6a443a75c8d93ee4e075_Anchored count=204
+DUPLICATE_FACES 9923797bfee41b3458acbf298bc79443_Anchored count=8
+DUPLICATE_FACES Rocks_-3_2 distance count=8
+DUPLICATE_FACES e6d26d19629a40348b1853130eeea145_Anchored count=112
+DUPLICATE_FACES a4c27f1eacd129847bdd0ccdb5627232_Anchored count=2
+DUPLICATE_FACES 7bd7430e3e2f3c84d97fe00297d716ef_Anchored count=8
+DUPLICATE_FACES 3918c1512d5dd3e428d302e9948ec1fb_Anchored count=4
+DUPLICATE_FACES Rocks_-4_10 count=20
+DUPLICATE_FACES Rocks_2_-2 count=44
+DUPLICATE_FACES Rocks_4_-6 count=44
+DUPLICATE_FACES Rocks_-4_-2 distance count=17
+DUPLICATE_FACES bb55472500017fa468944c55d83f7e43_Anchored count=2
+DUPLICATE_FACES 38f5a182a6b335f428990f097b3c7771_Anchored count=4
+DUPLICATE_FACES 2575d778875305d4883d711fb01fdc02_Anchored count=4
+DUPLICATE_FACES 95cc14cdfb3b1a748b84ff2a57bc2a5b_Anchored count=2
+DUPLICATE_FACES Rocks_4_19 distance count=21
+DUPLICATE_FACES c82ae1224e7de534287350cbc73412ff_Anchored count=136
+DUPLICATE_FACES e2f5b178e1320944199dcf3d8c0def4e_Anchored count=136
+DUPLICATE_FACES Rocks_-2_9 count=7
+DUPLICATE_FACES 0a0d430d430fcb348a8ee4f8651e6dd7_Anchored count=112
+DUPLICATE_FACES Rocks_7_-6 distance count=8
+DUPLICATE_FACES Rocks_-5_-2 count=71
+DUPLICATE_FACES e65b69129d6644a41a69db28603b73d8_Anchored count=3
+DUPLICATE_FACES Rocks_1_-2 distance count=14
+DUPLICATE_FACES Rocks_5_18 distance count=7
+DUPLICATE_FACES Rocks_-1_17 count=84
+DUPLICATE_FACES Rocks_5_2 distance count=11
+DUPLICATE_FACES Rocks_-5_3 count=45
+DUPLICATE_FACES Rocks_-2_-8 distance count=11
+DUPLICATE_FACES Rocks_-1_13 distance count=1
+DUPLICATE_FACES Rocks_-2_9 distance count=4
+DUPLICATE_FACES 03da07cbe047bdb48ba15e561a8a1bcf_Anchored count=84
+DUPLICATE_FACES Rocks_-1_17 distance count=20
+DUPLICATE_FACES f0f1aced77066ed4b9654547ee6f644e_Anchored count=6
+DUPLICATE_FACES Rocks_-1_13 count=12
+DUPLICATE_FACES Rocks_8_-6 count=25
+DUPLICATE_FACES Rocks_-9_-7 count=32
+DUPLICATE_FACES Rocks_0_-6 count=83
+DUPLICATE_FACES Rocks_-8_12 count=89
+DUPLICATE_FACES Rocks_-6_12 count=25
+DUPLICATE_FACES Rocks_-1_16 distance count=21
+DUPLICATE_FACES Rocks_6_2 distance count=19
+DUPLICATE_FACES 52fb24b97e5177b428a0e6685547ca1f_Anchored count=56
+DUPLICATE_FACES Rocks_-9_5 count=83
+DUPLICATE_FACES Rocks_5_-7 distance count=14
+DUPLICATE_FACES Rocks_-4_-6 distance count=6
+DUPLICATE_FACES Rocks_-3_3 distance count=11
+DUPLICATE_FACES Rocks_-6_-2 count=64
+DUPLICATE_FACES 3a00fe1f5ae68f140925af5a76e082e3_Anchored count=4
+DUPLICATE_FACES Rocks_4_19 count=96
+DUPLICATE_FACES f6159ece397b42c4aa62841dc16f1b05_Anchored count=272
+DUPLICATE_FACES Rocks_-7_-5 count=39
+DUPLICATE_FACES Rocks_8_3 count=39
+DUPLICATE_FACES Rocks_-8_2 distance count=7
+DUPLICATE_FACES Rocks_5_7 distance count=7
+DUPLICATE_FACES Rocks_-3_4 count=45
+DUPLICATE_FACES Rocks_1_-2 count=64
+DUPLICATE_FACES Rocks_2_10 distance count=3
+DUPLICATE_FACES 8a70c8cba2f5cec43bfc5d26909d4dea_Anchored count=112
+DUPLICATE_FACES Rocks_5_-7 count=64
+DUPLICATE_FACES 4cebb2d6eadf54347a77e66b7d1409ba_Anchored count=204
+DUPLICATE_FACES Rocks_-6_7 count=96
+DUPLICATE_FACES 4b493c3785fd6e64b94bd632557bb9ba_Anchored count=6
+DUPLICATE_FACES Rocks_4_-5 count=20
+DUPLICATE_FACES Rocks_-9_-5 count=84
+DUPLICATE_FACES 377ab97cc7fbafa42a3f01eec111542d_Anchored count=136
+DUPLICATE_FACES Rocks_6_-7 distance count=7
+DUPLICATE_FACES Rocks_5_11 distance count=9
+DUPLICATE_FACES a31584e26766b4243ae0e7ddeb89e5ff_Anchored count=4
+DUPLICATE_FACES Rocks_-9_-7 distance count=7
+DUPLICATE_FACES Rocks_-4_-3 count=19
+DUPLICATE_FACES Rocks_-1_-5 distance count=9
+DUPLICATE_FACES Rocks_6_-7 count=32
+DUPLICATE_FACES Rocks_0_13 distance count=7
+DUPLICATE_FACES 3fb470c06f2694d499e1a94a55c2c8d4_Anchored count=112
+DUPLICATE_FACES Rocks_-9_5 distance count=19
+DUPLICATE_FACES Rocks_-6_12 distance count=3
+DUPLICATE_FACES Rocks_7_8 count=64
+DUPLICATE_FACES Rocks_-2_17 count=64
+DUPLICATE_FACES Rocks_-5_7 distance count=15
+DUPLICATE_FACES Rocks_0_-2 distance count=21
+DUPLICATE_FACES Rocks_3_19 count=32
+DUPLICATE_FACES Rocks_0_-3 count=25
+DUPLICATE_FACES Rocks_7_-6 count=44
+DUPLICATE_FACES 3e13d968b75eafb47a450e06f76fa474_Anchored count=84
+DUPLICATE_FACES 43f447de88b401447a8581e2eb9abbbd_Anchored count=136
+DUPLICATE_FACES Rocks_-6_6 distance count=7
+DUPLICATE_FACES ANCHOR(Clone) count=2
+DUPLICATE_FACES a30ac98587b71aa4cbbc41072463d308_Anchored count=204
+DUPLICATE_FACES Rocks_-8_11 distance count=7
+DUPLICATE_FACES Rocks_8_2 count=44
+DUPLICATE_FACES fb7a49325f84f01478529e7c32bb2050_Anchored count=2
+DUPLICATE_FACES Rocks_-2_16 distance count=3
+DUPLICATE_FACES Rocks_-9_-5 distance count=20
+DUPLICATE_FACES Rocks_5_-6 distance count=8
+DUPLICATE_FACES Rocks_6_3 distance count=21
+DUPLICATE_FACES Rocks_-3_5 count=44
+DUPLICATE_FACES Rocks_-9_12 count=32
+DUPLICATE_FACES Rocks_1_16 distance count=11
+DUPLICATE_FACES Rocks_2_1 distance count=8
+DUPLICATE_FACES Rocks_-3_1 distance count=9
+DUPLICATE_FACES Rocks_-3_-8 distance count=5
+DUPLICATE_FACES Rocks_-5_-2 distance count=18
+DUPLICATE_FACES 8666aa642b7dd9441908b4fefc745712_Anchored count=4
+DUPLICATE_FACES 4444d49ad0b992945a3fbb1478ad1b05_Anchored count=272
+DUPLICATE_FACES af6ff7a3eff9c21459396e238a86f904_Anchored count=204
+DUPLICATE_FACES Rocks_0_-3 distance count=3
+DUPLICATE_FACES Rocks_8_13 count=32
+DUPLICATE_FACES 94701e44276beac479837c7c3a416c48_Anchored count=6
+DUPLICATE_FACES 05549f86cbf8c084199fd4e724170bbf_Anchored count=2
+DUPLICATE_FACES Rocks_-3_3 count=39
+DUPLICATE_FACES 1ecd30b612cea844d9ec847753c9a286_Anchored count=84
+DUPLICATE_FACES ec4082ef0f1f3864d9cb6304d55186bd_Anchored count=84
+DUPLICATE_FACES Rocks_7_8 distance count=14
+DUPLICATE_FACES Rocks_-6_-5 distance count=9
+DUPLICATE_FACES 802c3e70def860b4ab15144643ef9e18_Anchored count=204
+DUPLICATE_FACES Rocks_8_4 distance count=9
+DUPLICATE_FACES 1d42473744b72e94c95981cfa5ccfe75_Anchored count=56
+DUPLICATE_FACES 594bed6a8ebd72d43a058dec4eaa5e78_Anchored count=272
+DUPLICATE_FACES Rocks_1_17 count=45
+DUPLICATE_FACES Rocks_-5_6 distance count=7
+DUPLICATE_FACES 4fea068e6e1304046b830b0ae3cf7b4d_Anchored count=272
+DUPLICATE_FACES Rocks_3_-5 distance count=7
+DUPLICATE_FACES Rocks_-6_-5 count=45
+DUPLICATE_FACES Rocks_3_-3 distance count=7
+DUPLICATE_FACES ff71177bc6f812d438f4b1a38d9ef37d_Anchored count=3
+DUPLICATE_FACES Rocks_8_16 distance count=7
+DUPLICATE_FACES Rocks_8_-6 distance count=3
+DUPLICATE_FACES 6f99a4128053d944d92aaa78ff1c094c_Anchored count=112
+DUPLICATE_FACES Rocks_1_16 count=39
+DUPLICATE_FACES Rocks_4_18 count=96
+DUPLICATE_FACES 285a9f5692ea0c74c90b0bc62867cde0_Anchored count=3
+DUPLICATE_FACES Rocks_8_7 count=44
+DUPLICATE_FACES Rocks_-9_12 distance count=7
+DUPLICATE_FACES Rocks_-8_-5 distance count=21
+DUPLICATE_FACES Rocks_5_12 distance count=21
+DUPLICATE_FACES 45ca1bd6cadc69f4786ecc0a6d808cc0_Anchored count=56
+DUPLICATE_FACES Rocks_3_10 count=77
+DUPLICATE_FACES Rocks_3_2 count=20
+DUPLICATE_FACES Rocks_-9_9 distance count=16
+DUPLICATE_FACES 3c843dd8bd45fbb498b64a0711d216b2_Anchored count=2
+DUPLICATE_FACES Rocks_8_3 distance count=11
+DUPLICATE_FACES Rocks_-2_1 count=32
+DUPLICATE_FACES Rocks_1_12 count=25
+DUPLICATE_FACES eb4b7c6b7521b274ca569a277ec0d57f_Anchored count=3
+DUPLICATE_FACES Rocks_5_7 count=32
+DUPLICATE_FACES 7c5abfab8a0091d4d868efe884e84cd6_Anchored count=8
+DUPLICATE_FACES Rocks_7_9 distance count=6
+DUPLICATE_FACES ebdfd3a09afbc18438259e79c3cf485d_Anchored count=3
+DUPLICATE_FACES e8e143d393687194580d877cce1a248e_Anchored count=8
+DUPLICATE_FACES 81cbc625ef07e1a42b54a9b8fbefd960_Anchored count=8
+DUPLICATE_FACES e985cee4e2264eb46abc7151c1090fe0_Anchored count=112
+DUPLICATE_FACES Rocks_-3_-8 count=19
+DUPLICATE_FACES Rocks_-9_-4 count=76
+DUPLICATE_FACES dfafe3914d6f7b9478b383da9cf5aa45_Anchored count=4
+DUPLICATE_FACES 8eede265d61b1984a95760b1936d1835_Anchored count=204
+DUPLICATE_FACES Rocks_8_4 count=45
+DUPLICATE_FACES 5be474962777cfc4886d39f4da85b68f_Anchored count=204
+DUPLICATE_FACES Rocks_-7_1 distance count=3
+DUPLICATE_FACES Rocks_-7_11 distance count=5
+DUPLICATE_FACES 7438e6ef702a1fd4ea03239a6978578b_Anchored count=3
+DUPLICATE_FACES Rocks_-1_-6 count=39
+DUPLICATE_FACES Rocks_7_16 distance count=15
+DUPLICATE_FACES 68adfbca0122eca4fb57a42f53482d4d_Anchored count=112
+DUPLICATE_FACES Rocks_-1_-6 distance count=11
+DUPLICATE_FACES Rocks_-1_14 count=32
+DUPLICATE_FACES Rocks_0_-6 distance count=19
+DUPLICATE_FACES Rocks_-6_7 distance count=21
+DUPLICATE_FACES 528f1b038ea9c2d4299216710012d01e_Anchored count=3
+DUPLICATE_FACES Rocks_-4_8 distance count=7
+DUPLICATE_FACES e8d0e3012dc3f0d428111a4c8e9cb941_Anchored count=272
+DUPLICATE_FACES Rocks_-1_16 count=96
+DUPLICATE_FACES ac2ffbc0ed4569e46972d42cf486e490_Anchored count=84
+DUPLICATE_FACES 07ba4216bd5cc3543a5f506e20886e4f_Anchored count=8
+DUPLICATE_FACES Rocks_-1_14 distance count=7
+DUPLICATE_FACES 658cb0e26496cb7419306ed468fba5ac_Anchored count=136
+DUPLICATE_FACES Rocks_-9_17 distance count=5
+DUPLICATE_FACES 9ecf676017613e94db04e2250e4192a1_Anchored count=84
+DUPLICATE_FACES 0292e4bb77eebff4fbb12ef58a85eedd_Anchored count=112
+DUPLICATE_FACES Rocks_-2_16 count=25
+DUPLICATE_FACES ae432b5c0b0a54448946f43e80880046_Anchored count=112
+DUPLICATE_FACES Rocks_8_16 count=32
+DUPLICATE_FACES Rocks_2_10 count=25
+DUPLICATE_FACES bd9a24e972f9b5541b6d2b1e65bde946_Anchored count=4
+DUPLICATE_FACES 65dfb8d46ac3c4a48ad78bcf52efe8b8_Anchored count=56
+DUPLICATE_FACES Rocks_2_8 count=39
+DUPLICATE_FACES Rocks_-8_1 count=45
+DUPLICATE_FACES 18e1b84f42ff73048bdfcb6249178291_Anchored count=6
+DUPLICATE_FACES Rocks_8_7 distance count=8
+DUPLICATE_FACES Rocks_3_9 distance count=19
+DUPLICATE_FACES ea6de8706ef602d43820d0b513e2e0a8_Anchored count=4
+DUPLICATE_FACES Rocks_-4_10 distance count=6
+DUPLICATE_FACES ab52daa181d6ba041ba05410a0286238_Anchored count=3
+DUPLICATE_FACES Rocks_-4_-6 count=20
+DUPLICATE_FACES Rocks_-2_17 distance count=14
+DUPLICATE_FACES 2cb286f560fa8064993bf156934ad02d_Anchored count=8
+DUPLICATE_FACES Rocks_-8_17 distance count=21
+DUPLICATE_FACES Rocks_-5_6 count=32
+DUPLICATE_FACES Rocks_2_-1 distance count=6
+DUPLICATE_FACES Rocks_-7_1 count=25
+DUPLICATE_FACES 66dee28f787035c4693544697e7f290a_Anchored count=4
+DUPLICATE_FACES 3fae5c815ea56de43b1629cccde408a4_Anchored count=56
+DUPLICATE_FACES Rocks_-3_2 count=44
+DUPLICATE_FACES e273e12a847e56545bd57c3338b5e7f2_Anchored count=136
+DUPLICATE_FACES Rocks_8_1 distance count=6
+DUPLICATE_FACES f6fb804f983135747b63d5f33b3550ca_Anchored count=6
+DUPLICATE_FACES c8d9db1ba185ae249a7e4ba60e2c3021_Anchored count=6
+DUPLICATE_FACES Rocks_-2_-2 count=64
+DUPLICATE_FACES Rocks_7_9 count=20
+DUPLICATE_FACES f3bea052c72e80b438f16ccdbbc83ec0_Anchored count=2
+Source SUMMARY renderers=3171 LODs=760 multipleOwners=0 overlappingInstances=1 duplicateFaces=14820
+Quest quality=Ultra mipLimit=0 AA=4 anisotropic=ForceEnable
+OVERLAP Distant seabed extension/East stitched sand (1) vs Distant seabed extension/East stitched sand
+OVERLAP Coral accents on rock islands/Corals on Rocks_0_-3/Coral_45/Quest shadow silhouette vs Coral accents on rock islands/Corals on Rocks_0_-3/Coral_45
+OVERLAP Coral accents on rock islands/Corals on Rocks_5_7/Coral_66 vs Coral accents on rock islands/Corals on Rocks_5_7/Coral_66/Quest shadow silhouette
+OVERLAP Coral accents on rock islands/Corals on Rocks_-8_12/Coral_12 vs Coral accents on rock islands/Corals on Rocks_-8_12/Coral_12/Quest shadow silhouette
+OVERLAP Coral accents on rock islands/Corals on Rocks_-3_-8/Coral_30/Quest shadow silhouette vs Coral accents on rock islands/Corals on Rocks_-3_-8/Coral_30
+OVERLAP Coral accents on rock islands/Corals on Rocks_5_7/CoralLow_66 vs Coral accents on rock islands/Corals on Rocks_5_7/CoralLow_66/Quest shadow silhouette
+OVERLAP Coral accents on rock islands/Corals on Rocks_-2_-2/Coral_35/Quest shadow silhouette vs Coral accents on rock islands/Corals on Rocks_-2_-2/Coral_35
+OVERLAP Coral accents on rock islands/Corals on Rocks_-8_12/CoralLow_12 vs Coral accents on rock islands/Corals on Rocks_-8_12/CoralLow_12/Quest shadow silhouette
+OVERLAP Coral accents on rock islands/Corals on Rocks_1_-2/Coral_48/Quest shadow silhouette vs Coral accents on rock islands/Corals on Rocks_1_-2/Coral_48
+OVERLAP Coral accents on rock islands/Corals on Rocks_0_-3/CoralLow_45/Quest shadow silhouette vs Coral accents on rock islands/Corals on Rocks_0_-3/CoralLow_45
+OVERLAP Coral accents on rock islands/Corals on Rocks_3_19/Coral_60/Quest shadow silhouette vs Coral accents on rock islands/Corals on Rocks_3_19/Coral_60
+OVERLAP Coral accents on rock islands/Corals on Rocks_8_2/CoralLow_76/Quest shadow silhouette vs Coral accents on rock islands/Corals on Rocks_8_2/CoralLow_76
+OVERLAP Coral accents on rock islands/Corals on Rocks_-2_-2/CoralLow_35 vs Coral accents on rock islands/Corals on Rocks_-2_-2/CoralLow_35/Quest shadow silhouette
+OVERLAP Coral accents on rock islands/Corals on Rocks_2_8/Coral_54/Quest shadow silhouette vs Coral accents on rock islands/Corals on Rocks_2_8/Coral_54
+OVERLAP Coral accents on rock islands/Corals on Rocks_-2_1/Coral_36 vs Coral accents on rock islands/Corals on Rocks_-2_1/Coral_36/Quest shadow silhouette
+OVERLAP Coral accents on rock islands/Corals on Rocks_-3_-8/CoralLow_30 vs Coral accents on rock islands/Corals on Rocks_-3_-8/CoralLow_30/Quest shadow silhouette
+OVERLAP Coral accents on rock islands/Corals on Rocks_3_19/CoralLow_60/Quest shadow silhouette vs Coral accents on rock islands/Corals on Rocks_3_19/CoralLow_60
+TEXTURE Assets/UnderwaterArt/Textures/FishScan_albedo.png mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=2048/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/Textures/FishScan_normal.png mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=2048/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_diff_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_nor_gl_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coral_ground_02_ao_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/BrainCoral_albedo.png mip=True filter=Trilinear aniso=8 bias=0.25 stream=False Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/BrainCoral_normal.png mip=True filter=Trilinear aniso=8 bias=0.25 stream=False Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Scans/Secale_scan.png mip=True filter=Trilinear aniso=8 bias=0.25 stream=False Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/LivingCoral_normal.png mip=True filter=Trilinear aniso=8 bias=0.25 stream=False Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/LivingCoral_albedo.png mip=True filter=Trilinear aniso=8 bias=0.25 stream=False Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_diff_2k.jpg mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=1024/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_nor_gl_2k.jpg mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=1024/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/Textures/coast_sand_02_ao_2k.jpg mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=1024/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_diff_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_nor_gl_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/Textures/coast_rocks_01_arm_2k.jpg mip=True filter=Trilinear aniso=8 bias=0.25 stream=True Android=2048/ASTC_4x4
+TEXTURE Assets/UnderwaterArt/HabitatExpansion/Ship/Albedo.png mip=True filter=Trilinear aniso=4 bias=0 stream=True Android=1024/ASTC_6x6
+TEXTURE Assets/UnderwaterArt/SuppliedReview/Anchor/Albedo.png mip=True filter=Trilinear aniso=4 bias=0 stream=False Android=2048/AutomaticCompressed
+DUPLICATE_FACES Mesh_35f372d25d7d67f499839ff4e6be882e Quest distance 32 count=9
+DUPLICATE_FACES Mesh_28ca9331363db7d4ba6c877de7f8761d Quest distance 32 count=8
+DUPLICATE_FACES Mesh_dd9e78e9819587c458751e51f0ca91a6 Quest distance 32 count=3
+DUPLICATE_FACES Mesh_dd9e78e9819587c458751e51f0ca91a6 Quest distance 16 count=9
+DUPLICATE_FACES Mesh_b4213407fca07f74d992430187959858 Quest distance 16 count=11
+DUPLICATE_FACES Mesh_35f372d25d7d67f499839ff4e6be882e Quest distance 16 count=9
+DUPLICATE_FACES Mesh_7907e46c1102fcc44bc6fdf5034746ad Quest distance 32 count=10
+DUPLICATE_FACES Mesh_7907e46c1102fcc44bc6fdf5034746ad Quest distance 16 count=7
+DUPLICATE_FACES Mesh_05c57c0b308214f419feb3cde6610dbd Quest distance 32 count=10
+DUPLICATE_FACES Mesh_b1eb865100ff8304cb81f691f39f78e1 Quest distance 16 count=5
+DUPLICATE_FACES Mesh_b1eb865100ff8304cb81f691f39f78e1 Quest distance 32 count=10
+DUPLICATE_FACES Mesh_05c57c0b308214f419feb3cde6610dbd Quest distance 16 count=7
+DUPLICATE_FACES Mesh_b4213407fca07f74d992430187959858 Quest distance 32 count=11
+DUPLICATE_FACES CoastRockScan Quest distance 16 count=34
+DUPLICATE_FACES Mesh_28ca9331363db7d4ba6c877de7f8761d Quest distance 16 count=11
+DUPLICATE_FACES CoastRockScan Quest distance 32 count=171
+DUPLICATE_FACES ANCHOR(Clone) count=2
+DUPLICATE_FACES ANCHOR(Clone) count=2
+Quest SUMMARY renderers=7312 LODs=2257 multipleOwners=0 overlappingInstances=17 duplicateFaces=329

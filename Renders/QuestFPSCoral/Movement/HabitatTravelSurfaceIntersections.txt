@@ -1,0 +1,5 @@
+Octopus | Day 3 rocky octopus @ (-0.44, -11.97, 37.25) | Continuous seabed 1 maxDepth=0.05786228 occurrences=4
+Octopus | Day 3 rocky octopus @ (0.33, -12.04, 37.33) | Continuous seabed 1 maxDepth=0.04337243 occurrences=3
+Octopus | Day 3 rocky octopus @ (1.25, -11.90, 36.47) | Continuous seabed 1 maxDepth=0.03300506 occurrences=1
+Octopus | Day 3 rocky octopus @ (1.24, -11.85, 36.48) | Continuous seabed 1 maxDepth=0.03141689 occurrences=2
+Octopus | Day 3 rocky octopus @ (0.87, -12.00, 37.00) | Continuous seabed 1 maxDepth=0.02995348 occurrences=1

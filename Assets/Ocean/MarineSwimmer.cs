@@ -20,7 +20,7 @@ namespace Underwater {
     desired.y=Mathf.Clamp(desired.y,-.12f,.18f);if(transform.position.y>4.8f)desired.y=Mathf.Min(desired.y,-.1f);
     Vector3 forward=course.Step(transform.forward,desired,dt,navigation.Avoiding?16:8,7,3,12);float turn=Vector3.SignedAngle(transform.forward,forward,Vector3.up)/Mathf.Max(dt,.001f);bank=Mathf.SmoothDampAngle(bank,Mathf.Clamp(-turn*.3f,-3,3),ref bankVelocity,1.2f,4,dt);
     var rotation=Quaternion.LookRotation(forward,Vector3.up)*Quaternion.AngleAxis(bank,Vector3.forward);
-    if(!clearance||!clearance.RequiredHeight(transform.position,rotation,out float required)||required<=transform.position.y+.0001f)transform.rotation=rotation;
+    if(!clearance||!clearance.RequiredHeight(transform.position,rotation,out float required)||required<=transform.position.y+.0001f)ReefSwimHeading.TryRotate(transform,body,rotation);
     heading=transform.forward;
     if(body){var delta=heading*.42f*dt;
      if(clearance){if(clearance.RequiredHeight(transform.position+delta,transform.rotation,out float floor)&&floor>transform.position.y+delta.y)delta.y=Mathf.Min(.14f*dt,Mathf.Max(delta.y,floor-transform.position.y));

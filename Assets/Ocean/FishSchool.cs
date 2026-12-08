@@ -14,12 +14,24 @@ public class FishSchool : MonoBehaviour {
   for(int i=0;i<fish.Length;i++)fish[i].Initialize(i+Mathf.Abs(Mathf.RoundToInt(habitatCenter.z*3)%53));
  }
  void Start(){Initialize();}
- void Update(){if(Diver.Instance&&Diver.Instance.MenuOpen)return;if(Application.platform==RuntimePlatform.Android&&Diver.Instance&&(Diver.Instance.transform.position-habitatCenter).sqrMagnitude>simulationRadius*simulationRadius)return;Simulate(Mathf.Min(Time.deltaTime,.05f));}
+ void Update(){
+  var d=Diver.Instance;if(d&&d.MenuOpen)return;
+  float dt=Mathf.Min(Time.deltaTime,.05f);
+  if(Application.platform==RuntimePlatform.Android&&d){
+   var viewer=d.Head?d.Head.position:d.transform.position;
+   if(!ReefSimulationRange.Contains(habitatCenter,viewer,Mathf.Max(110,simulationRadius)+habitatRadius))return;
+   if(!ReefSimulationRange.Contains(habitatCenter,viewer,simulationRadius+habitatRadius)){
+    if(positions==null)Initialize();foreach(var member in fish)member.StepDistantIdle(dt);return;
+   }
+  }
+  Simulate(dt);
+ }
+
  public void Simulate(float dt){
   var diver=Diver.Instance;bool active=Application.isPlaying&&diver&&!diver.MenuOpen;
   Simulate(dt,active?(Vector3?)diver.LeftPalm:null,active?(Vector3?)diver.RightPalm:null);
  }
- public void Simulate(float dt,Vector3? leftPalm,Vector3? rightPalm){
+ public void Simulate(float dt,Vector3? leftPalm,Vector3? rightPalm){using var metric=ReefWorkMetrics.Measure(ReefWorkMetrics.Work.School);
   if(positions==null)Initialize();clock+=dt;decisionTimer-=dt;bool decide=decisionTimer<=0;if(decide){decisionTimer=.1f;FlockingPasses++;}
   Vector3 mean=Vector3.zero;for(int i=0;i<fish.Length;i++){positions[i]=fish[i].transform.position;velocities[i]=fish[i].Velocity.normalized;mean+=velocities[i];}
   mean=Vector3.ProjectOnPlane(mean,Vector3.up);if(mean.sqrMagnitude>.01f)flow=Vector3.RotateTowards(flow,mean.normalized,30*Mathf.Deg2Rad*dt,0);

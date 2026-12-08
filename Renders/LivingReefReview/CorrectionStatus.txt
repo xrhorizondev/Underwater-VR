@@ -1,0 +1,8 @@
+Corrected build: QuestVR-2026-12-07-ContactOctopusFix/quest.apk
+Unity build exit 0; artifact manifest/ARM64 checks passed; APK signature verification exit 0; installed and launched on Quest 2.
+
+Blue patches: water sky and finite ceiling now share a world-space water-color calculation, removing their mismatched view-dependent blue/glare regions. Headset confirmation pending.
+Octopus: removed 24 m idle-only branch; crawl/rest animation remains active throughout visibility range. Original full skinned mesh selected; all octopus LOD groups and alternative renderers disabled; build-time LOD creation excludes octopus. Full motion check at 40 m passed: 13.849 degree maximum bone change.
+Hands: individual finger curl retraction and support fitting, smooth welded-seam influence, cached contact solving (at most 10 Hz for a steady hold; earlier on significant pose change). Existing fish anchors, swimming and grab/release rules preserved.
+Validation: 454 individual instance/hand cases; 168 side/belly/follow/release cases; 56 species/anchor/hand mesh-contact cases; 8/8 habitat destinations. Glove integrity and rendered palm alignment checks passed.
+Limitations: conservative contact-volume checks still detect some finger-root overlap; visual confirmation of middle-of-body grips remains pending. No claim of zero penetration, stable Quest 2 FPS, or verified Quest 3 performance.
