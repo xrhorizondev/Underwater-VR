@@ -45,6 +45,10 @@ public class SeaLife:MonoBehaviour {
    // Hold the central body across the palm so fingers wrap its girth,
    // rather than curling lengthwise through the head and belly.
    var glove=h.GetComponentInParent<ScubaGlove>();if(glove)heldRotation=Quaternion.AngleAxis(glove.LeftHand?-90:90,Vector3.up)*heldRotation;
+   // Either head direction seats the same body surface on the palm. Keep the
+   // direction closest to the catch instead of forcing a half-turn on pickup.
+   var reversed=Quaternion.AngleAxis(180,Vector3.up)*heldRotation;
+   if(Quaternion.Angle(heldStartRotation,reversed)<Quaternion.Angle(heldStartRotation,heldRotation))heldRotation=reversed;
    HeldThickness=transform.TransformVector(snap.normal*snap.thickness).magnitude;
   }
   hand=h;heldAt=Time.time;heldUntil=heldAt+2;

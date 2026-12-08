@@ -9,11 +9,13 @@ public sealed class ReefFrameMetrics : MonoBehaviour {
  readonly FrameTiming[] timing=new FrameTiming[1];
  readonly int[] histogram=new int[251];
  ReefStableLod[] coralGroups;
+ DolphinSwimController[] dolphins;Vector3[] dolphinPositions;float[] dolphinClocks;Transform[][] dolphinBones;Quaternion[][] dolphinRotations;
  Transform head;Quaternion previous;float windowStart;int frames,turnFrames,slowTurns,overBudget;
  float worst,cpuWorst,gpuWorst,xrGpuRawWorst,refreshRate=72;bool firstFocusedFrame;
  XRDisplaySubsystem display;ProfilerRecorder mainThread;
  ProfilerRecorder triangles,batches;long peakTriangles,peakBatches;
  void Start(){coralGroups=UnityEngine.Object.FindObjectsByType<ReefStableLod>(FindObjectsSortMode.None);
+  dolphins=UnityEngine.Object.FindObjectsByType<DolphinSwimController>(FindObjectsSortMode.None);dolphinPositions=new Vector3[dolphins.Length];dolphinClocks=new float[dolphins.Length];dolphinBones=new Transform[dolphins.Length][];dolphinRotations=new Quaternion[dolphins.Length][];for(int i=0;i<dolphins.Length;i++){dolphinPositions[i]=dolphins[i].transform.position;dolphinBones[i]=dolphins[i].skin.bones;dolphinRotations[i]=new Quaternion[dolphinBones[i].Length];for(int j=0;j<dolphinBones[i].Length;j++)dolphinRotations[i][j]=dolphinBones[i][j].localRotation;}
   if(Camera.main)head=Camera.main.transform;previous=head?head.rotation:Quaternion.identity;windowStart=Time.realtimeSinceStartup;
   var displays=new System.Collections.Generic.List<XRDisplaySubsystem>();SubsystemManager.GetSubsystems(displays);
   foreach(var candidate in displays)if(candidate.running){display=candidate;break;}
@@ -43,6 +45,7 @@ public sealed class ReefFrameMetrics : MonoBehaviour {
   if(mainThread.Valid)cpuWorst=Mathf.Max(cpuWorst,mainThread.LastValue/1000000f);
   if(triangles.Valid)peakTriangles=System.Math.Max(peakTriangles,triangles.LastValue);if(batches.Valid)peakBatches=System.Math.Max(peakBatches,batches.LastValue);
   if(Time.realtimeSinceStartup-windowStart<5)return;
+  for(int i=0;i<dolphins.Length;i++){var d=dolphins[i];if(!d)continue;var a=d.suppliedSwim;float cycle=a?a.CycleTime:0,boneMotion=0;for(int j=0;j<dolphinBones[i].Length;j++){var bone=dolphinBones[i][j];if(!bone)continue;boneMotion=Mathf.Max(boneMotion,Quaternion.Angle(dolphinRotations[i][j],bone.localRotation));dolphinRotations[i][j]=bone.localRotation;}Debug.Log("REEF_DOLPHIN actor="+d.name+" travel="+Vector3.Distance(dolphinPositions[i],d.transform.position).ToString("F3")+" strokeAdvance="+(cycle-dolphinClocks[i]).ToString("F3")+" boneDegrees="+boneMotion.ToString("F2")+" speed="+d.ActualSpeed.ToString("F3")+" strokeEnabled="+(a&&a.isActiveAndEnabled)+" inRange="+ReefSimulationRange.Active(d.transform)+" menu="+(Diver.Instance&&Diver.Instance.MenuOpen));dolphinPositions[i]=d.transform.position;dolphinClocks[i]=cycle;}
   int target=Mathf.CeilToInt(frames*.95f),sum=0,p95=250;
   for(int i=0;i<histogram.Length;i++){sum+=histogram[i];if(sum>=target){p95=i;break;}}
   Debug.Log($"REEF_FRAMES time={Time.realtimeSinceStartup:F1} zone={(Diver.Instance?Diver.Instance.Zone:-1)} frames={frames} p95MsCeil={p95} worstMs={worst:F1} refreshHz={refreshRate:F1} intervalOverBudget={overBudget} turnFrames={turnFrames} turnMissedIntervals={slowTurns} mainThreadWorstMs={cpuWorst:F1} gpuWorstMs={gpuWorst:F1} xrGpuRawWorst={xrGpuRawWorst:F3} mainThreadTimingAvailable={cpuWorst>0} gpuTimingAvailable={gpuWorst>0}");

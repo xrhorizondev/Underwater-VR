@@ -20033,7 +20033,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 65955452}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -66518,7 +66518,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 218858057}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -205805,7 +205805,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 674801504}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -236521,7 +236521,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 774941090}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -373255,7 +373255,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1016228709}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -404584,7 +404584,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1105798587}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -404810,7 +404810,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1106278060}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -435075,7 +435075,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1207753278}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -466682,6 +466682,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f491a4f0871a40841b87d715f98e9d3b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefFishFollower
+  movingThreshold: 0.18
+  stoppedThreshold: 0.1
+  stationaryDelay: 0.65
+  viewingOffset: 18
+  followingDistance: 2.2
+  hoverDistance: 1.8
+  maximumSpeed: 1.5
+  acceleration: 0.7
+  orbitSpeed: 35
+  turnSpeedLimit: 32
 --- !u!114 &1298008138
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -574468,7 +574478,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1625635474}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -657361,7 +657371,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1843048308}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -697201,7 +697211,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1969946352}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -741973,7 +741983,7 @@ SkinnedMeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2099697682}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -777532,9 +777542,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5321434768841884367}
   - component: {fileID: 2487108873887062638}
-  - component: {fileID: 5321434768841884370}
-  - component: {fileID: 5321434768841884369}
-  - component: {fileID: 5321434768841884368}
   m_Layer: 0
   m_Name: white-shark_body
   m_TagString: Untagged
@@ -780128,9 +780135,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1533708088837899837}
   - component: {fileID: 5290984792004223343}
-  - component: {fileID: 5290984792004223346}
-  - component: {fileID: 5290984792004223345}
-  - component: {fileID: 5290984792004223344}
   m_Layer: 0
   m_Name: white-shark_tooth-top.001
   m_TagString: Untagged
@@ -783915,69 +783919,6 @@ SkinnedMeshRenderer:
     m_Center: {x: -0.026971102, y: -0.18356752, z: 3.9976912}
     m_Extent: {x: 1.1826147, y: 0.2737487, z: 0.7720826}
   m_DirtyAABB: 0
---- !u!114 &5290984792004223344
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4292767760233375839}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df64bd12e9d0b40418ce06b69c76f957, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefStableLod
-  distanceDriven: 0
-  boundedScenery: 0
-  detailDistances: {x: 7.7827287, y: 19.456821, z: 65}
---- !u!205 &5290984792004223345
-LODGroup:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4292767760233375839}
-  serializedVersion: 3
-  m_LocalReferencePoint: {x: 0.000031517076, y: 0.0013914416, z: 0.0004899188}
-  m_Size: 0.0052614654
-  m_FadeMode: 1
-  m_AnimateCrossFading: 0
-  m_LastLODIsBillboard: 0
-  m_LODs:
-  - screenRelativeHeight: 0.17135136
-    fadeTransitionWidth: 0.04755504
-    renderers:
-    - renderer: {fileID: 5290984792004223343}
-  - screenRelativeHeight: 0.07132769
-    fadeTransitionWidth: 0.1722764
-    renderers:
-    - renderer: {fileID: 1106278062}
-  - screenRelativeHeight: 0.021764329
-    fadeTransitionWidth: 0.108647585
-    renderers:
-    - renderer: {fileID: 774941092}
-  m_Enabled: 1
-  m_GlobalIlluminationLOD: 0
---- !u!114 &5290984792004223346
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4292767760233375839}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7b3cfe5fca0d14d408bd29e52ce4423f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefFishDetail
-  full: {fileID: 6202438044722000856, guid: e9937071dd0c8da4b8fcd57601f9a2f0, type: 3}
-  medium: {fileID: 4300000, guid: 7097dd6c61ef2f943b497bc76362f20a, type: 2}
-  distant: {fileID: 4300000, guid: dc5a49b1aa8aec1488fe7b841a31723c, type: 2}
-  closeDistance: 7.7827287
-  renderLevels:
-  - {fileID: 5290984792004223343}
-  - {fileID: 1106278062}
-  - {fileID: 774941092}
 --- !u!1 &5291553968040768076
 GameObject:
   m_ObjectHideFlags: 0
@@ -784125,69 +784066,6 @@ Transform:
   - {fileID: 65955453}
   m_Father: {fileID: 7465978645163858589}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &5321434768841884368
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3587777873321200586}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df64bd12e9d0b40418ce06b69c76f957, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefStableLod
-  distanceDriven: 0
-  boundedScenery: 0
-  detailDistances: {x: 18, y: 45, z: 90}
---- !u!205 &5321434768841884369
-LODGroup:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3587777873321200586}
-  serializedVersion: 3
-  m_LocalReferencePoint: {x: -0.0000045085994, y: 0.0037678129, z: 0.0016691389}
-  m_Size: 0.049956717
-  m_FadeMode: 1
-  m_AnimateCrossFading: 0
-  m_LastLODIsBillboard: 0
-  m_LODs:
-  - screenRelativeHeight: 0.59162605
-    fadeTransitionWidth: 0.27030578
-    renderers:
-    - renderer: {fileID: 2487108873887062638}
-  - screenRelativeHeight: 0.2714733
-    fadeTransitionWidth: 0.18661474
-    renderers:
-    - renderer: {fileID: 1105798589}
-  - screenRelativeHeight: 0.14273788
-    fadeTransitionWidth: 0.25954804
-    renderers:
-    - renderer: {fileID: 65955454}
-  m_Enabled: 1
-  m_GlobalIlluminationLOD: 0
---- !u!114 &5321434768841884370
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3587777873321200586}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7b3cfe5fca0d14d408bd29e52ce4423f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefFishDetail
-  full: {fileID: -1298164424872153726, guid: e9937071dd0c8da4b8fcd57601f9a2f0, type: 3}
-  medium: {fileID: 4300000, guid: 355aa591e9a6fe344890d0e4c2b5791e, type: 2}
-  distant: {fileID: 4300000, guid: 2b85fba72016cd346b3204138d73e142, type: 2}
-  closeDistance: 18
-  renderLevels:
-  - {fileID: 2487108873887062638}
-  - {fileID: 1105798589}
-  - {fileID: 65955454}
 --- !u!1 &5324318025297549605
 GameObject:
   m_ObjectHideFlags: 0
@@ -785189,9 +785067,6 @@ GameObject:
   m_Component:
   - component: {fileID: 520313443275629457}
   - component: {fileID: 2995027736078030575}
-  - component: {fileID: 5596478581559335152}
-  - component: {fileID: 5596478581559335151}
-  - component: {fileID: 5596478581559335150}
   m_Layer: 0
   m_Name: white-shark_tooth-bottom.001
   m_TagString: Untagged
@@ -785199,69 +785074,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &5596478581559335150
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5596478581559335149}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df64bd12e9d0b40418ce06b69c76f957, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefStableLod
-  distanceDriven: 0
-  boundedScenery: 0
-  detailDistances: {x: 7.6180925, y: 19.04523, z: 65}
---- !u!205 &5596478581559335151
-LODGroup:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5596478581559335149}
-  serializedVersion: 3
-  m_LocalReferencePoint: {x: -0.00009280356, y: 0.0010664262, z: 0.0008984715}
-  m_Size: 0.004775262
-  m_FadeMode: 1
-  m_AnimateCrossFading: 0
-  m_LastLODIsBillboard: 0
-  m_LODs:
-  - screenRelativeHeight: 0.1595618
-    fadeTransitionWidth: 0.04388983
-    renderers:
-    - renderer: {fileID: 2995027736078030575}
-  - screenRelativeHeight: 0.066256106
-    fadeTransitionWidth: 0.17192423
-    renderers:
-    - renderer: {fileID: 674801506}
-  - screenRelativeHeight: 0.01976822
-    fadeTransitionWidth: 0.10530338
-    renderers:
-    - renderer: {fileID: 1207753280}
-  m_Enabled: 1
-  m_GlobalIlluminationLOD: 0
---- !u!114 &5596478581559335152
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5596478581559335149}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7b3cfe5fca0d14d408bd29e52ce4423f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefFishDetail
-  full: {fileID: -385156997026892907, guid: e9937071dd0c8da4b8fcd57601f9a2f0, type: 3}
-  medium: {fileID: 4300000, guid: 065e537a15f5ce14d97b47e5dccaa3cc, type: 2}
-  distant: {fileID: 4300000, guid: 88d838c1ef6f7b74699053bc799cce2f, type: 2}
-  closeDistance: 7.6180925
-  renderLevels:
-  - {fileID: 2995027736078030575}
-  - {fileID: 674801506}
-  - {fileID: 1207753280}
 --- !u!1 &5612589577345847443
 GameObject:
   m_ObjectHideFlags: 0
@@ -791809,9 +791621,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7205217164959986125}
   - component: {fileID: 3480375857750511725}
-  - component: {fileID: 7210154959316642595}
-  - component: {fileID: 7210154959316642594}
-  - component: {fileID: 7210154959316642593}
   m_Layer: 0
   m_Name: Mesh
   m_TagString: Untagged
@@ -791819,69 +791628,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &7210154959316642593
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7210154959316642592}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df64bd12e9d0b40418ce06b69c76f957, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefStableLod
-  distanceDriven: 0
-  boundedScenery: 0
-  detailDistances: {x: 13.087295, y: 32.718235, z: 65.43647}
---- !u!205 &7210154959316642594
-LODGroup:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7210154959316642592}
-  serializedVersion: 3
-  m_LocalReferencePoint: {x: 0.00017914722, y: 0.00051491853, z: -0.0006294836}
-  m_Size: 0.025948158
-  m_FadeMode: 1
-  m_AnimateCrossFading: 0
-  m_LastLODIsBillboard: 0
-  m_LODs:
-  - screenRelativeHeight: 0.3761095
-    fadeTransitionWidth: 0.12663242
-    renderers:
-    - renderer: {fileID: 3480375857750511725}
-  - screenRelativeHeight: 0.16338737
-    fadeTransitionWidth: 0.17844717
-    renderers:
-    - renderer: {fileID: 1843048310}
-  - screenRelativeHeight: 0.08410573
-    fadeTransitionWidth: 0.2554955
-    renderers:
-    - renderer: {fileID: 1016228711}
-  m_Enabled: 1
-  m_GlobalIlluminationLOD: 0
---- !u!114 &7210154959316642595
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7210154959316642592}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7b3cfe5fca0d14d408bd29e52ce4423f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefFishDetail
-  full: {fileID: -5523277661179574252, guid: f59a83d68695cab45bf8504dabdca0bb, type: 3}
-  medium: {fileID: 4300000, guid: 74d2f7450326b2b4c8661b779e45dc50, type: 2}
-  distant: {fileID: 4300000, guid: 2222101623c27364493d05ea159a6416, type: 2}
-  closeDistance: 13.087295
-  renderLevels:
-  - {fileID: 3480375857750511725}
-  - {fileID: 1843048310}
-  - {fileID: 1016228711}
 --- !u!1 &7214993078821313931
 GameObject:
   m_ObjectHideFlags: 0
@@ -791940,9 +791686,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7191188152733946301}
   - component: {fileID: 3494492281083818013}
-  - component: {fileID: 7223128303477853011}
-  - component: {fileID: 7223128303477853010}
-  - component: {fileID: 7223128303477853009}
   m_Layer: 0
   m_Name: Mesh
   m_TagString: Untagged
@@ -791950,69 +791693,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &7223128303477853009
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7223128303477853008}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df64bd12e9d0b40418ce06b69c76f957, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefStableLod
-  distanceDriven: 0
-  boundedScenery: 0
-  detailDistances: {x: 13.045889, y: 32.614723, z: 65.22945}
---- !u!205 &7223128303477853010
-LODGroup:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7223128303477853008}
-  serializedVersion: 3
-  m_LocalReferencePoint: {x: 0.00017915248, y: 0.0005732769, z: -0.00051537773}
-  m_Size: 0.025796626
-  m_FadeMode: 1
-  m_AnimateCrossFading: 0
-  m_LastLODIsBillboard: 0
-  m_LODs:
-  - screenRelativeHeight: 0.3654552
-    fadeTransitionWidth: 0.11723575
-    renderers:
-    - renderer: {fileID: 3494492281083818013}
-  - screenRelativeHeight: 0.1611016
-    fadeTransitionWidth: 0.18060464
-    renderers:
-    - renderer: {fileID: 218858059}
-  - screenRelativeHeight: 0.08338767
-    fadeTransitionWidth: 0.2565458
-    renderers:
-    - renderer: {fileID: 1625635476}
-  m_Enabled: 1
-  m_GlobalIlluminationLOD: 0
---- !u!114 &7223128303477853011
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7223128303477853008}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7b3cfe5fca0d14d408bd29e52ce4423f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefFishDetail
-  full: {fileID: -5523277661179574252, guid: f59a83d68695cab45bf8504dabdca0bb, type: 3}
-  medium: {fileID: 4300000, guid: 74d2f7450326b2b4c8661b779e45dc50, type: 2}
-  distant: {fileID: 4300000, guid: 2222101623c27364493d05ea159a6416, type: 2}
-  closeDistance: 13.045889
-  renderLevels:
-  - {fileID: 3494492281083818013}
-  - {fileID: 218858059}
-  - {fileID: 1625635476}
 --- !u!4 &7223756319205383306
 Transform:
   m_ObjectHideFlags: 0
@@ -798707,9 +798387,6 @@ GameObject:
   m_Component:
   - component: {fileID: 9073594235950367874}
   - component: {fileID: 3339758129846330658}
-  - component: {fileID: 9073594235950367877}
-  - component: {fileID: 9073594235950367876}
-  - component: {fileID: 9073594235950367875}
   m_Layer: 0
   m_Name: Mesh
   m_TagString: Untagged
@@ -799651,69 +799328,6 @@ Transform:
   - {fileID: 2099697683}
   m_Father: {fileID: 5649064146018493373}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &9073594235950367875
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8798466352931200623}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df64bd12e9d0b40418ce06b69c76f957, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefStableLod
-  distanceDriven: 0
-  boundedScenery: 0
-  detailDistances: {x: 13.04565, y: 32.614124, z: 65.22825}
---- !u!205 &9073594235950367876
-LODGroup:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8798466352931200623}
-  serializedVersion: 3
-  m_LocalReferencePoint: {x: 0.00017914499, y: 0.000573479, z: -0.0005149273}
-  m_Size: 0.025795722
-  m_FadeMode: 1
-  m_AnimateCrossFading: 0
-  m_LastLODIsBillboard: 0
-  m_LODs:
-  - screenRelativeHeight: 0.36545148
-    fadeTransitionWidth: 0.11723459
-    renderers:
-    - renderer: {fileID: 3339758129846330658}
-  - screenRelativeHeight: 0.16109946
-    fadeTransitionWidth: 0.18060422
-    renderers:
-    - renderer: {fileID: 1969946354}
-  - screenRelativeHeight: 0.083386466
-    fadeTransitionWidth: 0.25654557
-    renderers:
-    - renderer: {fileID: 2099697684}
-  m_Enabled: 1
-  m_GlobalIlluminationLOD: 0
---- !u!114 &9073594235950367877
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8798466352931200623}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7b3cfe5fca0d14d408bd29e52ce4423f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefFishDetail
-  full: {fileID: -5523277661179574252, guid: f59a83d68695cab45bf8504dabdca0bb, type: 3}
-  medium: {fileID: 4300000, guid: 74d2f7450326b2b4c8661b779e45dc50, type: 2}
-  distant: {fileID: 4300000, guid: 2222101623c27364493d05ea159a6416, type: 2}
-  closeDistance: 13.04565
-  renderLevels:
-  - {fileID: 3339758129846330658}
-  - {fileID: 1969946354}
-  - {fileID: 2099697684}
 --- !u!1 &9074961259123445252
 GameObject:
   m_ObjectHideFlags: 0

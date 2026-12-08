@@ -39,6 +39,10 @@ public static class VrProjectReview {
   Inventory();Gloves();HeadClearance();ImportedClocks();MorayIdle();ReefCollisionValidation.Run();CaptureGloves();
   File.WriteAllText(Output+"Validation.txt",report.ToString());Debug.Log("VR_PROJECT_REVIEW_PASSED");
  }
+ public static void ValidateWorld(){
+  Directory.CreateDirectory(Output);report.Clear();HeadClearance();ImportedClocks();MorayIdle();ReefCollisionValidation.Run();
+  File.WriteAllText(Output+"WorldValidation.txt",report.ToString());Debug.Log("VR_WORLD_REVIEW_PASSED");
+ }
  public static void Regressions(){
   Directory.CreateDirectory(Output);report.Clear();
   ContactFitValidation.ValidateHands();Note("PASS full two-hand fish contact, relative grip, release and habitat travel regressions");

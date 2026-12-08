@@ -37,7 +37,7 @@ public class QuestReefPerformance:MonoBehaviour {
   ReefCoverageSettings.SetSamples(Samples);Shader.SetGlobalFloat("_ReefFanPixelRadius",.6f);
   UnityEngine.XR.XRSettings.eyeTextureResolutionScale=EyeResolution;QualitySettings.antiAliasing=Samples;QualitySettings.shadows=ShadowQuality.All;QualitySettings.shadowResolution=ShadowResolution.High;QualitySettings.shadowDistance=10;QualitySettings.shadowCascades=0;QualitySettings.pixelLightCount=1;QualitySettings.lodBias=1.15f;QualitySettings.maximumLODLevel=0;QualitySettings.vSyncCount=0;QualitySettings.realtimeReflectionProbes=false;
   Shader.SetGlobalFloat("_ReefShadowDistance",QualitySettings.shadowDistance);
-  if(RenderSettings.sun){RenderSettings.sun.shadows=LightShadows.Soft;RenderSettings.sun.shadowCustomResolution=2048;}
+  if(RenderSettings.sun){RenderSettings.sun.shadows=LightShadows.Soft;RenderSettings.sun.shadowCustomResolution=1024;}
   QualitySettings.globalTextureMipmapLimit=0;QualitySettings.anisotropicFiltering=AnisotropicFiltering.ForceEnable;
   QualitySettings.streamingMipmapsActive=true;QualitySettings.streamingMipmapsMemoryBudget=256;
   view=Camera.main;if(view){view.allowHDR=false;view.allowMSAA=true;view.farClipPlane=90;var optics=view.GetComponent<ReefOptics>();if(optics)optics.enabled=false;view.depthTextureMode=DepthTextureMode.None;}
@@ -47,13 +47,31 @@ public class QuestReefPerformance:MonoBehaviour {
   bool measureTravel=ShouldMeasureHabitatTravel();
   bool measureBudget=ShouldMeasureBudget();
   bool measureClarity=ShouldMeasureClarity();
-  bool measureFrames=measureTravel||measureBudget||measureClarity||ConsumeFrameTestRequest();
+  bool measureDolphins=ShouldMeasureDolphins();
+  bool measureFrames=measureTravel||measureBudget||measureClarity||measureDolphins||ConsumeFrameTestRequest();
   if(measureFrames&&!GetComponent<ReefWorkMetrics>())gameObject.AddComponent<ReefWorkMetrics>();
   if(measureFrames&&!GetComponent<ReefFrameMetrics>())gameObject.AddComponent<ReefFrameMetrics>();
   if(measureFrames){Debug.Log("REEF_DIAGNOSTICS travelRequested="+measureTravel);Debug.Log("REEF_VISUAL_QUALITY eyeScale="+UnityEngine.XR.XRSettings.eyeTextureResolutionScale+" MSAA="+QualitySettings.antiAliasing+" mipLimit="+QualitySettings.globalTextureMipmapLimit+" anisotropic="+QualitySettings.anisotropicFiltering);}
   if(measureTravel)StartCoroutine(MeasureHabitatTravel());
   if(measureBudget)gameObject.AddComponent<ReefBudgetExperiment>();
   if(measureClarity)gameObject.AddComponent<ReefClarityExperiment>();
+  if(measureDolphins)StartCoroutine(MeasureDolphins());
+ }
+ static bool ShouldMeasureDolphins(){
+#if UNITY_ANDROID && !UNITY_EDITOR
+  using var player=new AndroidJavaClass("com.unity3d.player.UnityPlayer");using var activity=player.GetStatic<AndroidJavaObject>("currentActivity");using var intent=activity.Call<AndroidJavaObject>("getIntent");return intent.Call<bool>("getBooleanExtra","reefDolphinTest",false);
+#else
+  return false;
+#endif
+ }
+ System.Collections.IEnumerator MeasureDolphins(){
+  yield return new WaitForSecondsRealtime(8);
+  var motor=FindFirstObjectByType<DiverCollisionMotor>();if(!motor)yield break;
+  using var exploration=new ReefDiagnosticExploration();var start=motor.transform.position;
+  if(!motor.TryTeleport(OceanWorld.Centers[2])){Debug.LogWarning("REEF_DOLPHIN_TEST wreck landing blocked");yield break;}
+  Debug.Log("REEF_DOLPHIN_TEST wreck=true");
+  yield return new WaitForSecondsRealtime(45);
+  motor.TryTeleport(start);Debug.Log("REEF_DOLPHIN_TEST complete");
  }
  static bool ShouldMeasureClarity(){
 #if UNITY_ANDROID && !UNITY_EDITOR

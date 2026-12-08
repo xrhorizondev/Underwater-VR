@@ -8,21 +8,27 @@ public class FishSchool : MonoBehaviour {
  public bool reefEncounter;float scatterUntil;Vector3 threat;
  public void Scatter(Vector3 source){threat=source;scatterUntil=clock+2.5f;}
  public FishAgent[] fish;
- Vector3[] positions,velocities,flocking;int[] leftLanes,rightLanes;Vector3 flow;float clock,decisionTimer;public int FlockingPasses {get;private set;}
+ Vector3[] positions,velocities,flocking;int[] leftLanes,rightLanes;Vector3 flow;float clock,decisionTimer,distantTime;public int FlockingPasses {get;private set;}
  public void Initialize(){
   fish=GetComponentsInChildren<FishAgent>();positions=new Vector3[fish.Length];velocities=new Vector3[fish.Length];flocking=new Vector3[fish.Length];leftLanes=new int[fish.Length];rightLanes=new int[fish.Length];flow=transform.forward;decisionTimer=0;FlockingPasses=0;
   for(int i=0;i<fish.Length;i++)fish[i].Initialize(i+Mathf.Abs(Mathf.RoundToInt(habitatCenter.z*3)%53));
  }
  void Start(){Initialize();}
  void Update(){
-  var d=Diver.Instance;if(d&&d.MenuOpen)return;
+  var d=Diver.Instance;if(d&&d.MenuOpen){distantTime=0;return;}
   float dt=Mathf.Min(Time.deltaTime,.05f);
   if(Application.platform==RuntimePlatform.Android&&d){
    var viewer=d.Head?d.Head.position:d.transform.position;
    if(!ReefSimulationRange.Contains(habitatCenter,viewer,Mathf.Max(110,simulationRadius)+habitatRadius))return;
    if(!ReefSimulationRange.Contains(habitatCenter,viewer,simulationRadius+habitatRadius)){
-    if(positions==null)Initialize();foreach(var member in fish)member.StepDistantIdle(dt);return;
+    distantTime=0;if(positions==null)Initialize();foreach(var member in fish)member.StepDistantIdle(dt);return;
    }
+   // Nearby hands retain display-rate simulation. Distant schools still swim
+   // through the same swept collision path, at a bounded 30/20 Hz cadence.
+   float distance=Vector3.Distance(habitatCenter,viewer)-habitatRadius;
+   float interval=distance>28?.05f:distance>12?1f/30:0;
+   if(interval>0){distantTime+=dt;if(distantTime<interval)return;dt=Mathf.Min(distantTime,.05f);distantTime-=dt;}
+   else distantTime=0;
   }
   Simulate(dt);
  }

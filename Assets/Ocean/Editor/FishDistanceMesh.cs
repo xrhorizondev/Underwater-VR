@@ -16,12 +16,13 @@ internal static class FishDistanceMesh {
   for(int shape=0;shape<source.blendShapeCount;shape++)for(int frame=0;frame<source.GetBlendShapeFrameCount(shape);frame++){var dv=new Vector3[vertices.Length];var dn=new Vector3[vertices.Length];var dt=new Vector3[vertices.Length];source.GetBlendShapeFrameVertices(shape,frame,dv,dn,dt);var v=new Vector3[positions.Count];var n=new Vector3[v.Length];var t=new Vector3[v.Length];for(int i=0;i<vertices.Length;i++){int id=remap[i];v[id]+=dv[i]/counts[id];n[id]+=dn[i]/counts[id];t[id]+=dt[i]/counts[id];}result.AddBlendShapeFrame(source.GetBlendShapeName(shape),source.GetBlendShapeFrameWeight(shape,frame),v,n,t);}result.subMeshCount=submeshes.Count;for(int sub=0;sub<submeshes.Count;sub++)result.SetTriangles(submeshes[sub],sub);result.RecalculateTangents();result.bounds=source.bounds;return result;
  }
  public static void Install(){
+  FeaturedCreatureFullDetail.Apply();
   var renderers=UnityEngine.Object.FindObjectsByType<Renderer>(FindObjectsSortMode.None);
   var counts=new Dictionary<Mesh,int>();foreach(var r in renderers){if(!r.enabled||!r.gameObject.activeInHierarchy||!r.GetComponentInParent<SeaLife>())continue;var m=ReefLodAudit.MeshOf(r);if(m)counts[m]=counts.TryGetValue(m,out var n)?n+1:1;}
   var cache=new Dictionary<Mesh,(Mesh,Mesh)>();int kept=0,skipped=0;long before=0,after=0;
   foreach(var r in renderers){
    if(!r.enabled||!r.gameObject.activeInHierarchy||r.shadowCastingMode==UnityEngine.Rendering.ShadowCastingMode.ShadowsOnly||r.GetComponentInParent<LODGroup>()||r.GetComponent<ReefFishDetail>())continue;
-   var life=r.GetComponentInParent<SeaLife>();if(!life||life.kind=="Octopus"||life.kind=="Coral"||life.kind=="Fire coral"||life.kind=="Ray tail"||life.kind=="Anemone")continue;
+   var life=r.GetComponentInParent<SeaLife>();if(!life||FeaturedCreatureFullDetail.Required(r.transform)||life.kind=="Octopus"||life.kind=="Coral"||life.kind=="Fire coral"||life.kind=="Ray tail"||life.kind=="Anemone")continue;
    var full=ReefLodAudit.MeshOf(r);if(!full)continue;long triangles=ReefLodAudit.Triangles(full);bool school=counts.TryGetValue(full,out int instances)&&instances>=16&&triangles*instances>=60000;
    if(triangles<8000&&!school||triangles<2000){skipped++;continue;}
    if(System.Array.Exists(r.sharedMaterials,m=>!m||!ReefLodReview.SupportsFade(m.shader))){skipped++;continue;}

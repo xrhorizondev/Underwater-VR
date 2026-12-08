@@ -9,6 +9,7 @@ namespace Underwater.Editor {
 public static class ReefLodReview {
  public static bool SupportsFade(Shader s)=>s&&(s.name=="Standard"||s.name=="Underwater/Reef Surface"||s.name=="Underwater/Quest Reef"||s.name=="Underwater/Seagrass"||s.name=="Underwater/Living Fish Skin"||s.name=="Underwater/Imported Marine Skin"||s.name=="Underwater/Octopus Skin"||s.name=="Underwater/Rigged Ray Skin"||s.name=="Underwater/Reference Comb Tissue"||s.name=="Underwater/Tripo Moray PBR"||s.name=="Underwater/Moray Mouth Lining");
  public static void ApplyGroups(){
+  FeaturedCreatureFullDetail.Apply();
   int removed=0,retained=0;foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){
    var levels=group.GetLODs();if(levels.Length==0)continue;
    long full=levels[0].renderers.Where(r=>r&&r.shadowCastingMode!=UnityEngine.Rendering.ShadowCastingMode.ShadowsOnly).Sum(r=>ReefLodAudit.Triangles(ReefLodAudit.MeshOf(r)));

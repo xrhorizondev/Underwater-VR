@@ -22,3 +22,8 @@
 - Quest is connected and ADB-authorized. New APK build stopped with `ACTIVE_TARGET_MISMATCH`: fresh isolated workspace defaults to Windows. Android target-switch approval was requested under the unity-local-build skill; no source settings were changed.
 - No new APK deployment, physical headset movement/comfort verification or sustained device FPS result is claimed. Room-scale walking and subjective C-curve quality still require headset observation.
 - Performance design remains throttled/cached through existing animal steering; no measured FPS improvement or token-saving percentage is claimed.
+
+## Quest build follow-up — 2026-12-08
+- APK build/deployment blocker resolved following the user's VR build request. Isolated workspace switched to Android; source settings preserved.
+- Toolkit build process exit 0; Unity report Succeeded, artifact report passed. APK: Builds/QuestVR-2026-12-08-LumenRelease/quest.apk (290993084 bytes), ARM64 IL2CPP and APK v2 signature verified.
+- Installed with adb install -r and launched on the connected Quest. Confirmed running process/resumed Unity activity and no output from the filtered Unity/AndroidRuntime error query. Physical comfort and sustained FPS checks remain unverified.

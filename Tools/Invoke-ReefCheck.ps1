@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [ValidateSet('Validate','Build','Immersion','Manta','Performance','GrabCheck','GloveTravelCheck','HandRegression','CreateAndRender','Render','BuildWindows')][string]$Mode='Validate',
+    [ValidateSet('DolphinLive','Combined','Validate','Build','Immersion','Manta','Performance','GrabCheck','GloveTravelCheck','HandRegression','CreateAndRender','Render','BuildWindows')][string]$Mode='Validate',
     [string]$Project=(Split-Path -Parent $PSScriptRoot),
     [string]$Workspace,
     [string]$UnityPath
@@ -29,14 +29,15 @@ foreach ($folder in @('Assets','Packages','ProjectSettings','CodexBuild')) {
         if ((Get-Item -LiteralPath $destination).Attributes -band [IO.FileAttributes]::ReparsePoint) { throw 'Mirror destination is a junction or symbolic link.' }
         if (@(Get-ChildItem -LiteralPath $destination -Recurse -Force -Attributes ReparsePoint).Count) { throw 'Mirror destination contains a junction or symbolic link.' }
     }
-    & robocopy (Join-Path $Project $folder) $destination /MIR /XJ /NFL /NDL /NJH /NJS /NP | Out-Null
+    & robocopy (Join-Path $Project $folder) $destination /MIR /XJ /R:1 /W:1 /NFL /NDL /NJH /NJS /NP | Out-Null
     if ($LASTEXITCODE -gt 7) { throw "Copy failed: $folder" }
 }
-$method=if ($Mode -eq 'HandRegression') {'Underwater.Editor.SmallFishSnapRepair.Validate'} elseif ($Mode -in @('CreateAndRender','Render','BuildWindows')) {"Underwater.Editor.RealisticReefBuilder.$Mode"} else {"Underwater.Editor.QuestReefBuild.$Mode"}
+$method=if ($Mode -eq 'DolphinLive') {'Underwater.Editor.DolphinLiveValidation.Run'} elseif ($Mode -eq 'Combined') {'Underwater.Editor.ReefCombinedValidation.Run'} elseif ($Mode -eq 'HandRegression') {'Underwater.Editor.SmallFishSnapRepair.Validate'} elseif ($Mode -in @('CreateAndRender','Render','BuildWindows')) {"Underwater.Editor.RealisticReefBuilder.$Mode"} else {"Underwater.Editor.QuestReefBuild.$Mode"}
 $out=Join-Path $Project 'Builds\AutomationChecks'
 New-Item -ItemType Directory -Force -Path $out | Out-Null
 $log=Join-Path $out "$Mode.unity.log"
 $arguments=@('-batchmode','-force-d3d11','-projectPath',('"'+$Workspace+'"'),'-executeMethod',$method,'-quit','-logFile',('"'+$log+'"'))
+if ($Mode -eq 'DolphinLive') { $arguments=@($arguments | Where-Object { $_ -ne '-quit' }) }
 $process=Start-Process -FilePath $UnityPath -ArgumentList $arguments -Wait -PassThru -WindowStyle Hidden
 $result=[ordered]@{mode=$Mode;unityVersion=$version;exitCode=$process.ExitCode;workspace=$Workspace;log=$log;completedUtc=[DateTime]::UtcNow.ToString('o')}
 $result | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $out "$Mode.result.json")

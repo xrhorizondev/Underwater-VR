@@ -23,9 +23,10 @@ public sealed class OctopusCrawlMotion:MonoBehaviour {
  readonly float[] contactLifts=new float[48];
  Transform[] bones;Vector3[] positions,scales;Quaternion[] rotations;OctopusGroundClearance ground;bool ready,restPose,lanesReady;Vector3 heading=Vector3.forward,webPivot;
  public Vector3 JointPosition(int arm,int joint)=>arms[arm].points[joint];
+ public Vector3 RenderedJointPosition(int arm,int joint)=>arms[arm].joints[joint].position;
  float idleOffset;Transform mantle;Quaternion mantleRest;
- float idleClock;
- public void AdvanceIdle(float dt){idleClock+=Mathf.Max(0,dt);}
+ float idleClock,poseDelta=1f/72;
+ public void AdvanceIdle(float dt){poseDelta=Mathf.Max(0,dt);idleClock+=poseDelta;}
  public void Initialize(){
   if(ready)return;if(!player)player=GetComponentInChildren<Animation>();if(!player||!player.clip)throw new InvalidOperationException("Octopus crawl needs its imported rig and clip");
   foreach(var old in GetComponentsInChildren<ReefImportedAnimation>())old.enabled=false;
@@ -95,7 +96,7 @@ public sealed class OctopusCrawlMotion:MonoBehaviour {
   Initialize();bool active=false;foreach(var arm in arms)if(arm.freeing)active=true;
   if(!active&&(!blocked||BlockedArm<0))return;
   if(blocked&&!active&&BlockedArm>=0){var arm=arms[BlockedArm];arm.freeing=true;arm.recovery=0;arm.startTuck=arm.tuck;arm.targetTuck=Mathf.Max(.55f,arm.tuck-.2f);arm.replant=false;for(int j=0;j<6;j++)arm.from[j]=arm.points[j];}
-  foreach(var arm in arms)if(arm.freeing){arm.recovery=Mathf.Min(1,arm.recovery+Mathf.Max(0,dt)/.7f);arm.tuck=Mathf.Lerp(arm.startTuck,arm.targetTuck,Mathf.SmoothStep(0,1,arm.recovery));if(arm.recovery>=1){arm.freeing=false;for(int j=0;j<6;j++)arm.anchor[j]=arm.from[j]=arm.points[j];}}
+  for(int a=0;a<arms.Length;a++){var arm=arms[a];if(arm.freeing){arm.recovery=Mathf.Min(1,arm.recovery+Mathf.Max(0,dt)/.7f);arm.tuck=Mathf.Lerp(arm.startTuck,arm.targetTuck,Mathf.SmoothStep(0,1,arm.recovery));if(arm.recovery>=1){arm.freeing=false;float u=Mathf.Repeat(Phase+offsets[a],1);arm.recoveryStart=u>=stanceFraction?u:stanceFraction;for(int j=0;j<6;j++)arm.anchor[j]=arm.from[j]=arm.points[j];}}}
   ApplyPose();
  }
  public void Rest(float dt){
@@ -152,8 +153,13 @@ public sealed class OctopusCrawlMotion:MonoBehaviour {
   PlantedArms=0;int replanting=0;foreach(var arm in arms)if(arm.replant||arm.freeing)replanting++;
   for(int a=0;a<8;a++){
    var arm=arms[a];float u=Mathf.Repeat(Phase+offsets[a],1);
-   if(arm.replant&&Phase-arm.replantPhase>=.22f){arm.replant=false;replanting--;for(int j=0;j<6;j++)arm.anchor[j]=OnSand(arm.points[j],j,a);}
-   if(u<arm.previous&&!arm.replant&&!arm.freeing){arm.recoveryStart=stanceFraction;for(int j=0;j<6;j++)arm.anchor[j]=OnSand(arm.points[j],j,a);}
+   if(arm.replant&&Phase-arm.replantPhase>=.22f){
+    // A corrective step can finish in the middle of the normal swing. Resume
+    // from this pose/time, rather than jumping back to its old takeoff pose.
+    arm.replant=false;replanting--;arm.recoveryStart=u>=stanceFraction?u:stanceFraction;
+    for(int j=0;j<6;j++)arm.anchor[j]=arm.from[j]=arm.points[j];
+   }
+   if(u<arm.previous&&!arm.replant&&!arm.freeing){arm.recoveryStart=stanceFraction;for(int j=0;j<6;j++)arm.anchor[j]=arm.points[j];}
    if(u>=stanceFraction&&arm.previous<stanceFraction&&!arm.replant&&!arm.freeing){arm.recoveryStart=stanceFraction;for(int j=0;j<6;j++)arm.from[j]=arm.anchor[j];}
    if(!restPose&&!arm.replant&&!arm.freeing&&replanting==0&&u<stanceFraction&&NeedsReplant(arm)){arm.replant=true;arm.replantPhase=Phase;replanting++;for(int j=0;j<6;j++)arm.from[j]=arm.points[j];}
    bool planted=restPose||u<stanceFraction&&!arm.replant&&!arm.freeing;if(planted)PlantedArms++;
@@ -166,7 +172,9 @@ public sealed class OctopusCrawlMotion:MonoBehaviour {
     // Subtle tissue motion keeps planted tips fixed and only lifts the middle arm.
     float breath=idleClock*.85f+idleOffset+a*.79f;
     point.y+=(1+Mathf.Sin(breath+j*.55f))*.015f*Mathf.Sin(j/5f*Mathf.PI);
-    arm.points[j]=point;
+    // Terrain/lane constraints can change a reach target discontinuously.
+    // The tissue reaches that target at a bounded speed instead of flickering.
+    arm.points[j]=j==0?point:Vector3.MoveTowards(arm.points[j],point,.8f*poseDelta);
    }
    // Write global poses in chain order; endpoints in the source rig are roots.
    for(int j=0;j<6;j++){
