@@ -8,7 +8,7 @@ float4 ReefSurfaceEye(float3 body,float sideFacing){
  float pupil=1-smoothstep(.48-edge,.48+edge,r);float rim=smoothstep(.80,.98,r);
  float radial=.86+.14*sin(atan2(p.y,p.x)*36+r*17);float3 iris=_EyeIris.rgb*radial;
  float3 color=lerp(iris,float3(.018,.015,.012),rim);color=lerp(color,float3(.003,.005,.008),pupil);
- float glint=1-smoothstep(.07,.16,length(p-float2(-.19,.23)));color=lerp(color,float3(.65,.76,.8),glint*.8);
+ // Reflections come from the light/view-dependent shader, not a painted white dot.
  return float4(color,alpha);
 }
 #endif

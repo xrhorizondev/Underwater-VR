@@ -61,10 +61,10 @@ Shader "Underwater/Living Fish Skin" {
   o.Normal=UnpackScaleNormal(tex2D(_BumpMap,IN.uv_BumpMap),.45);
   if(_Grouper>.5){float spots=sin(IN.bodyPosition.z*93+sin(IN.bodyPosition.y*83))*sin(IN.bodyPosition.y*91+IN.bodyPosition.z*29);float mask=smoothstep(.5,.85,spots);o.Albedo*=lerp(1,.36,mask);}
   o.Metallic=.035;o.Smoothness=.3;
-  if(IN.eyePart>.5){o.Albedo=IN.eyePart<1.5?float3(.18,.12,.045):float3(.003,.005,.007);o.Normal=float3(0,0,1);o.Smoothness=.82;o.Metallic=0;}
-  float4 eye=ReefSurfaceEye(IN.bodyPosition,IN.sideFacing);o.Albedo=lerp(o.Albedo,eye.rgb,eye.a);o.Normal=lerp(o.Normal,float3(0,0,1),eye.a);o.Smoothness=lerp(o.Smoothness,.72,eye.a);
+  if(IN.eyePart>.5){o.Albedo=IN.eyePart<1.5?float3(.18,.12,.045):float3(.003,.005,.007);o.Normal=float3(0,0,1);o.Smoothness=.35;o.Metallic=0;}
+  float4 eye=ReefSurfaceEye(IN.bodyPosition,IN.sideFacing);o.Albedo=lerp(o.Albedo,eye.rgb,eye.a);o.Normal=lerp(o.Normal,float3(0,0,1),eye.a);o.Smoothness=lerp(o.Smoothness,.35,eye.a);o.Metallic*=1-eye.a;
   // Art-directed bounced water light keeps coloration legible on the shaded side.
-  o.Emission=o.Albedo*float3(.3,.34,.38)*_ReefLight+_BioEmission.rgb*(IN.eyePart>.5?0:.3+lifted*.7);
+  o.Emission=(o.Albedo*float3(.3,.34,.38)*_ReefLight+_BioEmission.rgb*(IN.eyePart>.5?0:.3+lifted*.7))*(1-max(eye.a,IN.eyePart>.5?1:0));
   o.Smoothness=ReefFilteredSmoothness(o.Smoothness,WorldNormalVector(IN,o.Normal));
   o.Occlusion=1;o.Alpha=1;
  }

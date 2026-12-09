@@ -16,7 +16,7 @@ Shader "Underwater/Reference Lionfish" {
   void surf(Input i,inout SurfaceOutputStandard o) {
    fixed4 c=tex2D(_MainTex,i.uv_MainTex);
    clip(lerp(1,c.a-_Cutoff,_Cutout));
-   o.Albedo=c.rgb;o.Metallic=0;o.Smoothness=lerp(.28,.78,i.color.a)*(1-_Cutout*.7);
+   o.Albedo=c.rgb;o.Metallic=0;o.Smoothness=lerp(.28,.35,i.color.a)*(1-_Cutout*.7);
    o.Normal=float3(0,0,i.viewDir.z>=0?1:-1);o.Alpha=1;
   }
   ENDCG

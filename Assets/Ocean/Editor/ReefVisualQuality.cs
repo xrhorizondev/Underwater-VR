@@ -15,8 +15,9 @@ public static class ReefVisualQuality {
   foreach(var r in UnityEngine.Object.FindObjectsByType<Renderer>(FindObjectsInactive.Include,FindObjectsSortMode.None).Where(IsFish)) {
    r.reflectionProbeUsage=ReflectionProbeUsage.Simple;
    foreach(var m in r.sharedMaterials.Where(m=>m&&m.renderQueue<3000).Distinct()) {
+    if(CreatureEyeMaterialPolicy.EyeOnly(m)){CreatureEyeMaterialPolicy.Apply(m,save);continue;}
     if(m.HasProperty("_BodyGloss"))m.SetFloat("_BodyGloss",.18f);
-    if(m.HasProperty("_EyeGloss"))m.SetFloat("_EyeGloss",.45f);
+    if(m.HasProperty("_EyeGloss"))m.SetFloat("_EyeGloss",.12f);
     bool eyes=m.name.ToLowerInvariant().Contains("eye");
     if(m.HasProperty("_Glossiness"))m.SetFloat("_Glossiness",eyes?.72f:.3f);
     if(m.HasProperty("_SmoothnessScale"))m.SetFloat("_SmoothnessScale",eyes?1:.65f);

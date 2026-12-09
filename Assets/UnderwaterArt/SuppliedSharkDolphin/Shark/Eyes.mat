@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Eyes
-  m_Shader: {fileID: 4800000, guid: 4c5ba0e1bff650245a4999b9ccbb402d, type: 3}
+  m_Shader: {fileID: 4800000, guid: ae1bc59c0d670264c9037394860ee06e, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -19,7 +19,7 @@ Material:
   m_CustomRenderQueue: -1
   stringTagMap: {}
   disabledShaderPasses: []
-  m_LockedProperties: 
+  m_LockedProperties:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
@@ -43,11 +43,12 @@ Material:
     m_Floats:
     - _BumpScale: 1
     - _Cull: 0
-    - _Glossiness: 0.72
+    - _Glossiness: 0.35
     - _OcclusionStrength: 0.45
     - _SmoothnessScale: 1
     - _UseRoughnessMap: 0
     m_Colors:
     - _Color: {r: 0.025, g: 0.03, b: 0.035, a: 1}
+    - _SpecColor: {r: 0.012, g: 0.012, b: 0.012, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

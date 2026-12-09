@@ -50,9 +50,9 @@ Shader "Underwater/Supplied Reef Fish Skin" {
   o.Normal=UnpackScaleNormal(tex2D(_BumpMap,IN.uv_BumpMap),.45);
   if(_Grouper>.5){float spots=sin(IN.bodyPosition.z*93+sin(IN.bodyPosition.y*83))*sin(IN.bodyPosition.y*91+IN.bodyPosition.z*29);float mask=smoothstep(.5,.85,spots);o.Albedo*=lerp(1,.36,mask);}
   o.Metallic=.035;o.Smoothness=.3;
-  if(IN.eyePart>.5){o.Albedo=IN.eyePart<1.5?float3(.18,.12,.045):float3(.003,.005,.007);o.Normal=float3(0,0,1);o.Smoothness=.82;o.Metallic=0;}
+  if(IN.eyePart>.5){o.Albedo=IN.eyePart<1.5?float3(.18,.12,.045):float3(.003,.005,.007);o.Normal=float3(0,0,1);o.Smoothness=.35;o.Metallic=0;}
   // Art-directed bounced water light keeps coloration legible on the shaded side.
-  o.Emission=o.Albedo*float3(.3,.34,.38)*_ReefLight+_BioEmission.rgb*(IN.eyePart>.5?0:.3+lifted*.7);
+  o.Emission=(o.Albedo*float3(.3,.34,.38)*_ReefLight+_BioEmission.rgb*(IN.eyePart>.5?0:.3+lifted*.7))*(IN.eyePart>.5?0:1);
   o.Occlusion=1;o.Alpha=1;
  }
  ENDCG

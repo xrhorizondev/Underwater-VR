@@ -7,7 +7,7 @@ Shader "Underwater/Instanced Marine" {
   _TurnBend("Turn bend",Float)=0
   _Copperband("Copperband natural color correction",Float)=0
   _BodyGloss("Scale sheen",Range(0,1))=.06
-  _EyeGloss("Pupil gloss",Range(0,1))=.45
+  _EyeGloss("Pupil gloss",Range(0,1))=.12
   _FillLight("Underwater visibility floor",Range(0,1))=0
   _SurfaceEyes("Eyes in skin",Float)=0 _EyeParams("Eye Z Y and radii",Vector)=(.38,.04,.025,.025) _EyeIris("Species iris",Color)=(.24,.16,.055,1)
   [Enum(Front,2,Back,1,Both,0)] _Cull("Cull",Float)=0
@@ -53,7 +53,7 @@ Shader "Underwater/Instanced Marine" {
     if(_Copperband>.5){float blue=smoothstep(.015,.12,c.b-max(c.r,c.g*.85));float yellow=smoothstep(.05,.25,min(c.r,c.g)-c.b);float silver=dot(c.rgb,float3(.25,.45,.3));c.rgb=lerp(c.rgb,silver.xxx,blue);c.rgb=lerp(c.rgb,c.rgb*float3(1,.56,.22),yellow);}
     float4 pattern=ReefSurfaceEye(i.body,i.sideFacing);c.rgb=lerp(c.rgb,pattern.rgb,pattern.a);
     float dark=1-smoothstep(.025,.16,dot(c.rgb,float3(.21,.72,.07)));float eye=dark*smoothstep(.12,.24,i.body.z)*smoothstep(-.005,.035,i.body.y);
-    float3 n=normalize(i.normal);float3 viewer=normalize(_WorldSpaceCameraPos-i.world);float glint=pow(saturate(dot(n,normalize(viewer+_WorldSpaceLightPos0.xyz))),24);
+    eye=max(eye,pattern.a);float3 n=normalize(i.normal);float3 viewer=normalize(_WorldSpaceCameraPos-i.world);float glint=pow(saturate(dot(n,normalize(viewer+_WorldSpaceLightPos0.xyz))),24);
     c.rgb=c.rgb*i.light+glint*lerp(_BodyGloss,_EyeGloss,eye)*_LightColor0.rgb;c.a=1;UNITY_APPLY_FOG(i.fogCoord,c);return c;}
    ENDCG
   }

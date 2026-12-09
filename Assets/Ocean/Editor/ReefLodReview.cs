@@ -7,7 +7,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 namespace Underwater.Editor {
 public static class ReefLodReview {
- public static bool SupportsFade(Shader s)=>s&&(s.name=="Standard"||s.name=="Underwater/Reef Surface"||s.name=="Underwater/Quest Reef"||s.name=="Underwater/Seagrass"||s.name=="Underwater/Living Fish Skin"||s.name=="Underwater/Imported Marine Skin"||s.name=="Underwater/Octopus Skin"||s.name=="Underwater/Rigged Ray Skin"||s.name=="Underwater/Reference Comb Tissue"||s.name=="Underwater/Tripo Moray PBR"||s.name=="Underwater/Moray Mouth Lining");
+ public static bool SupportsFade(Shader s)=>s&&(s.name=="Standard"||s.name=="Underwater/Marine Eyes"||s.name=="Underwater/Marine Eyes Transparent"||s.name=="Underwater/Reef Surface"||s.name=="Underwater/Quest Reef"||s.name=="Underwater/Seagrass"||s.name=="Underwater/Living Fish Skin"||s.name=="Underwater/Imported Marine Skin"||s.name=="Underwater/Octopus Skin"||s.name=="Underwater/Rigged Ray Skin"||s.name=="Underwater/Reference Comb Tissue"||s.name=="Underwater/Tripo Moray PBR"||s.name=="Underwater/Moray Mouth Lining");
  public static void ApplyGroups(){
   FeaturedCreatureFullDetail.Apply();
   int removed=0,retained=0;foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){
