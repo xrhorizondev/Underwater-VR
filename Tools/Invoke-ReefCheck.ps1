@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [ValidateSet('DolphinLive','Combined','Validate','Build','Immersion','Manta','Performance','GrabCheck','GloveTravelCheck','HandRegression','CreateAndRender','Render','BuildWindows')][string]$Mode='Validate',
+    [ValidateSet('Fog','DolphinLive','Combined','Validate','Build','Immersion','Manta','Performance','GrabCheck','GloveTravelCheck','HandRegression','CreateAndRender','Render','BuildWindows')][string]$Mode='Validate',
     [string]$Project=(Split-Path -Parent $PSScriptRoot),
     [string]$Workspace,
     [string]$UnityPath
@@ -32,7 +32,7 @@ foreach ($folder in @('Assets','Packages','ProjectSettings','CodexBuild')) {
     & robocopy (Join-Path $Project $folder) $destination /MIR /XJ /R:1 /W:1 /NFL /NDL /NJH /NJS /NP | Out-Null
     if ($LASTEXITCODE -gt 7) { throw "Copy failed: $folder" }
 }
-$method=if ($Mode -eq 'DolphinLive') {'Underwater.Editor.DolphinLiveValidation.Run'} elseif ($Mode -eq 'Combined') {'Underwater.Editor.ReefCombinedValidation.Run'} elseif ($Mode -eq 'HandRegression') {'Underwater.Editor.SmallFishSnapRepair.Validate'} elseif ($Mode -in @('CreateAndRender','Render','BuildWindows')) {"Underwater.Editor.RealisticReefBuilder.$Mode"} else {"Underwater.Editor.QuestReefBuild.$Mode"}
+$method=if ($Mode -eq 'Fog') {'Underwater.Editor.ReefFogValidation.Run'} elseif ($Mode -eq 'DolphinLive') {'Underwater.Editor.DolphinLiveValidation.Run'} elseif ($Mode -eq 'Combined') {'Underwater.Editor.ReefCombinedValidation.Run'} elseif ($Mode -eq 'HandRegression') {'Underwater.Editor.SmallFishSnapRepair.Validate'} elseif ($Mode -in @('CreateAndRender','Render','BuildWindows')) {"Underwater.Editor.RealisticReefBuilder.$Mode"} else {"Underwater.Editor.QuestReefBuild.$Mode"}
 $out=Join-Path $Project 'Builds\AutomationChecks'
 New-Item -ItemType Directory -Force -Path $out | Out-Null
 $log=Join-Path $out "$Mode.unity.log"

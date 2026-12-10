@@ -16,10 +16,10 @@ RenderSettings:
   serializedVersion: 10
   m_Fog: 1
   m_FogColor: {r: 0.018, g: 0.36, b: 0.56, a: 1}
-  m_FogMode: 3
+  m_FogMode: 1
   m_FogDensity: 0.015
-  m_LinearFogStart: 0
-  m_LinearFogEnd: 300
+  m_LinearFogStart: 6.4
+  m_LinearFogEnd: 35.5
   m_AmbientSkyColor: {r: 0.19, g: 0.34, b: 0.51, a: 1}
   m_AmbientEquatorColor: {r: 0.065, g: 0.12, b: 0.21, a: 1}
   m_AmbientGroundColor: {r: 0.035, g: 0.065, b: 0.085, a: 1}
@@ -11576,7 +11576,7 @@ Camera:
     width: 1
     height: 1
   near clip plane: 0.035
-  far clip plane: 160
+  far clip plane: 50
   field of view: 64
   orthographic: 0
   orthographic size: 5

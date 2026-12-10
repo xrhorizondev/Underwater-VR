@@ -1,5 +1,13 @@
 # Verified continuation checkpoint — 2026-12-08
 
+## Underwater visibility fog — 2026-12-10
+- Preserved the user's saved camera near .035 / far 50 m edit. Quest runtime now caps at 90 m without increasing a shorter authored far plane.
+- ReefAtmosphere uses native linear fog: clear first 18% of visibility range, fully opaque at 80% of the smallest far/layer/LOD surface cutoff. LOD bounds and stereo frustum corners are included; depth caps retain shorter deep-water visibility. LOD limit scans are cached for five seconds; existing lighting, geometry, textures, animations and gameplay remain intact.
+- Water background converges to the same fog colour; nearby surface detail remains. Added native fog variants to ink, hazard glow and suspended/additive particles. Saved scene linear-fog defaults and Android build callback v34 retain the correct shader variants.
+- Final isolated Unity Fog check process exit 0: authored/optimized scene, three depths/four headings, shorter far/layer limits, 13 rendered contrast samples, near visibility and full far opacity passed. Rendered fixture start 6.472827 / end 35.96015 m; far contrast 0. Deep sample end 25.1127 m. Log/result: Builds/AutomationChecks/Fog.unity.log and Fog.result.json. Three inspected habitat captures: Builds/LumenValidationWorkspace/Renders/Fog/Habitat0.png through Habitat2.png. These are desktop captures, not physical VR approval.
+- Tools/Test-Automation.ps1 passed under bundled pwsh: 15 scripts, artifact negatives, build guards, redaction and three routing plans. Windows PowerShell attempt stopped on native stderr handling; rerun under pwsh passed. git diff --check passed.
+- Host Unity SDK adb devices returned no connected devices. Physical forward/back/side movement, stereo head-turn visual verification and matched headset FPS remain blocked; no maintained/improved FPS claim and no new APK installation. Next: run headset validation when a Quest is available. No commit/push performed. Unrelated animal import folders and existing source editor preserved.
+
 ## Recovery
 - Local December 7 sessions were recovered. Main marine-animation/grab session: `01a24fda-f2ce-7a23-b729-d809d7ed4688`. It stopped at an account usage limit while its last build continued successfully in the background.
 - November 9 setup report is historical and refers to another Windows user. Downloaded toolkit ZIP matches the installed unity-local-build skill archive by SHA-256. Integration already existed; it was not reinstalled over project settings.

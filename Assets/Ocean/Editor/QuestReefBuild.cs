@@ -10,7 +10,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.XR.OpenXR;
 using UnityEngine.XR.OpenXR.Features.MetaQuestSupport;
 namespace Underwater.Editor {
-[BuildCallbackVersion(33)]
+[BuildCallbackVersion(34)]
 public class QuestReefBuild : IProcessSceneWithReport {
  public int callbackOrder=>100;
  public void OnProcessScene(Scene scene,BuildReport report){if(report!=null&&report.summary.platform==BuildTarget.Android)OptimizeScene();}
@@ -100,6 +100,9 @@ public class QuestReefBuild : IProcessSceneWithReport {
   ReefClarityAudit.OptimizeGeometry();
   foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){var stable=group.GetComponent<ReefStableLod>();if(!stable)stable=group.gameObject.AddComponent<ReefStableLod>();if(ReefStableLod.IsVegetation(group))stable.detailDistances=new Vector3(5.5f,13,75);else if(stable.boundedScenery)stable.detailDistances=new Vector3(6,18,95);ReefStableLod.ExtendViewingRange(group);}
   QuestCoralDetail.Apply();FishDistanceMesh.Install();ReefLodReview.ApplyGroups();QuestCoralDetail.MarkRigidBatching();
+  // Serialize the fog mode in the build scene so automatic shader stripping
+  // retains the native linear-fog variants used at runtime.
+  var atmosphere=UnityEngine.Object.FindFirstObjectByType<ReefAtmosphere>();if(atmosphere)atmosphere.Apply(Camera.main);
   Debug.Log($"QUEST_SCENE_OPTIMIZED colonies={colonies} meshTrianglesAllLODsBefore={before} after={Triangles()}");
  }
  static long Triangles(){long count=0;foreach(var f in UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsSortMode.None))if(f.sharedMesh)for(int s=0;s<f.sharedMesh.subMeshCount;s++)count+=(long)f.sharedMesh.GetIndexCount(s)/3;return count;}

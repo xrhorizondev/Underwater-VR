@@ -40,7 +40,7 @@ public class QuestReefPerformance:MonoBehaviour {
   if(RenderSettings.sun){RenderSettings.sun.shadows=LightShadows.Soft;RenderSettings.sun.shadowCustomResolution=1024;}
   QualitySettings.globalTextureMipmapLimit=0;QualitySettings.anisotropicFiltering=AnisotropicFiltering.ForceEnable;
   QualitySettings.streamingMipmapsActive=true;QualitySettings.streamingMipmapsMemoryBudget=256;
-  view=Camera.main;if(view){view.allowHDR=false;view.allowMSAA=true;view.farClipPlane=90;var optics=view.GetComponent<ReefOptics>();if(optics)optics.enabled=false;view.depthTextureMode=DepthTextureMode.None;}
+  view=Camera.main;if(view){view.allowHDR=false;view.allowMSAA=true;view.farClipPlane=Mathf.Min(view.farClipPlane,90);var optics=view.GetComponent<ReefOptics>();if(optics)optics.enabled=false;view.depthTextureMode=DepthTextureMode.None;}
   // Mobile material conversion is performed by QuestReefBuild, before the APK
   // is written. Do not scan thousands of renderers or swap shaders on entry.
   // Unity culls against the stereo camera frustum and far plane, including the first frame after a teleport.
