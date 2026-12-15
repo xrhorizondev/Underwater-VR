@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Tissue",
+    "maps": {
+      "_MainTex": "Textures/Tissue.png"
+    },
+    "unityProperties": {
+      "Material": "Tissue",
+      "Shader": "Underwater/Reference Comb Tissue",
+      "_MainTex": "Assets/UnderwaterArt/CombJellyComparison/Tissue.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_CombTime": "0",
+      "_CombPhase": "0",
+      "_UseCombCoordinates": "1"
+    }
+  }
+]

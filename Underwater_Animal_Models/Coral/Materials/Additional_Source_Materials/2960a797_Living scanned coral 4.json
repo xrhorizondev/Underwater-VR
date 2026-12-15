@@ -1,0 +1,18 @@
+{
+  "animal": "Coral",
+  "sourceMaterial": "Assets/UnderwaterArt/Materials/Living scanned coral 4.mat",
+  "materialReference": "Coral\\Materials\\Additional_Source_Materials\\2960a797_Living scanned coral 4.mat",
+  "textureProperties": {
+    "_BumpMap": {
+      "source": "Assets\\UnderwaterArt\\Textures\\LivingCoral_normal.png",
+      "file": "Coral\\Variants\\Secale_Coral_Secale_Coral_0d9dc9e5\\Textures\\eeea2114_LivingCoral_normal.png",
+      "sha256": "da1b08887d44659a0830922a9d57b588ae07045abe5a1570d6cd1793e18809c7"
+    },
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\Scans\\Secale_scan.png",
+      "file": "Coral\\Variants\\Secale_LOD2_Secale_LOD2_65df9ea0\\Textures\\Secale_scan.png",
+      "sha256": "ddfc1c0124a77a4f56d08ce236ac0c0d4993125e445304d8609ae25cccd90342"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: 09 Smithsonian Acropora\n  m_Shader: {fileID: 4800000, guid: 5d69da90dc775d84896585c98227a3d8, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _BumpMap:\n        m_Texture: {fileID: 2800000, guid: eeea2114cd32652458223a5dc576b4f6, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: 51919b630a82a614f90e3fbc9b42f299, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _OcclusionMap:\n        m_Texture: {fileID: 0}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _BumpScale: 0.18\n    - _CausticStrength: 0.65\n    - _Encrustation: 0\n    - _Glossiness: 0.12\n    - _Sway: 0\n    - _Swim: 0\n    - _TextureSaturation: 0.2\n    - _WorldMapping: 0\n    - _WorldScale: 0\n    m_Colors:\n    - _Color: {r: 0.66, g: 0.28, b: 0.19, a: 1}\n    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}

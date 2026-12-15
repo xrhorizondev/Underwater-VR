@@ -1,0 +1,16 @@
+Material: 04 Montipora rose
+Shader: Underwater/Reef Surface
+_Color: RGBA(0.720, 0.240, 0.160, 1.000)
+_MainTex: Assets/UnderwaterArt/Textures/LivingCoral_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpMap: Assets/UnderwaterArt/Textures/LivingCoral_normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_OcclusionMap:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpScale: 1
+_Glossiness: 0.12
+_WorldScale: 0
+_WorldMapping: 0
+_CausticStrength: 0.65
+_TextureSaturation: 1
+_Encrustation: 0
+_Sway: 0
+_Swim: 0
+_EmissionColor: RGBA(0.000, 0.000, 0.000, 1.000)

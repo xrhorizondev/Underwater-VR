@@ -1,0 +1,16 @@
+Material: 11 Brain coral ridges
+Shader: Underwater/Reef Surface
+_Color: RGBA(0.930, 0.900, 0.760, 1.000)
+_MainTex: Assets/UnderwaterArt/BrainCoralSurface/BrainTissue_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpMap: Assets/UnderwaterArt/BrainCoralSurface/BrainTissue_normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_OcclusionMap:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpScale: 0.3
+_Glossiness: 0.16
+_WorldScale: 0
+_WorldMapping: 0
+_CausticStrength: 0.4
+_TextureSaturation: 0.75
+_Encrustation: 0
+_Sway: 0
+_Swim: 0
+_EmissionColor: RGBA(0.000, 0.000, 0.000, 1.000)
