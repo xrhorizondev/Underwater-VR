@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Default_Material",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "MouthLining",
+    "maps": {},
+    "unityProperties": {
+      "Material": "MouthLining",
+      "Shader": "Underwater/Moray Mouth Lining",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)"
+    }
+  },
+  {
+    "name": "TripoMoray",
+    "maps": {
+      "_MainTex": "Textures/BaseColor.png",
+      "_BumpMap": "Textures/Normal.png",
+      "_OrmMap": "Textures/ORM.png"
+    },
+    "unityProperties": {
+      "Material": "TripoMoray",
+      "Shader": "Underwater/Tripo Moray PBR",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_MainTex": "Assets/UnderwaterArt/TripoMoray/BaseColor.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpMap": "Assets/UnderwaterArt/TripoMoray/Normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OrmMap": "Assets/UnderwaterArt/TripoMoray/ORM.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpScale": "0.55",
+      "_EyeMask": "Assets/UnderwaterArt/TripoMoray/EyeSurfaceMask.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_EyeSmoothness": "0.35"
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "animal": "Octopus",
+  "sourceMaterial": "Assets/UnderwaterArt/LicensedOctopus/OctopusSkin.mat",
+  "materialReference": "Octopus\\Materials\\Additional_Source_Materials\\fdf8dadb_OctopusSkin.mat",
+  "textureProperties": {
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\LicensedOctopus\\low-poly-octopus_palette.png",
+      "file": "Octopus\\Variants\\Octopus_Octopus_37b62380\\Textures\\6f15a0f6_low-poly-octopus_palette.png",
+      "sha256": "0813051c793d72b6539405ba7bf08ab5323bfd1c8dd2c28d59ae0114853d5618"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: OctopusSkin\n  m_Shader: {fileID: 4800000, guid: 43a0a54f67c876b428e45f939abed1b8, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 0\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: 6f15a0f6ac404db449af04b244c28152, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _Imported: 1\n    - _Motion: 0\n    - _Phase: 0\n    m_Colors:\n    - _Color: {r: 0.55, g: 0.33, b: 0.18, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}
