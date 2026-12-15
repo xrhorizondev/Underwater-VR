@@ -1,0 +1,12 @@
+Material: Eyes
+Shader: Underwater/Marine Eyes
+_MainTex:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(0.025, 0.030, 0.035, 1.000)
+_BumpMap:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpScale: 1
+_Glossiness: 0.35
+_SmoothnessScale: 1
+_SpecColor: RGBA(0.012, 0.012, 0.012, 1.000)
+_OcclusionMap:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_OcclusionStrength: 0.45
+_Cull: 0

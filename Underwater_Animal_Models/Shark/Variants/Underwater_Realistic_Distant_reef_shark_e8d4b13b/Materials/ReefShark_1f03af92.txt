@@ -1,0 +1,4 @@
+Material: ReefShark
+Shader: Underwater/Reef Shark Skin
+_Color: RGBA(0.270, 0.340, 0.360, 1.000)
+_TailPhase: 0

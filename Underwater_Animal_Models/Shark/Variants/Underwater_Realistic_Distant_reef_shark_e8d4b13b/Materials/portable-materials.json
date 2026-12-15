@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Eyes",
+    "maps": {},
+    "unityProperties": {
+      "Material": "Eyes",
+      "Shader": "Underwater/Marine Eyes",
+      "_MainTex": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(0.025, 0.030, 0.035, 1.000)",
+      "_BumpMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpScale": "1",
+      "_Glossiness": "0.35",
+      "_SmoothnessScale": "1",
+      "_SpecColor": "RGBA(0.012, 0.012, 0.012, 1.000)",
+      "_OcclusionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OcclusionStrength": "0.45",
+      "_Cull": "0"
+    }
+  },
+  {
+    "name": "mat_0_megalodon_jpg",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "ReefShark",
+    "maps": {},
+    "unityProperties": {
+      "Material": "ReefShark",
+      "Shader": "Underwater/Reef Shark Skin",
+      "_Color": "RGBA(0.270, 0.340, 0.360, 1.000)",
+      "_TailPhase": "0"
+    }
+  },
+  {
+    "name": "Skin",
+    "maps": {
+      "_MainTex": "Textures/Shark_Skin.jpeg"
+    },
+    "unityProperties": {
+      "Material": "Skin",
+      "Shader": "Underwater/Imported Marine Skin",
+      "_MainTex": "Assets/UnderwaterArt/SuppliedSharkDolphin/Shark/textures/Shark_Skin.jpeg scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpScale": "1",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_Glossiness": "0.3",
+      "_SmoothnessScale": "0.65",
+      "_RoughnessMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_UseRoughnessMap": "0",
+      "_OcclusionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OcclusionStrength": "0.45",
+      "_Cull": "0"
+    }
+  }
+]

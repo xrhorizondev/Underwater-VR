@@ -1,0 +1,13 @@
+Material: Skin
+Shader: Underwater/Imported Marine Skin
+_MainTex: Assets/UnderwaterArt/SuppliedSharkDolphin/Shark/textures/Shark_Skin.jpeg scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpMap:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpScale: 1
+_Color: RGBA(1.000, 1.000, 1.000, 1.000)
+_Glossiness: 0.3
+_SmoothnessScale: 0.65
+_RoughnessMap:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_UseRoughnessMap: 0
+_OcclusionMap:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_OcclusionStrength: 0.45
+_Cull: 0
