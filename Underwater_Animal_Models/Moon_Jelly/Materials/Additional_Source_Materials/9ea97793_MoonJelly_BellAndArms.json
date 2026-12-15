@@ -1,0 +1,13 @@
+{
+  "animal": "Moon_Jelly",
+  "sourceMaterial": "Assets/UnderwaterArt/PreparedMarine/MoonJelly/MoonJelly_BellAndArms.mat",
+  "materialReference": "Moon_Jelly\\Materials\\Additional_Source_Materials\\9ea97793_MoonJelly_BellAndArms.mat",
+  "textureProperties": {
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\PreparedMarine\\MoonJelly\\textures\\MoonJelly_BaseColorAlpha.png",
+      "file": "Moon_Jelly\\Textures\\b3d52a42_MoonJelly_BaseColorAlpha.png",
+      "sha256": "669a9bd7242efac01fff8c65b30142ac88211784f8da21d0809d67d7398ac8c8"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: MoonJelly_BellAndArms\n  m_Shader: {fileID: 4800000, guid: d19c23802b08655468f0c54cb9869d61, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: b3d52a425a3c8ca45b43574a0d6d9a07, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats: []\n    m_Colors:\n    - _Color: {r: 1, g: 1, b: 1, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}

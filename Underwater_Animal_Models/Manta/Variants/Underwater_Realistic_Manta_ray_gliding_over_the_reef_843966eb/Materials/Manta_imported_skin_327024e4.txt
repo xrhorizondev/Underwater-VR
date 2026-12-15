@@ -1,0 +1,7 @@
+Material: Manta imported skin
+Shader: Underwater/Manta Skin
+_MainTex: Assets/UnderwaterArt/Textures/MantaSource_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpMap: Assets/UnderwaterArt/Textures/MantaSource_normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_DorsalMarkingTint: RGBA(0.075, 0.085, 0.090, 1.000)
+_StrokePhase: 0
+_StrokeStrength: 1

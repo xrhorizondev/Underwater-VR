@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Authored manta_ray coat",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "Dark manta eye",
+    "maps": {},
+    "unityProperties": null,
+    "missingImages": [
+      "ab82ace016f9eda1"
+    ]
+  },
+  {
+    "name": "Dark manta mouth slot",
+    "maps": {},
+    "unityProperties": null,
+    "missingImages": [
+      "ab82ace016f9eda1"
+    ]
+  },
+  {
+    "name": "Keratin and moist nose",
+    "maps": {},
+    "unityProperties": null,
+    "missingImages": [
+      "ab82ace016f9eda1"
+    ]
+  }
+]
