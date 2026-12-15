@@ -1,0 +1,7 @@
+Material: Dolphin blue grey
+Shader: Underwater/Wreck Creature Skin
+_MainTex:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(0.350, 0.440, 0.460, 1.000)
+_VertexColors: 0
+_Kind: 2
+_TailPhase: 0

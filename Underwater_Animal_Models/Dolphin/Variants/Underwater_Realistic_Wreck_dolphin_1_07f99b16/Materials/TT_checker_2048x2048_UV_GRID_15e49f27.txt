@@ -1,0 +1,13 @@
+Material: TT_checker_2048x2048_UV_GRID
+Shader: Underwater/Imported Marine Skin
+_MainTex: Assets/UnderwaterArt/MarineRefresh/Dolphin/textures/Dolphin_LPP_TT_checker_2048x2048_UV_GRID_BaseColor_png_BaseColor.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpMap: Assets/UnderwaterArt/MarineRefresh/Dolphin/textures/Dolphin_LPP_TT_checker_2048x2048_UV_GRID_Normal_png_Normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpScale: 0.55
+_Color: RGBA(0.800, 0.800, 0.800, 1.000)
+_Glossiness: 0.3
+_SmoothnessScale: 0.65
+_RoughnessMap: Assets/UnderwaterArt/MarineRefresh/Dolphin/textures/Dolphin_Roughness.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_UseRoughnessMap: 1
+_OcclusionMap: Assets/UnderwaterArt/MarineRefresh/Dolphin/textures/Dolphin_Occlusion.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_OcclusionStrength: 0.45
+_Cull: 0

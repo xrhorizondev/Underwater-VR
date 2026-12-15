@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Dolphin_blue_grey",
+    "maps": {},
+    "unityProperties": {
+      "Material": "Dolphin blue grey",
+      "Shader": "Underwater/Wreck Creature Skin",
+      "_MainTex": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(0.350, 0.440, 0.460, 1.000)",
+      "_VertexColors": "0",
+      "_Kind": "2",
+      "_TailPhase": "0"
+    }
+  },
+  {
+    "name": "DolphinEyes",
+    "maps": {},
+    "unityProperties": {
+      "Material": "DolphinEyes",
+      "Shader": "Underwater/Marine Eyes",
+      "_MainTex": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(0.019, 0.014, 0.009, 1.000)",
+      "_BumpMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpScale": "1",
+      "_Glossiness": "0.35",
+      "_SmoothnessScale": "1",
+      "_SpecColor": "RGBA(0.012, 0.012, 0.012, 1.000)",
+      "_OcclusionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OcclusionStrength": "1",
+      "_Cull": "2"
+    }
+  },
+  {
+    "name": "Eyes",
+    "maps": {},
+    "unityProperties": {
+      "Material": "Eyes",
+      "Shader": "Underwater/Marine Eyes",
+      "_MainTex": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(0.018, 0.022, 0.025, 1.000)",
+      "_BumpMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpScale": "1",
+      "_Glossiness": "0.35",
+      "_SmoothnessScale": "1",
+      "_SpecColor": "RGBA(0.012, 0.012, 0.012, 1.000)",
+      "_OcclusionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OcclusionStrength": "1",
+      "_Cull": "2"
+    }
+  },
+  {
+    "name": "Skin",
+    "maps": {
+      "_MainTex": "Textures/dolphin_diffuse_009.png",
+      "_BumpMap": "Textures/dolphin_normal_007.png"
+    },
+    "unityProperties": {
+      "Material": "Skin",
+      "Shader": "Underwater/Imported Marine Skin",
+      "_MainTex": "Assets/UnderwaterArt/BottlenoseDolphin/dolphin_diffuse_009.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpMap": "Assets/UnderwaterArt/BottlenoseDolphin/dolphin_normal_007.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpScale": "1",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_Glossiness": "0.3",
+      "_SmoothnessScale": "0.65",
+      "_RoughnessMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_UseRoughnessMap": "0",
+      "_OcclusionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OcclusionStrength": "1",
+      "_Cull": "2"
+    }
+  },
+  {
+    "name": "TT_checker_2048x2048_UV_GRID",
+    "maps": {
+      "_MainTex": "Textures/Dolphin_LPP_TT_checker_2048x2048_UV_GRID_BaseColor_png_BaseColor.png",
+      "_BumpMap": "Textures/Dolphin_LPP_TT_checker_2048x2048_UV_GRID_Normal_png_Normal.png",
+      "_RoughnessMap": "Textures/Dolphin_Roughness.png",
+      "_OcclusionMap": "Textures/Dolphin_Occlusion.png"
+    },
+    "unityProperties": {
+      "Material": "TT_checker_2048x2048_UV_GRID",
+      "Shader": "Underwater/Imported Marine Skin",
+      "_MainTex": "Assets/UnderwaterArt/MarineRefresh/Dolphin/textures/Dolphin_LPP_TT_checker_2048x2048_UV_GRID_BaseColor_png_BaseColor.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpMap": "Assets/UnderwaterArt/MarineRefresh/Dolphin/textures/Dolphin_LPP_TT_checker_2048x2048_UV_GRID_Normal_png_Normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpScale": "0.55",
+      "_Color": "RGBA(0.800, 0.800, 0.800, 1.000)",
+      "_Glossiness": "0.3",
+      "_SmoothnessScale": "0.65",
+      "_RoughnessMap": "Assets/UnderwaterArt/MarineRefresh/Dolphin/textures/Dolphin_Roughness.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_UseRoughnessMap": "1",
+      "_OcclusionMap": "Assets/UnderwaterArt/MarineRefresh/Dolphin/textures/Dolphin_Occlusion.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OcclusionStrength": "0.45",
+      "_Cull": "0"
+    }
+  }
+]
