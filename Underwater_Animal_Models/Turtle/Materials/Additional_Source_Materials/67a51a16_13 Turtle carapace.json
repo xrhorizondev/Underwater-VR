@@ -1,0 +1,18 @@
+{
+  "animal": "Turtle",
+  "sourceMaterial": "Assets/UnderwaterArt/Materials/13 Turtle carapace.mat",
+  "materialReference": "Turtle\\Materials\\Additional_Source_Materials\\67a51a16_13 Turtle carapace.mat",
+  "textureProperties": {
+    "_BumpMap": {
+      "source": "Assets\\UnderwaterArt\\Textures\\TurtleShell_normal.png",
+      "file": "Turtle\\Textures\\Additional_Source_Maps\\c1fb20ff_TurtleShell_normal.png",
+      "sha256": "7f6f26560a31fed20d9cb14b28bdfcdde9bd3e7301a2bbf6cfe3452027379ecd"
+    },
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\Textures\\TurtleShell_albedo.png",
+      "file": "Turtle\\Textures\\Additional_Source_Maps\\de28048b_TurtleShell_albedo.png",
+      "sha256": "36d4c2992a79dc45982d8f5c018105ec6ffca2b88f55cb6e220def38fd0c17a2"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: 13 Turtle carapace\n  m_Shader: {fileID: 4800000, guid: 5d69da90dc775d84896585c98227a3d8, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _BumpMap:\n        m_Texture: {fileID: 2800000, guid: c1fb20ff1762f604d89d6b5dc2c7fb80, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: de28048b1832bf74ebae89dfd3fb01f0, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _OcclusionMap:\n        m_Texture: {fileID: 0}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _BumpScale: 1\n    - _CausticStrength: 0.65\n    - _Encrustation: 0\n    - _Glossiness: 0.12\n    - _Sway: 0\n    - _Swim: 0\n    - _TextureSaturation: 1\n    - _WorldMapping: 0\n    - _WorldScale: 0\n    m_Colors:\n    - _Color: {r: 0.9, g: 0.93, b: 0.79, a: 1}\n    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}

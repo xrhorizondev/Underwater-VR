@@ -1,0 +1,13 @@
+{
+  "animal": "Stingray",
+  "sourceMaterial": "Assets/UnderwaterArt/RealismPass/Natural ray wings.mat",
+  "materialReference": "Stingray\\Materials\\Additional_Source_Materials\\95465b9a_Natural ray wings.mat",
+  "textureProperties": {
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\LicensedStingray\\Stingray.png",
+      "file": "Stingray\\Textures\\Additional_Source_Maps\\bb750c52_Stingray.png",
+      "sha256": "6d3b06c32201da427dbab8b62a95547de973e6ee4aa41ca4d314badd7efcf4d9"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: Natural ray wings\n  m_Shader: {fileID: 4800000, guid: da648b87076db2e48a3f9c41e4b9eeaf, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 0\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: bb750c528765df742ab216c0ed8c65ca, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats: []\n    m_Colors:\n    - _Color: {r: 0.25, g: 0.24, b: 0.19, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}

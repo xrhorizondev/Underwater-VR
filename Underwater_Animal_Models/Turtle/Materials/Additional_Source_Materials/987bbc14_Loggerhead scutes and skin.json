@@ -1,0 +1,18 @@
+{
+  "animal": "Turtle",
+  "sourceMaterial": "Assets/UnderwaterArt/Materials/Loggerhead scutes and skin.mat",
+  "materialReference": "Turtle\\Materials\\Additional_Source_Materials\\987bbc14_Loggerhead scutes and skin.mat",
+  "textureProperties": {
+    "_BumpMap": {
+      "source": "Assets\\UnderwaterArt\\Textures\\Loggerhead_normal.png",
+      "file": "Turtle\\Variants\\Underwater_Realistic_Loggerhead_sea_turtle_31519751\\Textures\\c409fffa_Loggerhead_normal.png",
+      "sha256": "6061ea73d1f872c40e104a3b4a56cac35cfdf3f883928666a972fc28cef42aca"
+    },
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\Textures\\Loggerhead_albedo.png",
+      "file": "Turtle\\Variants\\Underwater_Realistic_Loggerhead_sea_turtle_31519751\\Textures\\1b35147f_Loggerhead_albedo.png",
+      "sha256": "cd38c873a255d91fb2c78c8e1c00e04e276ed0562297a4992b4b434b5723ed11"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: Underwater/Loggerhead Skin\n  m_Shader: {fileID: 4800000, guid: 0f2844ed4b07f774fb01435f1c5df821, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _BumpMap:\n        m_Texture: {fileID: 2800000, guid: c409fffa8969ed0499868001d47b7e64, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: 1b35147f95616bb468c0a35b634126ab, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _Glossiness: 0.22\n    - _StrokePhase: 0.1\n    m_Colors:\n    - _Color: {r: 0.78, g: 0.72, b: 0.61, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}

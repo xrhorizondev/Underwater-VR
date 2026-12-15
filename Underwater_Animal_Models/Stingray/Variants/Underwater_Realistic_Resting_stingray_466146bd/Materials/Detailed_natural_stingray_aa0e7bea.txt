@@ -1,0 +1,7 @@
+Material: Detailed natural stingray
+Shader: Underwater/Rigged Ray Skin
+_ProceduralStroke: 1
+_StrokePhase: 0
+_StrokeStrength: 1
+_MainTex:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(0.280, 0.270, 0.210, 1.000)

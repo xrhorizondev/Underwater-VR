@@ -1,0 +1,23 @@
+{
+  "animal": "Stingray",
+  "sourceMaterial": "Assets/UnderwaterArt/Corrections/Stingray skin.mat",
+  "materialReference": "Stingray\\Materials\\Additional_Source_Materials\\5df491e6_Stingray skin.mat",
+  "textureProperties": {
+    "_BumpMap": {
+      "source": "Assets\\UnderwaterArt\\Textures\\coast_sand_02_nor_gl_2k.jpg",
+      "file": "Stingray\\Textures\\Additional_Source_Maps\\923528a4_coast_sand_02_nor_gl_2k.jpg",
+      "sha256": "abe4db0d3dd5a5166550905e54bb0ee94d7c3e8e1e5e25116b1042a2748874a3"
+    },
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\Textures\\coast_sand_02_diff_2k.jpg",
+      "file": "Stingray\\Textures\\Additional_Source_Maps\\1deac0e5_coast_sand_02_diff_2k.jpg",
+      "sha256": "3dba77f23cecaa8ab16889fe9b30f2018a24f2afb002d1c046143b9a5e097946"
+    },
+    "_OcclusionMap": {
+      "source": "Assets\\UnderwaterArt\\Textures\\coast_sand_02_ao_2k.jpg",
+      "file": "Stingray\\Textures\\Additional_Source_Maps\\038860e9_coast_sand_02_ao_2k.jpg",
+      "sha256": "9d288e609142122a3d0fd41e7fdef765c46e9facdb549a505c15a4094abe45d5"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: Stingray skin\n  m_Shader: {fileID: 4800000, guid: 51bdc64df63254048a339459698653ce, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _BumpMap:\n        m_Texture: {fileID: 2800000, guid: 923528a4b4c4c704180da12f1bd9e225, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: 1deac0e593d1c5548a64f8edfbcb9ecf, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _OcclusionMap:\n        m_Texture: {fileID: 2800000, guid: 038860e9c14ff3f44a9cfe31d4b37617, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _BumpScale: 0.8\n    - _CausticStrength: 0.65\n    - _Encrustation: 0\n    - _Glossiness: 0.12\n    - _StrokePhase: 0\n    - _StrokeStrength: 1\n    - _Sway: 0\n    - _Swim: 0\n    - _TextureSaturation: 1\n    - _WorldMapping: 0\n    - _WorldScale: 0\n    m_Colors:\n    - _Color: {r: 0.88, g: 0.84, b: 0.76, a: 1}\n    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}
