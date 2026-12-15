@@ -1,0 +1,5 @@
+Material: Box-jelly_canal-oral
+Shader: Underwater/Imported Box Jelly
+_MainTex: Assets/UnderwaterArt/ImportedBoxJelly/textures/Bell.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(0.642, 0.642, 0.642, 0.178)
+_Cull: 0

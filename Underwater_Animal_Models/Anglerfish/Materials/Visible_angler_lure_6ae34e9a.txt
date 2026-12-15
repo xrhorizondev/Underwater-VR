@@ -1,0 +1,3 @@
+Material: Visible angler lure
+Shader: Underwater/Visible Lure
+_Color: RGBA(0.300, 1.400, 1.800, 1.000)

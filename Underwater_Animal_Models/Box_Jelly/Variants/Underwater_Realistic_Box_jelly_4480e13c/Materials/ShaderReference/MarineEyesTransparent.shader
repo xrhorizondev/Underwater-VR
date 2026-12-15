@@ -1,0 +1,17 @@
+Shader "Underwater/Marine Eyes Transparent" {
+ Properties {
+  _MainTex("Original eye coloration and alpha",2D)="white"{} _Color("Original tint",Color)=(1,1,1,1)
+  [Normal] _BumpMap("Surface detail",2D)="bump"{} _BumpScale("Surface depth",Range(0,1))=1
+  _Glossiness("Eye smoothness",Range(0,1))=.35 _SmoothnessScale("Smoothness multiplier",Range(0,1))=1
+  _SpecColor("Subtle underwater reflection",Color)=(.012,.012,.012,1)
+  _OcclusionMap("Cavity occlusion",2D)="white"{} _OcclusionStrength("Cavity depth",Range(0,1))=.45
+  [Enum(Front,2,Back,1,Both,0)] _Cull("Face orientation",Float)=0
+ }
+ SubShader {Tags {"Queue"="Transparent" "RenderType"="Transparent"} Cull [_Cull] ZWrite Off
+  CGPROGRAM
+  #pragma surface surf StandardSpecular alpha:fade
+  #pragma target 3.0
+  #include "MarineEyeSurface.cginc"
+  ENDCG
+ } FallBack "Diffuse"
+}

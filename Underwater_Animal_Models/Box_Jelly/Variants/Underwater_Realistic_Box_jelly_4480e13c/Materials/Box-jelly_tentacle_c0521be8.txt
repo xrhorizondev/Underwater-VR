@@ -1,0 +1,5 @@
+Material: Box-jelly_tentacle
+Shader: Underwater/Imported Box Jelly
+_MainTex: Assets/UnderwaterArt/ImportedBoxJelly/textures/Tentacles.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(1.000, 1.000, 1.000, 1.000)
+_Cull: 0
