@@ -1,0 +1,6 @@
+Material: LionfishFins
+Shader: Underwater/Reference Lionfish
+_MainTex: Assets/UnderwaterArt/ReferenceLionfish/Lionfish_Albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Cutout: 1
+_Cutoff: 0
+_Cull: 0
