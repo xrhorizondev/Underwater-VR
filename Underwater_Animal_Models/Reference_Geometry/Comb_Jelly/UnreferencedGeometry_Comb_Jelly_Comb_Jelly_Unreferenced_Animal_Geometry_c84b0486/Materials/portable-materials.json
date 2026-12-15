@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Standard",
+    "maps": {},
+    "unityProperties": {
+      "Material": "Standard",
+      "Shader": "Standard",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_MainTex": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Cutoff": "0.5",
+      "_Glossiness": "0.5",
+      "_GlossMapScale": "1",
+      "_SmoothnessTextureChannel": "0",
+      "_Metallic": "0",
+      "_MetallicGlossMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_SpecularHighlights": "1",
+      "_GlossyReflections": "1",
+      "_BumpScale": "1",
+      "_BumpMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Parallax": "0.02",
+      "_ParallaxMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OcclusionStrength": "1",
+      "_OcclusionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_EmissionColor": "RGBA(0.000, 0.000, 0.000, 1.000)",
+      "_EmissionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_DetailMask": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_DetailAlbedoMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_DetailNormalMapScale": "1",
+      "_DetailNormalMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_UVSec": "0",
+      "_Mode": "0",
+      "_SrcBlend": "1",
+      "_DstBlend": "0",
+      "_ZWrite": "1"
+    }
+  },
+  {
+    "name": "Standard_1",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "Standard_2",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "Standard_3",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "Standard_4",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "Standard_5",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "Standard_6",
+    "maps": {},
+    "unityProperties": null
+  }
+]

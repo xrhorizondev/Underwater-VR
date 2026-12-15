@@ -1,0 +1,15 @@
+Material: Royal gramma natural skin and eyes
+Shader: Underwater/Living Fish Skin
+_MainTex: Assets/UnderwaterArt/Textures/FishScan_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BioEmission: RGBA(0.000, 0.000, 0.000, 0.000)
+_BumpMap: Assets/UnderwaterArt/Textures/FishScan_normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(1.000, 1.000, 1.000, 1.000)
+_Species: 4
+_Pattern: 0
+_TailPhase: 0
+_TailAmplitude: 0.055
+_TurnBend: 0
+_Grouper: 0
+_SurfaceEyes: 1
+_EyeParams: (0.42, -0.02, 0.02, 0.02)
+_EyeIris: RGBA(0.460, 0.260, 0.070, 1.000)

@@ -1,0 +1,7 @@
+{
+  "animal": "Shark",
+  "sourceMaterial": "Assets/UnderwaterArt/DaySix/ReefShark.mat",
+  "materialReference": "Shark\\Materials\\Additional_Source_Materials\\a8b6f4dd_ReefShark.mat",
+  "textureProperties": {},
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: ReefShark\n  m_Shader: {fileID: 4800000, guid: e09932d83a0634b49b8aa95e364b9e7b, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties:\n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs: []\n    m_Ints: []\n    m_Floats:\n    - _TailPhase: 0\n    m_Colors:\n    - _Color: {r: 0.26999995, g: 0.33999997, b: 0.35999998, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}

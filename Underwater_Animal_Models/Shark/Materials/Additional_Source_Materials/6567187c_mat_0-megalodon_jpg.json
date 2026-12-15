@@ -1,0 +1,13 @@
+{
+  "animal": "Shark",
+  "sourceMaterial": "Assets/UnderwaterArt/MarineRefresh/Shark/mat_0-megalodon_jpg.mat",
+  "materialReference": "Shark\\Materials\\Additional_Source_Materials\\6567187c_mat_0-megalodon_jpg.mat",
+  "textureProperties": {
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\MarineRefresh\\Shark\\textures\\Shark_Image_0_BaseColor.png",
+      "file": "Shark\\Variants\\Underwater_Realistic_Distant_reef_shark_e8d4b13b\\Textures\\279ec0e3_Shark_Image_0_BaseColor.png",
+      "sha256": "b407d229ad8d5dfb559567822bad40ec22ca87f489cdbd969ccb654fc5abfca6"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: mat_0-megalodon_jpg\n  m_Shader: {fileID: 4800000, guid: 4c5ba0e1bff650245a4999b9ccbb402d, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _BumpMap:\n        m_Texture: {fileID: 0}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: 279ec0e3c41b483418fe3983705e245a, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _OcclusionMap:\n        m_Texture: {fileID: 0}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _RoughnessMap:\n        m_Texture: {fileID: 0}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _BumpScale: 1\n    - _Cull: 0\n    - _Glossiness: 0.3\n    - _OcclusionStrength: 0.45\n    - _SmoothnessScale: 0.65\n    - _UseRoughnessMap: 0\n    m_Colors:\n    - _Color: {r: 0.8, g: 0.8, b: 0.8, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}
