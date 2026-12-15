@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Mottled_moray_skin",
+    "maps": {},
+    "unityProperties": {
+      "Material": "Mottled moray skin",
+      "Shader": "Underwater/Wreck Creature Skin",
+      "_MainTex": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(0.310, 0.320, 0.160, 1.000)",
+      "_VertexColors": "0",
+      "_Kind": "1",
+      "_TailPhase": "0"
+    }
+  },
+  {
+    "name": "MouthLining",
+    "maps": {},
+    "unityProperties": {
+      "Material": "MouthLining",
+      "Shader": "Underwater/Moray Mouth Lining",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)"
+    }
+  },
+  {
+    "name": "SocketEyes",
+    "maps": {
+      "_MainTex": "Textures/SocketEyes.png"
+    },
+    "unityProperties": {
+      "Material": "SocketEyes",
+      "Shader": "Underwater/Marine Eyes",
+      "_MainTex": "Assets/UnderwaterArt/TripoMoray/SocketEyes.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_BumpMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpScale": "1",
+      "_Glossiness": "0.35",
+      "_SmoothnessScale": "1",
+      "_SpecColor": "RGBA(0.012, 0.012, 0.012, 1.000)",
+      "_OcclusionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OcclusionStrength": "1",
+      "_Cull": "2"
+    }
+  },
+  {
+    "name": "TripoMoray",
+    "maps": {
+      "_MainTex": "Textures/BaseColor.png",
+      "_BumpMap": "Textures/Normal.png",
+      "_OrmMap": "Textures/ORM.png"
+    },
+    "unityProperties": {
+      "Material": "TripoMoray",
+      "Shader": "Underwater/Tripo Moray PBR",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_MainTex": "Assets/UnderwaterArt/TripoMoray/BaseColor.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpMap": "Assets/UnderwaterArt/TripoMoray/Normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OrmMap": "Assets/UnderwaterArt/TripoMoray/ORM.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpScale": "0.55",
+      "_EyeMask": "Assets/UnderwaterArt/TripoMoray/EyeSurfaceMask.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_EyeSmoothness": "0.35"
+    }
+  }
+]
