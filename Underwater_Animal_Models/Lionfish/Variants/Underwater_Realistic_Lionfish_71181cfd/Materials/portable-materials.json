@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Skin",
+    "maps": {
+      "_MainTex": "Textures/Albedo.png",
+      "_BumpMap": "Textures/Normal.png"
+    },
+    "unityProperties": {
+      "Material": "Skin",
+      "Shader": "Underwater/Quest Reef",
+      "_Cull": "0",
+      "_BumpMap": "Assets/UnderwaterArt/GameplayLionfish/Normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpScale": "0.45",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_MainTex": "Assets/UnderwaterArt/GameplayLionfish/Albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_WorldMapping": "0",
+      "_WorldScale": "1",
+      "_CausticStrength": "0.65",
+      "_Sway": "0",
+      "_TextureSaturation": "1"
+    }
+  }
+]

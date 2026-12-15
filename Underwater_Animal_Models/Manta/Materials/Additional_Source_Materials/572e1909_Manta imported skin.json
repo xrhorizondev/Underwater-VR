@@ -1,0 +1,18 @@
+{
+  "animal": "Manta",
+  "sourceMaterial": "Assets/UnderwaterArt/Materials/Manta imported skin.mat",
+  "materialReference": "Manta\\Materials\\Additional_Source_Materials\\572e1909_Manta imported skin.mat",
+  "textureProperties": {
+    "_BumpMap": {
+      "source": "Assets\\UnderwaterArt\\Textures\\MantaSource_normal.png",
+      "file": "Manta\\Variants\\Underwater_Realistic_Manta_ray_gliding_over_the_reef_843966eb\\Textures\\ce7b3cfa_MantaSource_normal.png",
+      "sha256": "b2efabd848024ce43a0dae0656fa85fe38ab8882b1f13b726142d10b9e6303a7"
+    },
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\Textures\\MantaSource_albedo.png",
+      "file": "Manta\\Variants\\Underwater_Realistic_Manta_ray_gliding_over_the_reef_843966eb\\Textures\\08c728c1_MantaSource_albedo.png",
+      "sha256": "3ec3ab33f98be55e716ad74e2619d893493e9ca3da4ac608e66dfe6edd761d6b"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: Manta imported skin\n  m_Shader: {fileID: 4800000, guid: e34f21196654cba409f1792bbdef885c, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _BumpMap:\n        m_Texture: {fileID: 2800000, guid: ce7b3cfa5479d3f48a4693411b338c7c, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: 08c728c12a2f6084092307505c63734a, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _StrokePhase: 0\n    - _StrokeStrength: 1\n    m_Colors:\n    - _DorsalMarkingTint: {r: 0.075, g: 0.085, b: 0.09, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n\n"
+}

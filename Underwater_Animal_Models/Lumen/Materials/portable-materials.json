@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Lumen_natural_skin_and_eyes",
+    "maps": {
+      "_MainTex": "Textures/FishScan_albedo.png"
+    },
+    "unityProperties": {
+      "Material": "Lumen natural skin and eyes",
+      "Shader": "Underwater/Instanced Marine",
+      "_MainTex": "Assets/UnderwaterArt/Textures/FishScan_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_TailPhase": "0",
+      "_TailAmplitude": "0.055",
+      "_TurnBend": "0",
+      "_Copperband": "0",
+      "_BodyGloss": "0.18",
+      "_EyeGloss": "0.12",
+      "_FillLight": "0.4",
+      "_SurfaceEyes": "1",
+      "_EyeParams": "(0.45, -0.03, 0.02, 0.02)",
+      "_EyeIris": "RGBA(0.320, 0.230, 0.090, 1.000)",
+      "_Cull": "0"
+    }
+  }
+]
