@@ -1,0 +1,28 @@
+{
+  "animal": "Dolphin",
+  "sourceMaterial": "Assets/UnderwaterArt/SuppliedSharkDolphin/Dolphin/Skin.mat",
+  "materialReference": "Dolphin\\Materials\\Additional_Source_Materials\\63ffef3f_Skin.mat",
+  "textureProperties": {
+    "_BumpMap": {
+      "source": "Assets\\UnderwaterArt\\SuppliedSharkDolphin\\Dolphin\\textures\\LPP_TT_checker_2048x2048_UV_GRID_Normal.png",
+      "file": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f\\Textures\\LPP_TT_checker_2048x2048_UV_GRID_Normal.png",
+      "sha256": "25bf3d294a9ac59d61bf2f219a7ecff87c3b83972fde71d9d524b52f9e313061"
+    },
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\SuppliedSharkDolphin\\Dolphin\\textures\\LPP_TT_checker_2048x2048_UV_GRID_BaseColor.png",
+      "file": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f\\Textures\\LPP_TT_checker_2048x2048_UV_GRID_BaseColor.png",
+      "sha256": "d9ad4036c42d6f4a9c14104c51d59cde112d27c74d59997cec13f6b4429b4094"
+    },
+    "_OcclusionMap": {
+      "source": "Assets\\UnderwaterArt\\SuppliedSharkDolphin\\Dolphin\\textures\\LPP_TT_checker_2048x2048_UV_GRID_AO.png",
+      "file": "Dolphin\\Textures\\Additional_Source_Maps\\cd19f647_LPP_TT_checker_2048x2048_UV_GRID_AO.png",
+      "sha256": "cb61fe3ab8d925a33367fad16e4e034e3a0104f919558c04d0bde393d3375357"
+    },
+    "_RoughnessMap": {
+      "source": "Assets\\UnderwaterArt\\SuppliedSharkDolphin\\Dolphin\\textures\\LPP_TT_checker_2048x2048_UV_GRID_Roughness.png",
+      "file": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f\\Textures\\LPP_TT_checker_2048x2048_UV_GRID_Roughness.png",
+      "sha256": "f3b6b00bed6dd59232c0fb46c8cf49c4866f2bd8b9ae4b59424e5fd4a3daa177"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: Skin\n  m_Shader: {fileID: 4800000, guid: 4c5ba0e1bff650245a4999b9ccbb402d, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _BumpMap:\n        m_Texture: {fileID: 2800000, guid: 2c7c6fb648964bb4aab9c74d0d64017b, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: ecd9d5881a3064c4c8e1445f0b2ec9e0, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _OcclusionMap:\n        m_Texture: {fileID: 2800000, guid: cd19f647396e36e439e1d3189de012f4, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _RoughnessMap:\n        m_Texture: {fileID: 2800000, guid: 970dcf0458da4ab4b8260943fa90de72, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _BumpScale: 1\n    - _Cull: 0\n    - _Glossiness: 0.3\n    - _OcclusionStrength: 0.45\n    - _SmoothnessScale: 1\n    - _UseRoughnessMap: 1\n    m_Colors:\n    - _Color: {r: 1, g: 1, b: 1, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}

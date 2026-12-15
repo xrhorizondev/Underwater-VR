@@ -1,0 +1,40 @@
+[
+  {
+    "name": "TT_checker_2048x2048_UV_GRID",
+    "maps": {
+      "_MainTex": "Textures/Dolphin_LPP_TT_checker_2048x2048_UV_GRID_BaseColor_png_BaseColor.png",
+      "_BumpMap": "Textures/Dolphin_LPP_TT_checker_2048x2048_UV_GRID_Normal_png_Normal.png"
+    },
+    "unityProperties": {
+      "Material": "TT_checker_2048x2048_UV_GRID",
+      "Shader": "Standard",
+      "_Color": "RGBA(0.800, 0.800, 0.800, 1.000)",
+      "_MainTex": "Assets/UnderwaterArt/MarineRefresh/Dolphin/textures/Dolphin_LPP_TT_checker_2048x2048_UV_GRID_BaseColor_png_BaseColor.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Cutoff": "0.5",
+      "_Glossiness": "0",
+      "_GlossMapScale": "1",
+      "_SmoothnessTextureChannel": "0",
+      "_Metallic": "0",
+      "_MetallicGlossMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_SpecularHighlights": "1",
+      "_GlossyReflections": "1",
+      "_BumpScale": "1",
+      "_BumpMap": "Assets/UnderwaterArt/MarineRefresh/Dolphin/textures/Dolphin_LPP_TT_checker_2048x2048_UV_GRID_Normal_png_Normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Parallax": "0.02",
+      "_ParallaxMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OcclusionStrength": "1",
+      "_OcclusionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_EmissionColor": "RGBA(0.000, 0.000, 0.000, 1.000)",
+      "_EmissionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_DetailMask": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_DetailAlbedoMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_DetailNormalMapScale": "1",
+      "_DetailNormalMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_UVSec": "0",
+      "_Mode": "0",
+      "_SrcBlend": "1",
+      "_DstBlend": "0",
+      "_ZWrite": "1"
+    }
+  }
+]
