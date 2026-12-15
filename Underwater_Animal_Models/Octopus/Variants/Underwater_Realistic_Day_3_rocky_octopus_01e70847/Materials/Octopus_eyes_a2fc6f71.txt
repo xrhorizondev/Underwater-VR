@@ -1,0 +1,12 @@
+Material: Octopus eyes
+Shader: Underwater/Marine Eyes
+_MainTex:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(0.020, 0.025, 0.015, 1.000)
+_BumpMap:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpScale: 1
+_Glossiness: 0.35
+_SmoothnessScale: 1
+_SpecColor: RGBA(0.012, 0.012, 0.012, 1.000)
+_OcclusionMap:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_OcclusionStrength: 1
+_Cull: 2

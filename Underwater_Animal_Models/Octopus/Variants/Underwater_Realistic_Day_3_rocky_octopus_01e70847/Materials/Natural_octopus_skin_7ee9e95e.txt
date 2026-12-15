@@ -1,0 +1,8 @@
+Material: Natural octopus skin
+Shader: Underwater/Octopus Skin
+_MainTex:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Imported: 0
+_PreparedMesh: 0
+_Motion: 0
+_Phase: 0
+_Color: RGBA(0.450, 0.290, 0.190, 1.000)

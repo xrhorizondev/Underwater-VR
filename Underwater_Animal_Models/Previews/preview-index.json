@@ -1,0 +1,106 @@
+[
+  {
+    "animal": "Anglerfish",
+    "file": "Previews/Anglerfish.png"
+  },
+  {
+    "animal": "Blue_Tang",
+    "file": "Previews/Blue_Tang.png"
+  },
+  {
+    "animal": "Box_Jelly",
+    "file": "Previews/Box_Jelly.png"
+  },
+  {
+    "animal": "Clownfish",
+    "file": "Previews/Clownfish.png"
+  },
+  {
+    "animal": "Comb_Jelly",
+    "file": "Previews/Comb_Jelly.png"
+  },
+  {
+    "animal": "Copperband_Butterflyfish",
+    "file": "Previews/Copperband_Butterflyfish.png"
+  },
+  {
+    "animal": "Coral",
+    "file": "Previews/Coral.png"
+  },
+  {
+    "animal": "Dolphin",
+    "file": "Previews/Dolphin.png"
+  },
+  {
+    "animal": "Fire_Coral",
+    "file": "Previews/Fire_Coral.png"
+  },
+  {
+    "animal": "Grouper",
+    "file": "Previews/Grouper.png"
+  },
+  {
+    "animal": "Lionfish",
+    "file": "Previews/Lionfish.png"
+  },
+  {
+    "animal": "Lumen",
+    "file": "Previews/Lumen.png"
+  },
+  {
+    "animal": "Lyretail_Anthias",
+    "file": "Previews/Lyretail_Anthias.png"
+  },
+  {
+    "animal": "Manta",
+    "file": "Previews/Manta.png"
+  },
+  {
+    "animal": "Moon_Jelly",
+    "file": "Previews/Moon_Jelly.png"
+  },
+  {
+    "animal": "Moray",
+    "file": "Previews/Moray.png"
+  },
+  {
+    "animal": "Octopus",
+    "file": "Previews/Octopus.png"
+  },
+  {
+    "animal": "Reef_Fish",
+    "file": "Previews/Reef_Fish.png"
+  },
+  {
+    "animal": "Royal_Gramma",
+    "file": "Previews/Royal_Gramma.png"
+  },
+  {
+    "animal": "Sergeant_Major",
+    "file": "Previews/Sergeant_Major.png"
+  },
+  {
+    "animal": "Shark",
+    "file": "Previews/Shark.png"
+  },
+  {
+    "animal": "Sponge",
+    "file": "Previews/Sponge.png"
+  },
+  {
+    "animal": "Squid",
+    "file": "Previews/Squid.png"
+  },
+  {
+    "animal": "Stingray",
+    "file": "Previews/Stingray.png"
+  },
+  {
+    "animal": "Turtle",
+    "file": "Previews/Turtle.png"
+  },
+  {
+    "animal": "Yellow_Tang",
+    "file": "Previews/Yellow_Tang.png"
+  }
+]

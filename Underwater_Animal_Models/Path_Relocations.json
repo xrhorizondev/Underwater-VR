@@ -1,0 +1,334 @@
+[
+  {
+    "old": "Comb_Jelly\\Variants\\Source_CombReferenceMotion_CombReference_dec90927",
+    "current": "Comb_Jelly\\Variants\\CombReference_CombReference_7c4ea33a"
+  },
+  {
+    "old": "Comb_Jelly\\Variants\\Source_MarineRefresh_CombJelly_4bffb4ce",
+    "current": "Comb_Jelly\\Variants\\CombJelly_CombJelly_1ce2f5f0"
+  },
+  {
+    "old": "Coral\\Variants\\Coral_1dbb16c72d8fe7145bfa3155923be78df9ead93cd46862d43b72e4d0e81ecdb3_Coral_1dbb16c72d8fe7145bfa315_df8cbd49",
+    "current": "Coral\\Variants\\Coral_1dbb16c72d8fe7145bfa3155923be78d9be7f7a1254d5504aa531c65f9085781_Coral_1dbb16c72d8fe7145bfa315_4009ae3d"
+  },
+  {
+    "old": "Coral\\Variants\\Coral_8873a9a178c26c94b9acc4640b7cbe57f9ead93cd46862d43b72e4d0e81ecdb3_Coral_8873a9a178c26c94b9acc46_52a4de1d",
+    "current": "Coral\\Variants\\Coral_8873a9a178c26c94b9acc4640b7cbe579be7f7a1254d5504aa531c65f9085781_Coral_8873a9a178c26c94b9acc46_7c7b0732"
+  },
+  {
+    "old": "Coral\\Variants\\Coral_cf3088d565517d14ca0a3a54bb082be2f9ead93cd46862d43b72e4d0e81ecdb3_Coral_cf3088d565517d14ca0a3a5_92287dbb",
+    "current": "Coral\\Variants\\Coral_cf3088d565517d14ca0a3a54bb082be29be7f7a1254d5504aa531c65f9085781_Coral_cf3088d565517d14ca0a3a5_ad67e21b"
+  },
+  {
+    "old": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Gentle_4964ff86",
+    "current": "Dolphin\\Variants\\Bottlenose_Bottlenose_6497f4d1"
+  },
+  {
+    "old": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_OriginalReference_4c1e9082",
+    "current": "Dolphin\\Variants\\OriginalReference_OriginalReference_9af67cf6"
+  },
+  {
+    "old": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_4d8f759b",
+    "current": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694"
+  },
+  {
+    "old": "Dolphin\\Variants\\Source_SuppliedSharkDolphin_Dolphin_Reduced_76f7d341",
+    "current": "Dolphin\\Variants\\Dolphin_Dolphin_1a3742b0"
+  },
+  {
+    "old": "Lionfish\\Variants\\Reduced_Reduced_04620d5f",
+    "current": "Lionfish\\Variants\\Lionfish_Lionfish_4dc15e8a"
+  },
+  {
+    "old": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Animated_8b9e75e7",
+    "current": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Animated_392e5f79"
+  },
+  {
+    "old": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Animated_Breathing_89d19d7c",
+    "current": "Lionfish\\Variants\\Original_Original_61d0aa22"
+  },
+  {
+    "old": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Bilateral_d4bb8365",
+    "current": "Lionfish\\Variants\\Original_Original_a00d9c8e"
+  },
+  {
+    "old": "Lionfish\\Variants\\Source_CornerModel_Lionfish_BilateralReduced_b4637473",
+    "current": "Lionfish\\Variants\\Lionfish_Lionfish_4dc15e8a"
+  },
+  {
+    "old": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Reduced_3519090c",
+    "current": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Reduced_28c6c4d8"
+  },
+  {
+    "old": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Reduced_Breathing_ce203449",
+    "current": "Lionfish\\Variants\\Reduced_Reduced_fa65a7a0"
+  },
+  {
+    "old": "Lionfish\\Variants\\Source_MarineRefresh_Lionfish_68d01660",
+    "current": "Lionfish\\Variants\\Lionfish_Lionfish_a2f59860"
+  },
+  {
+    "old": "Lionfish\\Variants\\Source_ReferenceLionfish_Lionfish_2de450a3",
+    "current": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b"
+  },
+  {
+    "old": "Lionfish\\Variants\\Source_ReferenceLionfish_Lionfish_Repaired_bc069d31",
+    "current": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1"
+  },
+  {
+    "old": "Moray\\Variants\\CurledMoray_CurledMoray_e4c9c7a9",
+    "current": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf"
+  },
+  {
+    "old": "Moray\\Variants\\Source_CurledMorayEncounter_CurledMoray_Encounter_fdfecdab",
+    "current": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf"
+  },
+  {
+    "old": "Moray\\Variants\\Source_MorayPreview_MorayEel_d9d9dd87",
+    "current": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb"
+  },
+  {
+    "old": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_7f4132a9",
+    "current": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd"
+  },
+  {
+    "old": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReferenceFinal_ccc0c1e2",
+    "current": "Moray\\Variants\\MorayReference_MorayReference_52c2964b"
+  },
+  {
+    "old": "Moray\\Variants\\TripoMoray_TripoMoray_26b52ddf",
+    "current": "Moray\\Variants\\Source_TripoMoray_TripoMoray_da787cda"
+  },
+  {
+    "old": "Moray\\Variants\\YellowMoray_YellowMoray_2f83b019",
+    "current": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c"
+  },
+  {
+    "old": "Octopus\\Variants\\Source_OctopusCrawl_OctopusCrawl_71b410ac",
+    "current": "Octopus\\Variants\\OctopusCrawl_OctopusCrawl_1b895eff"
+  },
+  {
+    "old": "Octopus\\Variants\\Source_OctopusRepair_Octopus_548f61c4",
+    "current": "Octopus\\Variants\\Octopus_Octopus_54070419"
+  },
+  {
+    "old": "Shark\\Variants\\Source_MarineRefresh_Shark_8b568e46",
+    "current": "Shark\\Variants\\Shark_Shark_744994f0"
+  },
+  {
+    "old": "Squid\\Variants\\Source_SquidAnimationRepair_ReferenceSquid_8400c055",
+    "current": "Squid\\Variants\\Source_SquidAnimationRepair_ReferenceSquid_0511f3fe"
+  },
+  {
+    "old": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquid_e991278a",
+    "current": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquid_c2ecc50b"
+  },
+  {
+    "old": "Squid\\Variants\\Source_SquidCrownRepair_ReferenceSquid_50cddb76",
+    "current": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a"
+  },
+  {
+    "old": "Squid\\Variants\\Source_SquidCrownRepair_ReferenceSquid_e5aed821",
+    "current": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a"
+  },
+  {
+    "old": "Squid\\Variants\\Source_SquidEmbeddedRoots_ReferenceSquid_a6a14af6",
+    "current": "Squid\\Variants\\Source_SquidEmbeddedRoots_ReferenceSquid_91eaf17f"
+  },
+  {
+    "old": "Squid\\Variants\\Source_SquidOldRootRepair_ReferenceSquid_b1891e11",
+    "current": "Squid\\Variants\\Source_SquidOldRootRepair_ReferenceSquid_137b3bfb"
+  },
+  {
+    "old": "Squid\\Variants\\Source_SquidPreview_ReferenceSquid_cdb50541",
+    "current": "Squid\\Variants\\Source_SquidPreview_ReferenceSquid_735e4655"
+  },
+  {
+    "old": "Squid\\Variants\\Source_SquidSurfaceRepair_ReferenceSquid_8f675d1f",
+    "current": "Squid\\Variants\\Source_SquidSurfaceRepair_ReferenceSquid_66b7e19d"
+  },
+  {
+    "old": "Squid\\Variants\\Source_SquidUndersideRepair_ReferenceSquid_ecd9c64d",
+    "current": "Squid\\Variants\\Source_SquidUndersideRepair_ReferenceSquid_034ffff9"
+  },
+  {
+    "old": "Squid\\Variants\\SquidDetail_SquidDetail_52542b5d",
+    "current": "Squid\\Variants\\Source_SquidFullBody_SquidDetail_bae38fe9"
+  },
+  {
+    "old": "Squid\\Variants\\SquidQuest_SquidQuest_aa786392",
+    "current": "Squid\\Variants\\Source_SquidFullBody_SquidQuest_ffea47b9"
+  },
+  {
+    "old": "Anglerfish\\Variants\\UnreferencedGeometry_Anglerfish_Anglerfish_Unreferenced_Animal_Geometry_32dbdb47",
+    "current": "Reference_Geometry\\Anglerfish\\UnreferencedGeometry_Anglerfish_Anglerfish_Unreferenced_Animal_Geometry_32dbdb47"
+  },
+  {
+    "old": "Anglerfish\\Variants\\Underwater_Realistic_Anglerfish_d959ad9f",
+    "current": "Anglerfish"
+  },
+  {
+    "old": "Blue_Tang\\Variants\\Underwater_Realistic_Blue_tang_5518ca16",
+    "current": "Blue_Tang"
+  },
+  {
+    "old": "Box_Jelly\\Variants\\BoxJelly_BoxJelly_f73add5f",
+    "current": "Box_Jelly"
+  },
+  {
+    "old": "Clownfish\\Variants\\UnreferencedGeometry_Clownfish_Clownfish_Unreferenced_Animal_Geometry_ceb4d6b9",
+    "current": "Reference_Geometry\\Clownfish\\UnreferencedGeometry_Clownfish_Clownfish_Unreferenced_Animal_Geometry_ceb4d6b9"
+  },
+  {
+    "old": "Clownfish\\Variants\\Underwater_Realistic_Clownfish_a462c45e",
+    "current": "Clownfish"
+  },
+  {
+    "old": "Comb_Jelly\\Variants\\UnreferencedGeometry_Comb_Jelly_Comb_Jelly_Unreferenced_Animal_Geometry_c84b0486",
+    "current": "Reference_Geometry\\Comb_Jelly\\UnreferencedGeometry_Comb_Jelly_Comb_Jelly_Unreferenced_Animal_Geometry_c84b0486"
+  },
+  {
+    "old": "Comb_Jelly\\Variants\\CombReference_CombReference_7c4ea33a",
+    "current": "Comb_Jelly"
+  },
+  {
+    "old": "Copperband_Butterflyfish\\Variants\\Underwater_Realistic_Copperband_butterflyfish_89e5d11a",
+    "current": "Copperband_Butterflyfish"
+  },
+  {
+    "old": "Coral\\Variants\\UnreferencedGeometry_Coral_Coral_Unreferenced_Animal_Geometry_bb49d841",
+    "current": "Reference_Geometry\\Coral\\UnreferencedGeometry_Coral_Coral_Unreferenced_Animal_Geometry_bb49d841"
+  },
+  {
+    "old": "Coral\\Variants\\Acropora_LOD0_Acropora_LOD0_c854cdd6",
+    "current": "Coral"
+  },
+  {
+    "old": "Dolphin\\Variants\\Bottlenose_Bottlenose_6497f4d1",
+    "current": "Dolphin"
+  },
+  {
+    "old": "Fire_Coral\\Variants\\Underwater_Realistic_Scanned_Secale___Smithsonian_c006f468",
+    "current": "Fire_Coral"
+  },
+  {
+    "old": "Grouper\\Variants\\UnreferencedGeometry_Grouper_Grouper_Unreferenced_Animal_Geometry_c192f073",
+    "current": "Reference_Geometry\\Grouper\\UnreferencedGeometry_Grouper_Grouper_Unreferenced_Animal_Geometry_c192f073"
+  },
+  {
+    "old": "Grouper\\Variants\\Underwater_Realistic_Calm_wreck_grouper_3a173bf4",
+    "current": "Grouper"
+  },
+  {
+    "old": "Jellyfish\\Variants\\UnreferencedGeometry_Jellyfish_Jellyfish_Unreferenced_Animal_Geometry_66de8617",
+    "current": "Reference_Geometry\\Jellyfish\\UnreferencedGeometry_Jellyfish_Jellyfish_Unreferenced_Animal_Geometry_66de8617"
+  },
+  {
+    "old": "Lionfish\\Variants\\UnreferencedGeometry_Lionfish_Lionfish_Unreferenced_Animal_Geometry_79c9c252",
+    "current": "Reference_Geometry\\Lionfish\\UnreferencedGeometry_Lionfish_Lionfish_Unreferenced_Animal_Geometry_79c9c252"
+  },
+  {
+    "old": "Lionfish\\Variants\\Lionfish_Lionfish_4dc15e8a",
+    "current": "Lionfish"
+  },
+  {
+    "old": "Lumen\\Variants\\UnreferencedGeometry_Lumen_Lumen_Unreferenced_Animal_Geometry_26eb1f7b",
+    "current": "Reference_Geometry\\Lumen\\UnreferencedGeometry_Lumen_Lumen_Unreferenced_Animal_Geometry_26eb1f7b"
+  },
+  {
+    "old": "Lumen\\Variants\\Underwater_Realistic_Lumen_aad4945f",
+    "current": "Lumen"
+  },
+  {
+    "old": "Lyretail_Anthias\\Variants\\Underwater_Realistic_Lyretail_anthias_10fdf753",
+    "current": "Lyretail_Anthias"
+  },
+  {
+    "old": "Manta\\Variants\\UnreferencedGeometry_Manta_Manta_Unreferenced_Animal_Geometry_31ec63ef",
+    "current": "Reference_Geometry\\Manta\\UnreferencedGeometry_Manta_Manta_Unreferenced_Animal_Geometry_31ec63ef"
+  },
+  {
+    "old": "Manta\\Variants\\UnreferencedValidGeometry_Manta_Manta_Unreferenced_Valid_Geometry_10cb179e",
+    "current": "Reference_Geometry\\Manta\\UnreferencedValidGeometry_Manta_Manta_Unreferenced_Valid_Geometry_10cb179e"
+  },
+  {
+    "old": "Manta\\Variants\\MantaRay_Animated_MantaRay_Animated_cb06948c",
+    "current": "Manta"
+  },
+  {
+    "old": "Moon_Jelly\\Variants\\MoonJelly_MoonJelly_85ed6a2e",
+    "current": "Moon_Jelly"
+  },
+  {
+    "old": "Moray\\Variants\\UnreferencedGeometry_Moray_Moray_Unreferenced_Animal_Geometry_bc56558b",
+    "current": "Reference_Geometry\\Moray\\UnreferencedGeometry_Moray_Moray_Unreferenced_Animal_Geometry_bc56558b"
+  },
+  {
+    "old": "Moray\\Variants\\Source_TripoMoray_TripoMoray_da787cda",
+    "current": "Moray"
+  },
+  {
+    "old": "Octopus\\Variants\\UnreferencedGeometry_Octopus_Octopus_Unreferenced_Animal_Geometry_db83118e",
+    "current": "Reference_Geometry\\Octopus\\UnreferencedGeometry_Octopus_Octopus_Unreferenced_Animal_Geometry_db83118e"
+  },
+  {
+    "old": "Octopus\\Variants\\OctopusCrawl_OctopusCrawl_1b895eff",
+    "current": "Octopus"
+  },
+  {
+    "old": "Reef_Fish\\Variants\\UnreferencedGeometry_Reef_Fish_Reef_Fish_Unreferenced_Animal_Geometry_3347ee4f",
+    "current": "Reference_Geometry\\Reef_Fish\\UnreferencedGeometry_Reef_Fish_Reef_Fish_Unreferenced_Animal_Geometry_3347ee4f"
+  },
+  {
+    "old": "Reef_Fish\\Variants\\PhotographicFish_PhotographicFish_e4fce23a",
+    "current": "Reef_Fish"
+  },
+  {
+    "old": "Royal_Gramma\\Variants\\Underwater_Realistic_Royal_gramma_677226b7",
+    "current": "Royal_Gramma"
+  },
+  {
+    "old": "Sergeant_Major\\Variants\\Underwater_Realistic_Sergeant_major_2fac39d1",
+    "current": "Sergeant_Major"
+  },
+  {
+    "old": "Shark\\Variants\\UnreferencedGeometry_Shark_Shark_Unreferenced_Animal_Geometry_532a715e",
+    "current": "Reference_Geometry\\Shark\\UnreferencedGeometry_Shark_Shark_Unreferenced_Animal_Geometry_532a715e"
+  },
+  {
+    "old": "Shark\\Variants\\Shark_Shark_754f6ed6",
+    "current": "Shark"
+  },
+  {
+    "old": "Sponge\\Variants\\Coral_3a138f31f10919344ab93f3a95fe300b02bc0e7c6e9527144afcfd0231eca139_Coral_3a138f31f10919344ab93f3_ce1dbf49",
+    "current": "Sponge"
+  },
+  {
+    "old": "Squid\\Variants\\UnreferencedGeometry_Squid_Squid_Unreferenced_Animal_Geometry_a872f3b6",
+    "current": "Reference_Geometry\\Squid\\UnreferencedGeometry_Squid_Squid_Unreferenced_Animal_Geometry_a872f3b6"
+  },
+  {
+    "old": "Squid\\Variants\\Source_SquidFullBody_SquidDetail_bae38fe9",
+    "current": "Squid"
+  },
+  {
+    "old": "Stingray\\Variants\\UnreferencedGeometry_Stingray_Stingray_Unreferenced_Animal_Geometry_332ac559",
+    "current": "Reference_Geometry\\Stingray\\UnreferencedGeometry_Stingray_Stingray_Unreferenced_Animal_Geometry_332ac559"
+  },
+  {
+    "old": "Stingray\\Variants\\Stingray_Stingray_7281ade0",
+    "current": "Stingray"
+  },
+  {
+    "old": "Turtle\\Variants\\UnreferencedGeometry_Turtle_Turtle_Unreferenced_Animal_Geometry_98c504e9",
+    "current": "Reference_Geometry\\Turtle\\UnreferencedGeometry_Turtle_Turtle_Unreferenced_Animal_Geometry_98c504e9"
+  },
+  {
+    "old": "Turtle\\Variants\\LoggerheadTurtle_Animated_LoggerheadTurtle_Animated_a8d36db4",
+    "current": "Turtle"
+  },
+  {
+    "old": "Yellow_Tang\\Variants\\Underwater_Realistic_Yellow_tang_42965e00",
+    "current": "Yellow_Tang"
+  }
+]

@@ -1,0 +1,8 @@
+Material: Octopus_Skin
+Shader: Underwater/Octopus Skin
+_MainTex: Assets/UnderwaterArt/PreparedMarine/Octopus/textures/Octopus_BaseColor.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Imported: 0
+_PreparedMesh: 1
+_Motion: 0
+_Phase: 0
+_Color: RGBA(0.500, 0.498, 0.498, 1.000)
