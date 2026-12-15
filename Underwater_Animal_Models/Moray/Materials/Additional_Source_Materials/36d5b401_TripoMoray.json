@@ -1,0 +1,28 @@
+{
+  "animal": "Moray",
+  "sourceMaterial": "Assets/UnderwaterArt/TripoMoray/TripoMoray.mat",
+  "materialReference": "Moray\\Materials\\Additional_Source_Materials\\36d5b401_TripoMoray.mat",
+  "textureProperties": {
+    "_BumpMap": {
+      "source": "Assets\\UnderwaterArt\\TripoMoray\\Normal.png",
+      "file": "Moray\\Variants\\Underwater_Realistic_Moray_in_wreck_stern_opening_a6512adf\\Textures\\43e61afc_Normal.png",
+      "sha256": "79e158356160d1f659771912988634492dcb7b4763cc0934bca46105facb1a8a"
+    },
+    "_EyeMask": {
+      "source": "Assets\\UnderwaterArt\\TripoMoray\\EyeSurfaceMask.png",
+      "file": "Moray\\Variants\\Underwater_Realistic_Moray_in_wreck_stern_opening_a6512adf\\Textures\\f85d359e_EyeSurfaceMask.png",
+      "sha256": "30b4ba8a82166fd178cfe93eb02e4ae47f26d527433891577e370b01fd461cd7"
+    },
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\TripoMoray\\BaseColor.png",
+      "file": "Moray\\Variants\\Underwater_Realistic_Moray_in_wreck_stern_opening_a6512adf\\Textures\\2e363c87_BaseColor.png",
+      "sha256": "dd1f5b35e59caeb28e8e03f551a5af4fccebf86e215a1cfc4e07f1b7e0cb9dd7"
+    },
+    "_OrmMap": {
+      "source": "Assets\\UnderwaterArt\\TripoMoray\\ORM.png",
+      "file": "Moray\\Variants\\Underwater_Realistic_Moray_in_wreck_stern_opening_a6512adf\\Textures\\353ff5a2_ORM.png",
+      "sha256": "dcb8e107065dfb0d2b6f84a71d5da3de2b81672bba9187a3fc774e94c80450df"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: TripoMoray\n  m_Shader: {fileID: 4800000, guid: adb007c40312d624a99ab91cc831b194, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties:\n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _BumpMap:\n        m_Texture: {fileID: 2800000, guid: 43e61afc9370d464990cd2f18287a585, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _EyeMask:\n        m_Texture: {fileID: 2800000, guid: f85d359e28a924f489ffa82769aaa210, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: 2e363c8738841ff4e814e9c7f0cc4de6, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    - _OrmMap:\n        m_Texture: {fileID: 2800000, guid: 353ff5a28da6398489b47d4d39194f49, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _BumpScale: 0.55\n    - _EyeSmoothness: 0.35\n    m_Colors:\n    - _Color: {r: 1, g: 1, b: 1, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}
