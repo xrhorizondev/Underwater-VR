@@ -1,0 +1,97 @@
+[
+  {
+    "name": "body",
+    "maps": {
+      "_MainTex": "Textures/LoggerheadTurtle_albedo.png",
+      "_BumpMap": "Textures/LoggerheadTurtle_normal.png"
+    },
+    "unityProperties": {
+      "Material": "body",
+      "Shader": "Standard",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_MainTex": "Assets/UnderwaterArt/PreparedMarine/LoggerheadTurtle/textures/LoggerheadTurtle_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Cutoff": "0.5",
+      "_Glossiness": "0.25",
+      "_GlossMapScale": "1",
+      "_SmoothnessTextureChannel": "0",
+      "_Metallic": "0",
+      "_MetallicGlossMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_SpecularHighlights": "1",
+      "_GlossyReflections": "1",
+      "_BumpScale": "0.45",
+      "_BumpMap": "Assets/UnderwaterArt/PreparedMarine/LoggerheadTurtle/textures/LoggerheadTurtle_normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Parallax": "0.02",
+      "_ParallaxMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_OcclusionStrength": "1",
+      "_OcclusionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_EmissionColor": "RGBA(0.000, 0.000, 0.000, 1.000)",
+      "_EmissionMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_DetailMask": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_DetailAlbedoMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_DetailNormalMapScale": "1",
+      "_DetailNormalMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_UVSec": "0",
+      "_Mode": "0",
+      "_SrcBlend": "1",
+      "_DstBlend": "0",
+      "_ZWrite": "1"
+    }
+  },
+  {
+    "name": "eyes_outer",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "Turtle_eyes",
+    "maps": {},
+    "unityProperties": {
+      "Material": "Turtle eyes",
+      "Shader": "Underwater/Loggerhead Skin",
+      "_MainTex": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_StrokePhase": "0.1",
+      "_HeadTurn": "0",
+      "_Blink": "0",
+      "_EyePart": "0",
+      "_Glossiness": "0.35",
+      "_EyeSurface": "1"
+    }
+  },
+  {
+    "name": "Underwater_Loggerhead_Skin",
+    "maps": {
+      "_MainTex": "Textures/Loggerhead_albedo.png",
+      "_BumpMap": "Textures/Loggerhead_normal.png"
+    },
+    "unityProperties": {
+      "Material": "Underwater/Loggerhead Skin",
+      "Shader": "Underwater/Loggerhead Skin",
+      "_MainTex": "Assets/UnderwaterArt/Textures/Loggerhead_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BumpMap": "Assets/UnderwaterArt/Textures/Loggerhead_normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(0.780, 0.720, 0.610, 1.000)",
+      "_StrokePhase": "0.1",
+      "_HeadTurn": "0",
+      "_Blink": "0",
+      "_EyePart": "0",
+      "_Glossiness": "0.22",
+      "_EyeSurface": "0"
+    }
+  },
+  {
+    "name": "Underwater_Loggerhead_Skin_1",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "Underwater_Loggerhead_Skin_2",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "Underwater_Loggerhead_Skin_3",
+    "maps": {},
+    "unityProperties": null
+  }
+]

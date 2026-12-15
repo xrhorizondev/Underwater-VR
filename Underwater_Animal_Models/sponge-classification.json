@@ -1,0 +1,46 @@
+{
+  "models": 3,
+  "meshGUIDs": {
+    "3a138f31f10919344ab93f3a95fe300b": "Assets/UnderwaterArt/Meshes/Sponge_0.asset",
+    "d89572818e5bbae43877313003c5f092": "Assets/UnderwaterArt/Meshes/Sponge_1.asset",
+    "696f2e287eb024541961b181976a16ce": "Assets/UnderwaterArt/Meshes/Sponge_2.asset"
+  },
+  "relocations": [
+    {
+      "old": "Coral\\Variants\\Coral_3a138f31f10919344ab93f3a95fe300b02bc0e7c6e9527144afcfd0231eca139_Coral_3a138f31f10919344ab93f3_ce1dbf49\\Coral.fbx",
+      "current": "Sponge\\Sponge.fbx"
+    },
+    {
+      "old": "Coral\\Variants\\Coral_3a138f31f10919344ab93f3a95fe300b02bc0e7c6e9527144afcfd0231eca139_Coral_3a138f31f10919344ab93f3_ce1dbf49\\Coral.blend",
+      "current": "Sponge\\Sponge.blend"
+    },
+    {
+      "old": "Coral\\Variants\\Coral_3a138f31f10919344ab93f3a95fe300b02bc0e7c6e9527144afcfd0231eca139_Coral_3a138f31f10919344ab93f3_ce1dbf49",
+      "current": "Sponge"
+    },
+    {
+      "old": "Coral\\Variants\\Coral_d89572818e5bbae43877313003c5f09202bc0e7c6e9527144afcfd0231eca139_Coral_d89572818e5bbae43877313_cb8008c7\\Coral.fbx",
+      "current": "Sponge\\Variants\\Coral_d89572818e5bbae43877313003c5f09202bc0e7c6e9527144afcfd0231eca139_Coral_d89572818e5bbae43877313_cb8008c7\\Sponge.fbx"
+    },
+    {
+      "old": "Coral\\Variants\\Coral_d89572818e5bbae43877313003c5f09202bc0e7c6e9527144afcfd0231eca139_Coral_d89572818e5bbae43877313_cb8008c7\\Coral.blend",
+      "current": "Sponge\\Variants\\Coral_d89572818e5bbae43877313003c5f09202bc0e7c6e9527144afcfd0231eca139_Coral_d89572818e5bbae43877313_cb8008c7\\Sponge.blend"
+    },
+    {
+      "old": "Coral\\Variants\\Coral_d89572818e5bbae43877313003c5f09202bc0e7c6e9527144afcfd0231eca139_Coral_d89572818e5bbae43877313_cb8008c7",
+      "current": "Sponge\\Variants\\Coral_d89572818e5bbae43877313003c5f09202bc0e7c6e9527144afcfd0231eca139_Coral_d89572818e5bbae43877313_cb8008c7"
+    },
+    {
+      "old": "Coral\\Variants\\Coral_696f2e287eb024541961b181976a16ce02bc0e7c6e9527144afcfd0231eca139_Coral_696f2e287eb024541961b18_9b3d071b\\Coral.fbx",
+      "current": "Sponge\\Variants\\Coral_696f2e287eb024541961b181976a16ce02bc0e7c6e9527144afcfd0231eca139_Coral_696f2e287eb024541961b18_9b3d071b\\Sponge.fbx"
+    },
+    {
+      "old": "Coral\\Variants\\Coral_696f2e287eb024541961b181976a16ce02bc0e7c6e9527144afcfd0231eca139_Coral_696f2e287eb024541961b18_9b3d071b\\Coral.blend",
+      "current": "Sponge\\Variants\\Coral_696f2e287eb024541961b181976a16ce02bc0e7c6e9527144afcfd0231eca139_Coral_696f2e287eb024541961b18_9b3d071b\\Sponge.blend"
+    },
+    {
+      "old": "Coral\\Variants\\Coral_696f2e287eb024541961b181976a16ce02bc0e7c6e9527144afcfd0231eca139_Coral_696f2e287eb024541961b18_9b3d071b",
+      "current": "Sponge\\Variants\\Coral_696f2e287eb024541961b181976a16ce02bc0e7c6e9527144afcfd0231eca139_Coral_696f2e287eb024541961b18_9b3d071b"
+    }
+  ]
+}

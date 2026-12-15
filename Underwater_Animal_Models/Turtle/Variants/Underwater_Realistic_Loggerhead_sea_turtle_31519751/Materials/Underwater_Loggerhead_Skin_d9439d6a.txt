@@ -1,0 +1,11 @@
+Material: Underwater/Loggerhead Skin
+Shader: Underwater/Loggerhead Skin
+_MainTex: Assets/UnderwaterArt/Textures/Loggerhead_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpMap: Assets/UnderwaterArt/Textures/Loggerhead_normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(0.780, 0.720, 0.610, 1.000)
+_StrokePhase: 0.1
+_HeadTurn: 0
+_Blink: 0
+_EyePart: 0
+_Glossiness: 0.22
+_EyeSurface: 0

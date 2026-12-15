@@ -1,0 +1,11 @@
+Material: Turtle eyes
+Shader: Underwater/Loggerhead Skin
+_MainTex:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpMap:  scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(1.000, 1.000, 1.000, 1.000)
+_StrokePhase: 0.1
+_HeadTurn: 0
+_Blink: 0
+_EyePart: 0
+_Glossiness: 0.35
+_EyeSurface: 1

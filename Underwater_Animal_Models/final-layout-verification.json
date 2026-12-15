@@ -1,0 +1,3415 @@
+{
+  "models": [
+    {
+      "file": "Anglerfish\\Anglerfish.fbx",
+      "stats": {
+        "meshes": 4,
+        "vertices": 2607,
+        "polygons": 5146,
+        "uvLayers": 6,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Anglerfish\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Blue_Tang\\Blue_Tang.fbx",
+      "stats": {
+        "meshes": 3,
+        "vertices": 3664,
+        "polygons": 6831,
+        "uvLayers": 6,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Blue_Tang\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Box_Jelly\\Box_Jelly.fbx",
+      "stats": {
+        "meshes": 4,
+        "vertices": 2539,
+        "polygons": 3544,
+        "uvLayers": 4,
+        "bones": 74,
+        "weightedVertices": 2539,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Box_Jelly\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Box_Jelly\\Variants\\BoxJelly_BoxJelly_2fa176ab\\Box_Jelly.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2527,
+        "polygons": 5070,
+        "uvLayers": 1,
+        "bones": 18,
+        "weightedVertices": 2527,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Box_Jelly\\Variants\\BoxJelly_BoxJelly_2fa176ab\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Box_Jelly\\Variants\\Source_BoxJellyReplacement_BoxJelly_2f1a2cc0\\Box_Jelly.fbx",
+      "stats": {
+        "meshes": 4,
+        "vertices": 2539,
+        "polygons": 3544,
+        "uvLayers": 4,
+        "bones": 74,
+        "weightedVertices": 2539,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Box_Jelly\\Variants\\Source_BoxJellyReplacement_BoxJelly_2f1a2cc0\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Box_Jelly\\Variants\\Underwater_Realistic_Box_jelly_4480e13c\\Box_Jelly.fbx",
+      "stats": {
+        "meshes": 4,
+        "vertices": 2182,
+        "polygons": 3544,
+        "uvLayers": 4,
+        "bones": 73,
+        "weightedVertices": 2182,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Box_Jelly\\Variants\\Underwater_Realistic_Box_jelly_4480e13c\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Clownfish\\Clownfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1938,
+        "polygons": 3864,
+        "uvLayers": 2,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Clownfish\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Comb_Jelly\\Comb_Jelly.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 15872,
+        "polygons": 21999,
+        "uvLayers": 1,
+        "bones": 11,
+        "weightedVertices": 15872,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Comb_Jelly\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Comb_Jelly\\Variants\\CombJelly_CombJelly_1ce2f5f0\\Comb_Jelly.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2896,
+        "polygons": 5987,
+        "uvLayers": 1,
+        "bones": 10,
+        "weightedVertices": 2896,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Comb_Jelly\\Variants\\CombJelly_CombJelly_1ce2f5f0\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Comb_Jelly\\Variants\\Full_Full_7d73b6ba\\Comb_Jelly.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 129231,
+        "polygons": 245902,
+        "uvLayers": 1,
+        "bones": 5,
+        "weightedVertices": 129231,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Comb_Jelly\\Variants\\Full_Full_7d73b6ba\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Comb_Jelly\\Variants\\Reduced_Reduced_6be9a95b\\Comb_Jelly.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 15872,
+        "polygons": 21999,
+        "uvLayers": 1,
+        "bones": 5,
+        "weightedVertices": 15872,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Comb_Jelly\\Variants\\Reduced_Reduced_6be9a95b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Comb_Jelly\\Variants\\Source_CombJellyComparison_CombJelly_Comparison_77485409\\Comb_Jelly.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 145103,
+        "polygons": 267901,
+        "uvLayers": 2,
+        "bones": 5,
+        "weightedVertices": 145103,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Comb_Jelly\\Variants\\Source_CombJellyComparison_CombJelly_Comparison_77485409\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Comb_Jelly\\Variants\\Source_CombJellyComparison_Imported_b16de395\\Comb_Jelly.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1029902,
+        "polygons": 1987004,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Comb_Jelly\\Variants\\Source_CombJellyComparison_Imported_b16de395\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Comb_Jelly\\Variants\\Source_MarineRefresh_CombJelly_Imported_bf06e20b\\Comb_Jelly.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1037845,
+        "polygons": 1991807,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Comb_Jelly\\Variants\\Source_MarineRefresh_CombJelly_Imported_bf06e20b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Comb_Jelly\\Variants\\Underwater_Realistic_Comb_jelly_b784e5ce\\Comb_Jelly.fbx",
+      "stats": {
+        "meshes": 3,
+        "vertices": 20093,
+        "polygons": 28968,
+        "uvLayers": 8,
+        "bones": 10,
+        "weightedVertices": 20093,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Comb_Jelly\\Variants\\Underwater_Realistic_Comb_jelly_b784e5ce\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Copperband_Butterflyfish\\Copperband_Butterflyfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1938,
+        "polygons": 3864,
+        "uvLayers": 2,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Copperband_Butterflyfish\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 29997,
+        "polygons": 33000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Acropora_LOD1_Acropora_LOD1_865ad8d3\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 11388,
+        "polygons": 9750,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Acropora_LOD1_Acropora_LOD1_865ad8d3\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Acropora_LOD2_Acropora_LOD2_66ad164c\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 4960,
+        "polygons": 2700,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Acropora_LOD2_Acropora_LOD2_66ad164c\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Coral_1dbb16c72d8fe7145bfa3155923be78d9be7f7a1254d5504aa531c65f9085781_Coral_1dbb16c72d8fe7145bfa315_4009ae3d\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 5241,
+        "polygons": 10080,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Coral_1dbb16c72d8fe7145bfa3155923be78d9be7f7a1254d5504aa531c65f9085781_Coral_1dbb16c72d8fe7145bfa315_4009ae3d\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Coral_6befa86ad9f88cd488867cbc674ba7a6f2c68c30ea1ca744fbedc0ef404387e6_Coral_6befa86ad9f88cd488867cb_01c3a766\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1149,
+        "polygons": 2200,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Coral_6befa86ad9f88cd488867cbc674ba7a6f2c68c30ea1ca744fbedc0ef404387e6_Coral_6befa86ad9f88cd488867cb_01c3a766\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Coral_8873a9a178c26c94b9acc4640b7cbe579be7f7a1254d5504aa531c65f9085781_Coral_8873a9a178c26c94b9acc46_7c7b0732\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 5241,
+        "polygons": 10080,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Coral_8873a9a178c26c94b9acc4640b7cbe579be7f7a1254d5504aa531c65f9085781_Coral_8873a9a178c26c94b9acc46_7c7b0732\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Coral_9233aab09d79cc643bade942d5a023636919ee671037fc9488e884d67e035cd2_Coral_9233aab09d79cc643bade94_f5815cd5\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3720,
+        "polygons": 5396,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Coral_9233aab09d79cc643bade942d5a023636919ee671037fc9488e884d67e035cd2_Coral_9233aab09d79cc643bade94_f5815cd5\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Coral_bbb633cb77e6f1b458a2efa50ff3bde56919ee671037fc9488e884d67e035cd2_Coral_bbb633cb77e6f1b458a2efa_eef72182\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3712,
+        "polygons": 5396,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Coral_bbb633cb77e6f1b458a2efa50ff3bde56919ee671037fc9488e884d67e035cd2_Coral_bbb633cb77e6f1b458a2efa_eef72182\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Coral_cf3088d565517d14ca0a3a54bb082be29be7f7a1254d5504aa531c65f9085781_Coral_cf3088d565517d14ca0a3a5_ad67e21b\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 5241,
+        "polygons": 10080,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Coral_cf3088d565517d14ca0a3a54bb082be29be7f7a1254d5504aa531c65f9085781_Coral_cf3088d565517d14ca0a3a5_ad67e21b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Coral_e21b6b818331f4b42af900cb6a75603b6919ee671037fc9488e884d67e035cd2_Coral_e21b6b818331f4b42af900c_9212c132\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3712,
+        "polygons": 5396,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Coral_e21b6b818331f4b42af900cb6a75603b6919ee671037fc9488e884d67e035cd2_Coral_e21b6b818331f4b42af900c_9212c132\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Coral_f587cf5329c1b2b4a96671b2f430fcadf2c68c30ea1ca744fbedc0ef404387e6_Coral_f587cf5329c1b2b4a96671b_b66dbeb1\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1149,
+        "polygons": 2200,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Coral_f587cf5329c1b2b4a96671b2f430fcadf2c68c30ea1ca744fbedc0ef404387e6_Coral_f587cf5329c1b2b4a96671b_b66dbeb1\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Coral_f7bdd764d3ffd0541ae3d23620ffa07af2c68c30ea1ca744fbedc0ef404387e6_Coral_f7bdd764d3ffd0541ae3d23_50fcfad2\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1149,
+        "polygons": 2200,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Coral_f7bdd764d3ffd0541ae3d23620ffa07af2c68c30ea1ca744fbedc0ef404387e6_Coral_f7bdd764d3ffd0541ae3d23_50fcfad2\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Hyacinthus_LOD0_Hyacinthus_LOD0_37da35d6\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 33026,
+        "polygons": 33000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Hyacinthus_LOD0_Hyacinthus_LOD0_37da35d6\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Hyacinthus_LOD1_Hyacinthus_LOD1_afdfb7c0\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 12721,
+        "polygons": 9750,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Hyacinthus_LOD1_Hyacinthus_LOD1_afdfb7c0\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Hyacinthus_LOD2_Hyacinthus_LOD2_01e31aab\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 6154,
+        "polygons": 2700,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Hyacinthus_LOD2_Hyacinthus_LOD2_01e31aab\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Secale_Coral_Secale_Coral_0d9dc9e5\\Coral.fbx",
+      "stats": {
+        "meshes": 3,
+        "vertices": 43989,
+        "polygons": 43382,
+        "uvLayers": 3,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Secale_Coral_Secale_Coral_0d9dc9e5\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Secale_LOD0_Secale_LOD0_3bcf143f\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 31553,
+        "polygons": 31560,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Secale_LOD0_Secale_LOD0_3bcf143f\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Secale_LOD1_Secale_LOD1_9850cc66\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 12096,
+        "polygons": 9326,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Secale_LOD1_Secale_LOD1_9850cc66\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Secale_LOD2_Secale_LOD2_65df9ea0\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 5850,
+        "polygons": 2582,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Secale_LOD2_Secale_LOD2_65df9ea0\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Source_Scans_Acropora_e6ba1ce5\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 94076,
+        "polygons": 150000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Source_Scans_Acropora_e6ba1ce5\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Source_Scans_Hyacinthus_2b3ca6e8\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 101016,
+        "polygons": 150000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Source_Scans_Hyacinthus_2b3ca6e8\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Coral\\Variants\\Source_Scans_Secale_570b25ec\\Coral.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 99334,
+        "polygons": 150000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Coral\\Variants\\Source_Scans_Secale_570b25ec\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Dolphin\\Dolphin.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 6065,
+        "polygons": 12062,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 6065,
+        "blendShapes": 10
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Dolphin\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Dolphin\\Variants\\Dolphin_Dolphin_1a3742b0\\Dolphin.fbx",
+      "stats": {
+        "meshes": 5,
+        "vertices": 16192,
+        "polygons": 18662,
+        "uvLayers": 5,
+        "bones": 40,
+        "weightedVertices": 16192,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Dolphin\\Variants\\Dolphin_Dolphin_1a3742b0\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694\\Dolphin.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3916,
+        "polygons": 7300,
+        "uvLayers": 2,
+        "bones": 40,
+        "weightedVertices": 3916,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Dolphin\\Variants\\OriginalReference_OriginalReference_9af67cf6\\Dolphin.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 20143,
+        "polygons": 20100,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 20143,
+        "blendShapes": 10
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Dolphin\\Variants\\OriginalReference_OriginalReference_9af67cf6\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Optimized_571bebdf\\Dolphin.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 6065,
+        "polygons": 12062,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 6065,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Optimized_571bebdf\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Roundtrip_f3b2e5e5\\Dolphin.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 6065,
+        "polygons": 12062,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 6065,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Roundtrip_f3b2e5e5\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Smooth_224b578b\\Dolphin.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 6065,
+        "polygons": 12062,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 6065,
+        "blendShapes": 10
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Smooth_224b578b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f\\Dolphin.fbx",
+      "stats": {
+        "meshes": 5,
+        "vertices": 16776,
+        "polygons": 19830,
+        "uvLayers": 5,
+        "bones": 40,
+        "weightedVertices": 16776,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Dolphin\\Variants\\Source_source_dolphin_006_johnson_animation_7eb25fdf\\Dolphin.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 20143,
+        "polygons": 20100,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 20143,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Dolphin\\Variants\\Source_source_dolphin_006_johnson_animation_7eb25fdf\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Dolphin\\Variants\\Underwater_Realistic_Wreck_dolphin_1_07f99b16\\Dolphin.fbx",
+      "stats": {
+        "meshes": 5,
+        "vertices": 29573,
+        "polygons": 57558,
+        "uvLayers": 9,
+        "bones": 57,
+        "weightedVertices": 26307,
+        "blendShapes": 32
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Dolphin\\Variants\\Underwater_Realistic_Wreck_dolphin_1_07f99b16\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Fire_Coral\\Fire_Coral.fbx",
+      "stats": {
+        "meshes": 3,
+        "vertices": 43575,
+        "polygons": 42884,
+        "uvLayers": 3,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Fire_Coral\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Grouper\\Grouper.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1938,
+        "polygons": 3864,
+        "uvLayers": 2,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Grouper\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Lionfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 15078,
+        "polygons": 20022,
+        "uvLayers": 1,
+        "bones": 9,
+        "weightedVertices": 15078,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Lionfish_Lionfish_a2f59860\\Lionfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 10103,
+        "polygons": 19945,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 10103,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Lionfish_Lionfish_a2f59860\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Lionfish.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 1757,
+        "polygons": 2957,
+        "uvLayers": 2,
+        "bones": 20,
+        "weightedVertices": 1751,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Original_Original_61d0aa22\\Lionfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 243563,
+        "polygons": 469558,
+        "uvLayers": 1,
+        "bones": 9,
+        "weightedVertices": 243563,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Original_Original_61d0aa22\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Original_Original_a00d9c8e\\Lionfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 308513,
+        "polygons": 592533,
+        "uvLayers": 1,
+        "bones": 9,
+        "weightedVertices": 308513,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Original_Original_a00d9c8e\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Reduced_Reduced_fa65a7a0\\Lionfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 14667,
+        "polygons": 19999,
+        "uvLayers": 1,
+        "bones": 9,
+        "weightedVertices": 14667,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Reduced_Reduced_fa65a7a0\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\ReferenceLionfish_ReferenceLionfish_3c4982e8\\Lionfish.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 1753,
+        "polygons": 2957,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 1747,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\ReferenceLionfish_ReferenceLionfish_3c4982e8\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b\\Lionfish.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 2229,
+        "polygons": 1559,
+        "uvLayers": 2,
+        "bones": 20,
+        "weightedVertices": 2223,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Source_CornerModel_Inspection_ccb42cb6\\Lionfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 988287,
+        "polygons": 1891380,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Source_CornerModel_Inspection_ccb42cb6\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Animated_392e5f79\\Lionfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 243563,
+        "polygons": 469558,
+        "uvLayers": 1,
+        "bones": 6,
+        "weightedVertices": 243563,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Animated_392e5f79\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Reduced_28c6c4d8\\Lionfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 14667,
+        "polygons": 19999,
+        "uvLayers": 1,
+        "bones": 6,
+        "weightedVertices": 14667,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Reduced_28c6c4d8\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Source_CornerModel_SelectedOriginal_b689d6f3\\Lionfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 243563,
+        "polygons": 469558,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Source_CornerModel_SelectedOriginal_b689d6f3\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Source_MarineRefresh_Lionfish_Imported_bb5a7a63\\Lionfish.fbx",
+      "stats": {
+        "meshes": 11,
+        "vertices": 562381,
+        "polygons": 546375,
+        "uvLayers": 11,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Source_MarineRefresh_Lionfish_Imported_bb5a7a63\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lionfish\\Variants\\Underwater_Realistic_Lionfish_71181cfd\\Lionfish.fbx",
+      "stats": {
+        "meshes": 3,
+        "vertices": 19706,
+        "polygons": 26612,
+        "uvLayers": 5,
+        "bones": 8,
+        "weightedVertices": 16924,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lionfish\\Variants\\Underwater_Realistic_Lionfish_71181cfd\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lumen\\Lumen.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1938,
+        "polygons": 3864,
+        "uvLayers": 2,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lumen\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Lyretail_Anthias\\Lyretail_Anthias.fbx",
+      "stats": {
+        "meshes": 3,
+        "vertices": 3579,
+        "polygons": 6694,
+        "uvLayers": 6,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Lyretail_Anthias\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Manta\\Manta.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3789,
+        "polygons": 7600,
+        "uvLayers": 1,
+        "bones": 94,
+        "weightedVertices": 3789,
+        "blendShapes": 3
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Manta\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Manta\\Variants\\GiantManta_GiantManta_40f4e266\\Manta.fbx",
+      "stats": {
+        "meshes": 14,
+        "vertices": 16768,
+        "polygons": 16655,
+        "uvLayers": 15,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Manta\\Variants\\GiantManta_GiantManta_40f4e266\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Manta\\Variants\\Source_Scans_GiantManta_a34cc396\\Manta.fbx",
+      "stats": {
+        "meshes": 14,
+        "vertices": 41719,
+        "polygons": 62572,
+        "uvLayers": 15,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Manta\\Variants\\Source_Scans_GiantManta_a34cc396\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Manta\\Variants\\Underwater_Realistic_Manta_ray_gliding_over_the_reef_843966eb\\Manta.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 14550,
+        "polygons": 22719,
+        "uvLayers": 3,
+        "bones": 93,
+        "weightedVertices": 3646,
+        "blendShapes": 3
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Manta\\Variants\\Underwater_Realistic_Manta_ray_gliding_over_the_reef_843966eb\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moon_Jelly\\Moon_Jelly.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2922,
+        "polygons": 4638,
+        "uvLayers": 1,
+        "bones": 206,
+        "weightedVertices": 2922,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moon_Jelly\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moon_Jelly\\Variants\\Underwater_Realistic_Moon_jelly_7322dc72\\Moon_Jelly.fbx",
+      "stats": {
+        "meshes": 12,
+        "vertices": 5117,
+        "polygons": 9640,
+        "uvLayers": 12,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moon_Jelly\\Variants\\Underwater_Realistic_Moon_jelly_7322dc72\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 14618,
+        "polygons": 18376,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14618,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Curled_Full_Curled_Full_ac9d60c9\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 210924,
+        "polygons": 421844,
+        "uvLayers": 1,
+        "bones": 22,
+        "weightedVertices": 210924,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Curled_Full_Curled_Full_ac9d60c9\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 12002,
+        "polygons": 24000,
+        "uvLayers": 1,
+        "bones": 22,
+        "weightedVertices": 12002,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\MorayReference_MorayReference_52c2964b\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 14618,
+        "polygons": 18376,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14618,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\MorayReference_MorayReference_52c2964b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_MorayComparison_Curled_1944ecab\\Moray.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 222926,
+        "polygons": 445844,
+        "uvLayers": 2,
+        "bones": 22,
+        "weightedVertices": 222926,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_MorayComparison_Curled_1944ecab\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_MorayComparison_Imported_3eb053b4\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1003006,
+        "polygons": 1936432,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_MorayComparison_Imported_3eb053b4\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_MorayComparison_Straight_d7ae3621\\Moray.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 111802,
+        "polygons": 223596,
+        "uvLayers": 2,
+        "bones": 22,
+        "weightedVertices": 111802,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_MorayComparison_Straight_d7ae3621\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2830,
+        "polygons": 2420,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 2830,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 14618,
+        "polygons": 18376,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14618,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_TripoMoray_BeforeBilateralLipTrace_42e015ac\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 14584,
+        "polygons": 18359,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14584,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_TripoMoray_BeforeBilateralLipTrace_42e015ac\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_TripoMoray_BeforeJawRepair_76d4c0d9\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 14190,
+        "polygons": 18214,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14190,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_TripoMoray_BeforeJawRepair_76d4c0d9\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_TripoMoray_BeforeMouthLining_d1e0117c\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 14108,
+        "polygons": 18177,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14108,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_TripoMoray_BeforeMouthLining_d1e0117c\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_TripoMoray_Imported_f3f385be\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 958111,
+        "polygons": 1885696,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_TripoMoray_Imported_f3f385be\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_TripoMoray_MouthLiningDraft_033c3608\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 14584,
+        "polygons": 18359,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14584,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_TripoMoray_MouthLiningDraft_033c3608\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-realism_b7394c26\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2257,
+        "polygons": 2228,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 2257,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-realism_b7394c26\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-reference-refinement_53b63f50\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2265,
+        "polygons": 2228,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 2265,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-reference-refinement_53b63f50\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2239,
+        "polygons": 2208,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 2239,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Straight_Full_Straight_Full_bc202d4f\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 99800,
+        "polygons": 199596,
+        "uvLayers": 1,
+        "bones": 22,
+        "weightedVertices": 99800,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Straight_Full_Straight_Full_bc202d4f\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Straight_Reduced_Straight_Reduced_ef8862e1\\Moray.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 12002,
+        "polygons": 24000,
+        "uvLayers": 1,
+        "bones": 22,
+        "weightedVertices": 12002,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Straight_Reduced_Straight_Reduced_ef8862e1\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\TripoMorayEncounter_TripoMorayEncounter_b6aefc4f\\Moray.fbx",
+      "stats": {
+        "meshes": 4,
+        "vertices": 15151,
+        "polygons": 20534,
+        "uvLayers": 4,
+        "bones": 14,
+        "weightedVertices": 14017,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\TripoMorayEncounter_TripoMorayEncounter_b6aefc4f\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\Underwater_Realistic_Moray_in_wreck_stern_opening_a6512adf\\Moray.fbx",
+      "stats": {
+        "meshes": 4,
+        "vertices": 18309,
+        "polygons": 24935,
+        "uvLayers": 6,
+        "bones": 14,
+        "weightedVertices": 17517,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\Underwater_Realistic_Moray_in_wreck_stern_opening_a6512adf\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Moray\\Variants\\YellowMorayEncounter_YellowMorayEncounter_819b1ecc\\Moray.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 3031,
+        "polygons": 5428,
+        "uvLayers": 2,
+        "bones": 14,
+        "weightedVertices": 2239,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Moray\\Variants\\YellowMorayEncounter_YellowMorayEncounter_819b1ecc\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Octopus\\Octopus.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 32238,
+        "polygons": 58640,
+        "uvLayers": 2,
+        "bones": 75,
+        "weightedVertices": 32238,
+        "blendShapes": 2
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Octopus\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Octopus\\Variants\\Octopus_Octopus_37b62380\\Octopus.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 11993,
+        "polygons": 3999,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Octopus\\Variants\\Octopus_Octopus_37b62380\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Octopus\\Variants\\Octopus_Octopus_54070419\\Octopus.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 32238,
+        "polygons": 58640,
+        "uvLayers": 2,
+        "bones": 75,
+        "weightedVertices": 32238,
+        "blendShapes": 2
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Octopus\\Variants\\Octopus_Octopus_54070419\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Octopus\\Variants\\Source_OctopusRepair_BeforeRepair_0cb5f939\\Octopus.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 7023,
+        "polygons": 9499,
+        "uvLayers": 2,
+        "bones": 75,
+        "weightedVertices": 7023,
+        "blendShapes": 2
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Octopus\\Variants\\Source_OctopusRepair_BeforeRepair_0cb5f939\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Octopus\\Variants\\Source_OctopusRepair_Source_3f728992\\Octopus.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 32238,
+        "polygons": 58640,
+        "uvLayers": 2,
+        "bones": 75,
+        "weightedVertices": 32238,
+        "blendShapes": 2
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Octopus\\Variants\\Source_OctopusRepair_Source_3f728992\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Octopus\\Variants\\Underwater_Realistic_Day_3_rocky_octopus_01e70847\\Octopus.fbx",
+      "stats": {
+        "meshes": 3,
+        "vertices": 33692,
+        "polygons": 64975,
+        "uvLayers": 6,
+        "bones": 75,
+        "weightedVertices": 33692,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Octopus\\Variants\\Underwater_Realistic_Day_3_rocky_octopus_01e70847\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reef_Fish\\Reef_Fish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2188,
+        "polygons": 3864,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reef_Fish\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reef_Fish\\Variants\\Source_Scans_BarramundiFish_de26d3bf\\Reef_Fish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2188,
+        "polygons": 3864,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reef_Fish\\Variants\\Source_Scans_BarramundiFish_de26d3bf\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Anglerfish\\UnreferencedGeometry_Anglerfish_Anglerfish_Unreferenced_Animal_Geometry_32dbdb47\\Anglerfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1938,
+        "polygons": 3864,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Anglerfish\\UnreferencedGeometry_Anglerfish_Anglerfish_Unreferenced_Animal_Geometry_32dbdb47\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Clownfish\\UnreferencedGeometry_Clownfish_Clownfish_Unreferenced_Animal_Geometry_ceb4d6b9\\Clownfish.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1938,
+        "polygons": 3864,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Clownfish\\UnreferencedGeometry_Clownfish_Clownfish_Unreferenced_Animal_Geometry_ceb4d6b9\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Comb_Jelly\\UnreferencedGeometry_Comb_Jelly_Comb_Jelly_Unreferenced_Animal_Geometry_c84b0486\\Comb_Jelly.fbx",
+      "stats": {
+        "meshes": 7,
+        "vertices": 370,
+        "polygons": 356,
+        "uvLayers": 0,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Comb_Jelly\\UnreferencedGeometry_Comb_Jelly_Comb_Jelly_Unreferenced_Animal_Geometry_c84b0486\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Coral\\UnreferencedGeometry_Coral_Coral_Unreferenced_Animal_Geometry_bb49d841\\Coral.fbx",
+      "stats": {
+        "meshes": 780,
+        "vertices": 1265845,
+        "polygons": 2881312,
+        "uvLayers": 1424,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Coral\\UnreferencedGeometry_Coral_Coral_Unreferenced_Animal_Geometry_bb49d841\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Grouper\\UnreferencedGeometry_Grouper_Grouper_Unreferenced_Animal_Geometry_c192f073\\Grouper.fbx",
+      "stats": {
+        "meshes": 9,
+        "vertices": 6943,
+        "polygons": 13412,
+        "uvLayers": 5,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Grouper\\UnreferencedGeometry_Grouper_Grouper_Unreferenced_Animal_Geometry_c192f073\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Jellyfish\\UnreferencedGeometry_Jellyfish_Jellyfish_Unreferenced_Animal_Geometry_66de8617\\Jellyfish.fbx",
+      "stats": {
+        "meshes": 10,
+        "vertices": 728,
+        "polygons": 1300,
+        "uvLayers": 10,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Jellyfish\\UnreferencedGeometry_Jellyfish_Jellyfish_Unreferenced_Animal_Geometry_66de8617\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Lionfish\\UnreferencedGeometry_Lionfish_Lionfish_Unreferenced_Animal_Geometry_79c9c252\\Lionfish.fbx",
+      "stats": {
+        "meshes": 23,
+        "vertices": 2467,
+        "polygons": 4361,
+        "uvLayers": 14,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Lionfish\\UnreferencedGeometry_Lionfish_Lionfish_Unreferenced_Animal_Geometry_79c9c252\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Lumen\\UnreferencedGeometry_Lumen_Lumen_Unreferenced_Animal_Geometry_26eb1f7b\\Lumen.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1938,
+        "polygons": 3864,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Lumen\\UnreferencedGeometry_Lumen_Lumen_Unreferenced_Animal_Geometry_26eb1f7b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Manta\\UnreferencedValidGeometry_Manta_Manta_Unreferenced_Valid_Geometry_10cb179e\\Manta.fbx",
+      "stats": {
+        "meshes": 4,
+        "vertices": 642,
+        "polygons": 1136,
+        "uvLayers": 4,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Manta\\UnreferencedValidGeometry_Manta_Manta_Unreferenced_Valid_Geometry_10cb179e\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Moray\\UnreferencedGeometry_Moray_Moray_Unreferenced_Animal_Geometry_bc56558b\\Moray.fbx",
+      "stats": {
+        "meshes": 15,
+        "vertices": 1120,
+        "polygons": 1531,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Moray\\UnreferencedGeometry_Moray_Moray_Unreferenced_Animal_Geometry_bc56558b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Octopus\\UnreferencedGeometry_Octopus_Octopus_Unreferenced_Animal_Geometry_db83118e\\Octopus.fbx",
+      "stats": {
+        "meshes": 76,
+        "vertices": 23956,
+        "polygons": 44360,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Octopus\\UnreferencedGeometry_Octopus_Octopus_Unreferenced_Animal_Geometry_db83118e\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Reef_Fish\\UnreferencedGeometry_Reef_Fish_Reef_Fish_Unreferenced_Animal_Geometry_3347ee4f\\Reef_Fish.fbx",
+      "stats": {
+        "meshes": 34,
+        "vertices": 15204,
+        "polygons": 29019,
+        "uvLayers": 8,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Reef_Fish\\UnreferencedGeometry_Reef_Fish_Reef_Fish_Unreferenced_Animal_Geometry_3347ee4f\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Shark\\UnreferencedGeometry_Shark_Shark_Unreferenced_Animal_Geometry_532a715e\\Shark.fbx",
+      "stats": {
+        "meshes": 35,
+        "vertices": 1751,
+        "polygons": 1681,
+        "uvLayers": 0,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Shark\\UnreferencedGeometry_Shark_Shark_Unreferenced_Animal_Geometry_532a715e\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Squid\\UnreferencedGeometry_Squid_Squid_Unreferenced_Animal_Geometry_a872f3b6\\Squid.fbx",
+      "stats": {
+        "meshes": 21,
+        "vertices": 1613,
+        "polygons": 2353,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Squid\\UnreferencedGeometry_Squid_Squid_Unreferenced_Animal_Geometry_a872f3b6\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Stingray\\UnreferencedGeometry_Stingray_Stingray_Unreferenced_Animal_Geometry_332ac559\\Stingray.fbx",
+      "stats": {
+        "meshes": 116,
+        "vertices": 9621,
+        "polygons": 16432,
+        "uvLayers": 5,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Stingray\\UnreferencedGeometry_Stingray_Stingray_Unreferenced_Animal_Geometry_332ac559\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Reference_Geometry\\Turtle\\UnreferencedGeometry_Turtle_Turtle_Unreferenced_Animal_Geometry_98c504e9\\Turtle.fbx",
+      "stats": {
+        "meshes": 43,
+        "vertices": 6966,
+        "polygons": 11081,
+        "uvLayers": 6,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Reference_Geometry\\Turtle\\UnreferencedGeometry_Turtle_Turtle_Unreferenced_Animal_Geometry_98c504e9\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Royal_Gramma\\Royal_Gramma.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1938,
+        "polygons": 3864,
+        "uvLayers": 2,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Royal_Gramma\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Sergeant_Major\\Sergeant_Major.fbx",
+      "stats": {
+        "meshes": 3,
+        "vertices": 3652,
+        "polygons": 6893,
+        "uvLayers": 6,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Sergeant_Major\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Shark\\Shark.fbx",
+      "stats": {
+        "meshes": 4,
+        "vertices": 183002,
+        "polygons": 341820,
+        "uvLayers": 4,
+        "bones": 44,
+        "weightedVertices": 183002,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Shark\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Shark\\Variants\\ReefShark_ReefShark_775ebe7b\\Shark.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2650,
+        "polygons": 2652,
+        "uvLayers": 1,
+        "bones": 32,
+        "weightedVertices": 2650,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Shark\\Variants\\ReefShark_ReefShark_775ebe7b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Shark\\Variants\\Shark_Shark_744994f0\\Shark.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2262,
+        "polygons": 3690,
+        "uvLayers": 3,
+        "bones": 7,
+        "weightedVertices": 2262,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Shark\\Variants\\Shark_Shark_744994f0\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Shark\\Variants\\Source_MarineRefresh_Shark_Imported_6d453b07\\Shark.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 2262,
+        "polygons": 3690,
+        "uvLayers": 3,
+        "bones": 29,
+        "weightedVertices": 2262,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Shark\\Variants\\Source_MarineRefresh_Shark_Imported_6d453b07\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5\\Shark.fbx",
+      "stats": {
+        "meshes": 6,
+        "vertices": 213251,
+        "polygons": 214556,
+        "uvLayers": 6,
+        "bones": 44,
+        "weightedVertices": 213251,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Reduced_c253ad35\\Shark.fbx",
+      "stats": {
+        "meshes": 4,
+        "vertices": 183002,
+        "polygons": 341820,
+        "uvLayers": 4,
+        "bones": 44,
+        "weightedVertices": 183002,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Reduced_c253ad35\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Shark\\Variants\\Underwater_Realistic_Distant_reef_shark_e8d4b13b\\Shark.fbx",
+      "stats": {
+        "meshes": 12,
+        "vertices": 195120,
+        "polygons": 387108,
+        "uvLayers": 20,
+        "bones": 49,
+        "weightedVertices": 190587,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Shark\\Variants\\Underwater_Realistic_Distant_reef_shark_e8d4b13b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Sponge\\Sponge.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 4455,
+        "polygons": 8000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Sponge\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Sponge\\Variants\\Coral_696f2e287eb024541961b181976a16ce02bc0e7c6e9527144afcfd0231eca139_Coral_696f2e287eb024541961b18_9b3d071b\\Sponge.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 4455,
+        "polygons": 8000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Sponge\\Variants\\Coral_696f2e287eb024541961b181976a16ce02bc0e7c6e9527144afcfd0231eca139_Coral_696f2e287eb024541961b18_9b3d071b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Sponge\\Variants\\Coral_d89572818e5bbae43877313003c5f09202bc0e7c6e9527144afcfd0231eca139_Coral_d89572818e5bbae43877313_cb8008c7\\Sponge.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 4455,
+        "polygons": 8000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Sponge\\Variants\\Coral_d89572818e5bbae43877313003c5f09202bc0e7c6e9527144afcfd0231eca139_Coral_d89572818e5bbae43877313_cb8008c7\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 33505,
+        "polygons": 59998,
+        "uvLayers": 1,
+        "bones": 34,
+        "weightedVertices": 33505,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\GiantSquid_GiantSquid_f0056c2c\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 4055,
+        "polygons": 7950,
+        "uvLayers": 1,
+        "bones": 29,
+        "weightedVertices": 2405,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\GiantSquid_GiantSquid_f0056c2c\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 4056,
+        "polygons": 7950,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 4056,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidAnimationRepair_ReferenceSquid_0511f3fe\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3640,
+        "polygons": 3200,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3640,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidAnimationRepair_ReferenceSquid_0511f3fe\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquid_c2ecc50b\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3801,
+        "polygons": 7446,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3801,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquid_c2ecc50b\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquidFinal_e62d50b2\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3831,
+        "polygons": 7456,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3831,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquidFinal_e62d50b2\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidEmbeddedRoots_ReferenceSquid_91eaf17f\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 4010,
+        "polygons": 7836,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 4010,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidEmbeddedRoots_ReferenceSquid_91eaf17f\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidFullBody_Squid_Animated_Variants_943756cd\\Squid.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 38514,
+        "polygons": 67798,
+        "uvLayers": 2,
+        "bones": 34,
+        "weightedVertices": 38514,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidFullBody_Squid_Animated_Variants_943756cd\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidFullBody_SquidQuest_ffea47b9\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 5009,
+        "polygons": 7800,
+        "uvLayers": 1,
+        "bones": 34,
+        "weightedVertices": 5009,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidFullBody_SquidQuest_ffea47b9\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidFullBody_SuppliedFullBody_Clean_42ec347a\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 33505,
+        "polygons": 59998,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidFullBody_SuppliedFullBody_Clean_42ec347a\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidFullBody_SuppliedFullBody_Source_058d8f86\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 222849,
+        "polygons": 428206,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidFullBody_SuppliedFullBody_Source_058d8f86\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidOldRootRepair_ReferenceSquid_137b3bfb\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 4010,
+        "polygons": 7836,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 4010,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidOldRootRepair_ReferenceSquid_137b3bfb\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidPreview_ReferenceSquid_735e4655\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3640,
+        "polygons": 3200,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3640,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidPreview_ReferenceSquid_735e4655\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidSurfaceRepair_ReferenceSquid_66b7e19d\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3733,
+        "polygons": 3873,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3733,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidSurfaceRepair_ReferenceSquid_66b7e19d\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Source_SquidUndersideRepair_ReferenceSquid_034ffff9\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 3151,
+        "polygons": 3211,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3151,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Source_SquidUndersideRepair_ReferenceSquid_034ffff9\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\SquidDetail_SquidDetail_878f19e5\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 33505,
+        "polygons": 59998,
+        "uvLayers": 1,
+        "bones": 33,
+        "weightedVertices": 32533,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\SquidDetail_SquidDetail_878f19e5\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\SquidQuest_SquidQuest_57608924\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 4996,
+        "polygons": 7800,
+        "uvLayers": 1,
+        "bones": 33,
+        "weightedVertices": 4934,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\SquidQuest_SquidQuest_57608924\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Squid\\Variants\\Underwater_Realistic_Giant_squid_distant_silhouette_1062431c\\Squid.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 4055,
+        "polygons": 7950,
+        "uvLayers": 1,
+        "bones": 29,
+        "weightedVertices": 2405,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Squid\\Variants\\Underwater_Realistic_Giant_squid_distant_silhouette_1062431c\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Stingray\\Stingray.fbx",
+      "stats": {
+        "meshes": 3,
+        "vertices": 1352,
+        "polygons": 1368,
+        "uvLayers": 3,
+        "bones": 11,
+        "weightedVertices": 1352,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Stingray\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Stingray\\Variants\\Underwater_Realistic_Resting_stingray_466146bd\\Stingray.fbx",
+      "stats": {
+        "meshes": 3,
+        "vertices": 7783,
+        "polygons": 15201,
+        "uvLayers": 6,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Stingray\\Variants\\Underwater_Realistic_Resting_stingray_466146bd\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Turtle\\Turtle.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 3642,
+        "polygons": 5975,
+        "uvLayers": 4,
+        "bones": 29,
+        "weightedVertices": 3642,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Turtle\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Turtle\\Variants\\LoggerheadTurtle_LoggerheadTurtle_d867042e\\Turtle.fbx",
+      "stats": {
+        "meshes": 13,
+        "vertices": 38905,
+        "polygons": 53256,
+        "uvLayers": 13,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Turtle\\Variants\\LoggerheadTurtle_LoggerheadTurtle_d867042e\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Turtle\\Variants\\Source_Scans_LoggerheadTurtle_5d7e6d1f\\Turtle.fbx",
+      "stats": {
+        "meshes": 13,
+        "vertices": 38905,
+        "polygons": 53256,
+        "uvLayers": 13,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Turtle\\Variants\\Source_Scans_LoggerheadTurtle_5d7e6d1f\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Turtle\\Variants\\Underwater_Realistic_Loggerhead_sea_turtle_31519751\\Turtle.fbx",
+      "stats": {
+        "meshes": 2,
+        "vertices": 3642,
+        "polygons": 6199,
+        "uvLayers": 4,
+        "bones": 28,
+        "weightedVertices": 1792,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Turtle\\Variants\\Underwater_Realistic_Loggerhead_sea_turtle_31519751\\Materials\\Materials.blend",
+      "passed": true
+    },
+    {
+      "file": "Yellow_Tang\\Yellow_Tang.fbx",
+      "stats": {
+        "meshes": 1,
+        "vertices": 1938,
+        "polygons": 3864,
+        "uvLayers": 2,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "opened": true,
+      "countsPreserved": {
+        "vertices": true,
+        "polygons": true,
+        "bones": true,
+        "weightedVertices": true,
+        "blendShapes": true
+      },
+      "portableMaterialLibrary": "Yellow_Tang\\Materials\\Materials.blend",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

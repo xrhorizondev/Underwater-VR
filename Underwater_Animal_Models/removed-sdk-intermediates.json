@@ -1,0 +1,601 @@
+[
+  {
+    "file": "Moray\\Animations\\Idle_8bede693.fbx",
+    "replacement": "Moray\\Animations\\DorsalUp_Idle_14a48c88.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Animations\\Swim_64ff2e78.fbx",
+    "replacement": "Moray\\Animations\\Swim_01543c88.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Animations\\React_ef789d93.fbx",
+    "replacement": "Moray\\Animations\\React_a2cb4d2a.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Animations\\Retreat_2f2592e6.fbx",
+    "replacement": "Moray\\Animations\\Retreat_9edc00e3.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Animations\\Recover_58ab5ceb.fbx",
+    "replacement": "Moray\\Animations\\Recover_4e393f77.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Octopus\\Animations\\Scene_44eb3131.fbx",
+    "replacement": "Octopus\\Animations\\Key_Scene_b012f6fb.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Box_Jelly\\Animations\\Loop-200_a55925c3.fbx",
+    "replacement": "Box_Jelly\\Animations\\Box-jelly_arm_74_Loop-200_b1b34f97.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Dolphin\\Animations\\Bottlenose_Swim_af168f67.fbx",
+    "replacement": "Dolphin\\Animations\\Armature_Armature_Bottlenose_Swim_98444827.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Octopus\\Variants\\Octopus_Octopus_54070419\\Animations\\Scene_d23c2301.fbx",
+    "replacement": "Octopus\\Variants\\Octopus_Octopus_54070419\\Animations\\Key_Scene_dfbe2b77.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Comb_Jelly\\Animations\\CombLobeWave_856cde51.fbx",
+    "replacement": "Comb_Jelly\\Animations\\CombJelly_PulseRig_CombJelly_PulseRig_CombLobeWave_a7188850.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a\\Animations\\Swim_5b7e637a.fbx",
+    "replacement": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a\\Animations\\SquidRig_SquidRig_Swim_088985ee.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Dolphin\\Variants\\Dolphin_Dolphin_1a3742b0\\Animations\\Scene_82fcae51.fbx",
+    "replacement": "Dolphin\\Variants\\Dolphin_Dolphin_1a3742b0\\Animations\\Armature.001_Armature.001_Armature.001_Scene_16695cc1.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Lionfish\\Animations\\CoordinatedSwim_4fe669c0.fbx",
+    "replacement": "Lionfish\\Animations\\Lionfish_CoordinatedSwimAndBreathing_5b14ec21.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moon_Jelly\\Animations\\SOURCE_MoonJelly_InPlace_400f_4ca5c20d.fbx",
+    "replacement": "Moon_Jelly\\Animations\\MoonJelly_SourceRig_SOURCE_MoonJelly_InPlace_400f_d1a9f5ca.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Box_Jelly\\Variants\\BoxJelly_BoxJelly_2fa176ab\\Animations\\NEW_BoxJelly_Pulse_2s_d3bf67be.fbx",
+    "replacement": "Box_Jelly\\Variants\\BoxJelly_BoxJelly_2fa176ab\\Animations\\BoxJelly_Rig_NEW_NEW_BoxJelly_Pulse_2s_8c78b5e6.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Stingray\\Animations\\Swim_62e9337c.fbx",
+    "replacement": "Stingray\\Animations\\Armature_Swim_3b6d0467.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Manta\\Animations\\Scene_44bfa3cf.fbx",
+    "replacement": "Manta\\Animations\\Key_Scene_9deae32e.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Turtle\\Animations\\Scene_e57437da.fbx",
+    "replacement": "Turtle\\Animations\\loggerhead.armature_Scene_5dbe3719.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\Idle_4dbb6640.fbx",
+    "replacement": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\Idle_87dccb75.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\Swim_12e27e24.fbx",
+    "replacement": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\MorayRig_MorayRig_Swim_c19cb8a2.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\React_41818ec2.fbx",
+    "replacement": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\MorayRig_MorayRig_React_0cbbe55e.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\Retreat_35faf928.fbx",
+    "replacement": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\MorayRig_MorayRig_Retreat_cdc5cedd.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\Recover_590a3254.fbx",
+    "replacement": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\MorayRig_MorayRig_Recover_b308917c.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Comb_Jelly\\Variants\\CombJelly_CombJelly_1ce2f5f0\\Animations\\CombJelly_Drift_6d1827bc.fbx",
+    "replacement": "Comb_Jelly\\Variants\\CombJelly_CombJelly_1ce2f5f0\\Animations\\CombJelly_Drift_0c6a21f5.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Animations\\Idle_a27abca0.fbx",
+    "replacement": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Animations\\Idle_5c12e9b0.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Animations\\Swim_982d7df6.fbx",
+    "replacement": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Animations\\LionfishRig_LionfishRig_Swim_52bb65f6.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Animations\\Breath_bef9f3e6.fbx",
+    "replacement": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Animations\\Breath_b55030f5.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Shark\\Animations\\Scene_d85adc24.fbx",
+    "replacement": "Shark\\Animations\\Shark_Rig_Scene_35e23dcc.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Animations\\CurledRest_e26ce669.fbx",
+    "replacement": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Animations\\CurledRest_d973fc4e.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Animations\\SwimStraight_21787a25.fbx",
+    "replacement": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Animations\\MorayEncounterRig_MorayEncounterRig_SwimStraight_d0a02577.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Shark\\Variants\\ReefShark_ReefShark_775ebe7b\\Animations\\Scene_cd0b0c37.fbx",
+    "replacement": "Shark\\Variants\\ReefShark_ReefShark_775ebe7b\\Animations\\ReefShark_Rig_Scene_1c1aeac8.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Shark\\Variants\\Shark_Shark_744994f0\\Animations\\GreatWhite_Swim_Loop_22cf1665.fbx",
+    "replacement": "Shark\\Variants\\Shark_Shark_744994f0\\Animations\\GreatWhite_Rig_GreatWhite_Rig_GreatWhite_Swim_Loop_bdc64e9a.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Squid\\Variants\\Source_SquidFullBody_SquidQuest_ffea47b9\\Animations\\Swim_6ad40aff.fbx",
+    "replacement": "Squid\\Variants\\Source_SquidFullBody_SquidQuest_ffea47b9\\Animations\\SquidRig_SquidRig_Swim_fdaee4a3.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Lionfish\\Variants\\Lionfish_Lionfish_a2f59860\\Animations\\Lionfish_Swim_06d5644d.fbx",
+    "replacement": "Lionfish\\Variants\\Lionfish_Lionfish_a2f59860\\Animations\\Lionfish_Rig_Lionfish_Rig_Lionfish_Swim_fdb515e0.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694\\Animations\\Dolphin_Coordinated_Swim_e19147a8.fbx",
+    "replacement": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694\\Animations\\Armature.001_Armature.001_Dolphin_Coordinated_Swim_12a237b7.fbx",
+    "reason": "Superseded native-SDK intermediate; direct source-rig export retained"
+  },
+  {
+    "file": "Yellow_Tang\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Turtle\\UnreferencedGeometry_Turtle_Turtle_Unreferenced_Animal_Geometry_98c504e9\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Turtle\\Variants\\Underwater_Realistic_Loggerhead_sea_turtle_31519751\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Turtle\\Variants\\LoggerheadTurtle_LoggerheadTurtle_d867042e\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Turtle\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Stingray\\UnreferencedGeometry_Stingray_Stingray_Unreferenced_Animal_Geometry_332ac559\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Stingray\\Variants\\Underwater_Realistic_Resting_stingray_466146bd\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Stingray\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Squid\\UnreferencedGeometry_Squid_Squid_Unreferenced_Animal_Geometry_a872f3b6\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Squid\\Variants\\Underwater_Realistic_Giant_squid_distant_silhouette_1062431c\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Squid\\Variants\\SquidQuest_SquidQuest_57608924\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Squid\\Variants\\SquidDetail_SquidDetail_878f19e5\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Squid\\Variants\\Source_SquidFullBody_SquidQuest_ffea47b9\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Squid\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Squid\\Variants\\GiantSquid_GiantSquid_f0056c2c\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Shark\\UnreferencedGeometry_Shark_Shark_Unreferenced_Animal_Geometry_532a715e\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Shark\\Variants\\Underwater_Realistic_Distant_reef_shark_e8d4b13b\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Shark\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Shark\\Variants\\Shark_Shark_744994f0\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Shark\\Variants\\ReefShark_ReefShark_775ebe7b\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Sergeant_Major\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Royal_Gramma\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Reef_Fish\\UnreferencedGeometry_Reef_Fish_Reef_Fish_Unreferenced_Animal_Geometry_3347ee4f\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reef_Fish\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Octopus\\UnreferencedGeometry_Octopus_Octopus_Unreferenced_Animal_Geometry_db83118e\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Octopus\\Variants\\Underwater_Realistic_Day_3_rocky_octopus_01e70847\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Octopus\\Variants\\Octopus_Octopus_54070419\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Octopus\\Variants\\Octopus_Octopus_37b62380\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Octopus\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moray\\Variants\\YellowMorayEncounter_YellowMorayEncounter_819b1ecc\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Moray\\UnreferencedGeometry_Moray_Moray_Unreferenced_Animal_Geometry_bc56558b\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moray\\Variants\\Underwater_Realistic_Moray_in_wreck_stern_opening_a6512adf\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moray\\Variants\\TripoMorayEncounter_TripoMorayEncounter_b6aefc4f\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moray\\Variants\\Straight_Reduced_Straight_Reduced_ef8862e1\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moray\\Variants\\Straight_Full_Straight_Full_bc202d4f\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moray\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moray\\Variants\\MorayReference_MorayReference_52c2964b\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moray\\Variants\\Curled_Full_Curled_Full_ac9d60c9\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moon_Jelly\\Variants\\Underwater_Realistic_Moon_jelly_7322dc72\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Moon_Jelly\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Manta\\UnreferencedValidGeometry_Manta_Manta_Unreferenced_Valid_Geometry_10cb179e\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Manta\\Variants\\Underwater_Realistic_Manta_ray_gliding_over_the_reef_843966eb\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Manta\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Manta\\Variants\\GiantManta_GiantManta_40f4e266\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Lyretail_Anthias\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Lumen\\UnreferencedGeometry_Lumen_Lumen_Unreferenced_Animal_Geometry_26eb1f7b\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Lumen\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Lionfish\\UnreferencedGeometry_Lionfish_Lionfish_Unreferenced_Animal_Geometry_79c9c252\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Lionfish\\Variants\\Underwater_Realistic_Lionfish_71181cfd\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Lionfish\\Variants\\ReferenceLionfish_ReferenceLionfish_3c4982e8\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Lionfish\\Variants\\Reduced_Reduced_fa65a7a0\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Lionfish\\Variants\\Original_Original_a00d9c8e\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Lionfish\\Variants\\Original_Original_61d0aa22\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Lionfish\\Variants\\Lionfish_Lionfish_a2f59860\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Lionfish\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Jellyfish\\UnreferencedGeometry_Jellyfish_Jellyfish_Unreferenced_Animal_Geometry_66de8617\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Grouper\\UnreferencedGeometry_Grouper_Grouper_Unreferenced_Animal_Geometry_c192f073\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Grouper\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Fire_Coral\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Dolphin\\Variants\\Underwater_Realistic_Wreck_dolphin_1_07f99b16\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Dolphin\\Variants\\OriginalReference_OriginalReference_9af67cf6\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Dolphin\\Variants\\Dolphin_Dolphin_1a3742b0\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Dolphin\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Coral\\UnreferencedGeometry_Coral_Coral_Unreferenced_Animal_Geometry_bb49d841\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Secale_LOD2_Secale_LOD2_65df9ea0\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Secale_LOD1_Secale_LOD1_9850cc66\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Secale_LOD0_Secale_LOD0_3bcf143f\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Secale_Coral_Secale_Coral_0d9dc9e5\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Hyacinthus_LOD2_Hyacinthus_LOD2_01e31aab\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Hyacinthus_LOD1_Hyacinthus_LOD1_afdfb7c0\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Hyacinthus_LOD0_Hyacinthus_LOD0_37da35d6\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Coral_f7bdd764d3ffd0541ae3d23620ffa07af2c68c30ea1ca744fbedc0ef404387e6_Coral_f7bdd764d3ffd0541ae3d23_50fcfad2\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Coral_f587cf5329c1b2b4a96671b2f430fcadf2c68c30ea1ca744fbedc0ef404387e6_Coral_f587cf5329c1b2b4a96671b_b66dbeb1\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Coral_e21b6b818331f4b42af900cb6a75603b6919ee671037fc9488e884d67e035cd2_Coral_e21b6b818331f4b42af900c_9212c132\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Sponge\\Variants\\Coral_d89572818e5bbae43877313003c5f09202bc0e7c6e9527144afcfd0231eca139_Coral_d89572818e5bbae43877313_cb8008c7\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Coral_cf3088d565517d14ca0a3a54bb082be29be7f7a1254d5504aa531c65f9085781_Coral_cf3088d565517d14ca0a3a5_ad67e21b\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Coral_bbb633cb77e6f1b458a2efa50ff3bde56919ee671037fc9488e884d67e035cd2_Coral_bbb633cb77e6f1b458a2efa_eef72182\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Coral_9233aab09d79cc643bade942d5a023636919ee671037fc9488e884d67e035cd2_Coral_9233aab09d79cc643bade94_f5815cd5\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Coral_8873a9a178c26c94b9acc4640b7cbe579be7f7a1254d5504aa531c65f9085781_Coral_8873a9a178c26c94b9acc46_7c7b0732\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Coral_6befa86ad9f88cd488867cbc674ba7a6f2c68c30ea1ca744fbedc0ef404387e6_Coral_6befa86ad9f88cd488867cb_01c3a766\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Sponge\\Variants\\Coral_696f2e287eb024541961b181976a16ce02bc0e7c6e9527144afcfd0231eca139_Coral_696f2e287eb024541961b18_9b3d071b\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Sponge\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Coral_1dbb16c72d8fe7145bfa3155923be78d9be7f7a1254d5504aa531c65f9085781_Coral_1dbb16c72d8fe7145bfa315_4009ae3d\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Acropora_LOD2_Acropora_LOD2_66ad164c\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Variants\\Acropora_LOD1_Acropora_LOD1_865ad8d3\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Coral\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Copperband_Butterflyfish\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Comb_Jelly\\UnreferencedGeometry_Comb_Jelly_Comb_Jelly_Unreferenced_Animal_Geometry_c84b0486\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Comb_Jelly\\Variants\\Underwater_Realistic_Comb_jelly_b784e5ce\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Comb_Jelly\\Variants\\Reduced_Reduced_6be9a95b\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Comb_Jelly\\Variants\\Full_Full_7d73b6ba\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Comb_Jelly\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Comb_Jelly\\Variants\\CombJelly_CombJelly_1ce2f5f0\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Clownfish\\UnreferencedGeometry_Clownfish_Clownfish_Unreferenced_Animal_Geometry_ceb4d6b9\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Clownfish\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Box_Jelly\\Variants\\Underwater_Realistic_Box_jelly_4480e13c\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Box_Jelly\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Box_Jelly\\Variants\\BoxJelly_BoxJelly_2fa176ab\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Blue_Tang\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Reference_Geometry\\Anglerfish\\UnreferencedGeometry_Anglerfish_Anglerfish_Unreferenced_Animal_Geometry_32dbdb47\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  },
+  {
+    "file": "Anglerfish\\Animations\\HumanoidDefault_0162b8ec.fbx",
+    "reason": "Unity internal default pose, not an authored animal clip"
+  }
+]

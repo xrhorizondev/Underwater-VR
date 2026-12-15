@@ -1,0 +1,3 @@
+Assets/UnderwaterArt/Meshes/MantaDetailed.asset
+Assets/UnderwaterArt/Meshes/MantaDetailed_v2.asset
+Assets/UnderwaterArt/Meshes/Manta.asset

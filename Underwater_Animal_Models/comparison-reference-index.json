@@ -1,0 +1,24 @@
+[
+  {
+    "authoring": "Source_References\\Comparison_Authoring\\Source_CombJellyComparison_CombJelly_Comparison_77485409\\Authoring.blend",
+    "removedCombinedModels": [
+      "Comb_Jelly\\Variants\\Source_CombJellyComparison_CombJelly_Comparison_77485409\\Comb_Jelly.fbx"
+    ],
+    "removedCombinedAnimationExports": [
+      "Comb_Jelly\\Variants\\Source_CombJellyComparison_CombJelly_Comparison_77485409\\Animations\\CombJelly_PulseRig_CombJelly_PulseRig_GentlePulse_26181e77.fbx",
+      "Comb_Jelly\\Variants\\Source_CombJellyComparison_CombJelly_Comparison_77485409\\Animations\\GentlePulse_eae5e49e.fbx"
+    ],
+    "reason": "Combined full/reduced comparison setup; individual variants and their animations are already delivered separately. Original native authoring scene retained."
+  },
+  {
+    "authoring": "Source_References\\Comparison_Authoring\\Source_SquidFullBody_Squid_Animated_Variants_943756cd\\Authoring.blend",
+    "removedCombinedModels": [
+      "Squid\\Variants\\Source_SquidFullBody_Squid_Animated_Variants_943756cd\\Squid.fbx"
+    ],
+    "removedCombinedAnimationExports": [
+      "Squid\\Variants\\Source_SquidFullBody_Squid_Animated_Variants_943756cd\\Animations\\SquidRig_SquidRig_Swim_fdaee4a3.fbx",
+      "Squid\\Variants\\Source_SquidFullBody_Squid_Animated_Variants_943756cd\\Animations\\Swim_1a5bd75c.fbx"
+    ],
+    "reason": "Combined full/reduced comparison setup; individual variants and their animations are already delivered separately. Original native authoring scene retained."
+  }
+]

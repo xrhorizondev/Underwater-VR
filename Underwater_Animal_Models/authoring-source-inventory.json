@@ -1,0 +1,3951 @@
+{
+  "sources": [
+    {
+      "source": "ArtSource\\BottlenoseDolphin\\Bottlenose_Gentle.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 3,
+      "stats": {
+        "meshes": 1,
+        "vertices": 6065,
+        "polygons": 12062,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 6065,
+        "blendShapes": 10
+      },
+      "geometrySignature": "4964ff86ac5778e44c6e665d153e2d177d85662a27a169a79218db9322e0f8f8",
+      "folder": "Dolphin",
+      "actions": [
+        {
+          "name": "Bottlenose_Swim",
+          "file": "Dolphin\\Animations\\Bottlenose_Swim_5948fb4c.fbx",
+          "start": 1.0,
+          "end": 151.0,
+          "fps": 119.88011428371357,
+          "duration": 1.2512500584125519,
+          "curveCount": 190,
+          "signature": "5948fb4cc9b941943baba20ac14f0c7a2065b41819daba543e83e2d241b929d7",
+          "owners": [
+            "Armature"
+          ]
+        },
+        {
+          "name": "Circle.003Action",
+          "file": "Dolphin\\Animations\\Circle.003Action_ca863e9c.fbx",
+          "start": 1.0,
+          "end": 151.0,
+          "fps": 119.88011428371357,
+          "duration": 1.2512500584125519,
+          "curveCount": 10,
+          "signature": "ca863e9cf72856cf550315742eead4e72b78f4ad225c2753ab20e57fa14d86f1",
+          "owners": [
+            "Key"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\BottlenoseDolphin\\Bottlenose_Optimized.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 3,
+      "stats": {
+        "meshes": 1,
+        "vertices": 6065,
+        "polygons": 12062,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 6065,
+        "blendShapes": 0
+      },
+      "geometrySignature": "571bebdf9eb5999e18d2b3e261e53f8ebb6c2ebaca75e8ee53de19fbf69fc93e",
+      "folder": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Optimized_571bebdf",
+      "actions": [
+        {
+          "name": "Bottlenose_Swim",
+          "file": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Optimized_571bebdf\\Animations\\Bottlenose_Swim_6bc5d529.fbx",
+          "start": 1.0,
+          "end": 31.0,
+          "fps": 23.976022856742713,
+          "duration": 1.2512500584125519,
+          "curveCount": 190,
+          "signature": "6bc5d5294db694bc8b67e80c820cc897e50c6fe7b876584d8dc70991b19f4c94",
+          "owners": [
+            "Armature"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\BottlenoseDolphin\\Bottlenose_OriginalReference.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 20143,
+        "polygons": 20100,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 20143,
+        "blendShapes": 10
+      },
+      "geometrySignature": "4c1e9082ec4ee9cee252b6db96e6d197d3a6d203438a74bbcd57b555346011dd",
+      "folder": "Dolphin\\Variants\\OriginalReference_OriginalReference_9af67cf6",
+      "actions": [
+        {
+          "name": "Action.001",
+          "file": "Dolphin\\Variants\\OriginalReference_OriginalReference_9af67cf6\\Animations\\Action.001_35cc30f3.fbx",
+          "start": 1.0,
+          "end": 151.0,
+          "fps": 119.88011428371357,
+          "duration": 1.2512500584125519,
+          "curveCount": 190,
+          "signature": "35cc30f3956ff70358b5b153d83d494edf56a9c51102edb83584ccd75b46a3bf",
+          "owners": [
+            "Armature"
+          ]
+        },
+        {
+          "name": "Circle.002Action",
+          "file": "Dolphin\\Variants\\OriginalReference_OriginalReference_9af67cf6\\Animations\\Circle.002Action_ca863e9c.fbx",
+          "start": 1.0,
+          "end": 151.0,
+          "fps": 119.88011428371357,
+          "duration": 1.2512500584125519,
+          "curveCount": 10,
+          "signature": "ca863e9cf72856cf550315742eead4e72b78f4ad225c2753ab20e57fa14d86f1",
+          "owners": [
+            "Key"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\BottlenoseDolphin\\Bottlenose_Roundtrip.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 6065,
+        "polygons": 12062,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 6065,
+        "blendShapes": 0
+      },
+      "geometrySignature": "f3b2e5e56fb43bdc4bbeb033da1c7c4eb9e7c729f6b8151df76bca913d250ece",
+      "folder": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Roundtrip_f3b2e5e5",
+      "actions": [
+        {
+          "name": "Armature|Scene",
+          "file": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Roundtrip_f3b2e5e5\\Animations\\Armature_Scene_fb412019.fbx",
+          "start": 2.000999927520752,
+          "end": 32.031002044677734,
+          "fps": 23.976022856742713,
+          "duration": 1.2525013967740577,
+          "curveCount": 199,
+          "signature": "fb412019c701c69f42be328b0c0acfe46be54507f9ea5a7a34fabf1420cf87d8",
+          "owners": [
+            "Armature"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\BottlenoseDolphin\\Bottlenose_Smooth.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 3,
+      "stats": {
+        "meshes": 1,
+        "vertices": 6065,
+        "polygons": 12062,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 6065,
+        "blendShapes": 10
+      },
+      "geometrySignature": "224b578ba5423411ec4d298772b7111e9a8c777e013e6df7b86d75bea6e84b3f",
+      "folder": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Smooth_224b578b",
+      "actions": [
+        {
+          "name": "Bottlenose_Swim",
+          "file": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Smooth_224b578b\\Animations\\Bottlenose_Swim_35cc30f3.fbx",
+          "start": 1.0,
+          "end": 151.0,
+          "fps": 119.88011428371357,
+          "duration": 1.2512500584125519,
+          "curveCount": 190,
+          "signature": "35cc30f3956ff70358b5b153d83d494edf56a9c51102edb83584ccd75b46a3bf",
+          "owners": [
+            "Armature"
+          ]
+        },
+        {
+          "name": "Circle.003Action",
+          "file": "Dolphin\\Variants\\Source_BottlenoseDolphin_Bottlenose_Smooth_224b578b\\Animations\\Circle.003Action_ca863e9c.fbx",
+          "start": 1.0,
+          "end": 151.0,
+          "fps": 119.88011428371357,
+          "duration": 1.2512500584125519,
+          "curveCount": 10,
+          "signature": "ca863e9cf72856cf550315742eead4e72b78f4ad225c2753ab20e57fa14d86f1",
+          "owners": [
+            "Key"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\BoxJellyReplacement\\BoxJelly.blend",
+      "animal": "Box_Jelly",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 4,
+        "vertices": 2539,
+        "polygons": 3544,
+        "uvLayers": 4,
+        "bones": 74,
+        "weightedVertices": 2539,
+        "blendShapes": 0
+      },
+      "geometrySignature": "2f1a2cc083202d9cc76c8472b5c3645780d3623b5fe1550c8402f65bd7a414c4",
+      "folder": "Box_Jelly\\Variants\\Source_BoxJellyReplacement_BoxJelly_2f1a2cc0",
+      "actions": [
+        {
+          "name": "Loop-200",
+          "file": "Box_Jelly\\Variants\\Source_BoxJellyReplacement_BoxJelly_2f1a2cc0\\Animations\\Loop-200_7bdf0f89.fbx",
+          "start": 0.0,
+          "end": 200.0,
+          "fps": 30.0,
+          "duration": 6.666666666666667,
+          "curveCount": 656,
+          "signature": "7bdf0f89ef92725c5da204210994989d99f4198084c51a92b7b6ba0c580b9343",
+          "owners": [
+            "GLTF_created_0"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\BoxJellyReplacement\\Source.glb",
+      "animal": "Box_Jelly",
+      "excludedSceneObjects": 1,
+      "stats": {
+        "meshes": 4,
+        "vertices": 2539,
+        "polygons": 3544,
+        "uvLayers": 4,
+        "bones": 74,
+        "weightedVertices": 2539,
+        "blendShapes": 0
+      },
+      "geometrySignature": "2f1a2cc083202d9cc76c8472b5c3645780d3623b5fe1550c8402f65bd7a414c4",
+      "duplicateGeometryOf": "Box_Jelly\\Variants\\Source_BoxJellyReplacement_BoxJelly_2f1a2cc0",
+      "actions": [
+        {
+          "name": "Loop-200",
+          "file": "Box_Jelly\\Variants\\Source_BoxJellyReplacement_BoxJelly_2f1a2cc0\\Animations\\Loop-200_7bdf0f89.fbx",
+          "start": 0.0,
+          "end": 200.0,
+          "fps": 24.0,
+          "duration": 8.333333333333334,
+          "curveCount": 656,
+          "signature": "7bdf0f89ef92725c5da204210994989d99f4198084c51a92b7b6ba0c580b9343",
+          "owners": [
+            "GLTF_created_0"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CombJellyComparison\\CombJelly_Comparison.blend",
+      "animal": "Comb_Jelly",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 2,
+        "vertices": 145103,
+        "polygons": 267901,
+        "uvLayers": 2,
+        "bones": 5,
+        "weightedVertices": 145103,
+        "blendShapes": 0
+      },
+      "geometrySignature": "77485409f50c2d8fa00374bce4d6a3f35f0ef1ce0ead21d46bc7368aaf8340b1",
+      "folder": "Comb_Jelly\\Variants\\Source_CombJellyComparison_CombJelly_Comparison_77485409",
+      "actions": [
+        {
+          "name": "GentlePulse",
+          "file": "Comb_Jelly\\Variants\\Source_CombJellyComparison_CombJelly_Comparison_77485409\\Animations\\GentlePulse_eae5e49e.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 15,
+          "signature": "eae5e49e2e069e16e198ba0d187d27db011b7fb751559e16ca0a24a4b573edcf",
+          "owners": [
+            "CombJelly_PulseRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CombJellyComparison\\Imported.blend",
+      "animal": "Comb_Jelly",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 1029902,
+        "polygons": 1987004,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "b16de395563caaa6074a7b0700493257db012270c4479f302452dcfe4978a026",
+      "folder": "Comb_Jelly\\Variants\\Source_CombJellyComparison_Imported_b16de395",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\CombReferenceMotion\\CombReference.blend",
+      "animal": "Comb_Jelly",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 15872,
+        "polygons": 21999,
+        "uvLayers": 1,
+        "bones": 11,
+        "weightedVertices": 15872,
+        "blendShapes": 0
+      },
+      "geometrySignature": "dec90927c6be7a71cb6390d70e6e52394347ef57f7bac5106ee0d363ad4f990c",
+      "folder": "Comb_Jelly",
+      "actions": [
+        {
+          "name": "CombLobeWave",
+          "file": "Comb_Jelly\\Animations\\CombLobeWave_5d0cd2ab.fbx",
+          "start": 1.0,
+          "end": 145.0,
+          "fps": 30.0,
+          "duration": 4.8,
+          "curveCount": 66,
+          "signature": "5d0cd2ab11fa99d5b50760edce354cbe67382a8f4c8d8f5879ed45b293054e51",
+          "owners": [
+            "CombJelly_PulseRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CombReferenceMotion\\CombReference.fbx",
+      "animal": "Comb_Jelly",
+      "duplicateOf": "Comb_Jelly\\Comb_Jelly.fbx"
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Inspection.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 1,
+      "stats": {
+        "meshes": 1,
+        "vertices": 988287,
+        "polygons": 1891380,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "ccb42cb611936c2a53f64f6d2d841bc7a93dc6243a19a93db18aa83e50609d52",
+      "folder": "Lionfish\\Variants\\Source_CornerModel_Inspection_ccb42cb6",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Animated.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 243563,
+        "polygons": 469558,
+        "uvLayers": 1,
+        "bones": 6,
+        "weightedVertices": 243563,
+        "blendShapes": 0
+      },
+      "geometrySignature": "8b9e75e71a21b07d6b9ceebd933f161f640c20fb89485d5a0be0268dbe817acd",
+      "folder": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Animated_392e5f79",
+      "actions": [
+        {
+          "name": "Lionfish_VisibleSwim.001",
+          "file": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Animated_392e5f79\\Animations\\Lionfish_VisibleSwim.001_05ac49ec.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 15,
+          "signature": "05ac49ecf5bfee940d195c6605b54c3b25ff78c241e11a24252e693d90283f49",
+          "owners": [
+            "Lionfish Swim Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Animated.fbx",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 243563,
+        "polygons": 469558,
+        "uvLayers": 1,
+        "bones": 6,
+        "weightedVertices": 243563,
+        "blendShapes": 0
+      },
+      "geometrySignature": "392e5f79b7febee8c305bbf6cb2056faf8eca7a1885aa27318ef4b29612ff67e",
+      "folder": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Animated_392e5f79",
+      "actions": [
+        {
+          "name": "Lionfish Swim Rig|Scene",
+          "file": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Animated_392e5f79\\Animations\\Lionfish_Swim_Rig_Scene_fee7c15a.fbx",
+          "start": 2.0,
+          "end": 74.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 69,
+          "signature": "fee7c15af515411827deffd071497668eae3fa543b7ac827f02104c243669b31",
+          "owners": [
+            "Lionfish Swim Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Animated_Breathing.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 243563,
+        "polygons": 469558,
+        "uvLayers": 1,
+        "bones": 9,
+        "weightedVertices": 243563,
+        "blendShapes": 0
+      },
+      "geometrySignature": "89d19d7cd0c7878d62818d491ef45e5f052cc4a9b10ab7c325b0a4f0971c7fe1",
+      "folder": "Lionfish\\Variants\\Original_Original_61d0aa22",
+      "actions": [
+        {
+          "name": "Lionfish_SwimAndBreathe",
+          "file": "Lionfish\\Variants\\Original_Original_61d0aa22\\Animations\\Lionfish_SwimAndBreathe_c4929d1f.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 24,
+          "signature": "c4929d1f9dfb3731d87b2baa35b86e4c86cc61fb7f2938fa3e38b16d3d42536a",
+          "owners": [
+            "Lionfish Swim Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Animated_Breathing.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Original_Original_61d0aa22\\Lionfish.fbx"
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Bilateral.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 308513,
+        "polygons": 592533,
+        "uvLayers": 1,
+        "bones": 9,
+        "weightedVertices": 308513,
+        "blendShapes": 0
+      },
+      "geometrySignature": "d4bb8365f20600449e5885cd8cb24a0fbb144cc45542c8330473806660883891",
+      "folder": "Lionfish\\Variants\\Original_Original_a00d9c8e",
+      "actions": [
+        {
+          "name": "Lionfish_SwimAndBreathe",
+          "file": "Lionfish\\Variants\\Original_Original_a00d9c8e\\Animations\\Lionfish_SwimAndBreathe_c4929d1f.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 24,
+          "signature": "c4929d1f9dfb3731d87b2baa35b86e4c86cc61fb7f2938fa3e38b16d3d42536a",
+          "owners": [
+            "Lionfish Swim Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Bilateral.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Original_Original_a00d9c8e\\Lionfish.fbx"
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_BilateralReduced.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 1,
+      "stats": {
+        "meshes": 1,
+        "vertices": 15078,
+        "polygons": 20022,
+        "uvLayers": 1,
+        "bones": 9,
+        "weightedVertices": 15078,
+        "blendShapes": 0
+      },
+      "geometrySignature": "b4637473bad5dea9215a32f1993309ed1934596002d220436de9f0c6e3035c0a",
+      "folder": "Lionfish",
+      "actions": [
+        {
+          "name": "Lionfish_SwimAndBreathe",
+          "file": "Lionfish\\Animations\\Lionfish_SwimAndBreathe_c4929d1f.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 24,
+          "signature": "c4929d1f9dfb3731d87b2baa35b86e4c86cc61fb7f2938fa3e38b16d3d42536a",
+          "owners": [
+            "Lionfish Swim Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_BilateralReduced.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Lionfish.fbx"
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Gameplay.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 1,
+      "stats": {
+        "meshes": 1,
+        "vertices": 15078,
+        "polygons": 20022,
+        "uvLayers": 1,
+        "bones": 9,
+        "weightedVertices": 15078,
+        "blendShapes": 0
+      },
+      "geometrySignature": "b4637473bad5dea9215a32f1993309ed1934596002d220436de9f0c6e3035c0a",
+      "duplicateGeometryOf": "Lionfish",
+      "actions": [
+        {
+          "name": "Lionfish_CoordinatedSwimAndBreathing",
+          "file": "Lionfish\\Animations\\Lionfish_CoordinatedSwimAndBreathing_5b14ec21.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 24,
+          "signature": "5b14ec218376c7801f73bf622e15f521299e7513eb8565ab64767a35c84b56da",
+          "owners": [
+            "Lionfish Swim Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Gameplay.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Lionfish.fbx"
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Reduced.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14667,
+        "polygons": 19999,
+        "uvLayers": 1,
+        "bones": 6,
+        "weightedVertices": 14667,
+        "blendShapes": 0
+      },
+      "geometrySignature": "28c6c4d88ebc08e973e0dc01ce7520ae5d6633bb5fc655481b12d2da503b1e2f",
+      "folder": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Reduced_28c6c4d8",
+      "actions": [
+        {
+          "name": "Lionfish_VisibleSwim.001",
+          "file": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Reduced_28c6c4d8\\Animations\\Lionfish_VisibleSwim.001_05ac49ec.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 15,
+          "signature": "05ac49ecf5bfee940d195c6605b54c3b25ff78c241e11a24252e693d90283f49",
+          "owners": [
+            "Lionfish Swim Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Reduced.fbx",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14667,
+        "polygons": 19999,
+        "uvLayers": 1,
+        "bones": 6,
+        "weightedVertices": 14667,
+        "blendShapes": 0
+      },
+      "geometrySignature": "3519090c43a9a501a1a0e31a8f125bc72208d116be8bef1aa1b39286030347a3",
+      "folder": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Reduced_28c6c4d8",
+      "actions": [
+        {
+          "name": "Lionfish Swim Rig|Scene",
+          "file": "Lionfish\\Variants\\Source_CornerModel_Lionfish_Reduced_28c6c4d8\\Animations\\Lionfish_Swim_Rig_Scene_fee7c15a.fbx",
+          "start": 2.0,
+          "end": 74.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 69,
+          "signature": "fee7c15af515411827deffd071497668eae3fa543b7ac827f02104c243669b31",
+          "owners": [
+            "Lionfish Swim Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Reduced_Breathing.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14667,
+        "polygons": 19999,
+        "uvLayers": 1,
+        "bones": 9,
+        "weightedVertices": 14667,
+        "blendShapes": 0
+      },
+      "geometrySignature": "ce2034497466280a474bb13a3d82e35bed00f489728f170452a6ea51a260fdbe",
+      "folder": "Lionfish\\Variants\\Reduced_Reduced_fa65a7a0",
+      "actions": [
+        {
+          "name": "Lionfish_SwimAndBreathe",
+          "file": "Lionfish\\Variants\\Reduced_Reduced_fa65a7a0\\Animations\\Lionfish_SwimAndBreathe_c4929d1f.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 24,
+          "signature": "c4929d1f9dfb3731d87b2baa35b86e4c86cc61fb7f2938fa3e38b16d3d42536a",
+          "owners": [
+            "Lionfish Swim Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\CornerModel\\Lionfish_Reduced_Breathing.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Reduced_Reduced_fa65a7a0\\Lionfish.fbx"
+    },
+    {
+      "source": "ArtSource\\CornerModel\\SelectedOriginal.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 243563,
+        "polygons": 469558,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "b689d6f3a6bbb128f87a6c86a05934502e2a580f89c4e86fb526bbbd3390f28e",
+      "folder": "Lionfish\\Variants\\Source_CornerModel_SelectedOriginal_b689d6f3",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\CurledMorayEncounter\\CurledMoray_Encounter.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 12002,
+        "polygons": 24000,
+        "uvLayers": 1,
+        "bones": 22,
+        "weightedVertices": 12002,
+        "blendShapes": 0
+      },
+      "geometrySignature": "fdfecdab42202c59e1d4b8113f2e3f17016d30793ad9fffacb7c5d8dac77f9b4",
+      "folder": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf",
+      "actions": [
+        {
+          "name": "CurledRest",
+          "file": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Animations\\CurledRest_d973fc4e.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 88,
+          "signature": "d973fc4e0bad18d7601043cfb5890cfc8180a5f00dd0b29421523e6b2075dd1e",
+          "owners": [
+            "MorayEncounterRig"
+          ]
+        },
+        {
+          "name": "SwimStraight",
+          "file": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Animations\\SwimStraight_c6191897.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 88,
+          "signature": "c6191897317489bd0b10808e9a9d432b1c7c78ad3e0e1b5343a73718ada8b461",
+          "owners": [
+            "MorayEncounterRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\CombJelly.blend",
+      "animal": "Comb_Jelly",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 2896,
+        "polygons": 5987,
+        "uvLayers": 1,
+        "bones": 10,
+        "weightedVertices": 2896,
+        "blendShapes": 0
+      },
+      "geometrySignature": "4bffb4ce50d9b6c81ce357b7f1746a3c382ceb1bdde21e5a5072d8014be70347",
+      "folder": "Comb_Jelly\\Variants\\CombJelly_CombJelly_1ce2f5f0",
+      "actions": [
+        {
+          "name": "CombJelly_Drift",
+          "file": "Comb_Jelly\\Variants\\CombJelly_CombJelly_1ce2f5f0\\Animations\\CombJelly_Drift_0c6a21f5.fbx",
+          "start": 0.0,
+          "end": 120.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 100,
+          "signature": "0c6a21f56c017c4440824f79712157dc63aabdd68d5791f2f3a58eda7d9ca860",
+          "owners": [
+            "CombJelly_Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\CombJelly_Imported.blend",
+      "animal": "Comb_Jelly",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 1037845,
+        "polygons": 1991807,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "bf06e20b975b4a056dad259d6602b5e749423909175639f3baed5184564bcb76",
+      "folder": "Comb_Jelly\\Variants\\Source_MarineRefresh_CombJelly_Imported_bf06e20b",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Dolphin.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3916,
+        "polygons": 7300,
+        "uvLayers": 2,
+        "bones": 40,
+        "weightedVertices": 3916,
+        "blendShapes": 0
+      },
+      "geometrySignature": "4d8f759bf96dde20f16d07841885f69816d5c2899fa77650fbc4835940b7a24d",
+      "folder": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694",
+      "actions": [
+        {
+          "name": "Armature.001|Scene",
+          "file": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694\\Animations\\Armature.001_Scene_dfd3ef3f.fbx",
+          "start": 2.0,
+          "end": 58.0,
+          "fps": 30.0,
+          "duration": 1.8666666666666667,
+          "curveCount": 280,
+          "signature": "dfd3ef3fa97856670c5468c5849b0482f22db58ae95de40b7cfcb2e130affdc5",
+          "owners": [
+            "Armature.001"
+          ]
+        },
+        {
+          "name": "Dolphin_Coordinated_Swim",
+          "file": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694\\Animations\\Dolphin_Coordinated_Swim_ceabd178.fbx",
+          "start": 0.0,
+          "end": 60.0,
+          "fps": 30.0,
+          "duration": 2.0,
+          "curveCount": 400,
+          "signature": "ceabd17824c270e86621179225fcaf1b4acc6bc2c3921796c2f9adaa74c49503",
+          "owners": [
+            "Armature.001"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Dolphin_BeforeSwimRefinement.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3916,
+        "polygons": 7300,
+        "uvLayers": 2,
+        "bones": 40,
+        "weightedVertices": 3916,
+        "blendShapes": 0
+      },
+      "geometrySignature": "4d8f759bf96dde20f16d07841885f69816d5c2899fa77650fbc4835940b7a24d",
+      "duplicateGeometryOf": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694",
+      "actions": [
+        {
+          "name": "Armature.001|Scene",
+          "file": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694\\Animations\\Armature.001_Scene_dfd3ef3f.fbx",
+          "start": 2.0,
+          "end": 58.0,
+          "fps": 30.0,
+          "duration": 1.8666666666666667,
+          "curveCount": 280,
+          "signature": "dfd3ef3fa97856670c5468c5849b0482f22db58ae95de40b7cfcb2e130affdc5",
+          "owners": [
+            "Armature.001"
+          ]
+        },
+        {
+          "name": "Dolphin_Swim",
+          "file": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694\\Animations\\Dolphin_Swim_a9e23097.fbx",
+          "start": 0.0,
+          "end": 60.0,
+          "fps": 30.0,
+          "duration": 2.0,
+          "curveCount": 400,
+          "signature": "a9e23097fe870360c5a4696cce44785fbf59da3d3244282c72569936b1ea6aed",
+          "owners": [
+            "Armature.001"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Dolphin_Imported.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 544,
+      "stats": {
+        "meshes": 5,
+        "vertices": 16776,
+        "polygons": 19830,
+        "uvLayers": 5,
+        "bones": 40,
+        "weightedVertices": 16776,
+        "blendShapes": 0
+      },
+      "geometrySignature": "5fc1d27f7a7262ea0b1694f1a893857b33ba2fcc1225740564be7746e156dd73",
+      "folder": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f",
+      "actions": [
+        {
+          "name": "Armature.001|Scene",
+          "file": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f\\Animations\\Armature.001_Scene_dfd3ef3f.fbx",
+          "start": 2.0,
+          "end": 58.0,
+          "fps": 25.0,
+          "duration": 2.24,
+          "curveCount": 280,
+          "signature": "dfd3ef3fa97856670c5468c5849b0482f22db58ae95de40b7cfcb2e130affdc5",
+          "owners": [
+            "Armature.001"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Lionfish.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 10103,
+        "polygons": 20000,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 10103,
+        "blendShapes": 0
+      },
+      "geometrySignature": "68d016608f84d6e6c1feb522004385adcf6fbbfb093c62f33e7e56847b17b1b8",
+      "folder": "Lionfish\\Variants\\Lionfish_Lionfish_a2f59860",
+      "actions": [
+        {
+          "name": "Lionfish_Swim",
+          "file": "Lionfish\\Variants\\Lionfish_Lionfish_a2f59860\\Animations\\Lionfish_Swim_e44c9302.fbx",
+          "start": 0.0,
+          "end": 120.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 150,
+          "signature": "e44c930292b164c873eb51190b0f60d15338b4dce054af4def99f7f0786535ed",
+          "owners": [
+            "Lionfish_Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Lionfish_Imported.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 11,
+        "vertices": 562381,
+        "polygons": 546375,
+        "uvLayers": 11,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "bb5a7a638cbee98d87a9c83f24a8d43811303d2ead364262d7485cd63cdc0b44",
+      "folder": "Lionfish\\Variants\\Source_MarineRefresh_Lionfish_Imported_bb5a7a63",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Lionfish_OptimizedBeforeQuality.blend",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Lionfish_Lionfish_a2f59860"
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Shark.blend",
+      "animal": "Shark",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 2262,
+        "polygons": 3690,
+        "uvLayers": 3,
+        "bones": 7,
+        "weightedVertices": 2262,
+        "blendShapes": 0
+      },
+      "geometrySignature": "8b568e4624b5292f48c0eccffaaf818b0d05c39a3fc5647314b725d538f6d5b0",
+      "folder": "Shark\\Variants\\Shark_Shark_744994f0",
+      "actions": [
+        {
+          "name": "GreatWhite_Swim_Loop",
+          "file": "Shark\\Variants\\Shark_Shark_744994f0\\Animations\\GreatWhite_Swim_Loop_52079089.fbx",
+          "start": 0.0,
+          "end": 90.0,
+          "fps": 30.0,
+          "duration": 3.0,
+          "curveCount": 28,
+          "signature": "52079089e6246b1984c4304c69c9a24e909b2ecb494ca09b1d70470c6b160def",
+          "owners": [
+            "GreatWhite_Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Shark_Imported.blend",
+      "animal": "Shark",
+      "excludedSceneObjects": 1,
+      "stats": {
+        "meshes": 1,
+        "vertices": 2262,
+        "polygons": 3690,
+        "uvLayers": 3,
+        "bones": 29,
+        "weightedVertices": 2262,
+        "blendShapes": 0
+      },
+      "geometrySignature": "6d453b077aac903f9880424c2f528c7c2caeea6ae99524e05002c1e4ca9e0eba",
+      "folder": "Shark\\Variants\\Source_MarineRefresh_Shark_Imported_6d453b07",
+      "actions": [
+        {
+          "name": "ArmatureAction",
+          "file": "Shark\\Variants\\Source_MarineRefresh_Shark_Imported_6d453b07\\Animations\\ArmatureAction_40f2238f.fbx",
+          "start": 0.0,
+          "end": 94.0,
+          "fps": 24.0,
+          "duration": 3.9166666666666665,
+          "curveCount": 239,
+          "signature": "40f2238ffb5873efd31b420ea59abc38f7e550670694db3bf34d19550487c41d",
+          "owners": [
+            "GLTF_created_0"
+          ]
+        },
+        {
+          "name": "Bite",
+          "file": "Shark\\Variants\\Source_MarineRefresh_Shark_Imported_6d453b07\\Animations\\Bite_9c3f9ce2.fbx",
+          "start": 0.0,
+          "end": 0.0,
+          "fps": 24.0,
+          "duration": 0.0,
+          "curveCount": 52,
+          "signature": "9c3f9ce2e3c882bdee9fb7b55487055397bf04b3cee62ad1b3cc3ab2165c7630",
+          "owners": [
+            "GLTF_created_0"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Shark\\Variants\\Source_MarineRefresh_Shark_Imported_6d453b07\\Animations\\Swim_2cc23925.fbx",
+          "start": 0.0,
+          "end": 94.0,
+          "fps": 24.0,
+          "duration": 3.9166666666666665,
+          "curveCount": 249,
+          "signature": "2cc239250f0137e0e0d0c6b17d8f02893f18082f5d5029c22eeede00dfdcaa58",
+          "owners": [
+            "GLTF_created_0"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MorayComparison\\Curled.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 2,
+        "vertices": 222926,
+        "polygons": 445844,
+        "uvLayers": 2,
+        "bones": 22,
+        "weightedVertices": 222926,
+        "blendShapes": 0
+      },
+      "geometrySignature": "1944ecabbc45aa9ba9a5a3d39360eeda4015f0e9fcf6f53644b25f9053a84dc2",
+      "folder": "Moray\\Variants\\Source_MorayComparison_Curled_1944ecab",
+      "actions": [
+        {
+          "name": "FullBodySwim",
+          "file": "Moray\\Variants\\Source_MorayComparison_Curled_1944ecab\\Animations\\FullBodySwim_2e62f8d5.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 88,
+          "signature": "2e62f8d5053c990290194d6976f25f7dc0264cb8eb84ca691086cbabeb393160",
+          "owners": [
+            "Curled_SwimRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MorayComparison\\Imported.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 1003006,
+        "polygons": 1936432,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "3eb053b41e8f18d4f96f7623d170a64e5b9566b1728ce1f0a559bae387a54b5c",
+      "folder": "Moray\\Variants\\Source_MorayComparison_Imported_3eb053b4",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\MorayComparison\\Straight.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 2,
+        "vertices": 111802,
+        "polygons": 223596,
+        "uvLayers": 2,
+        "bones": 22,
+        "weightedVertices": 111802,
+        "blendShapes": 0
+      },
+      "geometrySignature": "d7ae3621efc145745af9f5cc294240d0542998429a23af0daa93d56b57e27a2f",
+      "folder": "Moray\\Variants\\Source_MorayComparison_Straight_d7ae3621",
+      "actions": [
+        {
+          "name": "FullBodySwim",
+          "file": "Moray\\Variants\\Source_MorayComparison_Straight_d7ae3621\\Animations\\FullBodySwim_32b32135.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 88,
+          "signature": "32b32135c7d35b475ff6806abc497abf13d678d2b04208aa66867b897f00522c",
+          "owners": [
+            "Straight_SwimRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MorayPreview\\MorayEel.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 2830,
+        "polygons": 2420,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 2830,
+        "blendShapes": 0
+      },
+      "geometrySignature": "d9d9dd87ca8b99426a1a6f8fdc5f64a11cd8b8079b4781f162c787a85b716398",
+      "folder": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb",
+      "actions": [
+        {
+          "name": "Idle",
+          "file": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb\\Animations\\Idle_6e9d7a00.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "6e9d7a009dacf4689829759b4ac066856f3da5a1627741641fd2f70e51edad8a",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "React",
+          "file": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb\\Animations\\React_d0c151a8.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "d0c151a8644c310de267d8f4149834be08ce1176b78b09636a4b99e0645c38d8",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb\\Animations\\Swim_f5e608bb.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "f5e608bb254e7a6917b5178e9c572b2e5068d7d740dc6836ee55c6a30a3f28ef",
+          "owners": [
+            "MorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MorayPreview\\MorayEel.fbx",
+      "animal": "Moray",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 2830,
+        "polygons": 2420,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 2830,
+        "blendShapes": 0
+      },
+      "geometrySignature": "94bd3ddb90b0944844595138c20d2e3dde4be646cf4f757d8f5eea731fcbf71e",
+      "folder": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb",
+      "actions": [
+        {
+          "name": "MorayRig|Idle",
+          "file": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb\\Animations\\MorayRig_Idle_31034f03.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 159,
+          "signature": "31034f03932b20eb4ebc3b8ed09218092fbd5d99d7c418c393b49e88623cc3c1",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "MorayRig|React",
+          "file": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb\\Animations\\MorayRig_React_5143cdc1.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 159,
+          "signature": "5143cdc1846d651e74d0b58dc6f6de1a116956953841068ceb2cfc42017e7b52",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "MorayRig|Swim",
+          "file": "Moray\\Variants\\Source_MorayPreview_MorayEel_94bd3ddb\\Animations\\MorayRig_Swim_9b5bb735.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 159,
+          "signature": "9b5bb7351f8a975d3ee026b8c3ff54ec208d771e51f8d2ea67eddeb426702c79",
+          "owners": [
+            "MorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\OctopusCrawl\\OctopusCrawl.blend",
+      "animal": "Octopus",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 32238,
+        "polygons": 58640,
+        "uvLayers": 2,
+        "bones": 75,
+        "weightedVertices": 32238,
+        "blendShapes": 2
+      },
+      "geometrySignature": "71b410ac52f853555fd5475c1514fa03001ade4788b77c58ff51a9f992b439ba",
+      "folder": "Octopus",
+      "actions": [
+        {
+          "name": "GroundedCrawl",
+          "file": "Octopus\\Animations\\GroundedCrawl_cd9f579e.fbx",
+          "start": 1.0,
+          "end": 97.0,
+          "fps": 24.0,
+          "duration": 4.0,
+          "curveCount": 750,
+          "signature": "cd9f579e1f04775543d32b5b6de57f39bb601388d493a9f25ab94b315c8eeb56",
+          "owners": [
+            "Octopus_Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\OctopusCrawl\\OctopusCrawl.fbx",
+      "animal": "Octopus",
+      "duplicateOf": "Octopus\\Octopus.fbx"
+    },
+    {
+      "source": "ArtSource\\OctopusRepair\\BeforeRepair.fbx",
+      "animal": "Octopus",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 7023,
+        "polygons": 9499,
+        "uvLayers": 2,
+        "bones": 75,
+        "weightedVertices": 7023,
+        "blendShapes": 2
+      },
+      "geometrySignature": "0cb5f939b5be8b03b4e6e4e0b8a84efb2cf31657fd8ff0eda7eff3dae096a734",
+      "folder": "Octopus\\Variants\\Source_OctopusRepair_BeforeRepair_0cb5f939",
+      "actions": [
+        {
+          "name": "Key|Scene",
+          "file": "Octopus\\Variants\\Source_OctopusRepair_BeforeRepair_0cb5f939\\Animations\\Key_Scene_82817496.fbx",
+          "start": 2.0,
+          "end": 301.0,
+          "fps": 24.0,
+          "duration": 12.458333333333334,
+          "curveCount": 2,
+          "signature": "8281749621ce328875dc5967dd5a7e551aad8c4070717b54e45feb67f9b6a54c",
+          "owners": [
+            "Key"
+          ]
+        },
+        {
+          "name": "Octopus_Rig|Scene",
+          "file": "Octopus\\Variants\\Source_OctopusRepair_BeforeRepair_0cb5f939\\Animations\\Octopus_Rig_Scene_20a7b7f4.fbx",
+          "start": 2.0,
+          "end": 301.0,
+          "fps": 24.0,
+          "duration": 12.458333333333334,
+          "curveCount": 759,
+          "signature": "20a7b7f4fcdf1502784894c0b9c4d76febda0945d72d50864fcbe89be527c4a5",
+          "owners": [
+            "Octopus_Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\OctopusRepair\\Octopus.blend",
+      "animal": "Octopus",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 32238,
+        "polygons": 58640,
+        "uvLayers": 2,
+        "bones": 75,
+        "weightedVertices": 32238,
+        "blendShapes": 2
+      },
+      "geometrySignature": "548f61c4d4aa1484c5ddb206e4f12791905355b8fc7f83e824d80bb910d439d4",
+      "folder": "Octopus\\Variants\\Octopus_Octopus_54070419",
+      "actions": [
+        {
+          "name": "Animation",
+          "file": "Octopus\\Variants\\Octopus_Octopus_54070419\\Animations\\Animation_95c96bf9.fbx",
+          "start": 2.0,
+          "end": 301.0,
+          "fps": 24.0,
+          "duration": 12.458333333333334,
+          "curveCount": 759,
+          "signature": "95c96bf9a2b65926900a8faba6bf230e008f4aab6c75c956128f5826fd654faf",
+          "owners": [
+            "Octopus_Rig",
+            "Key"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\OctopusRepair\\Octopus.fbx",
+      "animal": "Octopus",
+      "duplicateOf": "Octopus\\Variants\\Octopus_Octopus_54070419\\Octopus.fbx"
+    },
+    {
+      "source": "ArtSource\\OctopusRepair\\Source.glb",
+      "animal": "Octopus",
+      "excludedSceneObjects": 1,
+      "stats": {
+        "meshes": 1,
+        "vertices": 32238,
+        "polygons": 58640,
+        "uvLayers": 2,
+        "bones": 75,
+        "weightedVertices": 32238,
+        "blendShapes": 2
+      },
+      "geometrySignature": "3f728992cd5530f94bceeb7c2fa30eee099c9e29bf23939f358e4845d83337c5",
+      "folder": "Octopus\\Variants\\Source_OctopusRepair_Source_3f728992",
+      "actions": [
+        {
+          "name": "Animation",
+          "file": "Octopus\\Variants\\Source_OctopusRepair_Source_3f728992\\Animations\\Animation_826b4c89.fbx",
+          "start": 2.0,
+          "end": 301.0,
+          "fps": 24.0,
+          "duration": 12.458333333333334,
+          "curveCount": 759,
+          "signature": "826b4c897b49d26d229d59d9c09487c45bee235834a7789d9fd0a20994003b69",
+          "owners": [
+            "Armature",
+            "Sphere02____Default_0"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\ReferenceLionfish\\Lionfish.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 2,
+        "vertices": 2229,
+        "polygons": 1559,
+        "uvLayers": 2,
+        "bones": 20,
+        "weightedVertices": 2223,
+        "blendShapes": 0
+      },
+      "geometrySignature": "2de450a34b7c354d959a413d45bc33c18101e531abda3805e01d2925f265eb44",
+      "folder": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b",
+      "actions": [
+        {
+          "name": "Breath",
+          "file": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b\\Animations\\Breath_b55030f5.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 12,
+          "signature": "b55030f5a2e678f4c98d64ee12a2a8ad5663e4e87591d362e09f1854a0b35196",
+          "owners": [
+            "LionfishRig"
+          ]
+        },
+        {
+          "name": "Idle",
+          "file": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b\\Animations\\Idle_5c12e9b0.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 76,
+          "signature": "5c12e9b0ce08a6542948dab2f0dcafb088a433aedb498eb92065d2e21c64db57",
+          "owners": [
+            "LionfishRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b\\Animations\\Swim_799f5014.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 76,
+          "signature": "799f5014affe6f4779ccc7516e96fa46c4443075fa3311f776f4e8784954115b",
+          "owners": [
+            "LionfishRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\ReferenceLionfish\\Lionfish_Repaired.blend",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 2,
+        "vertices": 1757,
+        "polygons": 2957,
+        "uvLayers": 2,
+        "bones": 20,
+        "weightedVertices": 1751,
+        "blendShapes": 0
+      },
+      "geometrySignature": "bc069d319e8b03b0b79bcd286203360da992cb1133f43dd91b4eb84a2409b4f4",
+      "folder": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1",
+      "actions": [
+        {
+          "name": "Breath",
+          "file": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Animations\\Breath_b55030f5.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 12,
+          "signature": "b55030f5a2e678f4c98d64ee12a2a8ad5663e4e87591d362e09f1854a0b35196",
+          "owners": [
+            "LionfishRig"
+          ]
+        },
+        {
+          "name": "Idle",
+          "file": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Animations\\Idle_5c12e9b0.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 76,
+          "signature": "5c12e9b0ce08a6542948dab2f0dcafb088a433aedb498eb92065d2e21c64db57",
+          "owners": [
+            "LionfishRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Animations\\Swim_799f5014.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 76,
+          "signature": "799f5014affe6f4779ccc7516e96fa46c4443075fa3311f776f4e8784954115b",
+          "owners": [
+            "LionfishRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\ReferenceLionfish\\Lionfish_Repaired.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Lionfish.fbx"
+    },
+    {
+      "source": "ArtSource\\ReferenceMatchedMoray\\MorayReference.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14618,
+        "polygons": 18376,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14618,
+        "blendShapes": 0
+      },
+      "geometrySignature": "7f4132a97f24e401e42d8942d53bf3bd3a601a68d7f0e63423f0f8bccb2e0b6f",
+      "folder": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd",
+      "actions": [
+        {
+          "name": "ReferenceSwim",
+          "file": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd\\Animations\\ReferenceSwim_66ec528f.fbx",
+          "start": 1.0,
+          "end": 41.0,
+          "fps": 30.0,
+          "duration": 1.3333333333333333,
+          "curveCount": 45,
+          "signature": "66ec528f27e106f83945bdfd84b6ea4b4791b7577771af7feb341aabd0f71739",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\ReferenceMatchedMoray\\MorayReference.fbx",
+      "animal": "Moray",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14618,
+        "polygons": 18376,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14618,
+        "blendShapes": 0
+      },
+      "geometrySignature": "70c9eccdacb7b28c62393342091747add02378ce4aabd6c26f6784685032a436",
+      "folder": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd",
+      "actions": [
+        {
+          "name": "DorsalUp|ReferenceSwim",
+          "file": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd\\Animations\\DorsalUp_ReferenceSwim_9829bcd1.fbx",
+          "start": 1.0,
+          "end": 41.0,
+          "fps": 30.0,
+          "duration": 1.3333333333333333,
+          "curveCount": 9,
+          "signature": "9829bcd1d3291d545d26c5674d6bf1906da455f7dc7abb194217ced3b05dcb00",
+          "owners": [
+            "DorsalUp"
+          ]
+        },
+        {
+          "name": "TripoMorayRig|ReferenceSwim",
+          "file": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd\\Animations\\TripoMorayRig_ReferenceSwim_ceca0f29.fbx",
+          "start": 1.0,
+          "end": 41.0,
+          "fps": 30.0,
+          "duration": 1.3333333333333333,
+          "curveCount": 159,
+          "signature": "ceca0f29b3f343d690ca0acdff87a79ce2918f24c8278b5582469ecbb8f155bd",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\ReferenceMatchedMoray\\MorayReferenceFinal.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14618,
+        "polygons": 18376,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14618,
+        "blendShapes": 0
+      },
+      "geometrySignature": "ccc0c1e244fbdbccf5fa5565d97cc86999693f274b51f8eefc134f00224ac3e3",
+      "folder": "Moray\\Variants\\MorayReference_MorayReference_52c2964b",
+      "actions": [
+        {
+          "name": "ReferenceSwim",
+          "file": "Moray\\Variants\\MorayReference_MorayReference_52c2964b\\Animations\\ReferenceSwim_bce7008f.fbx",
+          "start": 1.0,
+          "end": 61.0,
+          "fps": 30.0,
+          "duration": 2.0,
+          "curveCount": 60,
+          "signature": "bce7008fac0acca17209589cbc00c6116a0403c5b1e839db981d397c458d6353",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\ReferenceMatchedMoray\\MorayReferenceFinal.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Variants\\MorayReference_MorayReference_52c2964b\\Moray.fbx"
+    },
+    {
+      "source": "ArtSource\\ReferenceMatchedMoray\\ReferenceMatchedMoray.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14618,
+        "polygons": 18376,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14618,
+        "blendShapes": 0
+      },
+      "geometrySignature": "7f4132a97f24e401e42d8942d53bf3bd3a601a68d7f0e63423f0f8bccb2e0b6f",
+      "duplicateGeometryOf": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd",
+      "actions": [
+        {
+          "name": "ReferenceSwim",
+          "file": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd\\Animations\\ReferenceSwim_c11f781d.fbx",
+          "start": 1.0,
+          "end": 41.0,
+          "fps": 30.0,
+          "duration": 1.3333333333333333,
+          "curveCount": 45,
+          "signature": "c11f781de569a29edcb79aea18c0ebb52bd9d17080e0e29daa3fe8afb030f7fd",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\ReferenceMatchedMoray\\ReferenceMatchedMoray.fbx",
+      "animal": "Moray",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14618,
+        "polygons": 18376,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14618,
+        "blendShapes": 0
+      },
+      "geometrySignature": "70c9eccdacb7b28c62393342091747add02378ce4aabd6c26f6784685032a436",
+      "duplicateGeometryOf": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd",
+      "actions": [
+        {
+          "name": "DorsalUp|Scene",
+          "file": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd\\Animations\\DorsalUp_Scene_b59df67f.fbx",
+          "start": 2.0,
+          "end": 41.0,
+          "fps": 30.0,
+          "duration": 1.3,
+          "curveCount": 9,
+          "signature": "b59df67fffec3ab090cabeba78e4109af45355194a780c65f254e01633a923a1",
+          "owners": [
+            "DorsalUp"
+          ]
+        },
+        {
+          "name": "TripoMorayRig|Scene",
+          "file": "Moray\\Variants\\Source_ReferenceMatchedMoray_MorayReference_70c9eccd\\Animations\\TripoMorayRig_Scene_65162578.fbx",
+          "start": 2.0,
+          "end": 41.0,
+          "fps": 30.0,
+          "duration": 1.3,
+          "curveCount": 159,
+          "signature": "65162578dc8f46723cba9a046ed93f275502e489de651285feecd91f75698d15",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidAnimationRepair\\ReferenceSquid.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3640,
+        "polygons": 3200,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3640,
+        "blendShapes": 0
+      },
+      "geometrySignature": "8400c0553ffe187b601145e676f40ec46c289459fa6aab5709a7458b511f425a",
+      "folder": "Squid\\Variants\\Source_SquidAnimationRepair_ReferenceSquid_0511f3fe",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\Source_SquidAnimationRepair_ReferenceSquid_0511f3fe\\Animations\\Swim_ac2b100c.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 90,
+          "signature": "ac2b100cf75252cf49bbdbbc042567977fadd37a159b55eb752fda69b19dc1a1",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidAnimationRepair\\ReferenceSquid.fbx",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3640,
+        "polygons": 3200,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3640,
+        "blendShapes": 0
+      },
+      "geometrySignature": "0511f3fec52a35b754ddb478a0aa009113461efee6635f0785dab605e81b5aa4",
+      "folder": "Squid\\Variants\\Source_SquidAnimationRepair_ReferenceSquid_0511f3fe",
+      "actions": [
+        {
+          "name": "SquidRig|Scene",
+          "file": "Squid\\Variants\\Source_SquidAnimationRepair_ReferenceSquid_0511f3fe\\Animations\\SquidRig_Scene_a9ac4da6.fbx",
+          "start": 2.0,
+          "end": 50.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 309,
+          "signature": "a9ac4da6db053315fb9009f72f6b9a7ecef5162cad7c24907a8e8e555c025edf",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidConnectedRepair\\ReferenceSquid.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3801,
+        "polygons": 7446,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3801,
+        "blendShapes": 0
+      },
+      "geometrySignature": "c2ecc50b27b57ddb3d669acc9315a709e13d7d3d8df6068b30f98acb0d2ee030",
+      "folder": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquid_c2ecc50b",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquid_c2ecc50b\\Animations\\Swim_ac2b100c.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 90,
+          "signature": "ac2b100cf75252cf49bbdbbc042567977fadd37a159b55eb752fda69b19dc1a1",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidConnectedRepair\\ReferenceSquid.fbx",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3801,
+        "polygons": 7446,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3801,
+        "blendShapes": 0
+      },
+      "geometrySignature": "e991278a7084af8699b27dc75db9bcca2b15f0a8a24204fa157bd2846a04b20f",
+      "folder": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquid_c2ecc50b",
+      "actions": [
+        {
+          "name": "SquidRig|Scene",
+          "file": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquid_c2ecc50b\\Animations\\SquidRig_Scene_a9ac4da6.fbx",
+          "start": 2.0,
+          "end": 50.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 309,
+          "signature": "a9ac4da6db053315fb9009f72f6b9a7ecef5162cad7c24907a8e8e555c025edf",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidConnectedRepair\\ReferenceSquidFinal.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3831,
+        "polygons": 7456,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3831,
+        "blendShapes": 0
+      },
+      "geometrySignature": "e62d50b2c5a2494ade7d6ba74b8b70fe9189aeee43d0f59fa0bb7bc4bf5eb230",
+      "folder": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquidFinal_e62d50b2",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquidFinal_e62d50b2\\Animations\\Swim_a9ac4da6.fbx",
+          "start": 2.0,
+          "end": 50.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 309,
+          "signature": "a9ac4da6db053315fb9009f72f6b9a7ecef5162cad7c24907a8e8e555c025edf",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidCrownRepair\\ReferenceSquid.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 4056,
+        "polygons": 7950,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 4056,
+        "blendShapes": 0
+      },
+      "geometrySignature": "e5aed821a7fac697ab48bfe062fce5b8d8b1d1737964922369e40b6cf7fd1f83",
+      "folder": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a\\Animations\\Swim_ac2b100c.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 90,
+          "signature": "ac2b100cf75252cf49bbdbbc042567977fadd37a159b55eb752fda69b19dc1a1",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidCrownRepair\\ReferenceSquid.fbx",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 4056,
+        "polygons": 7950,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 4056,
+        "blendShapes": 0
+      },
+      "geometrySignature": "50cddb76f26608ace37c1d131395ef2ebb0734c5b4c11c55db3222105cbbf619",
+      "folder": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a",
+      "actions": [
+        {
+          "name": "SquidRig|Scene",
+          "file": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a\\Animations\\SquidRig_Scene_37467189.fbx",
+          "start": 2.0,
+          "end": 50.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 309,
+          "signature": "3746718935dd853e90f5a539068ecb99265381d5f0309db01b67c5b6ae1b2f36",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidEmbeddedRoots\\ReferenceSquid.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 4010,
+        "polygons": 7836,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 4010,
+        "blendShapes": 0
+      },
+      "geometrySignature": "91eaf17f98e6348d835d9f1c415d77bb71c767e37dcb672022f7a244fbc77342",
+      "folder": "Squid\\Variants\\Source_SquidEmbeddedRoots_ReferenceSquid_91eaf17f",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\Source_SquidEmbeddedRoots_ReferenceSquid_91eaf17f\\Animations\\Swim_ac2b100c.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 90,
+          "signature": "ac2b100cf75252cf49bbdbbc042567977fadd37a159b55eb752fda69b19dc1a1",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidEmbeddedRoots\\ReferenceSquid.fbx",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 4010,
+        "polygons": 7836,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 4010,
+        "blendShapes": 0
+      },
+      "geometrySignature": "a6a14af6b9aba2b22a484285ac277f8c0cf46b02aafff5126656b613cf2ea1ca",
+      "folder": "Squid\\Variants\\Source_SquidEmbeddedRoots_ReferenceSquid_91eaf17f",
+      "actions": [
+        {
+          "name": "SquidRig|Scene",
+          "file": "Squid\\Variants\\Source_SquidEmbeddedRoots_ReferenceSquid_91eaf17f\\Animations\\SquidRig_Scene_37467189.fbx",
+          "start": 2.0,
+          "end": 50.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 309,
+          "signature": "3746718935dd853e90f5a539068ecb99265381d5f0309db01b67c5b6ae1b2f36",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidFullBody\\SquidDetail.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 33505,
+        "polygons": 59998,
+        "uvLayers": 1,
+        "bones": 34,
+        "weightedVertices": 33505,
+        "blendShapes": 0
+      },
+      "geometrySignature": "bae38fe9e6fdf14c1fee8cfad60c0ca7902bf9935d6c2e5ec17d524834a82fec",
+      "folder": "Squid",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Animations\\Swim_1a5bd75c.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 204,
+          "signature": "1a5bd75c5fc4977466b59b26fa498dbcf5fce297cd0f01403d9152d2eec4f5be",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidFullBody\\SquidQuest.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 5009,
+        "polygons": 7800,
+        "uvLayers": 1,
+        "bones": 34,
+        "weightedVertices": 5009,
+        "blendShapes": 0
+      },
+      "geometrySignature": "ffea47b9d83e4bca207a82d8eaee608ced15a6244ff0af3477e771f75b5156bc",
+      "folder": "Squid\\Variants\\Source_SquidFullBody_SquidQuest_ffea47b9",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\Source_SquidFullBody_SquidQuest_ffea47b9\\Animations\\Swim_1a5bd75c.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 204,
+          "signature": "1a5bd75c5fc4977466b59b26fa498dbcf5fce297cd0f01403d9152d2eec4f5be",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidFullBody\\Squid_Animated_Variants.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 2,
+        "vertices": 38514,
+        "polygons": 67798,
+        "uvLayers": 2,
+        "bones": 34,
+        "weightedVertices": 38514,
+        "blendShapes": 0
+      },
+      "geometrySignature": "943756cdc7a54569f92e4695875ff627f277fe1bd5188be2fc17d0e7af1362a1",
+      "folder": "Squid\\Variants\\Source_SquidFullBody_Squid_Animated_Variants_943756cd",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\Source_SquidFullBody_Squid_Animated_Variants_943756cd\\Animations\\Swim_1a5bd75c.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 204,
+          "signature": "1a5bd75c5fc4977466b59b26fa498dbcf5fce297cd0f01403d9152d2eec4f5be",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidFullBody\\SuppliedFullBody_Clean.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 33505,
+        "polygons": 59998,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "42ec347a015ef88ef87e6d38eb7108ef428467e1502f357231fd01a2bae251f1",
+      "folder": "Squid\\Variants\\Source_SquidFullBody_SuppliedFullBody_Clean_42ec347a",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\SquidFullBody\\SuppliedFullBody_Source.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 222849,
+        "polygons": 428206,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "058d8f86b14a5bab7ba86f11b09bd352b62b9370fe597a25dfc581de91863faf",
+      "folder": "Squid\\Variants\\Source_SquidFullBody_SuppliedFullBody_Source_058d8f86",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\SquidOldRootRepair\\Before_ReferenceSquid.fbx",
+      "animal": "Squid",
+      "duplicateOf": "Squid\\Variants\\Source_SquidConnectedRepair_ReferenceSquid_c2ecc50b"
+    },
+    {
+      "source": "ArtSource\\SquidOldRootRepair\\ReferenceSquid.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 4010,
+        "polygons": 7836,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 4010,
+        "blendShapes": 0
+      },
+      "geometrySignature": "137b3bfb8d1ca5989e4aad6649aa5f9932469226423c9c388d0fac643f9f4250",
+      "folder": "Squid\\Variants\\Source_SquidOldRootRepair_ReferenceSquid_137b3bfb",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\Source_SquidOldRootRepair_ReferenceSquid_137b3bfb\\Animations\\Swim_ac2b100c.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 90,
+          "signature": "ac2b100cf75252cf49bbdbbc042567977fadd37a159b55eb752fda69b19dc1a1",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidOldRootRepair\\ReferenceSquid.fbx",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 4010,
+        "polygons": 7836,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 4010,
+        "blendShapes": 0
+      },
+      "geometrySignature": "b1891e1128945da412fbfe3c0d72a4a486fbdfdc86fb834d714dc70f734fe558",
+      "folder": "Squid\\Variants\\Source_SquidOldRootRepair_ReferenceSquid_137b3bfb",
+      "actions": [
+        {
+          "name": "SquidRig|Scene",
+          "file": "Squid\\Variants\\Source_SquidOldRootRepair_ReferenceSquid_137b3bfb\\Animations\\SquidRig_Scene_955d701f.fbx",
+          "start": 2.0,
+          "end": 50.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 309,
+          "signature": "955d701f3365e9431279888de7658b1ab34d124307d13a72203dbaefd2e1323b",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidPreview\\ReferenceSquid.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3640,
+        "polygons": 3200,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3640,
+        "blendShapes": 0
+      },
+      "geometrySignature": "735e4655a8a947819eb3e8db28e98668da8f563816275c2ce052f6c3df489dd7",
+      "folder": "Squid\\Variants\\Source_SquidPreview_ReferenceSquid_735e4655",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\Source_SquidPreview_ReferenceSquid_735e4655\\Animations\\Swim_b3fcb9d1.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 90,
+          "signature": "b3fcb9d12a7f1753747925b398aba11f336d0951692b5631d0d59c824a0dc541",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidPreview\\ReferenceSquid.fbx",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3640,
+        "polygons": 3200,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3640,
+        "blendShapes": 0
+      },
+      "geometrySignature": "cdb50541f256436e0d1813d1af6995a6473b02555d14ba985422456701c52e4f",
+      "folder": "Squid\\Variants\\Source_SquidPreview_ReferenceSquid_735e4655",
+      "actions": [
+        {
+          "name": "SquidRig|Scene",
+          "file": "Squid\\Variants\\Source_SquidPreview_ReferenceSquid_735e4655\\Animations\\SquidRig_Scene_87c77eb7.fbx",
+          "start": 2.0,
+          "end": 50.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 309,
+          "signature": "87c77eb748abbff0738d0c1bd9405a5c019475106bc560c9398dbc8a5a0fffcf",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidReferenceSwim\\ReferenceSquid.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 4056,
+        "polygons": 7950,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 4056,
+        "blendShapes": 0
+      },
+      "geometrySignature": "e5aed821a7fac697ab48bfe062fce5b8d8b1d1737964922369e40b6cf7fd1f83",
+      "duplicateGeometryOf": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a",
+      "actions": [
+        {
+          "name": "Swim.001",
+          "file": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a\\Animations\\Swim.001_741abf0b.fbx",
+          "start": 1.0,
+          "end": 97.0,
+          "fps": 24.0,
+          "duration": 4.0,
+          "curveCount": 300,
+          "signature": "741abf0bb2d9f65cc2b02d735cce35468852c8af9a4baed70cf9cd18a3dbaa07",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidReferenceSwim\\ReferenceSquid.fbx",
+      "animal": "Squid",
+      "duplicateOf": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a\\Squid.fbx"
+    },
+    {
+      "source": "ArtSource\\SquidSurfaceRepair\\ReferenceSquid.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3733,
+        "polygons": 3873,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3733,
+        "blendShapes": 0
+      },
+      "geometrySignature": "8f675d1f43af76c78e17a407e1afd2acfaf01605e817db8cb6d913ce545ee56b",
+      "folder": "Squid\\Variants\\Source_SquidSurfaceRepair_ReferenceSquid_66b7e19d",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\Source_SquidSurfaceRepair_ReferenceSquid_66b7e19d\\Animations\\Swim_ac2b100c.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 90,
+          "signature": "ac2b100cf75252cf49bbdbbc042567977fadd37a159b55eb752fda69b19dc1a1",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidSurfaceRepair\\ReferenceSquid.fbx",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3733,
+        "polygons": 3873,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3733,
+        "blendShapes": 0
+      },
+      "geometrySignature": "66b7e19d7abc503557a4f4f77282bb33705d5ae3baa90c53412150cafcd9b418",
+      "folder": "Squid\\Variants\\Source_SquidSurfaceRepair_ReferenceSquid_66b7e19d",
+      "actions": [
+        {
+          "name": "SquidRig|Scene",
+          "file": "Squid\\Variants\\Source_SquidSurfaceRepair_ReferenceSquid_66b7e19d\\Animations\\SquidRig_Scene_a9ac4da6.fbx",
+          "start": 2.0,
+          "end": 50.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 309,
+          "signature": "a9ac4da6db053315fb9009f72f6b9a7ecef5162cad7c24907a8e8e555c025edf",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidUndersideRepair\\ReferenceSquid.blend",
+      "animal": "Squid",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3151,
+        "polygons": 3211,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3151,
+        "blendShapes": 0
+      },
+      "geometrySignature": "ecd9c64d58d4cb314a9bbc453db5f88ec9d05b5386ff9e5fb20b698b0c8f04a8",
+      "folder": "Squid\\Variants\\Source_SquidUndersideRepair_ReferenceSquid_034ffff9",
+      "actions": [
+        {
+          "name": "Swim",
+          "file": "Squid\\Variants\\Source_SquidUndersideRepair_ReferenceSquid_034ffff9\\Animations\\Swim_ac2b100c.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 90,
+          "signature": "ac2b100cf75252cf49bbdbbc042567977fadd37a159b55eb752fda69b19dc1a1",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SquidUndersideRepair\\ReferenceSquid.fbx",
+      "animal": "Squid",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 3151,
+        "polygons": 3211,
+        "uvLayers": 1,
+        "bones": 30,
+        "weightedVertices": 3151,
+        "blendShapes": 0
+      },
+      "geometrySignature": "034ffff9267e2a02a69bac7d2f77fbd4fc38eb0c5c75cb5b06b0268a8313ca64",
+      "folder": "Squid\\Variants\\Source_SquidUndersideRepair_ReferenceSquid_034ffff9",
+      "actions": [
+        {
+          "name": "SquidRig|Scene",
+          "file": "Squid\\Variants\\Source_SquidUndersideRepair_ReferenceSquid_034ffff9\\Animations\\SquidRig_Scene_a9ac4da6.fbx",
+          "start": 2.0,
+          "end": 50.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 309,
+          "signature": "a9ac4da6db053315fb9009f72f6b9a7ecef5162cad7c24907a8e8e555c025edf",
+          "owners": [
+            "SquidRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SuppliedSharkDolphin\\Dolphin_Original.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 544,
+      "stats": {
+        "meshes": 5,
+        "vertices": 16776,
+        "polygons": 19830,
+        "uvLayers": 5,
+        "bones": 40,
+        "weightedVertices": 16776,
+        "blendShapes": 0
+      },
+      "geometrySignature": "5fc1d27f7a7262ea0b1694f1a893857b33ba2fcc1225740564be7746e156dd73",
+      "duplicateGeometryOf": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f",
+      "actions": [
+        {
+          "name": "Armature.001|Scene",
+          "file": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f\\Animations\\Armature.001_Scene_dfd3ef3f.fbx",
+          "start": 2.0,
+          "end": 58.0,
+          "fps": 25.0,
+          "duration": 2.24,
+          "curveCount": 280,
+          "signature": "dfd3ef3fa97856670c5468c5849b0482f22db58ae95de40b7cfcb2e130affdc5",
+          "owners": [
+            "Armature.001"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SuppliedSharkDolphin\\Dolphin_Reduced.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 5,
+        "vertices": 16192,
+        "polygons": 18662,
+        "uvLayers": 5,
+        "bones": 40,
+        "weightedVertices": 16192,
+        "blendShapes": 0
+      },
+      "geometrySignature": "76f7d3416105b933d124fccd0cfff8440c84f0130b4481286a06b2a4a5564472",
+      "folder": "Dolphin\\Variants\\Dolphin_Dolphin_1a3742b0",
+      "actions": [
+        {
+          "name": "Armature.001|Scene",
+          "file": "Dolphin\\Variants\\Dolphin_Dolphin_1a3742b0\\Animations\\Armature.001_Scene_dfd3ef3f.fbx",
+          "start": 2.0,
+          "end": 58.0,
+          "fps": 25.0,
+          "duration": 2.24,
+          "curveCount": 280,
+          "signature": "dfd3ef3fa97856670c5468c5849b0482f22db58ae95de40b7cfcb2e130affdc5",
+          "owners": [
+            "Armature.001"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SuppliedSharkDolphin\\Shark_Original.blend",
+      "animal": "Shark",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 6,
+        "vertices": 213251,
+        "polygons": 214556,
+        "uvLayers": 6,
+        "bones": 44,
+        "weightedVertices": 213251,
+        "blendShapes": 0
+      },
+      "geometrySignature": "1e7c3fd5035346da079463fe80d1960dcceb73e281009002b7cbd3b4c7db0eaf",
+      "folder": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5",
+      "actions": [
+        {
+          "name": "Shark Rig|Shark Rig|bite_skeletal.3",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5\\Animations\\Shark_Rig_Shark_Rig_bite_skeletal.3_6db4c0bf.fbx",
+          "start": 1.0,
+          "end": 25.0,
+          "fps": 24.0,
+          "duration": 1.0,
+          "curveCount": 319,
+          "signature": "6db4c0bfc5807a999ebe371fe6ea10d35d860de034e75c565c71c26bc9e5c373",
+          "owners": [
+            "Shark Rig"
+          ]
+        },
+        {
+          "name": "Shark Rig|Shark Rig|circling_skeletal.3",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5\\Animations\\Shark_Rig_Shark_Rig_circling_skeletal.3_53cd5580.fbx",
+          "start": 1.0,
+          "end": 768.0,
+          "fps": 24.0,
+          "duration": 31.958333333333332,
+          "curveCount": 319,
+          "signature": "53cd55801b7ec826c9205d49aed1b23511f789ea74cc5554e14f62ed21f23858",
+          "owners": [
+            "Shark Rig"
+          ]
+        },
+        {
+          "name": "Shark Rig|Shark Rig|swimming_skeletal.3",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5\\Animations\\Shark_Rig_Shark_Rig_swimming_skeletal.3_901b5605.fbx",
+          "start": 1.0,
+          "end": 577.0,
+          "fps": 24.0,
+          "duration": 24.0,
+          "curveCount": 319,
+          "signature": "901b5605fe35c13bdbc3bf53712d8c1719f6fc1475b9a28f25058d975f8c67f2",
+          "owners": [
+            "Shark Rig"
+          ]
+        },
+        {
+          "name": "Shark Rig|Shark Rig|white-shark_body.002Action",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5\\Animations\\Shark_Rig_Shark_Rig_white-shark_body.002Action_d09cb4bc.fbx",
+          "start": 1.0,
+          "end": 1.0,
+          "fps": 24.0,
+          "duration": 0.0,
+          "curveCount": 319,
+          "signature": "d09cb4bcdff49cd9f2bf2e3e9716992e0e679cdd41f73bc51ca25bcb789d41b5",
+          "owners": [
+            "Shark Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SuppliedSharkDolphin\\Shark_Reduced.blend",
+      "animal": "Shark",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 4,
+        "vertices": 183002,
+        "polygons": 341820,
+        "uvLayers": 4,
+        "bones": 44,
+        "weightedVertices": 183002,
+        "blendShapes": 0
+      },
+      "geometrySignature": "c253ad35a7b3ecf577df38206b028dee5c32e7c8d53798d8faffd0523be50daf",
+      "folder": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Reduced_c253ad35",
+      "actions": [
+        {
+          "name": "Shark Rig|Shark Rig|bite_skeletal.3",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Reduced_c253ad35\\Animations\\Shark_Rig_Shark_Rig_bite_skeletal.3_6db4c0bf.fbx",
+          "start": 1.0,
+          "end": 25.0,
+          "fps": 24.0,
+          "duration": 1.0,
+          "curveCount": 319,
+          "signature": "6db4c0bfc5807a999ebe371fe6ea10d35d860de034e75c565c71c26bc9e5c373",
+          "owners": [
+            "Shark Rig"
+          ]
+        },
+        {
+          "name": "Shark Rig|Shark Rig|circling_skeletal.3",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Reduced_c253ad35\\Animations\\Shark_Rig_Shark_Rig_circling_skeletal.3_53cd5580.fbx",
+          "start": 1.0,
+          "end": 768.0,
+          "fps": 24.0,
+          "duration": 31.958333333333332,
+          "curveCount": 319,
+          "signature": "53cd55801b7ec826c9205d49aed1b23511f789ea74cc5554e14f62ed21f23858",
+          "owners": [
+            "Shark Rig"
+          ]
+        },
+        {
+          "name": "Shark Rig|Shark Rig|swimming_skeletal.3",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Reduced_c253ad35\\Animations\\Shark_Rig_Shark_Rig_swimming_skeletal.3_901b5605.fbx",
+          "start": 1.0,
+          "end": 577.0,
+          "fps": 24.0,
+          "duration": 24.0,
+          "curveCount": 319,
+          "signature": "901b5605fe35c13bdbc3bf53712d8c1719f6fc1475b9a28f25058d975f8c67f2",
+          "owners": [
+            "Shark Rig"
+          ]
+        },
+        {
+          "name": "Shark Rig|Shark Rig|white-shark_body.002Action",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Reduced_c253ad35\\Animations\\Shark_Rig_Shark_Rig_white-shark_body.002Action_d09cb4bc.fbx",
+          "start": 1.0,
+          "end": 1.0,
+          "fps": 24.0,
+          "duration": 0.0,
+          "curveCount": 319,
+          "signature": "d09cb4bcdff49cd9f2bf2e3e9716992e0e679cdd41f73bc51ca25bcb789d41b5",
+          "owners": [
+            "Shark Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\TripoMoray\\BeforeBilateralLipTrace.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 3,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14584,
+        "polygons": 18359,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14584,
+        "blendShapes": 0
+      },
+      "geometrySignature": "42e015ac6cc2f104e4d70270cf3dc662cdf24c728505992c7802dc95e08547c2",
+      "folder": "Moray\\Variants\\Source_TripoMoray_BeforeBilateralLipTrace_42e015ac",
+      "actions": [
+        {
+          "name": "Idle",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeBilateralLipTrace_42e015ac\\Animations\\Idle_5c3af1c2.fbx",
+          "start": 1.0,
+          "end": 97.0,
+          "fps": 24.0,
+          "duration": 4.0,
+          "curveCount": 45,
+          "signature": "5c3af1c230e19f70cb28474b2f2cc01ea3e01087dd315e25d4630759add58051",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "React",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeBilateralLipTrace_42e015ac\\Animations\\React_a2cb4d2a.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "a2cb4d2a4b93180ae69def077e73ef510faa469f07cf49e164c180e7c9de088c",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Recover",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeBilateralLipTrace_42e015ac\\Animations\\Recover_4e393f77.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "4e393f77413a1da9cad2ad4d7499b710a1d5d333d6bf06dec0798bb42f0c8ea0",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Retreat",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeBilateralLipTrace_42e015ac\\Animations\\Retreat_9edc00e3.fbx",
+          "start": 1.0,
+          "end": 61.0,
+          "fps": 24.0,
+          "duration": 2.5,
+          "curveCount": 45,
+          "signature": "9edc00e34cc8be8bdc070e393181ce45435f159bec0faf4872c33960cd6ef67d",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeBilateralLipTrace_42e015ac\\Animations\\Swim_01543c88.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "01543c880edfb726064219534cffb12763f7ac461717c14db4f2f37b126e1004",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\TripoMoray\\BeforeJawRepair.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 3,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14190,
+        "polygons": 18214,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14190,
+        "blendShapes": 0
+      },
+      "geometrySignature": "76d4c0d924f36df70e15c5e8020a6ea2f3f4bba652f782d82532f36582a4bc29",
+      "folder": "Moray\\Variants\\Source_TripoMoray_BeforeJawRepair_76d4c0d9",
+      "actions": [
+        {
+          "name": "Idle",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeJawRepair_76d4c0d9\\Animations\\Idle_7b037927.fbx",
+          "start": 1.0,
+          "end": 145.0,
+          "fps": 24.0,
+          "duration": 6.0,
+          "curveCount": 45,
+          "signature": "7b037927412dd3d2ebe11a4e1645f51ff347112794cf4321bf95631e7a15f11f",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "React",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeJawRepair_76d4c0d9\\Animations\\React_3ce38a85.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "3ce38a85403b28648ac1e6e64a09569da833767eeafddcad9724cc83d4788543",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Recover",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeJawRepair_76d4c0d9\\Animations\\Recover_a57d48a1.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "a57d48a1e220ee1acf668518ab58bc0ddccb0b4f89d3bbea0e89ed8428a3f195",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Retreat",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeJawRepair_76d4c0d9\\Animations\\Retreat_e639993d.fbx",
+          "start": 1.0,
+          "end": 61.0,
+          "fps": 24.0,
+          "duration": 2.5,
+          "curveCount": 45,
+          "signature": "e639993df111e1c788edc5d0884fcba51c015b06590ca453daf17557254a83fb",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeJawRepair_76d4c0d9\\Animations\\Swim_794c4e50.fbx",
+          "start": 1.0,
+          "end": 85.0,
+          "fps": 24.0,
+          "duration": 3.5,
+          "curveCount": 45,
+          "signature": "794c4e5084c26ac11d5f1772bb93e15c4c9b406055164b58eec5a844e721057c",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\TripoMoray\\BeforeMouthLining.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 3,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14108,
+        "polygons": 18177,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14108,
+        "blendShapes": 0
+      },
+      "geometrySignature": "d1e0117c954d31453c87548c76efc56bbb4bee8052a10bb4923841d82e72b2fd",
+      "folder": "Moray\\Variants\\Source_TripoMoray_BeforeMouthLining_d1e0117c",
+      "actions": [
+        {
+          "name": "Idle",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeMouthLining_d1e0117c\\Animations\\Idle_5c3af1c2.fbx",
+          "start": 1.0,
+          "end": 97.0,
+          "fps": 24.0,
+          "duration": 4.0,
+          "curveCount": 45,
+          "signature": "5c3af1c230e19f70cb28474b2f2cc01ea3e01087dd315e25d4630759add58051",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "React",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeMouthLining_d1e0117c\\Animations\\React_a2cb4d2a.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "a2cb4d2a4b93180ae69def077e73ef510faa469f07cf49e164c180e7c9de088c",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Recover",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeMouthLining_d1e0117c\\Animations\\Recover_4e393f77.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "4e393f77413a1da9cad2ad4d7499b710a1d5d333d6bf06dec0798bb42f0c8ea0",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Retreat",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeMouthLining_d1e0117c\\Animations\\Retreat_9edc00e3.fbx",
+          "start": 1.0,
+          "end": 61.0,
+          "fps": 24.0,
+          "duration": 2.5,
+          "curveCount": 45,
+          "signature": "9edc00e34cc8be8bdc070e393181ce45435f159bec0faf4872c33960cd6ef67d",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Moray\\Variants\\Source_TripoMoray_BeforeMouthLining_d1e0117c\\Animations\\Swim_01543c88.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "01543c880edfb726064219534cffb12763f7ac461717c14db4f2f37b126e1004",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\TripoMoray\\Imported.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 958111,
+        "polygons": 1885696,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "f3f385be6f2e2d443617ad974c2875fa79b6aa57630e4e74cb9e0fdca1feb910",
+      "folder": "Moray\\Variants\\Source_TripoMoray_Imported_f3f385be",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\TripoMoray\\MouthLiningDraft.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 3,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14584,
+        "polygons": 18359,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14584,
+        "blendShapes": 0
+      },
+      "geometrySignature": "033c36080f0f94595706742dc83d3acdb6bbda4233ed58a5627ab61528aa5c40",
+      "folder": "Moray\\Variants\\Source_TripoMoray_MouthLiningDraft_033c3608",
+      "actions": [
+        {
+          "name": "Idle",
+          "file": "Moray\\Variants\\Source_TripoMoray_MouthLiningDraft_033c3608\\Animations\\Idle_5c3af1c2.fbx",
+          "start": 1.0,
+          "end": 97.0,
+          "fps": 24.0,
+          "duration": 4.0,
+          "curveCount": 45,
+          "signature": "5c3af1c230e19f70cb28474b2f2cc01ea3e01087dd315e25d4630759add58051",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "React",
+          "file": "Moray\\Variants\\Source_TripoMoray_MouthLiningDraft_033c3608\\Animations\\React_a2cb4d2a.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "a2cb4d2a4b93180ae69def077e73ef510faa469f07cf49e164c180e7c9de088c",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Recover",
+          "file": "Moray\\Variants\\Source_TripoMoray_MouthLiningDraft_033c3608\\Animations\\Recover_4e393f77.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "4e393f77413a1da9cad2ad4d7499b710a1d5d333d6bf06dec0798bb42f0c8ea0",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Retreat",
+          "file": "Moray\\Variants\\Source_TripoMoray_MouthLiningDraft_033c3608\\Animations\\Retreat_9edc00e3.fbx",
+          "start": 1.0,
+          "end": 61.0,
+          "fps": 24.0,
+          "duration": 2.5,
+          "curveCount": 45,
+          "signature": "9edc00e34cc8be8bdc070e393181ce45435f159bec0faf4872c33960cd6ef67d",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Moray\\Variants\\Source_TripoMoray_MouthLiningDraft_033c3608\\Animations\\Swim_01543c88.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "01543c880edfb726064219534cffb12763f7ac461717c14db4f2f37b126e1004",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\TripoMoray\\TripoMoray.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 3,
+      "stats": {
+        "meshes": 1,
+        "vertices": 14618,
+        "polygons": 18376,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 14618,
+        "blendShapes": 0
+      },
+      "geometrySignature": "da787cda7061c4af77c0fe2ab5dbb48104555c01a24bc5b3e6342f52618bcf50",
+      "folder": "Moray",
+      "actions": [
+        {
+          "name": "Idle",
+          "file": "Moray\\Animations\\Idle_5c3af1c2.fbx",
+          "start": 1.0,
+          "end": 97.0,
+          "fps": 24.0,
+          "duration": 4.0,
+          "curveCount": 45,
+          "signature": "5c3af1c230e19f70cb28474b2f2cc01ea3e01087dd315e25d4630759add58051",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "React",
+          "file": "Moray\\Animations\\React_a2cb4d2a.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "a2cb4d2a4b93180ae69def077e73ef510faa469f07cf49e164c180e7c9de088c",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Recover",
+          "file": "Moray\\Animations\\Recover_4e393f77.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "4e393f77413a1da9cad2ad4d7499b710a1d5d333d6bf06dec0798bb42f0c8ea0",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Retreat",
+          "file": "Moray\\Animations\\Retreat_9edc00e3.fbx",
+          "start": 1.0,
+          "end": 61.0,
+          "fps": 24.0,
+          "duration": 2.5,
+          "curveCount": 45,
+          "signature": "9edc00e34cc8be8bdc070e393181ce45435f159bec0faf4872c33960cd6ef67d",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Moray\\Animations\\Swim_01543c88.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "01543c880edfb726064219534cffb12763f7ac461717c14db4f2f37b126e1004",
+          "owners": [
+            "TripoMorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\TripoMoray\\TripoMoray.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Moray.fbx"
+    },
+    {
+      "source": "ArtSource\\YellowMoray\\YellowMoray-before-realism.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 2257,
+        "polygons": 2228,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 2257,
+        "blendShapes": 0
+      },
+      "geometrySignature": "b7394c26d9524fe6444dee3921551f55b7cc9f764198f7abfe65059afa6a442b",
+      "folder": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-realism_b7394c26",
+      "actions": [
+        {
+          "name": "Idle",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-realism_b7394c26\\Animations\\Idle_a189c48e.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "a189c48e3f8d2e60941edcfc471f11620b23955ac0ae1a3348144184aff49fad",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "React",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-realism_b7394c26\\Animations\\React_e529b079.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "e529b079a08a15165d857236d1e7d1e7971b375a87ddffc42555144a789dd3ea",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "Recover",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-realism_b7394c26\\Animations\\Recover_551b3708.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "551b37085942a413089d0f239467a3e978762ac84d255bde1a2cd5d1630e2a9d",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "Retreat",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-realism_b7394c26\\Animations\\Retreat_135c2355.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "135c2355fd10055002b947cefc575eccdadb47826ea900a9aa672d7acc9da496",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-realism_b7394c26\\Animations\\Swim_bfba8830.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "bfba883095d647832f5099503bedf879e9f2fbcf058396cb32853449d67897c3",
+          "owners": [
+            "MorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\YellowMoray\\YellowMoray-before-reference-refinement.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 2265,
+        "polygons": 2228,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 2265,
+        "blendShapes": 0
+      },
+      "geometrySignature": "53b63f5051725000728f7adaae4279ce96aec0a9a8587788856d4f38d87671df",
+      "folder": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-reference-refinement_53b63f50",
+      "actions": [
+        {
+          "name": "Idle",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-reference-refinement_53b63f50\\Animations\\Idle_f0f61be4.fbx",
+          "start": 1.0,
+          "end": 97.0,
+          "fps": 24.0,
+          "duration": 4.0,
+          "curveCount": 45,
+          "signature": "f0f61be451697c95ba13bbb4a6cb58dbc194b2a5b391f9ef5cdb2f6966007f40",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "React",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-reference-refinement_53b63f50\\Animations\\React_a028cbc2.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "a028cbc2f8cc38373978217dd1971a2682ef1bd872084434e32cc58b7cfd7b37",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "Recover",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-reference-refinement_53b63f50\\Animations\\Recover_1a7d2de9.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "1a7d2de98f525d3923018a9e8f491965714e256fd0d571c0016f942ba9fad75c",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "Retreat",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-reference-refinement_53b63f50\\Animations\\Retreat_adf2b0ba.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "adf2b0ba7dc1e8d6f2c73eaaa2521920631c615833c78914fa838b4c443c04b4",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray-before-reference-refinement_53b63f50\\Animations\\Swim_2b0ddddb.fbx",
+          "start": 1.0,
+          "end": 49.0,
+          "fps": 24.0,
+          "duration": 2.0,
+          "curveCount": 45,
+          "signature": "2b0ddddb67271a9c2d5faa4dc9384a49d74a91f6c6a57515bb88efe3cc14cd08",
+          "owners": [
+            "MorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\YellowMoray\\YellowMoray.blend",
+      "animal": "Moray",
+      "excludedSceneObjects": 4,
+      "stats": {
+        "meshes": 1,
+        "vertices": 2239,
+        "polygons": 2208,
+        "uvLayers": 1,
+        "bones": 15,
+        "weightedVertices": 2239,
+        "blendShapes": 0
+      },
+      "geometrySignature": "a6fbb45ccce1d4d8a7bdea3f3e629841edf02a029169f5eaa1fbe662ca587eb1",
+      "folder": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c",
+      "actions": [
+        {
+          "name": "Idle",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\Idle_87dccb75.fbx",
+          "start": 1.0,
+          "end": 145.0,
+          "fps": 24.0,
+          "duration": 6.0,
+          "curveCount": 45,
+          "signature": "87dccb752383892b747687fada4b6c0a8169cba5ce0b1c5e286cedb784cb9f33",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "React",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\React_ab185dc8.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "ab185dc872a56da95a7b2a2d2ac5f7d08fc1fba5b4461ca41d3c9bb09e8b4c30",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "Recover",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\Recover_c7f48c4a.fbx",
+          "start": 1.0,
+          "end": 97.0,
+          "fps": 24.0,
+          "duration": 4.0,
+          "curveCount": 45,
+          "signature": "c7f48c4a6a40910eb867e482e6d0bda7816e7247291966f0ae1d19b20f903eca",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "Retreat",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\Retreat_a5a993a8.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "a5a993a8612c0fd59225d27041565bf8c426286aecff1e0ac7689ab1a489867b",
+          "owners": [
+            "MorayRig"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Animations\\Swim_490ee519.fbx",
+          "start": 1.0,
+          "end": 73.0,
+          "fps": 24.0,
+          "duration": 3.0,
+          "curveCount": 45,
+          "signature": "490ee519233a5fc2a710c3ff131a6e4deff0155f4702b3745473969ada9ccaac",
+          "owners": [
+            "MorayRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\YellowMoray\\YellowMoray.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Moray.fbx"
+    },
+    {
+      "source": "ArtSource\\SuppliedSharkDolphin\\OriginalFBX\\LPP.fbx",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 544,
+      "stats": {
+        "meshes": 5,
+        "vertices": 16776,
+        "polygons": 19830,
+        "uvLayers": 5,
+        "bones": 40,
+        "weightedVertices": 16776,
+        "blendShapes": 0
+      },
+      "geometrySignature": "5fc1d27f7a7262ea0b1694f1a893857b33ba2fcc1225740564be7746e156dd73",
+      "duplicateGeometryOf": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f",
+      "actions": [
+        {
+          "name": "Armature.001|Scene",
+          "file": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f\\Animations\\Armature.001_Scene_dfd3ef3f.fbx",
+          "start": 2.0,
+          "end": 58.0,
+          "fps": 25.0,
+          "duration": 2.24,
+          "curveCount": 280,
+          "signature": "dfd3ef3fa97856670c5468c5849b0482f22db58ae95de40b7cfcb2e130affdc5",
+          "owners": [
+            "Armature.001"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\SuppliedSharkDolphin\\OriginalFBX\\Realistic Shark.fbx",
+      "animal": "Shark",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 6,
+        "vertices": 213251,
+        "polygons": 214556,
+        "uvLayers": 6,
+        "bones": 44,
+        "weightedVertices": 213251,
+        "blendShapes": 0
+      },
+      "geometrySignature": "1e7c3fd5035346da079463fe80d1960dcceb73e281009002b7cbd3b4c7db0eaf",
+      "duplicateGeometryOf": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5",
+      "actions": [
+        {
+          "name": "Shark Rig|Shark Rig|bite_skeletal.3",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5\\Animations\\Shark_Rig_Shark_Rig_bite_skeletal.3_6db4c0bf.fbx",
+          "start": 1.0,
+          "end": 25.0,
+          "fps": 24.0,
+          "duration": 1.0,
+          "curveCount": 319,
+          "signature": "6db4c0bfc5807a999ebe371fe6ea10d35d860de034e75c565c71c26bc9e5c373",
+          "owners": [
+            "Shark Rig"
+          ]
+        },
+        {
+          "name": "Shark Rig|Shark Rig|circling_skeletal.3",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5\\Animations\\Shark_Rig_Shark_Rig_circling_skeletal.3_53cd5580.fbx",
+          "start": 1.0,
+          "end": 768.0,
+          "fps": 24.0,
+          "duration": 31.958333333333332,
+          "curveCount": 319,
+          "signature": "53cd55801b7ec826c9205d49aed1b23511f789ea74cc5554e14f62ed21f23858",
+          "owners": [
+            "Shark Rig"
+          ]
+        },
+        {
+          "name": "Shark Rig|Shark Rig|swimming_skeletal.3",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5\\Animations\\Shark_Rig_Shark_Rig_swimming_skeletal.3_901b5605.fbx",
+          "start": 1.0,
+          "end": 577.0,
+          "fps": 24.0,
+          "duration": 24.0,
+          "curveCount": 319,
+          "signature": "901b5605fe35c13bdbc3bf53712d8c1719f6fc1475b9a28f25058d975f8c67f2",
+          "owners": [
+            "Shark Rig"
+          ]
+        },
+        {
+          "name": "Shark Rig|Shark Rig|white-shark_body.002Action",
+          "file": "Shark\\Variants\\Source_SuppliedSharkDolphin_Shark_Original_1e7c3fd5\\Animations\\Shark_Rig_Shark_Rig_white-shark_body.002Action_d09cb4bc.fbx",
+          "start": 1.0,
+          "end": 1.0,
+          "fps": 24.0,
+          "duration": 0.0,
+          "curveCount": 319,
+          "signature": "d09cb4bcdff49cd9f2bf2e3e9716992e0e679cdd41f73bc51ca25bcb789d41b5",
+          "owners": [
+            "Shark Rig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\ReferenceLionfish\\BeforeRepair\\Lionfish.blend",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b"
+    },
+    {
+      "source": "ArtSource\\ReferenceLionfish\\BeforeRepair\\Lionfish.fbx",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 2,
+        "vertices": 2229,
+        "polygons": 1559,
+        "uvLayers": 2,
+        "bones": 20,
+        "weightedVertices": 2223,
+        "blendShapes": 0
+      },
+      "geometrySignature": "4a7d7d2b892588cbeac4776dde7dd4e92b0f0aca261ecfbc649fb58868fd6acf",
+      "folder": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b",
+      "actions": [
+        {
+          "name": "LionfishRig|Breath",
+          "file": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b\\Animations\\LionfishRig_Breath_4a9ca9d2.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 209,
+          "signature": "4a9ca9d2afcc500c96aca94d4ac5b1a0c808e625840189293243a90560855893",
+          "owners": [
+            "LionfishRig"
+          ]
+        },
+        {
+          "name": "LionfishRig|Idle",
+          "file": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b\\Animations\\LionfishRig_Idle_40dfb3a5.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 209,
+          "signature": "40dfb3a538718966f899eed2c7e3f928c984a8125aa7d534cdc719c759c0ec29",
+          "owners": [
+            "LionfishRig"
+          ]
+        },
+        {
+          "name": "LionfishRig|Swim",
+          "file": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b\\Animations\\LionfishRig_Swim_2944ca42.fbx",
+          "start": 1.0,
+          "end": 121.0,
+          "fps": 30.0,
+          "duration": 4.0,
+          "curveCount": 209,
+          "signature": "2944ca42714ca677519bd6b0aaa8a96db877fa6deeb0a85266771a481fae90e8",
+          "owners": [
+            "LionfishRig"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Source\\CombJelly.glb",
+      "animal": "Comb_Jelly",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 1037845,
+        "polygons": 1991807,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "bf06e20b975b4a056dad259d6602b5e749423909175639f3baed5184564bcb76",
+      "duplicateGeometryOf": "Comb_Jelly\\Variants\\Source_MarineRefresh_CombJelly_Imported_bf06e20b",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Source\\Lionfish.glb",
+      "animal": "Lionfish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 11,
+        "vertices": 562381,
+        "polygons": 546375,
+        "uvLayers": 11,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "bb5a7a638cbee98d87a9c83f24a8d43811303d2ead364262d7485cd63cdc0b44",
+      "duplicateGeometryOf": "Lionfish\\Variants\\Source_MarineRefresh_Lionfish_Imported_bb5a7a63",
+      "actions": []
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Source\\Shark.glb",
+      "animal": "Shark",
+      "excludedSceneObjects": 1,
+      "stats": {
+        "meshes": 1,
+        "vertices": 2262,
+        "polygons": 3690,
+        "uvLayers": 3,
+        "bones": 29,
+        "weightedVertices": 2262,
+        "blendShapes": 0
+      },
+      "geometrySignature": "6d453b077aac903f9880424c2f528c7c2caeea6ae99524e05002c1e4ca9e0eba",
+      "duplicateGeometryOf": "Shark\\Variants\\Source_MarineRefresh_Shark_Imported_6d453b07",
+      "actions": [
+        {
+          "name": "ArmatureAction",
+          "file": "Shark\\Variants\\Source_MarineRefresh_Shark_Imported_6d453b07\\Animations\\ArmatureAction_40f2238f.fbx",
+          "start": 0.0,
+          "end": 94.0,
+          "fps": 24.0,
+          "duration": 3.9166666666666665,
+          "curveCount": 239,
+          "signature": "40f2238ffb5873efd31b420ea59abc38f7e550670694db3bf34d19550487c41d",
+          "owners": [
+            "GLTF_created_0"
+          ]
+        },
+        {
+          "name": "Bite",
+          "file": "Shark\\Variants\\Source_MarineRefresh_Shark_Imported_6d453b07\\Animations\\Bite_9c3f9ce2.fbx",
+          "start": 0.0,
+          "end": 0.0,
+          "fps": 24.0,
+          "duration": 0.0,
+          "curveCount": 52,
+          "signature": "9c3f9ce2e3c882bdee9fb7b55487055397bf04b3cee62ad1b3cc3ab2165c7630",
+          "owners": [
+            "GLTF_created_0"
+          ]
+        },
+        {
+          "name": "Swim",
+          "file": "Shark\\Variants\\Source_MarineRefresh_Shark_Imported_6d453b07\\Animations\\Swim_2cc23925.fbx",
+          "start": 0.0,
+          "end": 94.0,
+          "fps": 24.0,
+          "duration": 3.9166666666666665,
+          "curveCount": 249,
+          "signature": "2cc239250f0137e0e0d0c6b17d8f02893f18082f5d5029c22eeede00dfdcaa58",
+          "owners": [
+            "GLTF_created_0"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ArtSource\\MarineRefresh\\Source\\Dolphin\\source\\LPP.fbx",
+      "animal": "Dolphin",
+      "duplicateOf": "Dolphin\\Variants\\Source_MarineRefresh_Dolphin_Imported_5fc1d27f"
+    },
+    {
+      "source": "ArtSource\\BottlenoseDolphin\\source\\dolphin_006_johnson_animation.blend",
+      "animal": "Dolphin",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 20143,
+        "polygons": 20100,
+        "uvLayers": 2,
+        "bones": 19,
+        "weightedVertices": 20143,
+        "blendShapes": 0
+      },
+      "geometrySignature": "7eb25fdff3152c2f34cfd162fbf0731a6f1b36d93530021b31063c3399bbb4f9",
+      "folder": "Dolphin\\Variants\\Source_source_dolphin_006_johnson_animation_7eb25fdf",
+      "actions": [
+        {
+          "name": "Action.001",
+          "file": "Dolphin\\Variants\\Source_source_dolphin_006_johnson_animation_7eb25fdf\\Animations\\Action.001_6bc5d529.fbx",
+          "start": 1.0,
+          "end": 31.0,
+          "fps": 23.976022856742713,
+          "duration": 1.2512500584125519,
+          "curveCount": 190,
+          "signature": "6bc5d5294db694bc8b67e80c820cc897e50c6fe7b876584d8dc70991b19f4c94",
+          "owners": [
+            "Armature"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\BilateralLionfish\\Original.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Original_Original_a00d9c8e\\Lionfish.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\BilateralLionfish\\Reduced.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Lionfish.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\BlenderSquid\\ReferenceSquid.fbx",
+      "animal": "Squid",
+      "duplicateOf": "Squid\\Variants\\ReferenceSquid_ReferenceSquid_42ab755a\\Squid.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\BottlenoseDolphin\\Bottlenose.fbx",
+      "animal": "Dolphin",
+      "duplicateOf": "Dolphin\\Dolphin.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\BottlenoseDolphin\\OriginalReference.fbx",
+      "animal": "Dolphin",
+      "duplicateOf": "Dolphin\\Variants\\OriginalReference_OriginalReference_9af67cf6\\Dolphin.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\CombJellyComparison\\Full.fbx",
+      "animal": "Comb_Jelly",
+      "duplicateOf": "Comb_Jelly\\Variants\\Full_Full_7d73b6ba\\Comb_Jelly.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\CombJellyComparison\\Reduced.fbx",
+      "animal": "Comb_Jelly",
+      "duplicateOf": "Comb_Jelly\\Variants\\Reduced_Reduced_6be9a95b\\Comb_Jelly.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\CombReferenceMotion\\CombReference.fbx",
+      "animal": "Comb_Jelly",
+      "duplicateOf": "Comb_Jelly\\Comb_Jelly.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\CurledMorayEncounter\\CurledMoray.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Moray.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\GameplayLionfish\\Lionfish.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Lionfish.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\ImportedBoxJelly\\BoxJelly.fbx",
+      "animal": "Box_Jelly",
+      "duplicateOf": "Box_Jelly\\Box_Jelly.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\LicensedOctopus\\Octopus.fbx",
+      "animal": "Octopus",
+      "duplicateOf": "Octopus\\Variants\\Octopus_Octopus_37b62380\\Octopus.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\LicensedStingray\\Stingray.fbx",
+      "animal": "Stingray",
+      "duplicateOf": "Stingray\\Stingray.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\LionfishComparison\\Original.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Original_Original_61d0aa22\\Lionfish.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\LionfishComparison\\Reduced.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Reduced_Reduced_fa65a7a0\\Lionfish.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\MorayComparison\\Curled_Full.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Variants\\Curled_Full_Curled_Full_ac9d60c9\\Moray.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\MorayComparison\\Curled_Reduced.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Moray.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\MorayComparison\\Straight_Full.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Variants\\Straight_Full_Straight_Full_bc202d4f\\Moray.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\MorayComparison\\Straight_Reduced.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Variants\\Straight_Reduced_Straight_Reduced_ef8862e1\\Moray.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\OctopusCrawl\\OctopusCrawl.fbx",
+      "animal": "Octopus",
+      "duplicateOf": "Octopus\\Octopus.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\ReferenceLionfish\\Lionfish.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Lionfish_Lionfish_edbf7ab1\\Lionfish.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\ReferenceMatchedMoray\\MorayReference.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Variants\\MorayReference_MorayReference_52c2964b\\Moray.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Acropora.glb",
+      "animal": "Coral",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 94076,
+        "polygons": 150000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "e6ba1ce54fdfdcf6f1d3c5e0155110ad3a900174ad643fa912c1233c84bad517",
+      "folder": "Coral\\Variants\\Source_Scans_Acropora_e6ba1ce5",
+      "actions": []
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Acropora_LOD0.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Coral.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Acropora_LOD1.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Acropora_LOD1_Acropora_LOD1_865ad8d3\\Coral.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Acropora_LOD2.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Acropora_LOD2_Acropora_LOD2_66ad164c\\Coral.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\BarramundiFish.glb",
+      "animal": "Reef_Fish",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 2188,
+        "polygons": 3864,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "de26d3bfb2a0a81a4994696e96cc0e0a192bf3eb77ea63f0335067a8a4802b3a",
+      "folder": "Reef_Fish\\Variants\\Source_Scans_BarramundiFish_de26d3bf",
+      "actions": []
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\GiantManta.fbx",
+      "animal": "Manta",
+      "duplicateOf": "Manta\\Variants\\GiantManta_GiantManta_40f4e266\\Manta.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\GiantManta.glb",
+      "animal": "Manta",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 14,
+        "vertices": 41719,
+        "polygons": 62572,
+        "uvLayers": 15,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "a34cc396a754dd9b7bd859b3f33d677284fbce17f10aa9fdcb8dee4bacc35759",
+      "folder": "Manta\\Variants\\Source_Scans_GiantManta_a34cc396",
+      "actions": []
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Hyacinthus.glb",
+      "animal": "Coral",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 101016,
+        "polygons": 150000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "2b3ca6e8d829da54ceb7082de899c6c0061b84438205200a93f215b04b95ad22",
+      "folder": "Coral\\Variants\\Source_Scans_Hyacinthus_2b3ca6e8",
+      "actions": []
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Hyacinthus_LOD0.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Hyacinthus_LOD0_Hyacinthus_LOD0_37da35d6\\Coral.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Hyacinthus_LOD1.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Hyacinthus_LOD1_Hyacinthus_LOD1_afdfb7c0\\Coral.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Hyacinthus_LOD2.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Hyacinthus_LOD2_Hyacinthus_LOD2_01e31aab\\Coral.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\LoggerheadTurtle.fbx",
+      "animal": "Turtle",
+      "duplicateOf": "Turtle\\Variants\\LoggerheadTurtle_LoggerheadTurtle_d867042e\\Turtle.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\LoggerheadTurtle.glb",
+      "animal": "Turtle",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 13,
+        "vertices": 38905,
+        "polygons": 53256,
+        "uvLayers": 13,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "5d7e6d1fba1037e8588b5e5ddba81d3147bdfdd41737d24e155accb50dd79f1f",
+      "folder": "Turtle\\Variants\\Source_Scans_LoggerheadTurtle_5d7e6d1f",
+      "actions": []
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Secale.glb",
+      "animal": "Coral",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 1,
+        "vertices": 99334,
+        "polygons": 150000,
+        "uvLayers": 1,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "570b25eca8e5bb4901894e418199dd82aa808a3865438aadf1a08dea71dbb320",
+      "folder": "Coral\\Variants\\Source_Scans_Secale_570b25ec",
+      "actions": []
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Secale_LOD0.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Secale_LOD0_Secale_LOD0_3bcf143f\\Coral.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Secale_LOD1.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Secale_LOD1_Secale_LOD1_9850cc66\\Coral.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\Scans\\Secale_LOD2.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Secale_LOD2_Secale_LOD2_65df9ea0\\Coral.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\SquidFullBody\\SquidDetail.fbx",
+      "animal": "Squid",
+      "duplicateOf": "Squid\\Squid.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\SquidFullBody\\SquidQuest.fbx",
+      "animal": "Squid",
+      "duplicateOf": "Squid\\Variants\\Source_SquidFullBody_SquidQuest_ffea47b9\\Squid.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\TripoMoray\\TripoMoray.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Moray.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\YellowMoray\\YellowMoray.fbx",
+      "animal": "Moray",
+      "duplicateOf": "Moray\\Variants\\Source_YellowMoray_YellowMoray_a6fbb45c\\Moray.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\SuppliedSharkDolphin\\Dolphin\\Dolphin.fbx",
+      "animal": "Dolphin",
+      "duplicateOf": "Dolphin\\Variants\\Dolphin_Dolphin_1a3742b0\\Dolphin.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\SuppliedSharkDolphin\\Shark\\Shark.fbx",
+      "animal": "Shark",
+      "duplicateOf": "Dolphin\\Variants\\Shark_Shark_754f6ed6\\Dolphin.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\PreparedMarine\\BoxJelly\\BoxJelly.fbx",
+      "animal": "Box_Jelly",
+      "duplicateOf": "Box_Jelly\\Variants\\BoxJelly_BoxJelly_2fa176ab\\Box_Jelly.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\PreparedMarine\\LoggerheadTurtle\\LoggerheadTurtle_Animated.fbx",
+      "animal": "Turtle",
+      "duplicateOf": "Turtle\\Turtle.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\PreparedMarine\\MantaRay\\MantaRay_Animated.fbx",
+      "animal": "Manta",
+      "duplicateOf": "Manta\\Manta.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\PreparedMarine\\Octopus\\Octopus.fbx",
+      "animal": "Octopus",
+      "duplicateOf": "Octopus\\Variants\\Octopus_Octopus_54070419\\Octopus.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\PreparedMarine\\ReefShark\\ReefShark.fbx",
+      "animal": "Shark",
+      "duplicateOf": "Shark\\Variants\\ReefShark_ReefShark_775ebe7b\\Shark.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\MarineRefresh\\CombJelly\\CombJelly.fbx",
+      "animal": "Comb_Jelly",
+      "duplicateOf": "Comb_Jelly\\Variants\\CombJelly_CombJelly_1ce2f5f0\\Comb_Jelly.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\MarineRefresh\\Dolphin\\Dolphin.fbx",
+      "animal": "Dolphin",
+      "duplicateOf": "Dolphin\\Variants\\Dolphin_Dolphin_e7c7c694\\Dolphin.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\MarineRefresh\\Lionfish\\Lionfish.fbx",
+      "animal": "Lionfish",
+      "duplicateOf": "Lionfish\\Variants\\Lionfish_Lionfish_a2f59860\\Lionfish.fbx"
+    },
+    {
+      "source": "Assets\\UnderwaterArt\\MarineRefresh\\Shark\\Shark.fbx",
+      "animal": "Shark",
+      "duplicateOf": "Shark\\Variants\\Shark_Shark_744994f0\\Shark.fbx"
+    },
+    {
+      "source": "Tools\\MantaSource.blend",
+      "animal": "Manta",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 14,
+        "vertices": 41719,
+        "polygons": 62572,
+        "uvLayers": 15,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "a34cc396a754dd9b7bd859b3f33d677284fbce17f10aa9fdcb8dee4bacc35759",
+      "duplicateGeometryOf": "Manta\\Variants\\Source_Scans_GiantManta_a34cc396",
+      "actions": []
+    },
+    {
+      "source": "Tools\\TurtleSource.blend",
+      "animal": "Turtle",
+      "excludedSceneObjects": 0,
+      "stats": {
+        "meshes": 13,
+        "vertices": 38905,
+        "polygons": 53256,
+        "uvLayers": 13,
+        "bones": 0,
+        "weightedVertices": 0,
+        "blendShapes": 0
+      },
+      "geometrySignature": "5d7e6d1fba1037e8588b5e5ddba81d3147bdfdd41737d24e155accb50dd79f1f",
+      "duplicateGeometryOf": "Turtle\\Variants\\Source_Scans_LoggerheadTurtle_5d7e6d1f",
+      "actions": []
+    },
+    {
+      "source": "Tools\\TrimmedCoral\\Secale_LOD0.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Secale_LOD0_Secale_LOD0_3bcf143f\\Coral.fbx"
+    },
+    {
+      "source": "Tools\\TrimmedCoral\\Secale_LOD1.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Secale_LOD1_Secale_LOD1_9850cc66\\Coral.fbx"
+    },
+    {
+      "source": "Tools\\TrimmedCoral\\Secale_LOD2.fbx",
+      "animal": "Coral",
+      "duplicateOf": "Coral\\Variants\\Secale_LOD2_Secale_LOD2_65df9ea0\\Coral.fbx"
+    }
+  ],
+  "errors": []
+}

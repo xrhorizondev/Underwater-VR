@@ -1,0 +1,88 @@
+{
+  "jobs": [
+    {
+      "sourceModel": "Assets/UnderwaterArt/CombJellyComparison/Full.fbx",
+      "clipSource": "Assets/UnderwaterArt/CombJellyComparison/Full.fbx",
+      "clipName": "GentlePulse",
+      "file": "Comb_Jelly\\Variants\\Full_Full_7d73b6ba\\Animations\\GentlePulse_11671e2c.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/CombJellyComparison/Reduced.fbx",
+      "clipSource": "Assets/UnderwaterArt/CombJellyComparison/Reduced.fbx",
+      "clipName": "GentlePulse",
+      "file": "Comb_Jelly\\Variants\\Reduced_Reduced_6be9a95b\\Animations\\GentlePulse_3eb79e0b.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/BottlenoseDolphin/OriginalReference.fbx",
+      "clipSource": "Assets/UnderwaterArt/BottlenoseDolphin/OriginalReference.fbx",
+      "clipName": "Uploaded_Dolphin_Original_Swim",
+      "file": "Dolphin\\Variants\\OriginalReference_OriginalReference_9af67cf6\\Animations\\Uploaded_Dolphin_Original_Swim_c39120fd.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/BilateralLionfish/Reduced.fbx",
+      "clipSource": "Assets/UnderwaterArt/BilateralLionfish/Reduced.fbx",
+      "clipName": "GentleSwim",
+      "file": "Lionfish\\Animations\\GentleSwim_2ea86000.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/LionfishComparison/Original.fbx",
+      "clipSource": "Assets/UnderwaterArt/LionfishComparison/Original.fbx",
+      "clipName": "GentleSwim",
+      "file": "Lionfish\\Variants\\Original_Original_61d0aa22\\Animations\\GentleSwim_2826f734.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/BilateralLionfish/Original.fbx",
+      "clipSource": "Assets/UnderwaterArt/BilateralLionfish/Original.fbx",
+      "clipName": "GentleSwim",
+      "file": "Lionfish\\Variants\\Original_Original_a00d9c8e\\Animations\\GentleSwim_091f0b17.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/LionfishComparison/Reduced.fbx",
+      "clipSource": "Assets/UnderwaterArt/LionfishComparison/Reduced.fbx",
+      "clipName": "GentleSwim",
+      "file": "Lionfish\\Variants\\Reduced_Reduced_fa65a7a0\\Animations\\GentleSwim_26787eaf.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/PreparedMarine/MantaRay/MantaRay_Animated.fbx",
+      "clipSource": "Assets/UnderwaterArt/PreparedMarine/MantaRay/MantaFixedFace.anim",
+      "clipName": "Manta swim with fixed curled face fins",
+      "file": "Manta\\Animations\\Manta_swim_with_fixed_curled_face_fins_ff826076.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/MorayComparison/Curled_Full.fbx",
+      "clipSource": "Assets/UnderwaterArt/MorayComparison/Curled_Full.fbx",
+      "clipName": "FullBodySwim",
+      "file": "Moray\\Variants\\Curled_Full_Curled_Full_ac9d60c9\\Animations\\FullBodySwim_2aa2c9aa.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/MorayComparison/Curled_Reduced.fbx",
+      "clipSource": "Assets/UnderwaterArt/MorayComparison/Curled_Reduced.fbx",
+      "clipName": "FullBodySwim",
+      "file": "Moray\\Variants\\Curled_Reduced_Curled_Reduced_094cdbcf\\Animations\\FullBodySwim_ba8ed5f9.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/MorayComparison/Straight_Full.fbx",
+      "clipSource": "Assets/UnderwaterArt/MorayComparison/Straight_Full.fbx",
+      "clipName": "FullBodySwim",
+      "file": "Moray\\Variants\\Straight_Full_Straight_Full_bc202d4f\\Animations\\FullBodySwim_f72a5bbf.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/MorayComparison/Straight_Reduced.fbx",
+      "clipSource": "Assets/UnderwaterArt/MorayComparison/Straight_Reduced.fbx",
+      "clipName": "FullBodySwim",
+      "file": "Moray\\Variants\\Straight_Reduced_Straight_Reduced_ef8862e1\\Animations\\FullBodySwim_3c4d798b.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/MarineRefresh/Shark/Shark.fbx",
+      "clipSource": "Assets/UnderwaterArt/CreatureCorrections/SharkWholeBody.anim",
+      "clipName": "Shark progressive whole body swim",
+      "file": "Shark\\Variants\\Shark_Shark_744994f0\\Animations\\Shark_progressive_whole_body_swim_5749c84c.fbx"
+    },
+    {
+      "sourceModel": "Assets/UnderwaterArt/MarineRefresh/Shark/Shark.fbx",
+      "clipSource": "Assets/UnderwaterArt/CreatureMotionFix/SharkCruise.anim",
+      "clipName": "Shark relaxed progressive swim",
+      "file": "Shark\\Variants\\Shark_Shark_744994f0\\Animations\\Shark_relaxed_progressive_swim_4eb71193.fbx"
+    }
+  ]
+}

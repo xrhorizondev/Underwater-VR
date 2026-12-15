@@ -1,0 +1,8 @@
+Material: eyes.outer
+Shader: Underwater/Prepared Turtle Eyes
+_MainTex: Assets/UnderwaterArt/PreparedMarine/LoggerheadTurtle/textures/LoggerheadTurtle_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(1.000, 1.000, 1.000, 1.000)
+_Blink: 0
+_EyeY: 0.005658356
+_Glossiness: 0.35
+_SpecColor: RGBA(0.012, 0.012, 0.012, 1.000)
