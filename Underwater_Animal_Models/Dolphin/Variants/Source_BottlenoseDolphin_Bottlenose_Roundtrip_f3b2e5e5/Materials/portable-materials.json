@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Dolphin Body",
+    "maps": {},
+    "unityProperties": null,
+    "missingImages": [
+      "Dolphin_Diffuse.png.001",
+      "Dolphin_Diffuse.png.002"
+    ]
+  },
+  {
+    "name": "Dolphin Eyes",
+    "maps": {},
+    "unityProperties": null
+  }
+]
