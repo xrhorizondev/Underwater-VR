@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Natural silver and muted copper skin",
+    "maps": {},
+    "unityProperties": null
+  },
+  {
+    "name": "Thin translucent fin membrane",
+    "maps": {},
+    "unityProperties": null,
+    "missingImages": [
+      "SquidFin",
+      "SquidFin.002"
+    ]
+  }
+]
