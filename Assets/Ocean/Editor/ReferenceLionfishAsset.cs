@@ -55,7 +55,7 @@ public static class ReferenceLionfishAsset
         foreach (var clip in clips) { clip.name = clip.takeName.Split('|').Last(); clip.loopTime = true; clip.wrapMode = WrapMode.Loop; }
         importer.clipAnimations = clips; importer.SaveAndReimport();
         var texImporter = (TextureImporter)AssetImporter.GetAtPath(Folder + "Lionfish_Albedo.png");
-        texImporter.maxTextureSize = 1024; texImporter.mipmapEnabled = true; texImporter.alphaIsTransparency = true;
+        texImporter.maxTextureSize = 16384; texImporter.mipmapEnabled = true; texImporter.alphaIsTransparency = true;
         texImporter.wrapMode = TextureWrapMode.Clamp; texImporter.SaveAndReimport();
         var texture = AssetDatabase.LoadAssetAtPath<Texture2D>(Folder + "Lionfish_Albedo.png");
         var shader = Shader.Find("Underwater/Reference Lionfish");

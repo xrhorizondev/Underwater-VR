@@ -90,7 +90,7 @@ public sealed class OctopusTravel:MonoBehaviour {
    var shape=ink.shape;shape.shapeType=ParticleSystemShapeType.Sphere;shape.radius=.12f;
    var fade=ink.colorOverLifetime;fade.enabled=true;var gradient=new Gradient();gradient.SetKeys(new[]{new GradientColorKey(new Color(.04f,.22f,.85f),0),new GradientColorKey(new Color(.03f,.12f,.4f),1)},new[]{new GradientAlphaKey(0,0),new GradientAlphaKey(.6f,.08f),new GradientAlphaKey(.3f,.5f),new GradientAlphaKey(0,1)});fade.color=gradient;
    var size=ink.sizeOverLifetime;size.enabled=true;size.size=new ParticleSystem.MinMaxCurve(1,AnimationCurve.Linear(0,.4f,1,2.8f));
-   inkMaterial=new Material(Shader.Find("Underwater/Blue Ink"));go.GetComponent<ParticleSystemRenderer>().sharedMaterial=inkMaterial;
+   inkMaterial=ReefUrpMaterials.Particle();go.GetComponent<ParticleSystemRenderer>().sharedMaterial=inkMaterial;
   }
   ink.transform.position=siphon?siphon.position+Vector3.forward*.2f+Vector3.up*.08f:body.WorldCenter;ink.Play();ink.Emit(36);InkBursts++;
  }

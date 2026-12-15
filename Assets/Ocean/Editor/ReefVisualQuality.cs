@@ -41,7 +41,7 @@ public static class ReefVisualQuality {
   foreach(string path in textures) {
    if(!(AssetImporter.GetAtPath(path) is TextureImporter imp))continue;
    imp.mipmapEnabled=true;imp.filterMode=FilterMode.Trilinear;imp.anisoLevel=8;imp.mipMapBias=.25f;
-   var android=imp.GetPlatformTextureSettings("Android");android.name="Android";android.overridden=true;android.maxTextureSize=2048;android.format=TextureImporterFormat.ASTC_4x4;imp.SetPlatformTextureSettings(android);imp.SaveAndReimport();
+   var android=imp.GetPlatformTextureSettings("Android");android.name="Android";android.overridden=true;android.maxTextureSize=16384;android.format=TextureImporterFormat.Automatic;android.textureCompression=TextureImporterCompression.Uncompressed;imp.SetPlatformTextureSettings(android);imp.SaveAndReimport();
    report.AppendLine("TEXTURE "+path+" trilinear mipmaps aniso=8 bias=0.25 Android=2048/ASTC4x4");
   }
   ApplyFishMaterials(true);

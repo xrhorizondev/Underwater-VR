@@ -7,7 +7,7 @@ public sealed class DiverOutfit:MonoBehaviour {
  Transform head,torso,mask;ScubaGlove left,right;Material suit,trim;Mesh torsoMesh;
  public void Initialize(Transform viewpoint,ScubaGlove leftHand,ScubaGlove rightHand){
   head=viewpoint;left=leftHand;right=rightHand;
-  suit=new Material(Shader.Find("Standard")){color=new Color(.018f,.025f,.03f)};suit.SetFloat("_Glossiness",.2f);
+  suit=new Material(ReefUrpMaterials.Lit){color=new Color(.018f,.025f,.03f)};suit.SetFloat("_Glossiness",.2f);
   trim=new Material(suit){color=new Color(.035f,.12f,.23f)};
   torso=new GameObject("Diver wetsuit torso").transform;torso.SetParent(transform,false);
   var chest=new GameObject("Tailored wetsuit chest");chest.transform.SetParent(torso,false);torsoMesh=TorsoMesh();chest.AddComponent<MeshFilter>().sharedMesh=torsoMesh;

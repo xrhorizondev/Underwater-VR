@@ -6,8 +6,8 @@ public class DiverBubbles:MonoBehaviour {
  Transform head;ParticleSystem bubbles;Material material;Mesh sphere;float budget;Vector3 lastPosition;uint serial;AudioSource bubbleAudio;float nextBubbleSound;bool wasExhaling;
  void Start(){Initialize(transform.Find("Head"));}
  public void Initialize(Transform viewpoint){
-  if(bubbles)return;head=viewpoint;if(!head)return;var shader=Resources.Load<Shader>("DiverBubbles");if(!shader){Debug.LogError("Diver bubble shader missing");enabled=false;return;}
-  material=new Material(shader);sphere=MakeBubble();var go=new GameObject("Regulator | rising air bubbles");go.transform.SetParent(transform,false);bubbles=go.AddComponent<ParticleSystem>();bubbles.Stop(true,ParticleSystemStopBehavior.StopEmittingAndClear);
+  if(bubbles)return;head=viewpoint;if(!head)return;var shader=Shader.Find("Universal Render Pipeline/Particles/Unlit");if(!shader){Debug.LogError("Diver bubble shader missing");enabled=false;return;}
+  material=ReefUrpMaterials.Particle();material.color=new Color(.78f,.93f,1,.35f);sphere=MakeBubble();var go=new GameObject("Regulator | rising air bubbles");go.transform.SetParent(transform,false);bubbles=go.AddComponent<ParticleSystem>();bubbles.Stop(true,ParticleSystemStopBehavior.StopEmittingAndClear);
   var sound=new GameObject("Air release synchronized to bubbles");sound.transform.SetParent(head,false);sound.transform.localPosition=new Vector3(.25f,-.12f,-.12f);bubbleAudio=sound.AddComponent<AudioSource>();bubbleAudio.playOnAwake=false;UnderwaterAudio.Configure(bubbleAudio,true,5,100);bubbleAudio.dopplerLevel=0;bubbleAudio.priority=100;bubbleAudio.volume=.24f;bubbleAudio.clip=Resources.Load<AudioClip>("DiverBubbleRelease");
   var main=bubbles.main;main.loop=true;main.playOnAwake=false;main.simulationSpace=ParticleSystemSimulationSpace.World;main.maxParticles=64;main.startSpeed=0;main.startLifetime=4;main.startSize=.025f;main.startRotation3D=true;main.cullingMode=ParticleSystemCullingMode.AlwaysSimulate;
   var emission=bubbles.emission;emission.enabled=false;var shape=bubbles.shape;shape.enabled=false;

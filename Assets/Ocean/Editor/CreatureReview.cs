@@ -23,13 +23,13 @@ public static class CreatureReview {
   }
   EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);
   var body=AssetDatabase.LoadAssetAtPath<Material>("Assets/UnderwaterArt/BlenderSquid/SquidBody.mat");body.SetFloat("_HeightStrength",.004f);EditorUtility.SetDirty(body);
-  var skinImporter=(TextureImporter)AssetImporter.GetAtPath("Assets/UnderwaterArt/BlenderSquid/SquidSkin.png");skinImporter.maxTextureSize=2048;var skinPlatform=skinImporter.GetPlatformTextureSettings("Android");skinPlatform.maxTextureSize=2048;skinImporter.SetPlatformTextureSettings(skinPlatform);skinImporter.SaveAndReimport();
+  var skinImporter=(TextureImporter)AssetImporter.GetAtPath("Assets/UnderwaterArt/BlenderSquid/SquidSkin.png");skinImporter.maxTextureSize=16384;var skinPlatform=skinImporter.GetPlatformTextureSettings("Android");skinPlatform.maxTextureSize=16384;skinImporter.SetPlatformTextureSettings(skinPlatform);skinImporter.SaveAndReimport();
   foreach(string directory in new[]{"LoggerheadTurtle","MantaRay","ReefShark"}){
    string folder="Assets/UnderwaterArt/PreparedMarine/"+directory;
    string normal=Directory.GetFiles(folder+"/textures","*.png").FirstOrDefault(p=>Path.GetFileName(p).ToLowerInvariant().Contains("normal"));
    if(normal==null)continue;normal=normal.Replace('\\','/');
-   var importer=(TextureImporter)AssetImporter.GetAtPath(normal);importer.textureType=TextureImporterType.NormalMap;importer.mipmapEnabled=true;importer.maxTextureSize=1024;importer.anisoLevel=2;
-   var platform=importer.GetPlatformTextureSettings("Android");platform.overridden=true;platform.maxTextureSize=1024;platform.format=TextureImporterFormat.ASTC_6x6;importer.SetPlatformTextureSettings(platform);importer.SaveAndReimport();
+   var importer=(TextureImporter)AssetImporter.GetAtPath(normal);importer.textureType=TextureImporterType.NormalMap;importer.mipmapEnabled=true;importer.maxTextureSize=16384;importer.anisoLevel=2;
+   var platform=importer.GetPlatformTextureSettings("Android");platform.overridden=true;platform.maxTextureSize=16384;platform.format=TextureImporterFormat.Automatic;platform.textureCompression=TextureImporterCompression.Uncompressed;importer.SetPlatformTextureSettings(platform);importer.SaveAndReimport();
    foreach(string path in Directory.GetFiles(folder,"*.mat")){
     var mat=AssetDatabase.LoadAssetAtPath<Material>(path.Replace('\\','/'));
     if(mat.shader.name!="Standard"||path.ToLowerInvariant().Contains("eye"))continue;

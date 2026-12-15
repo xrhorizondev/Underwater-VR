@@ -73,7 +73,7 @@ public static class SuppliedAssetReview {
    report.AppendLine(key+" triangles="+tris+" bounds="+b.size+" clips="+AssetDatabase.LoadAllAssetsAtPath(path).OfType<AnimationClip>().Count(c=>!c.name.StartsWith("__")));
    string tex=Directory.GetFiles(Root+key,"Albedo.*").FirstOrDefault(p=>!p.EndsWith(".meta"));
    var mat=new Material(Shader.Find("Standard"));mat.color=tex==null?new Color(.55f,.6f,.63f):Color.white;mat.SetFloat("_Glossiness",.15f);
-   if(tex!=null){var ti=(TextureImporter)AssetImporter.GetAtPath(tex);ti.maxTextureSize=1024;ti.SaveAndReimport();mat.mainTexture=AssetDatabase.LoadAssetAtPath<Texture2D>(tex);}
+   if(tex!=null){var ti=(TextureImporter)AssetImporter.GetAtPath(tex);ti.maxTextureSize=16384;ti.SaveAndReimport();mat.mainTexture=AssetDatabase.LoadAssetAtPath<Texture2D>(tex);}
    AssetDatabase.CreateAsset(mat,Root+key+"/Surface.mat");foreach(var r in renderers)r.sharedMaterials=r.sharedMaterials.Select(m=>mat).ToArray();
    var cam=new GameObject("Review camera").AddComponent<Camera>();cam.clearFlags=CameraClearFlags.SolidColor;cam.backgroundColor=new Color(.05f,.12f,.17f);cam.nearClipPlane=.001f;cam.farClipPlane=Mathf.Max(1000,b.size.magnitude*10);cam.orthographic=true;cam.orthographicSize=b.size.magnitude*.6f;cam.transform.position=b.center+new Vector3(1,.4f,1).normalized*b.size.magnitude*2;cam.transform.LookAt(b.center);
    var lamp=new GameObject("Review light").AddComponent<Light>();lamp.type=LightType.Directional;lamp.transform.rotation=Quaternion.Euler(40,-35,0);RenderSettings.ambientLight=Color.gray;

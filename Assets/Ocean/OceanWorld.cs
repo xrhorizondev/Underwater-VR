@@ -6,7 +6,7 @@ namespace Underwater {
 public class OceanWorld : MonoBehaviour {
  public static readonly string[] Names={"Sunlit Reef","Rocky Ledge","The Wreck","Twilight Drift","The Trench","Jellyfish Drift","Open Water Drift","Wreck & Rays"};
  public static readonly Vector3[] Centers={new(0,0,0),new(0,-8,32),new(0,-17,64),new(0,-30,96),new(0,-48,128),new(0,-30,160),new(0,-15,192),new(0,-6,224)};
- public static Material Mat(Color c){var m=new Material(Shader.Find("Standard"));m.color=c;return m;}
+ public static Material Mat(Color c){var m=new Material(ReefUrpMaterials.Lit);m.color=c;return m;}
  public static GameObject Shape(string name,PrimitiveType type,Vector3 p,Vector3 s,Color c,Transform parent=null){var g=GameObject.CreatePrimitive(type);g.name=name;g.transform.SetParent(parent,false);g.transform.localPosition=p;g.transform.localScale=s;g.GetComponent<Renderer>().sharedMaterial=Mat(c);return g;}
  void Start(){if(FindFirstObjectByType<Diver>()==null)Create();}
  public static void Create(){

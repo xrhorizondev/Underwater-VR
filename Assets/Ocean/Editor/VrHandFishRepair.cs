@@ -21,7 +21,7 @@ public static class VrHandFishRepair {
   if(jelly==0||grass==0)throw new Exception("Missing far-geometry optimization");File.WriteAllText(Output+"Optimization.txt","PASS: "+jelly+" skinned jelly detail components retain bones, morphs and tissue colors; full close geometry restored. "+grass+" opaque grass cells retain all near blades with fourfold distant triangle reduction; no thin-blade coverage pattern.\n");
  }
  public static void Apply(){
-  var path="Assets/UnderwaterArt/Textures/DiveGlovePrint.png";var importer=(TextureImporter)AssetImporter.GetAtPath(path);importer.mipmapEnabled=true;importer.wrapMode=TextureWrapMode.Repeat;importer.filterMode=FilterMode.Trilinear;importer.anisoLevel=4;importer.maxTextureSize=512;importer.SaveAndReimport();
+  var path="Assets/UnderwaterArt/Textures/DiveGlovePrint.png";var importer=(TextureImporter)AssetImporter.GetAtPath(path);importer.mipmapEnabled=true;importer.wrapMode=TextureWrapMode.Repeat;importer.filterMode=FilterMode.Trilinear;importer.anisoLevel=4;importer.maxTextureSize=16384;importer.SaveAndReimport();
   AssetDatabase.ImportAsset(path,ImportAssetOptions.ForceSynchronousImport|ImportAssetOptions.ForceUpdate);var texture=AssetDatabase.LoadAssetAtPath<Texture2D>(path);if(!texture)throw new Exception("Glove print texture did not import");var material=Resources.Load<Material>("TropicalDiveGlove");material.SetTexture("_PrintTex",texture);EditorUtility.SetDirty(material);AssetDatabase.SaveAssets();if(!material.GetTexture("_PrintTex"))throw new Exception("Glove print material lost its texture");
   VrMeshIntegrityReview.Verify();SmallFish();Debug.Log("HAND_FISH_REPAIR_VALIDATED");
  }

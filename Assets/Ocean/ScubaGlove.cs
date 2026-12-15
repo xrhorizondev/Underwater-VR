@@ -211,8 +211,8 @@ namespace Underwater {
             skin=visual.gameObject.AddComponent<SkinnedMeshRenderer>();
             skin.sharedMesh=mesh;skin.localBounds=new Bounds(Vector3.zero,Vector3.one*.45f);
             var tropical=Resources.Load<Material>("TropicalDiveGlove");
-            material=tropical?new Material(tropical):new Material(Resources.Load<Shader>("NeopreneGlove"));
-            skin.sharedMaterial=material;skin.shadowCastingMode=ShadowCastingMode.Off;
+            material=tropical?new Material(tropical):new Material(ReefUrpMaterials.Lit);
+            ReefUrpMaterials.Convert(material);skin.sharedMaterial=material;skin.shadowCastingMode=ShadowCastingMode.Off;
             skin.allowOcclusionWhenDynamic=false;skin.updateWhenOffscreen=true;
         }
 

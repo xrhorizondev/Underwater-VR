@@ -34,9 +34,9 @@ public static class MarineTextureQuality {
    }
    rows.Add(new Row{kind=life.kind,renderer=r.name,material=m.name,shader=m.shader.name,textures=paths.ToArray(),surfaceDepth=depth});
   }
-  foreach(var pair in budgets){var imp=(TextureImporter)AssetImporter.GetAtPath(pair.Key);imp.GetSourceTextureWidthAndHeight(out int width,out int height);int max=Mathf.Min(pair.Value,Mathf.NextPowerOfTwo(Mathf.Max(width,height)));imp.maxTextureSize=max;imp.mipmapEnabled=true;imp.filterMode=FilterMode.Trilinear;imp.anisoLevel=4;imp.textureCompression=TextureImporterCompression.CompressedHQ;
+  foreach(var pair in budgets){var imp=(TextureImporter)AssetImporter.GetAtPath(pair.Key);imp.GetSourceTextureWidthAndHeight(out int width,out int height);int max=Mathf.Min(pair.Value,Mathf.NextPowerOfTwo(Mathf.Max(width,height)));imp.maxTextureSize=16384;imp.mipmapEnabled=true;imp.filterMode=FilterMode.Trilinear;imp.anisoLevel=4;imp.textureCompression=TextureImporterCompression.Uncompressed;
    if(normals.Contains(pair.Key)){imp.textureType=TextureImporterType.NormalMap;imp.sRGBTexture=false;}
-   var android=imp.GetPlatformTextureSettings("Android");if(android.overridden){android.maxTextureSize=max;android.compressionQuality=100;imp.SetPlatformTextureSettings(android);}imp.SaveAndReimport();
+   var android=imp.GetPlatformTextureSettings("Android");if(android.overridden){android.maxTextureSize=16384;android.compressionQuality=100;imp.SetPlatformTextureSettings(android);}imp.SaveAndReimport();
   }
   Directory.CreateDirectory("Renders/MarineQuality");File.WriteAllText("Renders/MarineQuality/texture-audit.json",JsonUtility.ToJson(new Report{animalObjects=roots.Length,uniqueTextures=budgets.Count,normalMaps=normals.Count,surfaces=rows.ToArray()},true));
   EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);AssetDatabase.SaveAssets();Debug.Log("MARINE_TEXTURE_QUALITY_SAVED actors="+actors.Length+" uniqueTextures="+budgets.Count+" normalMaps="+normals.Count+" lionfishTriangles="+skin.sharedMesh.triangles.Length/3);

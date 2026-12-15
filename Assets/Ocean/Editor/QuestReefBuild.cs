@@ -10,20 +10,20 @@ using UnityEngine.SceneManagement;
 using UnityEngine.XR.OpenXR;
 using UnityEngine.XR.OpenXR.Features.MetaQuestSupport;
 namespace Underwater.Editor {
-[BuildCallbackVersion(34)]
+[BuildCallbackVersion(35)]
 public class QuestReefBuild : IProcessSceneWithReport {
  public int callbackOrder=>100;
  public void OnProcessScene(Scene scene,BuildReport report){if(report!=null&&report.summary.platform==BuildTarget.Android)OptimizeScene();}
  [MenuItem("Underwater/Quest 3/Configure Android optimization")]
  public static void Configure(){
   OceanBuild.ConfigureXR();
-  Directory.CreateDirectory("Assets/Ocean/Resources");if(!AssetDatabase.LoadAssetAtPath<Material>("Assets/Ocean/Resources/QuestRuntimeStandard.mat"))AssetDatabase.CreateAsset(new Material(Shader.Find("Standard")),"Assets/Ocean/Resources/QuestRuntimeStandard.mat");
+  Directory.CreateDirectory("Assets/Ocean/Resources");if(!AssetDatabase.LoadAssetAtPath<Material>("Assets/Ocean/Resources/QuestRuntimeStandard.mat"))AssetDatabase.CreateAsset(new Material(ReefUrpMaterials.Lit),"Assets/Ocean/Resources/QuestRuntimeStandard.mat");
   var graphics=new SerializedObject(AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/GraphicsSettings.asset")[0]);var included=graphics.FindProperty("m_AlwaysIncludedShaders");for(int i=included.arraySize-1;i>=0;i--){var sh=included.GetArrayElementAtIndex(i).objectReferenceValue as Shader;if(sh&&sh.name=="Standard"){included.GetArrayElementAtIndex(i).objectReferenceValue=null;included.DeleteArrayElementAtIndex(i);}}graphics.ApplyModifiedProperties();
   PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android,ScriptingImplementation.IL2CPP);PlayerSettings.Android.targetArchitectures=AndroidArchitecture.ARM64;PlayerSettings.Android.minSdkVersion=AndroidSdkVersions.AndroidApiLevel32;PlayerSettings.Android.targetSdkVersion=AndroidSdkVersions.AndroidApiLevelAuto;
   PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android,false);PlayerSettings.SetGraphicsAPIs(BuildTarget.Android,new[]{GraphicsDeviceType.Vulkan});PlayerSettings.colorSpace=ColorSpace.Linear;
   var xr=OpenXRSettings.GetSettingsForBuildTargetGroup(BuildTargetGroup.Android);if(!xr)throw new Exception("Missing Android OpenXR settings");xr.renderMode=OpenXRSettings.RenderMode.SinglePassInstanced;var meta=xr.GetFeature<MetaQuestFeature>();if(!meta)throw new Exception("Missing Meta Quest feature");meta.enabled=true;EditorUtility.SetDirty(meta);EditorUtility.SetDirty(xr);
-  foreach(string guid in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/UnderwaterArt"})){string path=AssetDatabase.GUIDToAssetPath(guid);if(AssetImporter.GetAtPath(path) is TextureImporter imp){var platform=imp.GetPlatformTextureSettings("Android");platform.name="Android";platform.overridden=true;bool coral=path.Contains("Secale_scan")||path.Contains("LivingCoral_")||path.Contains("BrainCoral_");platform.maxTextureSize=coral||platform.format==TextureImporterFormat.ASTC_4x4?2048:1024;platform.format=coral||platform.format==TextureImporterFormat.ASTC_4x4?TextureImporterFormat.ASTC_4x4:TextureImporterFormat.ASTC_6x6;imp.SetPlatformTextureSettings(platform);imp.mipmapEnabled=true;imp.streamingMipmaps=!coral;imp.filterMode=FilterMode.Trilinear;imp.anisoLevel=Mathf.Max(4,imp.anisoLevel);imp.SaveAndReimport();}}
-  AssetDatabase.SaveAssets();Debug.Log("QUEST_CONFIGURED ARM64 IL2CPP Vulkan multiview ASTC6x6");
+  foreach(string guid in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/UnderwaterArt"})){string path=AssetDatabase.GUIDToAssetPath(guid);if(AssetImporter.GetAtPath(path) is TextureImporter imp){var platform=imp.GetPlatformTextureSettings("Android");platform.name="Android";platform.overridden=true;bool coral=path.Contains("Secale_scan")||path.Contains("LivingCoral_")||path.Contains("BrainCoral_");platform.maxTextureSize=16384;platform.format=TextureImporterFormat.Automatic;platform.textureCompression=TextureImporterCompression.Uncompressed;imp.SetPlatformTextureSettings(platform);imp.mipmapEnabled=true;imp.streamingMipmaps=!coral;imp.filterMode=FilterMode.Trilinear;imp.anisoLevel=Mathf.Max(4,imp.anisoLevel);imp.SaveAndReimport();}}
+  AssetDatabase.SaveAssets();Debug.Log("QUEST_CONFIGURED ARM64 IL2CPP Vulkan multiview uncompressed textures");
  }
  internal static void OptimizeScene(){
   foreach(var optics in UnityEngine.Object.FindObjectsByType<ReefOptics>(FindObjectsSortMode.None))UnityEngine.Object.DestroyImmediate(optics);

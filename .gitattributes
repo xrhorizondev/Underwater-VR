@@ -6,3 +6,18 @@
 # BEGIN AUTO-LFS
 # END AUTO-LFS
 Assets/UnderwaterArt/PreparedMarine/MantaRay/MantaFixedFace.anim filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Comb_Jelly/Variants/Source_CombJellyComparison_Imported_b16de395/Authoring.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Comb_Jelly/Variants/Source_CombJellyComparison_Imported_b16de395/Comb_Jelly.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Comb_Jelly/Variants/Source_MarineRefresh_CombJelly_Imported_bf06e20b/Authoring.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Comb_Jelly/Variants/Source_MarineRefresh_CombJelly_Imported_bf06e20b/Comb_Jelly.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Dolphin/Variants/Underwater_Realistic_Wreck_dolphin_1_07f99b16/Dolphin.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Lionfish/Variants/Original_Original_a00d9c8e/Lionfish.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Lionfish/Variants/Source_CornerModel_Inspection_ccb42cb6/Authoring.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Lionfish/Variants/Source_CornerModel_Inspection_ccb42cb6/Lionfish.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Moray/Variants/Source_MorayComparison_Imported_3eb053b4/Authoring.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Moray/Variants/Source_MorayComparison_Imported_3eb053b4/Moray.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Moray/Variants/Source_TripoMoray_Imported_f3f385be/Authoring.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Moray/Variants/Source_TripoMoray_Imported_f3f385be/Moray.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Reference_Geometry/Coral/UnreferencedGeometry_Coral_Coral_Unreferenced_Animal_Geometry_bb49d841/Coral.blend filter=lfs diff=lfs merge=lfs -text
+Underwater_Animal_Models/Source_References/Unity_Animation_Clips/MantaFixedFace.anim filter=lfs diff=lfs merge=lfs -text
+Underwater_Animals/Manta/UnderwaterArt/PreparedMarine/MantaRay/MantaFixedFace.anim filter=lfs diff=lfs merge=lfs -text

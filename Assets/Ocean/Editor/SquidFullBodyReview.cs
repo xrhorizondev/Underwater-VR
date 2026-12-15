@@ -13,7 +13,7 @@ public static class SquidFullBodyReview {
   var scene=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
   RenderSettings.fog=false;RenderSettings.ambientMode=UnityEngine.Rendering.AmbientMode.Flat;RenderSettings.ambientLight=new Color(.42f,.48f,.55f);
   var mat=AssetDatabase.LoadAssetAtPath<Material>(Folder+"/SquidSkin.mat");if(!mat){mat=new Material(Shader.Find("Standard"));AssetDatabase.CreateAsset(mat,Folder+"/SquidSkin.mat");}mat.mainTexture=AssetDatabase.LoadAssetAtPath<Texture2D>(Folder+"/SquidAlbedo.png");mat.SetFloat("_Glossiness",.28f);mat.SetFloat("_Metallic",0);EditorUtility.SetDirty(mat);
-  foreach(string tex in new[]{"SquidAlbedo"}){var ti=(TextureImporter)AssetImporter.GetAtPath(Folder+"/"+tex+".png");ti.maxTextureSize=1024;ti.mipmapEnabled=true;var a=ti.GetPlatformTextureSettings("Android");a.overridden=true;a.maxTextureSize=1024;a.format=TextureImporterFormat.ASTC_6x6;ti.SetPlatformTextureSettings(a);ti.SaveAndReimport();}
+  foreach(string tex in new[]{"SquidAlbedo"}){var ti=(TextureImporter)AssetImporter.GetAtPath(Folder+"/"+tex+".png");ti.maxTextureSize=16384;ti.mipmapEnabled=true;var a=ti.GetPlatformTextureSettings("Android");a.overridden=true;a.maxTextureSize=16384;a.format=TextureImporterFormat.Automatic;a.textureCompression=TextureImporterCompression.Uncompressed;ti.SetPlatformTextureSettings(a);ti.SaveAndReimport();}
   var report=new StringBuilder();var instances=new GameObject[2];var skins=new SkinnedMeshRenderer[2];var players=new Animation[2];
   for(int i=0;i<2;i++){
    string name=i==0?"SquidDetail":"SquidQuest",path=Folder+"/"+name+".fbx";

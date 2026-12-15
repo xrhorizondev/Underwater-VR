@@ -40,7 +40,7 @@ public static class BoxJellyReplacement {
  public static void Run(){
   AssetDatabase.Refresh();
   foreach(var path in new[]{Folder+"/textures/Tentacles.png",Folder+"/textures/Bell.png"}){
-   var texture=(TextureImporter)AssetImporter.GetAtPath(path);texture.maxTextureSize=1024;texture.alphaSource=TextureImporterAlphaSource.FromInput;texture.alphaIsTransparency=true;texture.mipmapEnabled=true;texture.SaveAndReimport();
+   var texture=(TextureImporter)AssetImporter.GetAtPath(path);texture.maxTextureSize=16384;texture.alphaSource=TextureImporterAlphaSource.FromInput;texture.alphaIsTransparency=true;texture.mipmapEnabled=true;texture.SaveAndReimport();
   }
   var importer=(ModelImporter)AssetImporter.GetAtPath(Model);importer.animationType=ModelImporterAnimationType.Legacy;importer.importAnimation=true;importer.isReadable=true;importer.importCameras=false;importer.importLights=false;importer.animationCompression=ModelImporterAnimationCompression.Off;importer.materialImportMode=ModelImporterMaterialImportMode.ImportStandard;
   var clips=importer.defaultClipAnimations;if(clips.Length!=1)throw new Exception("Expected one source animation, found "+clips.Length);

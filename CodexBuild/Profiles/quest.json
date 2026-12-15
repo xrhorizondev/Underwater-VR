@@ -19,7 +19,7 @@
     6000
   ],
   "urp": {
-    "required": false,
+    "required": true,
     "minRenderScale": 0.0,
     "maxRenderScale": 1.0,
     "requireHdrOff": false

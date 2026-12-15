@@ -20,7 +20,7 @@ public sealed class ReefCreatureInfo:MonoBehaviour {
   if(!card)return;opacity=Mathf.MoveTowards(opacity,allowed&&active==this&&Time.time<until?1:0,Time.deltaTime*2);if(opacity<=.01f){if(card.gameObject.activeSelf)card.gameObject.SetActive(false);return;}Position(d.Head);SetOpacity();
  }
  void Position(Transform viewer){Vector3 direction=(Focus-viewer.position).normalized;float distance=Mathf.Clamp(Vector3.Distance(Focus,viewer.position),.85f,2.3f);var local=viewer.InverseTransformDirection(direction);local.z=Mathf.Max(.4f,local.z);local.x=Mathf.Clamp(local.x/local.z,-.35f,.35f);local.y=Mathf.Clamp(local.y/local.z,-.25f,.2f);direction=viewer.TransformDirection(new Vector3(local.x,local.y,1).normalized);card.position=viewer.position+direction*distance+viewer.up*.22f;card.rotation=Quaternion.LookRotation(card.position-viewer.position,viewer.up);var scale=transform.lossyScale;card.localScale=new Vector3(1/Mathf.Max(.001f,Mathf.Abs(scale.x)),1/Mathf.Max(.001f,Mathf.Abs(scale.y)),1/Mathf.Max(.001f,Mathf.Abs(scale.z)));}
- void SetOpacity(){card.gameObject.SetActive(opacity>.01f);text.color=new Color(.92f,.98f,1,opacity);block.SetColor("_Color",new Color(.015f,.045f,.06f,.72f*opacity));panel.SetPropertyBlock(block);}
+ void SetOpacity(){card.gameObject.SetActive(opacity>.01f);text.color=new Color(.92f,.98f,1,opacity);block.SetColor("_BaseColor",new Color(.015f,.045f,.06f,.72f*opacity));panel.SetPropertyBlock(block);}
  public void Preview(Transform viewer){Initialize();opacity=1;Position(viewer);SetOpacity();}
 }
 }

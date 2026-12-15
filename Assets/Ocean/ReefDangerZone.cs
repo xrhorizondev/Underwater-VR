@@ -43,7 +43,7 @@ public sealed class ReefDangerZone : MonoBehaviour {
   if(cautionIndicator&&signals.caution&&diver.Head)cautionIndicator.transform.rotation=Quaternion.LookRotation(cautionIndicator.transform.position-diver.Head.position,Vector3.up);
  }
  void Show(Signals signals){
-  if(signals.glow!=glowing){glowing=signals.glow;if(outlines!=null)foreach(var outline in outlines)if(outline)outline.enabled=glowing;if(originalBlocks!=null)for(int i=0;i<glowTargets.Length;i++){if(!glowTargets[i])continue;if(glowing){glowTargets[i].GetPropertyBlock(tint);tint.SetColor("_Color",Color.Lerp(originalColors[i],new Color(1,.06f,.025f),.45f));glowTargets[i].SetPropertyBlock(tint);}else glowTargets[i].SetPropertyBlock(originalBlocks[i]);}}
+  if(signals.glow!=glowing){glowing=signals.glow;if(outlines!=null)foreach(var outline in outlines)if(outline)outline.enabled=glowing;if(originalBlocks!=null)for(int i=0;i<glowTargets.Length;i++){if(!glowTargets[i])continue;if(glowing){glowTargets[i].GetPropertyBlock(tint);tint.SetColor("_BaseColor",Color.Lerp(originalColors[i],new Color(1,.06f,.025f),.45f));glowTargets[i].SetPropertyBlock(tint);}else glowTargets[i].SetPropertyBlock(originalBlocks[i]);}}
   if(cautionIndicator&&cautionIndicator.gameObject.activeSelf!=signals.caution)cautionIndicator.gameObject.SetActive(signals.caution);
  }
  void OnDisable(){ResetEpisode();Show(default);}

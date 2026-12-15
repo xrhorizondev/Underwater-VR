@@ -12,7 +12,7 @@ public static class CombJellyComparisonScene {
  public static void Open(){if(EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())EditorSceneManager.OpenScene(Scene);}
  public static void Create(){
  AssetDatabase.Refresh();EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
- var tex=(TextureImporter)AssetImporter.GetAtPath(Folder+"Tissue.png");tex.alphaSource=TextureImporterAlphaSource.FromInput;tex.alphaIsTransparency=true;tex.maxTextureSize=2048;tex.textureCompression=TextureImporterCompression.Uncompressed;tex.SaveAndReimport();
+ var tex=(TextureImporter)AssetImporter.GetAtPath(Folder+"Tissue.png");tex.alphaSource=TextureImporterAlphaSource.FromInput;tex.alphaIsTransparency=true;tex.maxTextureSize=16384;tex.textureCompression=TextureImporterCompression.Uncompressed;tex.SaveAndReimport();
  var shader=Shader.Find("Underwater/Reference Comb Tissue");if(!shader||ShaderUtil.ShaderHasError(shader))throw new Exception("Tissue shader failed");
  var mat=new Material(shader){name="Translucent tissue and iridescent comb rows"};mat.mainTexture=AssetDatabase.LoadAssetAtPath<Texture2D>(Folder+"Tissue.png");AssetDatabase.CreateAsset(mat,Folder+"Tissue.mat");
  var cam=new GameObject("Comparison Camera").AddComponent<Camera>();cam.tag="MainCamera";cam.transform.position=new Vector3(2.5f,0,.02f);cam.transform.LookAt(Vector3.zero);cam.orthographic=true;cam.orthographicSize=.43f;cam.nearClipPlane=.01f;cam.farClipPlane=10;cam.backgroundColor=new Color(.008f,.018f,.031f);cam.clearFlags=CameraClearFlags.SolidColor;
