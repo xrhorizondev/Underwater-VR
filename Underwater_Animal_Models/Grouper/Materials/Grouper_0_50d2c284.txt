@@ -1,0 +1,8 @@
+Material: Grouper_0
+Shader: Underwater/Skinned Grouper
+_MainTex: Assets/UnderwaterArt/Textures/FishScan_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_BumpMap: Assets/UnderwaterArt/Textures/FishScan_normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)
+_Color: RGBA(0.580, 0.540, 0.390, 1.000)
+_SurfaceEyes: 1
+_EyeParams: (0.53, -0.04, 0.02, 0.02)
+_EyeIris: RGBA(0.320, 0.230, 0.090, 1.000)

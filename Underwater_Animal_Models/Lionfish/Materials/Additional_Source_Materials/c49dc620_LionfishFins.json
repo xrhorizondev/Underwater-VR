@@ -1,0 +1,13 @@
+{
+  "animal": "Lionfish",
+  "sourceMaterial": "Assets/UnderwaterArt/ReferenceLionfish/LionfishFins.mat",
+  "materialReference": "Lionfish\\Materials\\Additional_Source_Materials\\c49dc620_LionfishFins.mat",
+  "textureProperties": {
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\ReferenceLionfish\\Lionfish_Albedo.png",
+      "file": "Lionfish\\Variants\\Source_BeforeRepair_Lionfish_4a7d7d2b\\Textures\\Lionfish_Albedo.png",
+      "sha256": "ed9484631a513eeea79281f2fce9679f81896fdffbf4e93b0ad967d13ac5d74b"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: LionfishFins\n  m_Shader: {fileID: 4800000, guid: a1d8bd9239182f1479d5a7afa030d0f1, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords:\n  - _CUTOUT_ON\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 0\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: 1ababf204f19dfb41afa01983b759477, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _Cull: 0\n    - _Cutoff: 0\n    - _Cutout: 1\n    m_Colors: []\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}

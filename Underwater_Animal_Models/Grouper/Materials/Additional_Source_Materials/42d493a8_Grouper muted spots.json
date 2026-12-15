@@ -1,0 +1,13 @@
+{
+  "animal": "Grouper",
+  "sourceMaterial": "Assets/UnderwaterArt/DayFour/Grouper muted spots.mat",
+  "materialReference": "Grouper\\Materials\\Additional_Source_Materials\\42d493a8_Grouper muted spots.mat",
+  "textureProperties": {
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\Textures\\Fish_albedo.png",
+      "file": "Grouper\\Textures\\Additional_Source_Maps\\00592e12_Fish_albedo.png",
+      "sha256": "77c6ed8af49fca43fd27a598dcf2814ee8b7e88551ee039d7ac170342261aeae"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: Grouper muted spots\n  m_Shader: {fileID: 4800000, guid: 14d6783adced469468525451e4db2354, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 1\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: 00592e1289f4daa41a93f034cf8e7ba6, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats:\n    - _Kind: 0\n    - _TailPhase: 0\n    m_Colors:\n    - _Color: {r: 0.43, g: 0.4, b: 0.25, a: 1}\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}

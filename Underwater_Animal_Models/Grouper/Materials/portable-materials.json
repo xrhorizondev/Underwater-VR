@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Natural_mottled_grouper",
+    "maps": {
+      "_MainTex": "Textures/FishScan_albedo.png",
+      "_BumpMap": "Textures/FishScan_normal.png"
+    },
+    "unityProperties": {
+      "Material": "Natural mottled grouper",
+      "Shader": "Underwater/Living Fish Skin",
+      "_MainTex": "Assets/UnderwaterArt/Textures/FishScan_albedo.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_BioEmission": "RGBA(0.000, 0.000, 0.000, 0.000)",
+      "_BumpMap": "Assets/UnderwaterArt/Textures/FishScan_normal.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(0.580, 0.540, 0.390, 1.000)",
+      "_Species": "0",
+      "_Pattern": "0",
+      "_TailPhase": "0",
+      "_TailAmplitude": "0.055",
+      "_TurnBend": "0",
+      "_Grouper": "1",
+      "_SurfaceEyes": "0",
+      "_EyeParams": "(0.38, 0.04, 0.03, 0.03)",
+      "_EyeIris": "RGBA(0.240, 0.160, 0.055, 1.000)"
+    }
+  }
+]
