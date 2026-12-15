@@ -1,6 +1,6 @@
 # Git LFS inventory — 2026-12-15
 
-15 new LFS files excluded from the revised publication commit; retained locally. The existing Assets animation remains tracked and unchanged.
+15 new LFS files excluded from the publication commits; retained locally. Remaining project and model files were published successfully in smaller batches. The existing Assets animation remains tracked and unchanged.
 
 | File | Bytes | Publication |
 | --- | ---: | --- |
@@ -20,3 +20,4 @@
 | Underwater_Animal_Models/Reference_Geometry/Coral/UnreferencedGeometry_Coral_Coral_Unreferenced_Animal_Geometry_bb49d841/Coral.blend | 353900147 | Excluded; local only |
 | Underwater_Animal_Models/Source_References/Unity_Animation_Clips/MantaFixedFace.anim | 201656052 | Excluded; local only |
 | Underwater_Animals/Manta/UnderwaterArt/PreparedMarine/MantaRay/MantaFixedFace.anim | 201656052 | Excluded; local only |
+

@@ -168,3 +168,7 @@ No model-weight training, token-saving percentage, external publication or devic
 - User requested pushing remaining files without LFS uploads. Excluded the 15 newly added LFS paths from the unpublished commit, preserving their local files; exact paths ignored and listed in Documentation/LFS-INVENTORY.md. Existing Assets MantaFixedFace.anim remains unchanged.
 - Original full snapshot retained on local branch codex/full-model-snapshot-20261215. No new Unity validation performed. Push result is recorded separately after execution.
 
+
+- Publication verified: project commit 3964cf2c and 37 non-LFS library batches pushed successfully through 3e579895. Remote refs/heads/feature/bug-fix exactly matched local HEAD. Published tree matched codex/nonlfs-snapshot-20261215; clean working tree, 15 deferred files ignored locally, and Git LFS status showed zero pending uploads.
+- Initial combined non-LFS push failed with curl 55 connection reset; remote stayed at d9cd201e. Retried successfully as batches of at most 300 MiB raw file sizes. No LFS hook bypass or force push used. Deferred LFS inventory: 15 files, 3119927243 bytes; existing Assets animation unchanged.
+
