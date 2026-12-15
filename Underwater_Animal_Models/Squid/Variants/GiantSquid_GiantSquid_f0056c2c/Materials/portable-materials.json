@@ -1,0 +1,30 @@
+[
+  {
+    "name": "SquidBody",
+    "maps": {
+      "_MainTex": "Textures/SquidSkin.png"
+    },
+    "unityProperties": {
+      "Material": "SquidBody",
+      "Shader": "Underwater/Imported Squid Skin",
+      "_MainTex": "Assets/UnderwaterArt/BlenderSquid/SquidSkin.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_HeightMap": " scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_HeightStrength": "0.004",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_Cull": "0"
+    }
+  },
+  {
+    "name": "SquidFin",
+    "maps": {
+      "_MainTex": "Textures/SquidFin.png"
+    },
+    "unityProperties": {
+      "Material": "SquidFin",
+      "Shader": "Underwater/Imported Squid Fin",
+      "_MainTex": "Assets/UnderwaterArt/BlenderSquid/SquidFin.png scale=(1.00, 1.00) offset=(0.00, 0.00)",
+      "_Color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "_Cull": "0"
+    }
+  }
+]
