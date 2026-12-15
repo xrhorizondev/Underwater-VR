@@ -1,0 +1,13 @@
+{
+  "animal": "Comb_Jelly",
+  "sourceMaterial": "Assets/UnderwaterArt/CombJellyComparison/Tissue.mat",
+  "materialReference": "Comb_Jelly\\Materials\\Additional_Source_Materials\\175691ea_Tissue.mat",
+  "textureProperties": {
+    "_MainTex": {
+      "source": "Assets\\UnderwaterArt\\CombJellyComparison\\Tissue.png",
+      "file": "Comb_Jelly\\Textures\\Tissue.png",
+      "sha256": "4417a5328bf7ac7d4a3f17f64971c2d237c421044a96c055467c7eb701120b69"
+    }
+  },
+  "originalMaterialText": "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!21 &2100000\nMaterial:\n  serializedVersion: 8\n  m_ObjectHideFlags: 0\n  m_CorrespondingSourceObject: {fileID: 0}\n  m_PrefabInstance: {fileID: 0}\n  m_PrefabAsset: {fileID: 0}\n  m_Name: Tissue\n  m_Shader: {fileID: 4800000, guid: 9ef23645808fa904f844c11c86b5981e, type: 3}\n  m_Parent: {fileID: 0}\n  m_ModifiedSerializedProperties: 0\n  m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants: 0\n  m_DoubleSidedGI: 0\n  m_CustomRenderQueue: -1\n  stringTagMap: {}\n  disabledShaderPasses: []\n  m_LockedProperties: \n  m_SavedProperties:\n    serializedVersion: 3\n    m_TexEnvs:\n    - _MainTex:\n        m_Texture: {fileID: 2800000, guid: 0f450b4f87fcf564f8afeece03c54fa3, type: 3}\n        m_Scale: {x: 1, y: 1}\n        m_Offset: {x: 0, y: 0}\n    m_Ints: []\n    m_Floats: []\n    m_Colors: []\n  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+}
