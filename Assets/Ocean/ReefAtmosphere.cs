@@ -4,7 +4,8 @@ namespace Underwater {
  [ExecuteAlways]
  public class ReefAtmosphere:MonoBehaviour {
   Camera cachedCamera;float nextLightingUpdate;public Material waterBackground;public Texture2D caustics;public Light sunlight;public float previewTime=12;
-  public Color shallowWater=new Color(.018f,.36f,.56f);public Color deepWater=new Color(.003f,.025f,.095f);
+  public Color shallowWater=new Color(.03f,.72f,.85f);public Color deepWater=new Color(.006f,.06f,.24f);
+  public Color middleWater=new Color(.02f,.40f,.76f);
   [Tooltip("Water colour in the deepest range. Depth transitions blend smoothly without visible layer boundaries.")]
   public Color abyssWater=new Color(.001f,.004f,.012f);
   // Metres below the existing Y=8 surface. Smoothstep at each anchor keeps
@@ -17,13 +18,19 @@ namespace Underwater {
    return Mathf.Lerp(.8f,1,Mathf.SmoothStep(0,1,(d-55)/30));
   }
   public Color WaterAtDepth(float surfaceDepth){
-   float blend=DepthBlend(surfaceDepth);
-   return blend<=.8f?Color.Lerp(shallowWater,deepWater,blend/.8f):Color.Lerp(deepWater,abyssWater,(blend-.8f)/.2f);
+   float d=Mathf.Max(0,surfaceDepth);
+   if(d<=30)return Color.Lerp(shallowWater,middleWater,Mathf.SmoothStep(0,1,d/30));
+   if(d<=55)return Color.Lerp(middleWater,deepWater,Mathf.SmoothStep(0,1,(d-30)/25));
+   return Color.Lerp(deepWater,abyssWater,Mathf.SmoothStep(0,1,(d-55)/30));
   }
   [Tooltip("Preview automatic atmosphere in Edit Mode. Leave off to edit Unity Lighting settings freely.")]
   public bool previewInEditor=false;
   [Tooltip("Override the scene's ambient lighting, sunlight and skybox with depth-based lighting. Leave off to use your authored Lighting and Light settings in Play Mode and builds.")]
   public bool automaticLighting=false;
+  [Tooltip("Fraction of the safe visibility range that remains clear before water haze begins.")]
+  [Range(.1f,.7f)] public float fogClearFraction=.45f;
+  [Tooltip("Strength of depth darkening on nearby surfaces. Lower values preserve more reef detail.")]
+  [Range(0,1)] public float depthShadingStrength=.65f;
   readonly System.Collections.Generic.List<UnityEngine.XR.XRDisplaySubsystem> displays=new();
   LODGroup[] fogGroups;float nextFogScan,lodLimit=float.PositiveInfinity,lodProjection;
   void OnEnable(){fogGroups=null;}
@@ -47,8 +54,8 @@ namespace Underwater {
     if(visible)lodLimit=Mathf.Min(lodLimit,Mathf.Max(.1f,size*projection/(2*height)-radius-.1f));
    }}
    limit=Mathf.Min(limit,lodLimit/corner);
-   float end=Mathf.Min(limit*.8f,Mathf.Lerp(60,24,deep));
-   RenderSettings.fogMode=FogMode.Linear;RenderSettings.fogStartDistance=end*.18f;RenderSettings.fogEndDistance=end;
+   float end=Mathf.Min(limit*.8f,Mathf.Lerp(60,42,deep));
+   RenderSettings.fogMode=FogMode.Linear;RenderSettings.fogStartDistance=end*Mathf.Clamp(fogClearFraction,.1f,.7f);RenderSettings.fogEndDistance=end;
    Shader.SetGlobalVector("_ReefVisibility",new Vector4(RenderSettings.fogStartDistance,end,1,0));
   }
   public void Apply(Camera camera){
@@ -56,7 +63,11 @@ namespace Underwater {
    float light=Mathf.Lerp(1,.025f,deep);Shader.SetGlobalFloat("_ReefLight",light);Shader.SetGlobalFloat("_ReefTime",Application.isPlaying?Time.time:previewTime);Shader.SetGlobalTexture("_ReefCaustics",caustics);
    RenderSettings.fog=true;RenderSettings.fogMode=FogMode.ExponentialSquared;RenderSettings.fogColor=WaterAtDepth(depth);RenderSettings.fogDensity=Mathf.Lerp(Application.platform==RuntimePlatform.Android?.02f:.015f,.045f,deep);
    ApplyVisibility(camera?camera:Camera.main,deep);
+   Shader.SetGlobalFloat("_ReefDepthShading",Mathf.Clamp01(depthShadingStrength));
    Shader.SetGlobalColor("_ReefWaterColor",QualitySettings.activeColorSpace==ColorSpace.Linear?RenderSettings.fogColor.linear:RenderSettings.fogColor);
+   Shader.SetGlobalVector("_ReefShallowWater",shallowWater);Shader.SetGlobalVector("_ReefMiddleWater",middleWater);
+   Shader.SetGlobalVector("_ReefDeepWater",deepWater);Shader.SetGlobalVector("_ReefAbyssWater",abyssWater);
+   var sunRay=sunlight?sunlight.transform.forward:new Vector3(.25f,-1,.15f);if(sunRay.y>-.15f)sunRay=new Vector3(.25f,-1,.15f);Shader.SetGlobalVector("_ReefSunRay",sunRay.normalized);
    if(automaticLighting){
    RenderSettings.skybox=waterBackground;
    RenderSettings.ambientMode=AmbientMode.Trilight;RenderSettings.ambientSkyColor=Color.Lerp(new Color(.19f,.34f,.51f),new Color(.025f,.055f,.08f),deep);RenderSettings.ambientEquatorColor=Color.Lerp(new Color(.065f,.12f,.21f),new Color(.01f,.02f,.045f),deep);RenderSettings.ambientGroundColor=Color.Lerp(new Color(.035f,.065f,.085f),new Color(.01f,.02f,.035f),deep);RenderSettings.ambientIntensity=1;
@@ -67,7 +78,3 @@ namespace Underwater {
   void Update(){if(!Application.isPlaying){if(previewInEditor)Apply(null);return;}Shader.SetGlobalFloat("_ReefTime",Time.time);if(Time.unscaledTime<nextLightingUpdate)return;nextLightingUpdate=Time.unscaledTime+.1f;if(!cachedCamera)cachedCamera=Camera.main;Apply(cachedCamera);}
  }
 }
-
-
-
-

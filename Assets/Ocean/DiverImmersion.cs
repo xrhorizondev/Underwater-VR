@@ -4,7 +4,7 @@ namespace Underwater {
 public class DiverImmersion:MonoBehaviour {
  Transform head;ParticleSystem motes;Material material;float budget,waterClock;Vector3 previous;
  void Start(){Initialize(transform.Find("Head"));}
- public void Initialize(Transform viewpoint){if(motes)return;head=viewpoint;var shader=Shader.Find("Universal Render Pipeline/Particles/Unlit");if(!head||!shader)return;material=ReefUrpMaterials.Particle();material.color=new Color(.5f,.74f,.8f,.26f);var go=new GameObject("Water | suspended fine particles");go.transform.SetParent(transform,false);motes=go.AddComponent<ParticleSystem>();motes.Stop(true,ParticleSystemStopBehavior.StopEmittingAndClear);
+ public void Initialize(Transform viewpoint){if(motes)return;head=viewpoint;var shader=Shader.Find("Universal Render Pipeline/Particles/Unlit");if(!head||!shader)return;material=ReefUrpMaterials.Particle();material.SetTexture("_BaseMap",Resources.Load<Texture2D>("AmbientBubble"));material.DisableKeyword("_ALPHAPREMULTIPLY_ON");material.color=new Color(.5f,.74f,.8f,.26f);var go=new GameObject("Water | suspended fine particles");go.transform.SetParent(transform,false);motes=go.AddComponent<ParticleSystem>();motes.Stop(true,ParticleSystemStopBehavior.StopEmittingAndClear);
  var main=motes.main;main.simulationSpace=ParticleSystemSimulationSpace.World;main.maxParticles=140;main.startSpeed=0;main.startLifetime=14;main.cullingMode=ParticleSystemCullingMode.AlwaysSimulate;var emission=motes.emission;emission.enabled=false;var shape=motes.shape;shape.enabled=false;
  var noise=motes.noise;noise.enabled=true;noise.strength=.075f;noise.frequency=.32f;noise.scrollSpeed=.12f;noise.quality=ParticleSystemNoiseQuality.Low;noise.octaveCount=1;var flow=motes.velocityOverLifetime;flow.enabled=true;flow.space=ParticleSystemSimulationSpace.World;flow.x=.12f;flow.y=.012f;flow.z=.045f;
  var fade=motes.colorOverLifetime;fade.enabled=true;var gradient=new Gradient();gradient.SetKeys(new[]{new GradientColorKey(Color.white,0),new GradientColorKey(Color.white,1)},new[]{new GradientAlphaKey(0,0),new GradientAlphaKey(1,.15f),new GradientAlphaKey(1,.7f),new GradientAlphaKey(0,1)});fade.color=gradient;
@@ -25,4 +25,3 @@ public class DiverImmersion:MonoBehaviour {
  void OnDestroy(){if(material){if(Application.isPlaying)Destroy(material);else DestroyImmediate(material);}}
 }
 }
-

@@ -3,9 +3,11 @@ using UnityEngine;
 using UnityEngine.Rendering;
 
 namespace Underwater {
-// Animate stock material properties; no custom shader or render feature.
+// Fixed world-space sea surface with GPU-driven flowing and deforming ripples.
 public sealed class ReefUrpWater:MonoBehaviour {
  ReefAtmosphere atmosphere;Material originalSky,sky,surface;Camera view;
+ GameObject surfacePlane;Mesh surfaceMesh;
+ readonly List<(Renderer renderer,bool enabled)> hiddenSurfaces=new();
  readonly List<(Renderer renderer,Material[] materials)> originals=new();
  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
  static void Install(){if(!GraphicsSettings.currentRenderPipeline)return;var atmosphere=FindFirstObjectByType<ReefAtmosphere>();if(atmosphere&&!atmosphere.GetComponent<ReefUrpWater>())atmosphere.gameObject.AddComponent<ReefUrpWater>();}
@@ -18,17 +20,36 @@ public sealed class ReefUrpWater:MonoBehaviour {
   foreach(var renderer in FindObjectsByType<Renderer>(FindObjectsInactive.Include,FindObjectsSortMode.None)) {
    var before=renderer.sharedMaterials;var after=(Material[])before.Clone();bool changed=false;
    for(int i=0;i<after.Length;i++)if(after[i]&&after[i].name=="17 Surface refraction") {
-    if(!surface)surface=new Material(after[i]);after[i]=surface;changed=true;
+    if(!surface){surface=new Material(after[i]);surface.mainTextureOffset=Vector2.zero;}after[i]=surface;changed=true;
    }
-   if(changed){originals.Add((renderer,before));renderer.sharedMaterials=after;}
+   if(changed){originals.Add((renderer,before));renderer.sharedMaterials=after;
+    if(System.Array.TrueForAll(before,m=>m&&m.name=="17 Surface refraction")){hiddenSurfaces.Add((renderer,renderer.enabled));renderer.enabled=false;}
+   }
+  }
+  if(surface){
+   surfaceMesh=new Mesh{name="World sea surface quad"};
+   surfaceMesh.vertices=new[]{new Vector3(-160,0,-100),new Vector3(-160,0,500),new Vector3(160,0,500),new Vector3(160,0,-100)};
+   surfaceMesh.uv=new[]{new Vector2(-160/256f,-100/256f),new Vector2(-160/256f,500/256f),new Vector2(160/256f,500/256f),new Vector2(160/256f,-100/256f)};
+   surfaceMesh.triangles=new[]{0,1,2,0,2,3};surfaceMesh.RecalculateNormals();surfaceMesh.RecalculateBounds();
+   surfacePlane=new GameObject("Sea surface plane | fixed Y=8");surfacePlane.transform.position=new Vector3(0,8,0);
+   surfacePlane.transform.SetParent(transform,true);surfacePlane.AddComponent<MeshFilter>().sharedMesh=surfaceMesh;
+   var renderer=surfacePlane.AddComponent<MeshRenderer>();renderer.sharedMaterial=surface;renderer.shadowCastingMode=ShadowCastingMode.Off;renderer.receiveShadows=false;
+   Shader.SetGlobalTexture("_ReefSurfaceRipples",surface.mainTexture);
   }
  }
  public void Apply(float time){
   if(!sky)return;
   var water=RenderSettings.fogColor;var shallow=atmosphere.shallowWater;
   sky.SetColor("_Tint",BackgroundTint(water,shallow));
-  sky.SetFloat("_Rotation",Mathf.Repeat(time*.12f,360));
-  if(surface){surface.color=water;surface.mainTextureOffset=new Vector2(time*.008f,-time*.005f);}
+  sky.SetFloat("_Rotation",0);
+  // The nearby underside must remain visibly lighter than the water column.
+  // Native fog still merges the distant surface into the matching background.
+  float depth=view?8-view.transform.position.y:0;
+  Shader.SetGlobalFloat("_ReefTime",time);
+  if(surface)surface.color=SurfaceColor(water,depth);
+ }
+ public static Color SurfaceColor(Color water,float depth){
+  return Color.Lerp(water,new Color(.28f,.86f,.96f),.7f*(1-ReefAtmosphere.DepthBlend(depth)));
  }
  public static Color BackgroundTint(Color water,Color source){
   // Stock skybox multiplies by unity_ColorSpaceDouble. Do colour ratios in
@@ -41,11 +62,14 @@ public sealed class ReefUrpWater:MonoBehaviour {
  }
  void LateUpdate(){Apply(Time.time);}
  void OnDestroy(){
+  foreach(var entry in hiddenSurfaces)if(entry.renderer)entry.renderer.enabled=entry.enabled;
   foreach(var entry in originals)if(entry.renderer)entry.renderer.sharedMaterials=entry.materials;
   if(atmosphere&&atmosphere.waterBackground==sky)atmosphere.waterBackground=originalSky;
   if(RenderSettings.skybox==sky)RenderSettings.skybox=originalSky;
   if(sky){if(Application.isPlaying)Destroy(sky);else DestroyImmediate(sky);}
   if(surface){if(Application.isPlaying)Destroy(surface);else DestroyImmediate(surface);}
+  if(surfacePlane){if(Application.isPlaying)Destroy(surfacePlane);else DestroyImmediate(surfacePlane);}
+  if(surfaceMesh){if(Application.isPlaying)Destroy(surfaceMesh);else DestroyImmediate(surfaceMesh);}
  }
 }
 }
