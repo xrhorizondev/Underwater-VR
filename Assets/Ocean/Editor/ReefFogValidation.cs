@@ -12,6 +12,14 @@ public static class ReefFogValidation {
   float far=camera.farClipPlane;camera.farClipPlane=20;atmosphere.Apply(camera);Require(RenderSettings.fogEndDistance<=16.001f,"short far plane");camera.farClipPlane=far;
   var layers=camera.layerCullDistances;layers[0]=15;camera.layerCullDistances=layers;atmosphere.Apply(camera);Require(RenderSettings.fogEndDistance<=12.001f,"layer culling");
   foreach(string name in new[]{"Underwater/Blue Water Column","Underwater/Water Surface From Below","Underwater/Quest Reef","Underwater/Blue Ink"}){var shader=Shader.Find(name);if(shader)Require(!UnityEditor.ShaderUtil.ShaderHasError(shader),"shader "+name);}
+  foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){
+   if(!group.enabled||group.lodCount==0)continue;
+   var first=group.GetLODs()[0].renderers;
+   Require(Array.Exists(first,r=>r),"empty first level "+group.name);
+   ReefStableLod.Pin(group);
+   Require(group.fadeMode==LODFadeMode.None,"active fade "+group.name);
+  }
+  camera.farClipPlane=33;camera.useOcclusionCulling=false;
   RenderFade(camera,atmosphere);CaptureWorld(camera,atmosphere);
   Debug.Log("REEF_FOG_VALIDATED authored/quest/depth/rotation/far/layer limits/rendered fade; no headset FPS claim");
  }
@@ -23,7 +31,7 @@ public static class ReefFogValidation {
  static void RenderFade(Camera c,ReefAtmosphere a){
   c.layerCullDistances=new float[32];c.cullingMask=1<<31;c.transform.SetPositionAndRotation(new Vector3(800,0,800),Quaternion.identity);a.Apply(c);c.clearFlags=CameraClearFlags.SolidColor;c.backgroundColor=RenderSettings.fogColor;
   var cube=GameObject.CreatePrimitive(PrimitiveType.Cube);cube.layer=31;cube.transform.localScale=Vector3.one*2;
-  var mat=new Material(Shader.Find("Underwater/Quest Reef"));mat.color=Color.black;cube.GetComponent<Renderer>().sharedMaterial=mat;
+  var mat=new Material(UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline?ReefUrpMaterials.Lit:Shader.Find("Underwater/Quest Reef"));mat.color=Color.black;cube.GetComponent<Renderer>().sharedMaterial=mat;
   var rt=new RenderTexture(64,64,24);var pixels=new Texture2D(64,64,TextureFormat.RGB24,false);c.targetTexture=rt;float end=RenderSettings.fogEndDistance,start=RenderSettings.fogStartDistance;float previous=100;
   // Distance sweep: central rendered contrast must vanish before culling.
   for(int i=0;i<=12;i++){float distance=Mathf.Lerp(start*.5f,end+2,i/12f);cube.transform.position=c.transform.position+Vector3.forward*(distance+1);cube.SetActive(false);Color background=Sample(c,rt,pixels);cube.SetActive(true);Color actual=Sample(c,rt,pixels);float delta=Mathf.Max(Mathf.Abs(actual.r-background.r),Mathf.Abs(actual.g-background.g),Mathf.Abs(actual.b-background.b));if(i==0)Require(delta>.05f,"near object is visible");Require(delta<=previous+.025f,"rendered monotonic fade");if(distance>=end)Require(delta<.015f,"rendered full opacity");previous=delta;}

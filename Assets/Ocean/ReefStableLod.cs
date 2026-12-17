@@ -1,15 +1,13 @@
 using UnityEngine;
 namespace Underwater {
-// Unity owns reversible spatial fades; never force a single level at a boundary.
+// Keep authored levels for previews. Both eyes share the same mesh during play.
 [DisallowMultipleComponent,RequireComponent(typeof(LODGroup))]
 public sealed class ReefStableLod:MonoBehaviour {
  public const float Hysteresis=.12f,CoralNearDistance=12,CoralMiddleDistance=28,CoralFarDistance=85;
  [HideInInspector] public bool distanceDriven;public bool boundedScenery;public Vector3 detailDistances;
- public static bool CrossFadeEnabled=>true;public static void RefreshFadePreference(){}
- LODGroup group;LOD[] levels;float projection,next;int current=-2;
- static Camera sharedCamera;static int viewFrame=-1;static float viewProjection;
- static readonly System.Collections.Generic.List<ReefStableLod> monitors=new();static ReefLodTicker ticker;static int cursor;
- public float DetailDistance{get;private set;}public int SelectedDistanceLod{get;private set;}=-1;public bool InFadeBand{get;private set;}
+ public static bool CrossFadeEnabled=>!Application.isPlaying;public static void RefreshFadePreference(){}
+ LOD[] levels;int current=-2;
+ public int SelectedDistanceLod=>0;public bool InFadeBand=>false;
  static readonly System.Collections.Generic.List<UnityEngine.XR.XRDisplaySubsystem> displays=new();static int stereoFrame=-1;static float stereoProjection;static UnityEngine.XR.XRDisplaySubsystem display;
  public static float CoralProjectionFactor(Camera c){
   float factor=c?1/Mathf.Tan(c.fieldOfView*Mathf.Deg2Rad*.5f):1;
@@ -35,26 +33,20 @@ public sealed class ReefStableLod:MonoBehaviour {
   var lods=g.GetLODs();if(lods.Length==0)return;var b=VisibleBounds(g);float radius=b.extents.magnitude;var ranges=Distances(g);float factor=CoralProjectionFactor(Camera.main);
   // Large colonies need surface-distance allowance. Cap selection scale only,
   // preserving renderer bounds, transforms, meshes and collider geometry.
+  if(Application.isPlaying){Pin(g);return;}
   float size=Mathf.Max(.01f,Mathf.Max(b.size.x,Mathf.Max(b.size.y,b.size.z)));float selection=Mathf.Min(size,1.6f*(ranges.x+radius)/factor);
   for(int i=0;i<lods.Length;i++){float boundary=Boundary(ranges,i,lods.Length),end=boundary+radius,start=boundary*.8f+radius;float lower=Mathf.Clamp(selection*factor/(2*end),.000001f,.94f),upper=i==0?1:lods[i-1].screenRelativeTransitionHeight;float startHeight=Mathf.Min(upper,selection*factor/(2*start));lods[i].screenRelativeTransitionHeight=Mathf.Min(lower,upper*.98f);lods[i].fadeTransitionWidth=Mathf.Clamp01((startHeight-lods[i].screenRelativeTransitionHeight)/Mathf.Max(.000001f,upper-lods[i].screenRelativeTransitionHeight));}
   g.SetLODs(lods);g.localReferencePoint=g.transform.InverseTransformPoint(b.center);var s=g.transform.lossyScale;g.size=selection/Mathf.Max(.00001f,Mathf.Max(Mathf.Abs(s.x),Mathf.Max(Mathf.Abs(s.y),Mathf.Abs(s.z))));g.fadeMode=LODFadeMode.CrossFade;g.animateCrossFading=false;g.ForceLOD(-1);
  }
  static float Boundary(Vector3 r,int i,int count){if(i==count-1)return r.z;if(i==0)return r.x;return Mathf.Lerp(r.y,r.z,(float)(i-1)/Mathf.Max(1,count-2));}
- void Start(){group=GetComponent<LODGroup>();if(!sharedCamera)sharedCamera=Camera.main;ConfigureCoral(group);levels=group.GetLODs();projection=CoralProjectionFactor(sharedCamera);next=Time.unscaledTime+Mathf.Abs(GetInstanceID()%50)*.001f;Register();}
- void OnEnable(){if(levels!=null)Register();}
- void OnDisable(){int index=monitors.IndexOf(this);if(index<0)return;monitors.RemoveAt(index);if(index<cursor)cursor--;}
- void Register(){if(!monitors.Contains(this))monitors.Add(this);if(!ticker)ticker=new GameObject("Reef LOD monitor").AddComponent<ReefLodTicker>();}
- // Native LODGroup rendering runs independently of these diagnostic estimates.
- // One dispatcher replaces thousands of mostly idle Unity Update callbacks.
- internal static void TickMonitors(){using var metric=ReefWorkMetrics.Measure(ReefWorkMetrics.Work.LOD);
-  if(!sharedCamera||monitors.Count==0)return;
-  int budget=Mathf.Max(1,(monitors.Count+6)/7);
-  for(int i=0;i<budget&&monitors.Count>0;i++){if(cursor>=monitors.Count)cursor=0;var monitor=monitors[cursor++];if(monitor&&monitor.isActiveAndEnabled)monitor.Tick();}
+ public static void Pin(LODGroup g){
+  if(!g||g.lodCount==0)return;
+  g.fadeMode=LODFadeMode.None;
+  g.ForceLOD(0);
  }
- void Tick(){if(!sharedCamera||!group||Time.unscaledTime<next)return;next=Time.unscaledTime+.1f;if(viewFrame!=Time.frameCount){viewFrame=Time.frameCount;viewProjection=CoralProjectionFactor(sharedCamera);}if(Mathf.Abs(viewProjection-projection)>projection*.01f){ConfigureCoral(group);levels=group.GetLODs();projection=viewProjection;}Vector3 centre=group.transform.TransformPoint(group.localReferencePoint);DetailDistance=Vector3.Distance(centre,sharedCamera.transform.position);var s=group.transform.lossyScale;float size=group.size*Mathf.Max(Mathf.Abs(s.x),Mathf.Max(Mathf.Abs(s.y),Mathf.Abs(s.z))),height=size*projection/(2*Mathf.Max(.001f,DetailDistance));SelectedDistanceLod=levels.Length;for(int i=0;i<levels.Length;i++)if(height>=levels[i].screenRelativeTransitionHeight){SelectedDistanceLod=i;break;}InFadeBand=NeedsCoralFade(levels,height);}
+ void OnEnable(){if(Application.isPlaying)Pin(GetComponent<LODGroup>());}
  public static bool NeedsCoralFade(LOD[] lods,float height){for(int i=0;i<lods.Length;i++){float lower=lods[i].screenRelativeTransitionHeight,upper=i==0?1:lods[i-1].screenRelativeTransitionHeight;if(height>=lower&&height<=lower+(upper-lower)*lods[i].fadeTransitionWidth)return true;}return false;}
- // Discrete preview utility; runtime rendering uses continuous native weights.
+ // Discrete preview utility; runtime rendering is pinned.
  public int Choose(float height){if(levels==null)levels=GetComponent<LODGroup>().GetLODs();int wanted=-1;for(int i=0;i<levels.Length;i++)if(height>=levels[i].screenRelativeTransitionHeight){wanted=i;break;}if(current==-2)return current=wanted;int previous=current<0?levels.Length:current,rank=wanted<0?levels.Length:wanted;if(rank>previous&&height>=levels[previous].screenRelativeTransitionHeight*(1-Hysteresis))return current;if(rank<previous&&height<levels[rank].screenRelativeTransitionHeight*(1+Hysteresis))return current;return current=wanted;}
 }
-sealed class ReefLodTicker:MonoBehaviour {void Update(){ReefStableLod.TickMonitors();}}
 }

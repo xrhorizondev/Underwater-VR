@@ -39,7 +39,7 @@ namespace Underwater {
   public void ApplyVisibility(Camera camera,float deep){
    if(!camera)return;
    float projection=ReefStableLod.CoralProjectionFactor(camera);
-   bool scan=fogGroups==null||Time.realtimeSinceStartup>=nextFogScan||Mathf.Abs(projection-lodProjection)>.001f;
+   bool scan=!Application.isPlaying&&(fogGroups==null||Time.realtimeSinceStartup>=nextFogScan||Mathf.Abs(projection-lodProjection)>.001f);
    float x=1/Mathf.Abs(camera.projectionMatrix.m00),y=1/Mathf.Abs(camera.projectionMatrix.m11);
    // XR render-pass matrices remain safe while the headset sleeps or resumes.
    if(camera.stereoEnabled){SubsystemManager.GetSubsystems(displays);foreach(var display in displays)if(display.running)for(int passIndex=0;passIndex<display.GetRenderPassCount();passIndex++){display.GetRenderPass(passIndex,out var pass);for(int eye=0;eye<pass.GetRenderParameterCount();eye++){pass.GetRenderParameter(camera,eye,out var parameter);var p=parameter.projection;if(Mathf.Abs(p.m00)<.001f||Mathf.Abs(p.m11)<.001f)continue;x=Mathf.Max(x,(1+Mathf.Abs(p.m02))/Mathf.Abs(p.m00));y=Mathf.Max(y,(1+Mathf.Abs(p.m12))/Mathf.Abs(p.m11));}}}
@@ -53,8 +53,8 @@ namespace Underwater {
     foreach(var lod in lods)foreach(var r in lod.renderers)if(r&&(camera.cullingMask&(1<<r.gameObject.layer))!=0){visible=true;radius=Mathf.Max(radius,Vector3.Distance(centre,r.bounds.center)+r.bounds.extents.magnitude);}
     if(visible)lodLimit=Mathf.Min(lodLimit,Mathf.Max(.1f,size*projection/(2*height)-radius-.1f));
    }}
-   limit=Mathf.Min(limit,lodLimit/corner);
-   float end=Mathf.Min(limit*.8f,Mathf.Lerp(60,42,deep));
+   if(!Application.isPlaying)limit=Mathf.Min(limit,lodLimit/corner);
+   float end=Mathf.Min(limit*.8f,Mathf.Lerp(26f,21f,deep));
    RenderSettings.fogMode=FogMode.Linear;RenderSettings.fogStartDistance=end*Mathf.Clamp(fogClearFraction,.1f,.7f);RenderSettings.fogEndDistance=end;
    Shader.SetGlobalVector("_ReefVisibility",new Vector4(RenderSettings.fogStartDistance,end,1,0));
   }
@@ -73,7 +73,7 @@ namespace Underwater {
    RenderSettings.ambientMode=AmbientMode.Trilight;RenderSettings.ambientSkyColor=Color.Lerp(new Color(.19f,.34f,.51f),new Color(.025f,.055f,.08f),deep);RenderSettings.ambientEquatorColor=Color.Lerp(new Color(.065f,.12f,.21f),new Color(.01f,.02f,.045f),deep);RenderSettings.ambientGroundColor=Color.Lerp(new Color(.035f,.065f,.085f),new Color(.01f,.02f,.035f),deep);RenderSettings.ambientIntensity=1;
    if(sunlight){sunlight.intensity=Mathf.Lerp(1.65f,.025f,deep);sunlight.color=Color.Lerp(new Color(.78f,.93f,1f),new Color(.28f,.52f,.8f),deep);sunlight.shadowStrength=.65f;}
    }
-   if(camera){camera.backgroundColor=RenderSettings.fogColor;if(automaticLighting)camera.clearFlags=waterBackground?CameraClearFlags.Skybox:CameraClearFlags.SolidColor;}
+   if(camera){camera.backgroundColor=RenderSettings.fogColor;if(automaticLighting)camera.clearFlags=!Application.isPlaying&&waterBackground?CameraClearFlags.Skybox:CameraClearFlags.SolidColor;}
   }
   void Update(){if(!Application.isPlaying){if(previewInEditor)Apply(null);return;}Shader.SetGlobalFloat("_ReefTime",Time.time);if(Time.unscaledTime<nextLightingUpdate)return;nextLightingUpdate=Time.unscaledTime+.1f;if(!cachedCamera)cachedCamera=Camera.main;Apply(cachedCamera);}
  }

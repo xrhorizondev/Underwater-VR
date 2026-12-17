@@ -16,7 +16,8 @@ public sealed class ReefUrpWater:MonoBehaviour {
   if(sky)return;atmosphere=GetComponent<ReefAtmosphere>();view=Camera.main;
   if(!atmosphere||!atmosphere.waterBackground||atmosphere.waterBackground.shader.name!="Skybox/Panoramic")return;
   originalSky=atmosphere.waterBackground;sky=new Material(originalSky);atmosphere.waterBackground=sky;RenderSettings.skybox=sky;
-  if(view)view.clearFlags=CameraClearFlags.Skybox;
+  // A panorama behind fully fogged geometry reveals its silhouette at the far clip.
+  if(view)view.clearFlags=CameraClearFlags.SolidColor;
   foreach(var renderer in FindObjectsByType<Renderer>(FindObjectsInactive.Include,FindObjectsSortMode.None)) {
    var before=renderer.sharedMaterials;var after=(Material[])before.Clone();bool changed=false;
    for(int i=0;i<after.Length;i++)if(after[i]&&after[i].name=="17 Surface refraction") {

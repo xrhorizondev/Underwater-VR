@@ -35,12 +35,19 @@ public class QuestReefPerformance:MonoBehaviour {
   // Match the baseline Quest display cadence; stereo FOV stays runtime-owned.
   Application.targetFrameRate=72;
   ReefCoverageSettings.SetSamples(Samples);Shader.SetGlobalFloat("_ReefFanPixelRadius",.6f);
-  UnityEngine.XR.XRSettings.eyeTextureResolutionScale=EyeResolution;QualitySettings.antiAliasing=Samples;QualitySettings.shadows=ShadowQuality.All;QualitySettings.shadowResolution=ShadowResolution.High;QualitySettings.shadowDistance=10;QualitySettings.shadowCascades=0;QualitySettings.pixelLightCount=1;QualitySettings.lodBias=1.15f;QualitySettings.maximumLODLevel=0;QualitySettings.vSyncCount=0;QualitySettings.realtimeReflectionProbes=false;
+  UnityEngine.XR.XRSettings.eyeTextureResolutionScale=EyeResolution;QualitySettings.antiAliasing=Samples;QualitySettings.shadows=ShadowQuality.All;QualitySettings.shadowResolution=ShadowResolution.High;QualitySettings.shadowDistance=33;QualitySettings.shadowCascades=0;QualitySettings.pixelLightCount=1;QualitySettings.lodBias=1.15f;QualitySettings.maximumLODLevel=0;QualitySettings.vSyncCount=0;QualitySettings.realtimeReflectionProbes=false;
   Shader.SetGlobalFloat("_ReefShadowDistance",QualitySettings.shadowDistance);
   if(RenderSettings.sun){RenderSettings.sun.shadows=LightShadows.Soft;RenderSettings.sun.shadowCustomResolution=1024;}
   QualitySettings.globalTextureMipmapLimit=0;QualitySettings.anisotropicFiltering=AnisotropicFiltering.ForceEnable;
-  QualitySettings.streamingMipmapsActive=true;QualitySettings.streamingMipmapsMemoryBudget=256;
-  view=Camera.main;if(view){view.allowHDR=false;view.allowMSAA=true;view.farClipPlane=Mathf.Min(view.farClipPlane,90);var optics=view.GetComponent<ReefOptics>();if(optics)optics.enabled=false;view.depthTextureMode=DepthTextureMode.None;}
+  QualitySettings.streamingMipmapsActive=false;
+  foreach(var group in FindObjectsByType<LODGroup>(FindObjectsInactive.Include,FindObjectsSortMode.None))
+   ReefStableLod.Pin(group);
+  // Keep the shadow cutoff and far clip behind the maximum 26 m fog end.
+  if(GraphicsSettings.currentRenderPipeline is UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset pipeline){
+   pipeline.shadowCascadeCount=1;
+   pipeline.shadowDistance=33;
+  }
+  view=Camera.main;if(view){view.useOcclusionCulling=false;view.allowHDR=false;view.allowMSAA=true;view.farClipPlane=Mathf.Min(view.farClipPlane,33);var optics=view.GetComponent<ReefOptics>();if(optics)optics.enabled=false;view.depthTextureMode=DepthTextureMode.None;}
   // Mobile material conversion is performed by QuestReefBuild, before the APK
   // is written. Do not scan thousands of renderers or swap shaders on entry.
   // Unity culls against the stereo camera frustum and far plane, including the first frame after a teleport.
