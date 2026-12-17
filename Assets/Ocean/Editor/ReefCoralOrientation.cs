@@ -16,7 +16,11 @@ public static class ReefCoralOrientation {
   {5,new Vector3(300.823517f,252.853775f,70.5346603f)}
  };
  public static bool HasOriginal(int model)=>Originals.ContainsKey(model);
- public static Quaternion RotationFor(int model,float yaw)=>Originals.TryGetValue(model,out var angles)?Quaternion.Euler(angles):Quaternion.Euler(0,yaw,0);
+ public static Quaternion RotationFor(int model,float yaw){
+  if(Originals.TryGetValue(model,out var angles))return Quaternion.Euler(angles);
+  // Coral 10's branches grow along local +Z. Preserve its imported upright axis.
+  return Quaternion.Euler(model==10?-90f:0f,yaw,0f);
+ }
  public static void Run(){
   var scene=EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");
   var counts=new Dictionary<int,int>();foreach(var model in Originals.Keys)counts[model]=0;

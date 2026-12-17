@@ -281,5 +281,48 @@ No model-weight training, token-saving percentage, external publication or devic
 - Final clearer-water Quest build completed: toolkit/Unity actual exit 0; current quest.unity-report.json passed / Succeeded. APK Builds/Quest2-2026-12-16-ClearWater-CoralBases-RoundBubbles/quest.apk, 694845627 bytes. Manifest and APK v2 signature passed; independently inspected lib/arm64-v8a/libil2cpp.so (66031720 bytes). Nonfatal deprecated API/SDK warnings remain; a Gradle daemon shutdown/cache-contention message was observed after packaging, with the build and artifact validation successful.
 - User clarified that some underwater haze should remain. Retained the validated .45 clear fraction / .65 depth-shading strength, distant blue haze and existing depth palette. No further settings change needed for that clarification. APK not installed during this turn; headset appearance/FPS approval pending. No commit/push.
 
+## Restored saved coral grounding — 2026-12-17
+- Found the current scene still used the pre-grounding positions for 1,311 of 1,313 processed coral instances. Restored their position overrides from the Unity-validated ContactRevisionFix scene. Preserved manual placements 496408158 and 1032040915 and all 38,572 other serialized blocks.
+- Verified the source merge against the validated scene hash and checked the saved scene diff. Prior Unity contact checks cover the restored positions. The exact third screenshot angle and headset appearance remain unverified. No new APK built.
+
+## Red branching coral upright pose — 2026-12-17
+- Compared the user's two images and identified Coral 10 by its red branching mesh and albedo. Imported root rotation is approximately -90 degrees about X. The yaw-only placement rule had put the local +Z growth axis sideways.
+- Corrected both authoring entry points and updated only position, rotation and Euler hints for 129 Coral 10 scene instances. Preserved the other 39,754 scene blocks. Final scene SHA-256 21668140E59486B69D6FF5C1F62B4AAA203ECAEAC3D91777D70820EEB00E6F8B.
+- Isolated Unity exit 0 and CORAL_GROUNDING PASSED. All 129 upright poses saved/reopened with support checks passing, 40 on sand and 89 on rock, zero unresolved. Inspected the sand render and a partly obscured reef view. Evidence: Builds/AutomationChecks/RedCoralPose.cached.unity.log and Builds/CoralLayoutWorkspace/Renders/RedCoralPose/5Sand.png. No headset check or APK build.
+
+## Wider coral base checks — 2026-12-17
+- ReefCoralGrounding samples a wider lower band, narrowing to stems on difficult ledges. Rejected long-range trial. Final Invoke-ReefCheck -Mode CoralGrounding in Builds/CoralLayoutWorkspace exited 0 with CORAL_GROUNDING PASSED after save/reopen. 479 sand, 834 rock, 586 surfaces, all sampled feet embedded >=10 mm. Max move 2.203 m. Fire coral 0588 lowered 18 cm.
+- Position-only merge preserved 38,570 other blocks. Source matches verified scene SHA256 463A077CE033F9759669174521116B9BFECDC8B7E1B92AC0219178DF18826D28. Evidence Builds/AutomationChecks/CoralGrounding.result.json and workspace Renders/CoralGrounding/{Contacts.csv,2Rock.png,6Sand.png}. Inspected both renders. Reload saved scene preserving unsaved work. Exact screenshot angles, separate rock and grass bases, individual disconnected details and headset view unverified.
+
+## Reef base contact and seagrass — 2026-12-17
+- Applied the second isolated Unity contact pass to Underwater_Realistic. It moved 136 coral and sponge prefab roots with rotation and scale preserved, and lowered 2,606 seagrass blades across 123 independent mesh assets. The merge applied only prefab positions, mesh references and associated LOD bounds. Source and rendered candidate match SHA256 A041753FF8A0E2DCEE621B84B80BEEBF072CAE559AA5856067567FAD5E213478.
+- Both isolated Unity processes exited 0. Saved coral transforms were checked after reopening. Rendered 81 fixed camera poses before and after, including player start, swim-path samples and low reef views. Reviewed cluster and route contact sheets. Evidence: Builds/CoralLayoutWorkspace/Renders/ReefContactPass, including Before-Cluster11-2.png, After-Cluster11-2.png, After-Cluster13-5.png, Contacts.csv, Seagrass.csv and Unresolved.txt.
+- The conservative fit left 235 coral placements and 1,067 seagrass blade groups flagged for review where the mesh probes did not establish a safe correction. The supplied screenshot's exact camera pose and headset appearance remain unverified. Source Editor may need to reload the saved scene. No APK built or installed.
+
+## Tan branching mounting rock — 2026-12-17
+- Corals_2 underside was inclined 27.09 degrees. Fitted all 127 using the actual bottom face, 24 perimeter samples and centre, adjusting pose and position together. Isolated Unity exit 0, SEATED 127 of 127, verified saved poses on reopen. Inspected matched and side views in Builds/CoralLayoutWorkspace/Renders/Seat (Near2-09, Tan02-2, Near0-04), player and path samples. Exact source screenshot camera unverified.
+- Merged only 127 prefab pose blocks, preserving 39,756 other blocks including source fog. SHA256 F208E0DD4A35237EA73398D230637B521B43DC8C4144B968B4B86686C21F12E1. The previous unresolved list predates this correction. Other species and blade flags still require separate review. Preserve unsaved manual edits when reloading Unity.
+
+## Closed outer rock seams and checked all seagrass — 2026-12-17
+- Reproduced open vertical seams on simplified outer limestone. Reconstructed 485 rocks at both LODs from source limestone and recovered transforms. Updated 212 ClarityOptimization assets in place. Unity exit 0, 970 pieces, zero unpaired/nonmanifold edges after positional welding. Fresh editor exit 0, 36 paired poses including Renders/PlantAudit/Original-Rock11.png and Fixed-Rock11.png under Builds/CoralLayoutWorkspace. Earlier same-session RockAfter images showed stale GPU data.
+- Corrected blade positions in 182 PlantedBlades meshes and scene references/LOD bounds. Rechecked against new rocks. Final isolated Unity exit 0, grass-verify.log BLADES total=17558 moved=0 failed=0 on final iteration. Root edges and centre, upper blade vertex clearance checked. No headset validation. The saved assets are repaired, rerunning the original outer seabed generator could reintroduce split seams.
+
+## Underwater horizon — 2026-12-17
+- Updated ReefDepthZones.shader to blend a gradual radial veil with directional water colour, sunlight and world-space ripple modulation. Captured the player start and 15 route views before/after in Builds/CoralLayoutWorkspace/Renders/Horizon. Isolated Unity exit 0, horizon-after.log reports seam error 0 at both depths and 12 head turns at three depths with max channel drift 1/255. Desktop renders only. Quest stereo appearance and performance untested.
+
+## Shorter visibility and cyan frond fix — 2026-12-17
+- Player far plane 20 m, fog clear fraction .28 and radial visibility cap 15 m shallow to 12 m deep. Measured starts 3.52–4.09 m, ends 12.59–14.62 m on route samples. Coral 1 planes.001 now uses double-sided alpha cutout with depth writes so 129 clusters fade with opaque reef geometry.
+- Isolated Unity exit 0. Builds/CoralLayoutWorkspace/clean.log shows seam and 12 head-turn tests passed. Renders/Horizon/Near-Start.png to Clean-Start.png, bright cyan pixels in the affected crop dropped from 55 to zero. Desktop validation only.
+
+## Diving video palette — 2026-12-17
+- Backup .tmp/DiveReferenceBackup. Existing depth pass now uses per-channel distance absorption, shallow scattering, softer caustics and complete fog at 96% of range. Retuned water palette, sand normal strength and sand/limestone colour and roughness. Far plane 20 m.
+- Isolated Unity exit 0, Builds/CoralLayoutWorkspace/dive-final.log. 850 depth samples, two seams and 12 head turns passed. Renders/Dive has matched Before/After and 72 translated/rotated camera samples across eight habitats. Open-water crop RGB at 18.9 seconds 16/147/247, start view 2/158/200 before, 16/146/238 after. Sample comparison only. ADB listed no devices. Stereo, actual device LOD transitions, comfort and FPS unverified.
+
+## Lighter water fog — 2026-12-17
+- Realistic scene clear fraction .45, ReefDepthZones veil .08, softer midrange fog and absorption. 1,001 formula samples passed monotonic fade, midpoint fog 49% to 15%, opaque by 96%. Scoped git diff --check passed. Next verify in Unity and headset.
+- Second pass after sampling Dec 17 152715 dive recording. Clear fraction .49, veil .055, curve coefficient .20. Midpoint fog 15% to 5.9%, monotonic through 1,001 samples, opaque by 96%. Scoped diff check passed. Unity and headset comparison pending.
+- Visibility expansion Dec 17. Realistic camera far plane 26 m, ReefAtmosphere fog caps 20 m shallow and 16 m deep. Existing layer/LOD limits retained. 5,050 formula cases and scoped diff check passed. Verify actual range, pop-in and FPS in Unity/Quest.
+- Wider view Dec 17. Camera 0.03–34 m, shallow/deep fog caps 26/21 m. ReefStableLod scales base distances 1.10/1.15/1.25 at lookup. Checked ordering for 890 serialized ranges, 5,050 fog limit cases and scoped diff check. Unity compilation and headset pop-in, depth precision and FPS checks pending.
+
 ## 2026-12-17 visibility
 Quest pins LOD0, disables mip streaming and occlusion, sets 33 m far/shadow cutoff and uses fog-colour background. URP active. Isolated CoralLayoutWorkspace Fog exit 0, 13 samples final contrast 0, active first-level checks passed (Builds/AutomationChecks/Fog.unity.log). Quest build stopped on user request before APK, no install. Pending stereo travel, shadow stability, residency and FPS under full-detail load.

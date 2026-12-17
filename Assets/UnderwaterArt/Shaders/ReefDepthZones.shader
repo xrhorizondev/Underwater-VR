@@ -44,7 +44,33 @@ Shader "Underwater/Depth Zones" {
     float range=max(.001,_ReefVisibility.y-_ReefVisibility.x);
     float oldFog=saturate((eyeDepth-_ReefVisibility.x)/range);
     float radialFog=saturate((distanceToPoint-_ReefVisibility.x)/range);
-    float3 target=WaterColor(max(0,8-samplePosition.y));
+    // Start with a thin veil, then soften the last stretch before geometry culls.
+    float travel=saturate(distanceToPoint/_ReefVisibility.y);
+    float veil=.055*smoothstep(.08,.72,travel);
+    radialFog=lerp(radialFog,1,veil);
+    radialFog+=.20*radialFog*radialFog*(1-radialFog);
+    // Leave a fully obscured outer band before any distance culling.
+    radialFog=lerp(radialFog,1,smoothstep(.77,.96,travel));
+    float3 direction=(world-origin)/distanceToPoint;
+    float waterDepth=max(0,8-samplePosition.y);
+    float3 target=WaterColor(waterDepth);
+    // Use the same radiance for distant geometry and open water in both eyes.
+    float daylight=1-smoothstep(12,65,max(0,8-origin.y));
+    float overhead=smoothstep(-.42,.92,direction.y);
+    float towardSun=saturate(dot(direction,-_ReefSunRay));
+    float sunSquared=towardSun*towardSun;
+    float glow=sunSquared*sunSquared*sunSquared;
+    float3 attenuation=lerp(float3(.42,.56,.83),float3(.94,1.04,1.02),overhead);
+    target*=lerp(1,attenuation,daylight);
+    target+=daylight*glow*float3(.065,.15,.14);
+    // Sample broad bands of refracted light along the sun's world-space direction.
+    if(daylight>.001 && radialFog>.001){
+     float2 slope=_ReefSunRay.xz/min(-.15,_ReefSunRay.y);
+     float2 shaft=samplePosition.xz+slope*waterDepth;
+     float bands=ReefMovingCaustics(shaft*.18,12);
+     float scatter=(bands-.55)*daylight*(.12+.4*glow)*overhead;
+     target*=1+scatter;
+    }
     bool background=raw<=.000001;
     #if !UNITY_REVERSED_Z
      background=raw>=.999999;
@@ -67,7 +93,13 @@ Shader "Underwater/Depth Zones" {
     float depth=max(0,8-world.y);
     float light=depth<=30?lerp(1,.6,smoothstep(12,30,depth)):depth<=55?lerp(.6,.12,smoothstep(30,55,depth)):lerp(.12,.025,smoothstep(55,85,depth));
     light=lerp(1,light,saturate(_ReefDepthShading));
-    float3 detail=(source.rgb-_ReefWaterColor.rgb*oldFog)*remaining*light;
+    // Absorption depends on the submerged light path. Preserve hand and mask detail.
+    float path=max(0,distanceToPoint-.65);
+    float3 transmission=exp2(-path*float3(.19,.028,.015));
+    float3 detail=max(0,source.rgb-_ReefWaterColor.rgb*oldFog)*remaining*light*transmission;
+    // Short paths scatter green-blue light before the distant blue dominates.
+    float shallows=daylight*(1-radialFog)*smoothstep(.65,5.5,distanceToPoint);
+    detail+=shallows*float3(.001,.084,.075);
     // Refracted sunlight on upward-facing shallow sand/rock surfaces. Only
     // modulate existing light, so deep water cannot acquire a bright local pool.
     float3 normal=normalize(cross(ddy(world),ddx(world)));
@@ -77,7 +109,7 @@ Shader "Underwater/Depth Zones" {
      float3 ray=abs(_ReefSunRay.y)>.1?_ReefSunRay:float3(.25,-1,.15);
      float2 surfacePoint=world.xz-ray.xz*((world.y-8)/ray.y);
      float caustic=smoothstep(.5,.72,ReefMovingCaustics(surfacePoint,distanceToPoint));
-     detail*=1+.9*caustic*causticFade;
+     detail*=1+.52*caustic*causticFade;
     }
     return half4(max(0,detail+target*radialFog),source.a);
    }

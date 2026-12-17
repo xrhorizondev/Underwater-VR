@@ -18,9 +18,7 @@ public static class ReefCoralGrounding {
  static readonly Dictionary<Vector2Int,List<Surface>> grid=new();
  static readonly Dictionary<Mesh,Vector3[]> vertices=new();
  static readonly List<Bounds> occupied=new();
- static readonly List<Vector3> sandSites=new();
  static readonly List<Surface> allSurfaces=new();static readonly List<Mesh> proxyMeshes=new();
- static Bounds sandBounds;static bool hasSandBounds;
  static Vector2Int Cell(Vector3 p)=>new Vector2Int(Mathf.FloorToInt(p.x/4),Mathf.FloorToInt(p.z/4));
  static bool Ground(Vector3 point,float ceiling,out RaycastHit hit,out Surface support){
   hit=default;support=null;if(!grid.TryGetValue(Cell(point),out var candidates))return false;
@@ -49,13 +47,14 @@ public static class ReefCoralGrounding {
   // The brain scan has a substrate pedestal: plant at its shoulder.
   string asset=PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(root.gameObject);
   float baseY=bounds.min.y+(asset.EndsWith("Corals_6.fbx",StringComparison.Ordinal)?bounds.size.y*.40f:0);
-  float band=Mathf.Clamp(bounds.size.y*.025f,.004f,.03f);var feet=new Dictionary<Vector2Int,Vector3>();
-  foreach(var pair in all)foreach(var v in pair.points){var p=pair.filter.transform.TransformPoint(v);if(p.y>=baseY-band*.25f&&p.y<=baseY+(asset.EndsWith("Corals_1.fbx",StringComparison.Ordinal)?Mathf.Max(band,bounds.size.y*.08f):band)){
-   var key=new Vector2Int(Mathf.FloorToInt((p.x-bounds.min.x)/Mathf.Max(.001f,bounds.size.x)*12),Mathf.FloorToInt((p.z-bounds.min.z)/Mathf.Max(.001f,bounds.size.z)*12));
+  // Sample the lower skirt, including individual tube bases above the lowest tip.
+  float band=Mathf.Clamp(bounds.size.y*(asset.EndsWith("Corals_1.fbx",StringComparison.Ordinal)?.20f:.12f),.012f,.21f);var feet=new Dictionary<Vector2Int,Vector3>();
+  foreach(var pair in all)foreach(var v in pair.points){var p=pair.filter.transform.TransformPoint(v);if(p.y>=baseY-.001f&&p.y<=baseY+band){
+   var key=new Vector2Int(Mathf.FloorToInt((p.x-bounds.min.x)/Mathf.Max(.001f,bounds.size.x)*20),Mathf.FloorToInt((p.z-bounds.min.z)/Mathf.Max(.001f,bounds.size.z)*20));
    if(!feet.TryGetValue(key,out var previous)||p.y<previous.y)feet[key]=p;
   }}
   Vector3 anchor=Vector3.zero;foreach(var p in feet.Values)anchor+=p;anchor/=feet.Count;anchor.y=baseY;
-  var footArray=feet.Values.Where((p,i)=>i%Mathf.Max(1,feet.Count/96)==0).Take(128).ToArray();
+  var footArray=feet.Values.ToArray();
   bool Under(string name){for(var t=root;t;t=t.parent)if(t.name==name)return true;return false;}
   return new Colony{root=root,body=samples.ToArray(),feet=footArray,anchor=anchor,original=root.position,rotation=root.localRotation,scale=root.localScale,bounds=bounds,sandOnly=Under("Authored sand coral gardens"),rockOnly=Under("Authored coral gardens")};
  }
@@ -74,7 +73,7 @@ public static class ReefCoralGrounding {
   if(horizontal.sqrMagnitude>.001f&&Mathf.Abs(c.anchor.x-Mathf.Sin(c.anchor.z*.115f)*2)>4.5f&&Mathf.Abs(at.x-Mathf.Sin(at.z*.115f)*2)<4.5f)return false;
   // Sink until the downhill rim also contacts the visible support.
   float sink=0;
-  foreach(var foot in c.feet){var p=foot+delta;if(!Ground(p,hit.point.y+.3f,out var h,out _))return false;sink=Mathf.Max(sink,p.y-h.point.y-.008f);}
+  foreach(var foot in c.feet){var p=foot+delta;if(!Ground(p,hit.point.y+.3f,out var h,out _))return false;sink=Mathf.Max(sink,p.y-h.point.y+.015f);}
   if(sink>.24f)return false;
   delta.y-=sink;
   var moved=c.bounds;moved.center+=delta;
@@ -85,7 +84,7 @@ public static class ReefCoralGrounding {
    if(!Ground(p,hit.point.y+.3f,out var h,out _))continue;
    float gap=p.y-h.point.y;
    if(gap>=-.36f&&gap<=.012f)touching++;
-   if(gap<-.36f||gap>.025f)return false;
+   if(gap<-.36f||gap>-.01f)return false;
   }
   if(touching<c.feet.Length*.95f)return false;
   int tested=0,buried=0;float worst=0;int stride=Mathf.Max(1,c.body.Length/72);
@@ -99,29 +98,34 @@ public static class ReefCoralGrounding {
  }
  static bool Fit(Colony c,out Vector3 selected,out Surface surface){
   selected=default;surface=null;float best=float.PositiveInfinity;
-  var centre=Vector3.zero;
-  // An orphan outside the reef cannot reach support with a local search.
-  // Start its search just inside the existing sand, retaining its along-reef position.
-  if(hasSandBounds&&(c.anchor.x<sandBounds.min.x||c.anchor.x>sandBounds.max.x||c.anchor.z<sandBounds.min.z||c.anchor.z>sandBounds.max.z)){
-   float margin=Mathf.Max(1,c.bounds.extents.magnitude);
-   centre=new Vector3(Mathf.Clamp(c.anchor.x,sandBounds.min.x+margin,sandBounds.max.x-margin)-c.anchor.x,0,Mathf.Clamp(c.anchor.z,sandBounds.min.z+margin,sandBounds.max.z-margin)-c.anchor.z);
-  }
-   for(int ring=0;ring<=48;ring++){
-   float radius=ring*.25f;int count=ring==0?1:Mathf.Max(12,Mathf.CeilToInt(radius*20));
-   if(centre==Vector3.zero&&radius*radius>best)break;
-   for(int j=0;j<count;j++){
-    float angle=j*Mathf.PI*2/count;var horizontal=centre+new Vector3(Mathf.Cos(angle)*radius,0,Mathf.Sin(angle)*radius);
-    if(Candidate(c,horizontal,out var delta,out var support,out float score)&&score<best){best=score;selected=delta;surface=support;}
+  // Prefer a broad seated skirt. On narrow ledges progressively restrict
+  // the footprint to the stem before expanding the search locally.
+  var skirt=c.feet;
+  foreach(float fraction in new[]{1f,.65f,.4f,.2f,0f}){
+   float height=skirt.Max(p=>p.y)-c.anchor.y;
+   float cutoff=c.anchor.y+Mathf.Max(.004f,height*fraction)+.0001f;
+   c.feet=skirt.Where(p=>p.y<=cutoff).ToArray();
+   if(c.feet.Length==0)continue;
+   var centre=Vector3.zero;
+   foreach(var foot in c.feet)centre+=foot;
+   centre/=c.feet.Length;centre.y=c.anchor.y;c.anchor=centre;
+   for(int ring=0;ring<=(fraction==0?24:5);ring++){
+    float radius=ring*.10f;int count=ring==0?1:Mathf.Max(12,Mathf.CeilToInt(radius*40));
+    if(radius*radius>best)break;
+    for(int j=0;j<count;j++){
+     float angle=j*Mathf.PI*2/count;
+     var horizontal=new Vector3(Mathf.Cos(angle)*radius,0,Mathf.Sin(angle)*radius);
+     if(Candidate(c,horizontal,out var delta,out var support,out float score)&&score<best&&Mathf.Abs(delta.y)<(fraction==0?2f:.6f)){
+      best=score;selected=delta;surface=support;
+     }
+    }
    }
-  }
-  if(surface==null)foreach(var site in sandSites.OrderBy(p=>(p-c.anchor).sqrMagnitude).Take(1000)){
-   var horizontal=new Vector3(site.x-c.anchor.x,0,site.z-c.anchor.z);
-   if(Candidate(c,horizontal,out var delta,out var support,out float score,site.y+.5f)&&score<best){best=score;selected=delta;surface=support;}
+   if(surface!=null)break;
   }
   return surface!=null;
  }
  public static void Run(){
-  var scene=EditorSceneManager.OpenScene(ScenePath);Directory.CreateDirectory(Output);grid.Clear();vertices.Clear();occupied.Clear();sandSites.Clear();allSurfaces.Clear();proxyMeshes.Clear();hasSandBounds=false;
+  var scene=EditorSceneManager.OpenScene(ScenePath);Directory.CreateDirectory(Output);grid.Clear();vertices.Clear();occupied.Clear();allSurfaces.Clear();proxyMeshes.Clear();
   var proxies=EditorSceneManager.NewPreviewScene();var supportTest=typeof(CoralAttachmentRepair).GetMethod("Support",BindingFlags.NonPublic|BindingFlags.Static);
   var roots=UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsInactive.Include,FindObjectsSortMode.None).Where(Visible)
    .Select(f=>PrefabUtility.GetNearestPrefabInstanceRoot(f.gameObject)).Where(go=>go&&PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(go).StartsWith(Library,StringComparison.Ordinal)).Select(go=>go.transform).Distinct().ToArray();
@@ -142,8 +146,6 @@ public static class ReefCoralGrounding {
     var collider=go.AddComponent<MeshCollider>();collider.sharedMesh=mesh;
     var s=new Surface{collider=collider,bounds=mesh.bounds,name=f.name,points=mesh.vertices,triangles=trianglesWorld,sand=f.name.StartsWith("Continuous seabed")||f.name.EndsWith("stitched sand")};
     allSurfaces.Add(s);
-    if(s.sand){if(hasSandBounds)sandBounds.Encapsulate(s.bounds);else{sandBounds=s.bounds;hasSandBounds=true;}}
-    if(s.sand){var points=f.sharedMesh.vertices;var triangles=f.sharedMesh.triangles;int stride=Mathf.Max(1,triangles.Length/3/500);for(int i=0;i+2<triangles.Length;i+=stride*3)sandSites.Add(f.transform.TransformPoint((points[triangles[i]]+points[triangles[i+1]]+points[triangles[i+2]])/3));}
     var min=Cell(s.bounds.min);var max=Cell(s.bounds.max);
     for(int x=min.x;x<=max.x;x++)for(int z=min.y;z<=max.y;z++){var key=new Vector2Int(x,z);if(!grid.TryGetValue(key,out var list)){list=new List<Surface>();grid.Add(key,list);}list.Add(s);}
     surfaceCount++;
@@ -186,7 +188,7 @@ public static class ReefCoralGrounding {
     var anchor=c.anchor+c.root.position-c.original;
     if(!Ground(anchor,anchor.y+.35f,out var contact,out _)||(anchor.y-contact.point.y>-.05f||anchor.y-contact.point.y<-.31f))throw new Exception("Saved coral base lost support: "+c.root.name+" anchor="+anchor+" expected="+c.supportName+" hit="+contact.point+" gap="+(anchor.y-contact.point.y));
    }
-   foreach(var c in colonies)foreach(var foot in c.feet){var p=foot+c.root.position-c.original;if(!Ground(p,c.supportCeiling,out var h,out _)||p.y-h.point.y>.025f||p.y-h.point.y<-.36f)throw new Exception("Saved coral footprint unsupported: "+c.root.name+" point="+p+" floor="+h.point+" gap="+(p.y-h.point.y));}
+   foreach(var c in colonies)foreach(var foot in c.feet){var p=foot+c.root.position-c.original;if(!Ground(p,c.supportCeiling,out var h,out _)||p.y-h.point.y>-.01f||p.y-h.point.y<-.36f)throw new Exception("Saved coral footprint unsupported: "+c.root.name+" point="+p+" floor="+h.point+" gap="+(p.y-h.point.y));}
    Capture(colonies);
    File.WriteAllText(Output+"Summary.json",JsonUtility.ToJson(new Report{corals=colonies.Length,moved=movedCount,sand=sand,rock=rock,supports=surfaceCount,maxMove=maxMove},true));
    Debug.Log("CORAL_GROUNDING PASSED: "+colonies.Length+" seated colonies; moved="+movedCount+" sand="+sand+" rock="+rock+"; rotations/scales preserved; no unresolved bases");

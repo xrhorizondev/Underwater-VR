@@ -27,13 +27,16 @@ public sealed class ReefStableLod:MonoBehaviour {
  public static bool UsesSmoothLod(LODGroup g)=>true;
  public static Bounds VisibleBounds(LODGroup g){bool first=true;var b=new Bounds(g.transform.position,Vector3.zero);var lods=g.GetLODs();if(lods.Length>0)foreach(var r in lods[0].renderers)if(r&&r.shadowCastingMode!=UnityEngine.Rendering.ShadowCastingMode.ShadowsOnly){if(first){b=r.bounds;first=false;}else b.Encapsulate(r.bounds);}return b;}
  public static Vector3 RecommendedDistances(LODGroup g){var b=VisibleBounds(g);float size=Mathf.Max(b.size.x,Mathf.Max(b.size.y,b.size.z));if(IsGrass(g))return new Vector3(10,24,70);if(IsCoral(g))return new Vector3(Mathf.Clamp(8+size*1.5f,9,16),Mathf.Clamp(20+size*2,22,36),Mathf.Clamp(75+size,76,90));return new Vector3(Mathf.Clamp(12+size*.7f,12,28),Mathf.Clamp(28+size,28,52),Mathf.Clamp(85+size,85,100));}
- public static Vector3 Distances(LODGroup g){var s=g.GetComponent<ReefStableLod>();return s&&s.detailDistances.x>0?s.detailDistances:RecommendedDistances(g);}
+ public static Vector3 Distances(LODGroup g){var s=g.GetComponent<ReefStableLod>();var ranges=s&&s.detailDistances.x>0?s.detailDistances:RecommendedDistances(g);
+  // Scale authored distances once per lookup, keeping the largest increase for distant scenery.
+  return Vector3.Scale(ranges,new Vector3(1.1f,1.15f,1.25f));
+ }
  public static void ExtendViewingRange(LODGroup g)=>ConfigureCoral(g);
  public static void ConfigureCoral(LODGroup g){
+  if(Application.isPlaying){Pin(g);return;}
   var lods=g.GetLODs();if(lods.Length==0)return;var b=VisibleBounds(g);float radius=b.extents.magnitude;var ranges=Distances(g);float factor=CoralProjectionFactor(Camera.main);
   // Large colonies need surface-distance allowance. Cap selection scale only,
   // preserving renderer bounds, transforms, meshes and collider geometry.
-  if(Application.isPlaying){Pin(g);return;}
   float size=Mathf.Max(.01f,Mathf.Max(b.size.x,Mathf.Max(b.size.y,b.size.z)));float selection=Mathf.Min(size,1.6f*(ranges.x+radius)/factor);
   for(int i=0;i<lods.Length;i++){float boundary=Boundary(ranges,i,lods.Length),end=boundary+radius,start=boundary*.8f+radius;float lower=Mathf.Clamp(selection*factor/(2*end),.000001f,.94f),upper=i==0?1:lods[i-1].screenRelativeTransitionHeight;float startHeight=Mathf.Min(upper,selection*factor/(2*start));lods[i].screenRelativeTransitionHeight=Mathf.Min(lower,upper*.98f);lods[i].fadeTransitionWidth=Mathf.Clamp01((startHeight-lods[i].screenRelativeTransitionHeight)/Mathf.Max(.000001f,upper-lods[i].screenRelativeTransitionHeight));}
   g.SetLODs(lods);g.localReferencePoint=g.transform.InverseTransformPoint(b.center);var s=g.transform.lossyScale;g.size=selection/Mathf.Max(.00001f,Mathf.Max(Mathf.Abs(s.x),Mathf.Max(Mathf.Abs(s.y),Mathf.Abs(s.z))));g.fadeMode=LODFadeMode.CrossFade;g.animateCrossFading=false;g.ForceLOD(-1);

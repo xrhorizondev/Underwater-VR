@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [ValidateSet('ContactRevision','CoralLayout','UrpWater','Urp','Fog','DolphinLive','Combined','Validate','Build','Immersion','Manta','Performance','GrabCheck','GloveTravelCheck','HandRegression','CreateAndRender','Render','BuildWindows')][string]$Mode='Validate',
+    [ValidateSet('CoralGrounding','ContactRevision','CoralLayout','UrpWater','Urp','Fog','DolphinLive','Combined','Validate','Build','Immersion','Manta','Performance','GrabCheck','GloveTravelCheck','HandRegression','CreateAndRender','Render','BuildWindows')][string]$Mode='Validate',
     [string]$Project=(Split-Path -Parent $PSScriptRoot),
     [string]$Workspace,
     [string]$UnityPath
@@ -32,7 +32,7 @@ foreach ($folder in @('Assets','Packages','ProjectSettings','CodexBuild')) {
     & robocopy (Join-Path $Project $folder) $destination /MIR /MT:8 /XJ /R:1 /W:1 /NFL /NDL /NJH /NJS /NP | Out-Null
     if ($LASTEXITCODE -gt 7) { throw "Copy failed: $folder" }
 }
-$method=if ($Mode -eq 'ContactRevision') {'Underwater.Editor.ReefContactRevision.Run'} elseif ($Mode -eq 'CoralLayout') {'Underwater.Editor.ReefCoralLayout.Run'} elseif ($Mode -eq 'UrpWater') {'Underwater.Editor.ReefUrpWaterRepair.Run'} elseif ($Mode -eq 'Urp') {'Underwater.Editor.ReefUrpMigration.Run'} elseif ($Mode -eq 'Fog') {'Underwater.Editor.ReefFogValidation.Run'} elseif ($Mode -eq 'DolphinLive') {'Underwater.Editor.DolphinLiveValidation.Run'} elseif ($Mode -eq 'Combined') {'Underwater.Editor.ReefCombinedValidation.Run'} elseif ($Mode -eq 'HandRegression') {'Underwater.Editor.SmallFishSnapRepair.Validate'} elseif ($Mode -in @('CreateAndRender','Render','BuildWindows')) {"Underwater.Editor.RealisticReefBuilder.$Mode"} else {"Underwater.Editor.QuestReefBuild.$Mode"}
+$method=if ($Mode -eq 'CoralGrounding') {'Underwater.Editor.ReefCoralGrounding.Run'} elseif ($Mode -eq 'ContactRevision') {'Underwater.Editor.ReefContactRevision.Run'} elseif ($Mode -eq 'CoralLayout') {'Underwater.Editor.ReefCoralLayout.Run'} elseif ($Mode -eq 'UrpWater') {'Underwater.Editor.ReefUrpWaterRepair.Run'} elseif ($Mode -eq 'Urp') {'Underwater.Editor.ReefUrpMigration.Run'} elseif ($Mode -eq 'Fog') {'Underwater.Editor.ReefFogValidation.Run'} elseif ($Mode -eq 'DolphinLive') {'Underwater.Editor.DolphinLiveValidation.Run'} elseif ($Mode -eq 'Combined') {'Underwater.Editor.ReefCombinedValidation.Run'} elseif ($Mode -eq 'HandRegression') {'Underwater.Editor.SmallFishSnapRepair.Validate'} elseif ($Mode -in @('CreateAndRender','Render','BuildWindows')) {"Underwater.Editor.RealisticReefBuilder.$Mode"} else {"Underwater.Editor.QuestReefBuild.$Mode"}
 $out=Join-Path $Project 'Builds\AutomationChecks'
 New-Item -ItemType Directory -Force -Path $out | Out-Null
 $log=Join-Path $out "$Mode.unity.log"
@@ -49,5 +49,8 @@ $result | ConvertTo-Json
 if ($process.ExitCode -ne 0) { throw "Unity $Mode failed. Read the filtered summary in $out" }
 if ($Mode -eq 'CoralLayout' -and -not (Select-String -LiteralPath $log -SimpleMatch 'CORAL_LAYOUT PASSED:' -Quiet)) {
     throw 'Unity exited without the coral layout success marker.'
+}
+if ($Mode -eq 'CoralGrounding' -and -not (Select-String -LiteralPath $log -SimpleMatch 'CORAL_GROUNDING PASSED:' -Quiet)) {
+    throw 'Unity exited without the coral grounding success marker.'
 }
 # Validation output stays in the workspace. Copy back only reviewed, intentional changes.

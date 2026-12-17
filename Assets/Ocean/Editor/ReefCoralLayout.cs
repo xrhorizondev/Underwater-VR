@@ -62,8 +62,9 @@ public static class ReefCoralLayout {
      int model=accepted%3==0?dominant:(dominant+accepted*3)%10;
      var instance=(GameObject)PrefabUtility.InstantiatePrefab(prefabs[model],scene);
      instance.transform.SetParent(group.transform,false);
-     instance.transform.rotation=Quaternion.FromToRotation(Vector3.up,Vector3.Slerp(Vector3.up,ground.normal,.65f))*Quaternion.Euler(0,Next(0,360),0);
+     var yaw=Next(0,360);
      if(ReefCoralOrientation.HasOriginal(model+1))instance.transform.localRotation=ReefCoralOrientation.RotationFor(model+1,0);
+     else instance.transform.rotation=Quaternion.FromToRotation(Vector3.up,Vector3.Slerp(Vector3.up,ground.normal,.65f))*ReefCoralOrientation.RotationFor(model+1,yaw);
      var renderers=instance.GetComponentsInChildren<Renderer>();
      if(renderers.Length==0)throw new Exception("Coral has no renderer.");
      Bounds BoundsNow(){var b=renderers[0].bounds;foreach(var r in renderers)b.Encapsulate(r.bounds);return b;}
