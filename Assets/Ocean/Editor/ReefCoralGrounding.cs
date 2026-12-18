@@ -129,6 +129,12 @@ public static class ReefCoralGrounding {
   var proxies=EditorSceneManager.NewPreviewScene();var supportTest=typeof(CoralAttachmentRepair).GetMethod("Support",BindingFlags.NonPublic|BindingFlags.Static);
   var roots=UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsInactive.Include,FindObjectsSortMode.None).Where(Visible)
    .Select(f=>PrefabUtility.GetNearestPrefabInstanceRoot(f.gameObject)).Where(go=>go&&PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(go).StartsWith(Library,StringComparison.Ordinal)).Select(go=>go.transform).Distinct().ToArray();
+  foreach(var root in roots){
+   if(!PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(root.gameObject).EndsWith("/Corals_8.fbx",StringComparison.Ordinal))continue;
+   if(Vector3.Dot(root.forward,Vector3.up)>.99999f)continue;
+   root.rotation=ReefCoralOrientation.RotationFor(8,0);
+   PrefabUtility.RecordPrefabInstancePropertyModifications(root);
+  }
   var colonies=roots.Select(Read).OrderByDescending(c=>c.bounds.size.sqrMagnitude).ToArray();
   if(colonies.Length<1200)throw new Exception("Unexpected coral coverage: "+colonies.Length);
   int surfaceCount=0,movedCount=0,sand=0,rock=0;float maxMove=0;var rows=new List<string>{"root_id,name,support,move_x,move_y,move_z,stem_gap_m"};var unresolved=new List<string>();
@@ -199,8 +205,10 @@ public static class ReefCoralGrounding {
   var atmosphere=UnityEngine.Object.FindFirstObjectByType<ReefAtmosphere>();var water=atmosphere.GetComponent<ReefUrpWater>();if(!water){water=atmosphere.gameObject.AddComponent<ReefUrpWater>();water.Initialize();}
   var fill=new GameObject("Temporary inspection fill").AddComponent<Light>();fill.type=LightType.Directional;fill.intensity=.5f;fill.shadows=LightShadows.None;
   int index=0;var views=new List<string>();
-  foreach(bool sand in new[]{false,true})foreach(float z in new[]{0f,32f,64f,224f}){
-   var candidates=colonies.Where(c=>sand?c.sandOnly:!c.sandOnly);if(z==32)candidates=candidates.Where(c=>PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(c.root.gameObject).EndsWith("Corals_6.fbx",StringComparison.Ordinal));if(z==64)candidates=candidates.Where(c=>PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(c.root.gameObject).EndsWith("Corals_1.fbx",StringComparison.Ordinal));var c=candidates.OrderBy(c=>Mathf.Abs(c.anchor.z-z)+Mathf.Abs(c.anchor.x)*.2f).First();
+  foreach(var group in colonies.GroupBy(item=>PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(item.root.gameObject)).OrderBy(grouping=>grouping.Key)){
+   var c=group.OrderBy(item=>Mathf.Abs(item.anchor.z)+Mathf.Abs(item.anchor.x)*.2f).First();
+   bool sand=c.sandOnly;
+   views.Add(index+" "+group.Key);
    var bounds=c.bounds;bounds.center+=c.root.position-c.original;float distance=Mathf.Max(1.2f,bounds.size.magnitude*1.5f);
    var anchor=c.anchor+c.root.position-c.original;var focus=anchor+Vector3.up*bounds.size.y*.3f;Vector3 selected=focus+Vector3.up*distance;float best=float.PositiveInfinity;
    foreach(float elevation in new[]{.35f,.65f,1f})for(int angle=0;angle<32;angle++){

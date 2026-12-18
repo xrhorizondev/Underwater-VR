@@ -3,6 +3,12 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 namespace Underwater.Editor {
 public static class ReefFogValidation {
+ public static void EnvironmentCheck(){
+  ReefCoralGrounding.Run();
+  Run();
+  ReefCollisionValidation.Run();
+  Debug.Log("REEF_ENVIRONMENT_VALIDATED");
+ }
  public static void Run(){
   EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");
   var camera=Camera.main;var atmosphere=UnityEngine.Object.FindFirstObjectByType<ReefAtmosphere>();

@@ -12,7 +12,8 @@ public static class ReefCoralOrientation {
   {6,new Vector3(275.439911f,139.69957f,170.038223f)},
   {2,new Vector3(297.321747f,76.063179f,314.311859f)},
   {3,new Vector3(279.19223f,230.76445f,156.004425f)},
-  {8,new Vector3(321.365082f,238.702042f,178.798401f)},
+  // Stack the branching tiers along world up, keeping the closest original heading.
+  {8,new Vector3(-90f,57.5f,0f)},
   {5,new Vector3(300.823517f,252.853775f,70.5346603f)}
  };
  public static bool HasOriginal(int model)=>Originals.ContainsKey(model);

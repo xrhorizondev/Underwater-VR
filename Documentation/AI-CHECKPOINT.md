@@ -326,3 +326,16 @@ No model-weight training, token-saving percentage, external publication or devic
 
 ## 2026-12-17 visibility
 Quest pins LOD0, disables mip streaming and occlusion, sets 33 m far/shadow cutoff and uses fog-colour background. URP active. Isolated CoralLayoutWorkspace Fog exit 0, 13 samples final contrast 0, active first-level checks passed (Builds/AutomationChecks/Fog.unity.log). Quest build stopped on user request before APK, no install. Pending stereo travel, shadow stability, residency and FPS under full-detail load.
+
+## 2026-12-18 tiered coral and scenery contacts
+- Environment exit 0 (Builds/AutomationChecks/Environment.unity.log, BranchReviewWorkspace, before upright fix). Quest processing added 1,442 coral mesh contacts using 11 cached shapes, 209 passable plant query meshes, no missing eligible rock colliders added. 13 rendered fog samples, final contrast 0, LOD0 pin checks and collision fixture passed.
+- CoralGrounding exit 0 (TieredCoralWorkspace). Coral 8 growth +Z upright, all 134 corrected. Reviewed Renders/CoralGrounding/8Rock.png. 1,313 seated, 467 moved >1 cm, max 2.5765 m, 486 sand / 827 rock, zero unresolved bases. Merged only position values and Coral 8 rotation/hints. Verified 1,313 source transforms match Unity reload within 1e-6.
+- Run Tools/Invoke-ReefCheck.ps1 -Mode Environment in an unlocked isolated workspace for combined regression. Avoid copying live Library caches. ADB empty twice. Pending full rock/plant and overlap audit, final Quest build, stereo movement/rotation, contact and FPS/frame-time route retests. No headset approval.
+
+## Saved scenery contacts — 2026-12-18
+Contacts mode saved 1,656 MeshColliders (arch, four stitched sand sections, 1,442 coral meshes, 209 passable plant patches), one anemone trigger and a separate prefab arch collider. Reviewed and transferred collider-only changes and shared Assets/ReefContacts shapes. Fresh mirror retest exit 0, Builds/AutomationChecks/Contacts.unity.log, 2,310 checked, zero additions on both passes, arch raycast and collision fixture passed. Ocean surface intentionally excluded. No headset test.
+
+## Quest 2 device test — 2026-12-18
+- Isolated QuestContactsAndroid, toolkit build exit 0, Unity Succeeded and signed APK validation passed. Builds/QuestContactTest/quest.apk is diagnostic only. Original installed app preserved, temporary .contacttest removed. Test-only code in isolated QuestReefPerformance.cs.
+- route-21512.log and route-21838.log complete. Two runs across 8 habitat centers, 4 scripted headings each, ~51.29 m combined. Arch active, 48/48 solid contacts each run. 6,437 app updates, min/avg/max interval 13.097/19.922/48.793 ms, 149 over 27.8 ms.
+- No verified stereo rendering. OpenXR focused at 72 Hz but main camera callback absent, eye width 0, no confirmed stereo passes. App timings cannot certify VR FPS. Next verify active eye rendering on a worn headset before visual, LOD, comfort and performance acceptance.
