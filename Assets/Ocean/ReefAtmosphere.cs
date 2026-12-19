@@ -34,11 +34,52 @@ namespace Underwater {
   [Range(0,1)] public float depthShadingStrength=.65f;
   readonly System.Collections.Generic.List<UnityEngine.XR.XRDisplaySubsystem> displays=new();
   LODGroup[] fogGroups;float nextFogScan,lodLimit=float.PositiveInfinity,lodProjection;
-  void OnEnable(){fogGroups=null;}
+  [HideInInspector] public MeshRenderer[] questCorals;
+  Bounds[] coralBounds;
+  bool[] hidden;
+  void OnEnable(){
+   fogGroups=null;
+   if(Application.isPlaying&&questCorals!=null&&questCorals.Length>0)
+    RenderPipelineManager.beginCameraRendering+=BeforeCamera;
+  }
+  void BeforeCamera(ScriptableRenderContext context,Camera camera){
+   CullCorals(camera==limitedCamera&&RenderSettings.fog&&RenderSettings.fogMode==FogMode.Linear?camera:null);
+  }
+  // Only fixed, non-shadow-casting reef meshes are registered by the Quest build.
+  // Project the entire box onto each eye's forward axis, including a tracking margin.
+  static float NearestDepth(Vector4 row,Bounds box){
+   var p=box.center;var e=box.extents;
+   return -(row.x*p.x+row.y*p.y+row.z*p.z+row.w)
+    -Mathf.Abs(row.x)*e.x-Mathf.Abs(row.y)*e.y-Mathf.Abs(row.z)*e.z;
+  }
+  public void CullCorals(Camera camera){
+   if(questCorals==null||questCorals.Length==0)return;
+   if(coralBounds==null){
+    if(!camera)return;
+    coralBounds=new Bounds[questCorals.Length];
+    hidden=new bool[questCorals.Length];
+    for(int i=0;i<questCorals.Length;i++)if(questCorals[i])coralBounds[i]=questCorals[i].bounds;
+   }
+   bool active=camera!=null,stereo=active&&camera.stereoEnabled;
+   Vector4 left=stereo?camera.GetStereoViewMatrix(Camera.StereoscopicEye.Left).GetRow(2):
+    active?camera.worldToCameraMatrix.GetRow(2):default;
+   Vector4 right=stereo?camera.GetStereoViewMatrix(Camera.StereoscopicEye.Right).GetRow(2):left;
+   float limit=RenderSettings.fogEndDistance+1f;
+   for(int i=0;i<hidden.Length;i++){
+    bool skip=active&&NearestDepth(left,coralBounds[i])>limit&&(!stereo||NearestDepth(right,coralBounds[i])>limit);
+    if(skip==hidden[i])continue;
+    var r=questCorals[i];
+    if(!r||skip&&r.forceRenderingOff)continue;
+    r.forceRenderingOff=hidden[i]=skip;
+   }
+  }
   const int Scenery=8;
   Camera limitedCamera;
   float originalLimit, appliedLimit;
   void OnDisable(){
+   RenderPipelineManager.beginCameraRendering-=BeforeCamera;
+   CullCorals(null);
+   coralBounds=null;
    RestoreCull();
    if(clearWater&&!Application.isPlaying){
     var visibility=Shader.GetGlobalVector("_ReefVisibility");
@@ -56,31 +97,38 @@ namespace Underwater {
    }
    limitedCamera=null;
   }
-  void CullHiddenScenery(Camera camera,float end){
-   if(camera.layerCullSpherical)return;
-   var layers=camera.layerCullDistances;
+  void CullHiddenScenery(Camera camera,float end,float[] layers,float previous){
    float cutoff=end+3f;
-   if(cutoff>=camera.farClipPlane||layers[Scenery]>0&&layers[Scenery]<=cutoff)return;
-   limitedCamera=camera;
-   originalLimit=layers[Scenery];
-   layers[Scenery]=appliedLimit=cutoff;
-   camera.layerCullDistances=layers;
+   if(!camera.layerCullSpherical&&cutoff<camera.farClipPlane&&(layers[Scenery]<=0||layers[Scenery]>cutoff)){
+    limitedCamera=camera;
+    originalLimit=layers[Scenery];
+    layers[Scenery]=appliedLimit=cutoff;
+   }
+   if(previous!=layers[Scenery])camera.layerCullDistances=layers;
   }
   // Native fog uses view depth. Convert spherical LOD/layer limits to the
   // nearest depth at a frustum corner, then reserve 20% for bounds and motion.
   public void ApplyVisibility(Camera camera,float deep)=>ApplyVisibility(camera,deep,Application.isPlaying);
   public void ApplyVisibility(Camera camera,float deep,bool runtime){
    // Exclude our previous cutoff from the visibility calculation to avoid feedback.
-   RestoreCull();
+   if(!runtime||limitedCamera!=camera)RestoreCull();
    if(!camera)return;
-   float projection=ReefStableLod.CoralProjectionFactor(camera);
+   var layers=camera.layerCullDistances;
+   float previous=layers[Scenery];
+   if(limitedCamera==camera&&previous==appliedLimit)layers[Scenery]=originalLimit;
+   limitedCamera=null;
+   float projection=runtime?1f:ReefStableLod.CoralProjectionFactor(camera);
    bool scan=!runtime&&(fogGroups==null||Time.realtimeSinceStartup>=nextFogScan||Mathf.Abs(projection-lodProjection)>.001f);
+   float corner=1f,limit=camera.farClipPlane;
+   bool spherical=camera.layerCullSpherical;
+   if(!runtime||spherical){
    float x=1/Mathf.Abs(camera.projectionMatrix.m00),y=1/Mathf.Abs(camera.projectionMatrix.m11);
    // XR render-pass matrices remain safe while the headset sleeps or resumes.
    if(camera.stereoEnabled){SubsystemManager.GetSubsystems(displays);foreach(var display in displays)if(display.running)for(int passIndex=0;passIndex<display.GetRenderPassCount();passIndex++){display.GetRenderPass(passIndex,out var pass);for(int eye=0;eye<pass.GetRenderParameterCount();eye++){pass.GetRenderParameter(camera,eye,out var parameter);var p=parameter.projection;if(Mathf.Abs(p.m00)<.001f||Mathf.Abs(p.m11)<.001f)continue;x=Mathf.Max(x,(1+Mathf.Abs(p.m02))/Mathf.Abs(p.m00));y=Mathf.Max(y,(1+Mathf.Abs(p.m12))/Mathf.Abs(p.m11));}}}
-   float corner=Mathf.Sqrt(1+x*x+y*y),limit=camera.farClipPlane;
-   var layers=camera.layerCullDistances;
-   for(int i=0;i<layers.Length;i++)if((camera.cullingMask&(1<<i))!=0&&layers[i]>0)limit=Mathf.Min(limit,layers[i]/(camera.layerCullSpherical?corner:1));
+   corner=Mathf.Sqrt(1+x*x+y*y);
+   }
+   int mask=camera.cullingMask;
+   for(int i=0;i<layers.Length;i++)if((mask&(1<<i))!=0&&layers[i]>0)limit=Mathf.Min(limit,layers[i]/(spherical?corner:1));
    if(scan){fogGroups=FindObjectsByType<LODGroup>(FindObjectsSortMode.None);nextFogScan=Time.realtimeSinceStartup+5;lodProjection=projection;lodLimit=float.PositiveInfinity;
    foreach(var g in fogGroups){if(!g||!g.enabled||!g.gameObject.activeInHierarchy)continue;var lods=g.GetLODs();if(lods.Length==0)continue;float height=lods[lods.Length-1].screenRelativeTransitionHeight;if(height<=0)continue;
     var scale=g.transform.lossyScale;float size=g.size*Mathf.Max(Mathf.Abs(scale.x),Mathf.Max(Mathf.Abs(scale.y),Mathf.Abs(scale.z)));
@@ -90,7 +138,7 @@ namespace Underwater {
    }}
    if(!runtime)limit=Mathf.Min(limit,lodLimit/corner);
    float end=Mathf.Min(limit*.8f,Mathf.Lerp(26f,21f,deep));
-   if(runtime)CullHiddenScenery(camera,end);
+   if(runtime)CullHiddenScenery(camera,end,layers,previous);
    RenderSettings.fogMode=FogMode.Linear;RenderSettings.fogStartDistance=end*Mathf.Clamp(fogClearFraction,.1f,.7f);RenderSettings.fogEndDistance=end;
    Shader.SetGlobalVector("_ReefVisibility",new Vector4(RenderSettings.fogStartDistance,end,1,clearWater?1f:0f));
   }

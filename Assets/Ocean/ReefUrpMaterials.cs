@@ -24,6 +24,7 @@ public static class ReefUrpMaterials {
  public static bool Convert(Material material) {
   if(!material||!material.shader)return false;
   string shader=material.shader.name;
+  if(shader=="Underwater/Fogged Transparent Lit")return false;
   if(shader.StartsWith("Universal Render Pipeline/")||shader.StartsWith("UI/")||shader.StartsWith("TextMeshPro/")||shader.StartsWith("Skybox/"))return false;
   if(shader=="Underwater/Blue Water Column") {
    material.shader=Shader.Find("Skybox/Procedural");material.shaderKeywords=System.Array.Empty<string>();

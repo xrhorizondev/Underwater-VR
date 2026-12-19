@@ -17,5 +17,14 @@ Quest 2 acceptance requires native 72 Hz targeting 72 FPS, minimum 60, measured 
 Use Tools/Invoke-ReefCheck.ps1 -Mode Contacts in an isolated workspace for saved scenery colliders. Check CONTACT_CHECKED, ARCH_RAYCAST_PASSED and CONTACTS_RELOADED. Preserve Assets/ReefContacts and its metadata. The scene arch uses a different FBX from Assets/prefab/Rock arch_v004.prefab. Keep both concave.
 
 Quest tests must confirm active stereo passes. A focused OpenXR session and VrApi counters alone cannot prove rendered gameplay. Pin ADB to the verified headset when devices change.
+Match headset pose and per-habitat triangle counts before attributing FPS differences to code. Treat unavailable draw counters as missing. Restore proximity after automated tests.
 
 Batch independent work where safe. Keep updates minimal and final summaries limited to changes, tests and unresolved issues. Maintain only changed facts in Documentation/AI-CHECKPOINT.md. Use focused automated checks and VR validation when applicable.
+Preserve disabled legacy coral renderers and LOD groups during Quest optimization. Check CORAL_DISTANCE_TRIANGLES and QUEST_SHADOW_BUDGET in Fog validation after changes.
+
+LOD and fog checks for Underwater_Realistic
+- Audit every enabled LODGroup before and after Quest optimization. Include single-level culls. Check ownership, renderer availability and level order. Keep disabled legacy groups untouched.
+- Use the union of renderer world bounds across levels. Convert its center to group local space and divide the world bounding diameter by the largest absolute lossy scale for local size. Keep authored transforms, meshes and materials intact.
+- Reserve 80 m to the nearest bound for the first transition, then 12 m more per level at projection factor 0.5. This covers 26 m view depth at 120 degrees per axis (69 m corner ray). Recheck projection and LOD bias for new headsets. Preserve linear fog, depth colours and the planar layer 8 cutoff at fog end plus 3 m. Spherical culling failed the image comparison.
+- Run isolated Fog. Check FOG_GROUPS, REEF_FOG_RENDERED and REEF_CULL against forced LOD0 without the layer cutoff. Maximum channel delta 2/255 and fewer than 0.01% changed pixels. Sampled editor views cannot certify headset motion or stereo quality.
+- For Quest coral changes verify CORAL_COVERAGE and CORAL_PLANAR in Fog. Keep cached bounds limited to fixed coral and preserve shadow casters. Candidate triangles are estimates.

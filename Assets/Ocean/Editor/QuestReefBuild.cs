@@ -125,6 +125,8 @@ public class QuestReefBuild : IProcessSceneWithReport {
   var distanceMeshes=new System.Collections.Generic.Dictionary<Mesh,Mesh>();
   long fullTriangles=0,distanceTriangles=0;
   foreach(var r in UnityEngine.Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None)){
+   // Replaced corals retain disabled renderers for gameplay and collision roots.
+   if(!r.enabled||r.forceRenderingOff)continue;
    // Small procedural colonies otherwise submit their full mesh across the whole 82 m vista.
    if(r.name.StartsWith("Living coral |") || r.name=="Seagrass patch" || r.name=="Trailing tentacle"){
     var detail=r.GetComponent<LODGroup>();if(!detail)detail=r.gameObject.AddComponent<LODGroup>();
@@ -188,14 +190,35 @@ public class QuestReefBuild : IProcessSceneWithReport {
   SeagrassDistanceMesh.Install();
   // Scenery simplification can create new coincident faces across UV seams.
   ReefClarityAudit.OptimizeGeometry();
-  foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){var stable=group.GetComponent<ReefStableLod>();if(!stable)stable=group.gameObject.AddComponent<ReefStableLod>();if(ReefStableLod.IsVegetation(group))stable.detailDistances=new Vector3(5.5f,13,75);else if(stable.boundedScenery)stable.detailDistances=new Vector3(6,18,95);ReefStableLod.ExtendViewingRange(group);}
+  foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){if(!group.enabled)continue;var stable=group.GetComponent<ReefStableLod>();if(!stable)stable=group.gameObject.AddComponent<ReefStableLod>();if(ReefStableLod.IsVegetation(group))stable.detailDistances=new Vector3(5.5f,13,75);else if(stable.boundedScenery)stable.detailDistances=new Vector3(6,18,95);ReefStableLod.ExtendViewingRange(group);}
   QuestCoralDetail.Apply();FishDistanceMesh.Install();ReefLodReview.ApplyGroups();QuestCoralDetail.MarkRigidBatching();
+  QuestCoralDetail.PrepareCorals(UnityEngine.Object.FindFirstObjectByType<ReefAtmosphere>());
+  ConfigureFogLevels();
   // Serialize the fog mode in the build scene so automatic shader stripping
   // retains the native linear-fog variants used at runtime.
   var atmosphere=UnityEngine.Object.FindFirstObjectByType<ReefAtmosphere>();if(atmosphere)atmosphere.Apply(Camera.main);
   Debug.Log($"QUEST_SCENE_OPTIMIZED colonies={colonies} meshTrianglesAllLODsBefore={before} after={Triangles()}");
  }
  static long Triangles(){long count=0;foreach(var f in UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsSortMode.None))if(f.sharedMesh)for(int s=0;s<f.sharedMesh.subMeshCount;s++)count+=(long)f.sharedMesh.GetIndexCount(s)/3;return count;}
+ // Keep moving objects on the shared full-detail path.
+ // A 120 degree horizontal and vertical field covers a 69 m corner ray
+ // at 26 m fog depth. Reserve 80 m plus the entire group radius.
+ public static void ConfigureFogLevels(){
+  int eligible=0;
+  foreach(var stable in UnityEngine.Object.FindObjectsByType<ReefStableLod>(FindObjectsSortMode.None)){
+   stable.questFogLevels=false;
+   var g=stable.GetComponent<LODGroup>();
+   if(!g||!g.enabled||g.lodCount==0)continue;
+   ReefStableLod.ConfigureCoral(g);
+   if(g.GetComponentInParent<SeaLife>())continue;
+   var levels=g.GetLODs();
+   if(System.Array.Exists(levels,l=>System.Array.Exists(l.renderers,r=>!(r is MeshRenderer)||!r.enabled||r.forceRenderingOff)))continue;
+   stable.questFogLevels=true;
+   ReefStableLod.Pin(g);
+   eligible++;
+  }
+  Debug.Log("QUEST_FOG_LEVELS native="+eligible);
+ }
  public static void Manta(){RealisticReefBuilder.MantaUpgrade();}
  public static void Performance(){EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");ReefCollisionValidation.Run();FishMotionValidation.Run();var school=UnityEngine.Object.FindFirstObjectByType<FishSchool>();school.Initialize();for(int i=0;i<720;i++)school.Simulate(1f/72);if(school.FlockingPasses>110)throw new Exception("Flocking cadence regression");Debug.Log("PERFORMANCE_VALIDATED flockingPasses="+school.FlockingPasses+" over720Frames noPlayerBuild=true");}
  public static void GloveTravelCheck(){

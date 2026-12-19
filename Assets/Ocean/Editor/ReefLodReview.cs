@@ -11,10 +11,11 @@ public static class ReefLodReview {
  public static void ApplyGroups(){
   FeaturedCreatureFullDetail.Apply();
   int removed=0,retained=0;foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){
+   if(!group.enabled)continue;
    var levels=group.GetLODs();if(levels.Length==0)continue;
    long full=levels[0].renderers.Where(r=>r&&r.shadowCastingMode!=UnityEngine.Rendering.ShadowCastingMode.ShadowsOnly).Sum(r=>ReefLodAudit.Triangles(ReefLodAudit.MeshOf(r)));
    long far=levels[levels.Length-1].renderers.Where(r=>r&&r.shadowCastingMode!=UnityEngine.Rendering.ShadowCastingMode.ShadowsOnly).Sum(r=>ReefLodAudit.Triangles(ReefLodAudit.MeshOf(r)));
-   bool marine=group.GetComponent<ReefFishDetail>();bool worthwhile=marine||ReefStableLod.IsGrass(group)||full>=1200&&far<full*.8f&&full-far>=500;
+   bool marine=group.GetComponent<ReefFishDetail>();bool worthwhile=levels.Length==1||marine||ReefStableLod.IsGrass(group)||full>=1200&&far<full*.8f&&full-far>=500;
    if(!worthwhile){var originals=new System.Collections.Generic.HashSet<Renderer>(levels[0].renderers);group.ForceLOD(-1);foreach(var r in levels.SelectMany(l=>l.renderers).Where(r=>r))if(!originals.Contains(r))r.enabled=false;var stable=group.GetComponent<ReefStableLod>();if(stable)UnityEngine.Object.DestroyImmediate(stable);UnityEngine.Object.DestroyImmediate(group);removed++;continue;}
    var control=group.GetComponent<ReefStableLod>();if(!control)control=group.gameObject.AddComponent<ReefStableLod>();control.distanceDriven=false;
    if(!marine)control.detailDistances=ReefStableLod.RecommendedDistances(group);
@@ -24,9 +25,9 @@ public static class ReefLodReview {
  }
  public static void Validate(){
   var report=new StringBuilder();int count=0;foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){
-   var levels=group.GetLODs();if(group.fadeMode!=LODFadeMode.CrossFade||group.animateCrossFading)throw new Exception("Hard LOD switch: "+group.name);
-   for(int i=0;i<levels.Length;i++){if(levels[i].fadeTransitionWidth<=0||i>0&&levels[i].screenRelativeTransitionHeight>=levels[i-1].screenRelativeTransitionHeight)throw new Exception("Invalid fade/order: "+group.name);foreach(var r in levels[i].renderers.Where(r=>r&&r.enabled))foreach(var m in r.sharedMaterials)if(!m||!SupportsFade(m.shader))throw new Exception("Unsupported LOD shader: "+group.name+" "+(m?m.shader.name:"missing"));}
-   var d=ReefStableLod.Distances(group);report.AppendLine(group.name+" levels="+levels.Length+" surfaceDistances="+d+" spatialFade=20%");count++;
+   if(!group.enabled)continue;
+   ReefFogValidation.CheckGroup(group);
+   report.AppendLine(group.name+" levels="+group.lodCount+" fog-safe");count++;
   }
   foreach(var detail in UnityEngine.Object.FindObjectsByType<ReefFishDetail>(FindObjectsSortMode.None)){
    var source=detail.GetComponent<Renderer>();var levels=detail.GetComponent<LODGroup>().GetLODs();foreach(var r in levels.SelectMany(l=>l.renderers)){

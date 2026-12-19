@@ -1,8 +1,35 @@
 using System.Collections.Generic;using System.Linq;using UnityEngine;using UnityEditor;
 namespace Underwater.Editor {
 internal static class QuestCoralDetail {
+ internal static void PrepareCorals(ReefAtmosphere atmosphere){
+  var visible=Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None)
+   .Where(r=>r.enabled&&!r.forceRenderingOff&&IsColony(r)).ToArray();
+  var owned=new HashSet<Renderer>(Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)
+   .Where(g=>g.enabled).SelectMany(g=>g.GetLODs()).SelectMany(l=>l.renderers));
+  int added=0;
+  foreach(var r in visible){
+   if(owned.Contains(r)||r.GetComponent<LODGroup>()||r.GetComponentInParent<SeaLife>())continue;
+   var group=r.gameObject.AddComponent<LODGroup>();
+   group.SetLODs(new[]{new LOD(.01f,new Renderer[]{r})});
+   if(!r.GetComponent<ReefStableLod>())r.gameObject.AddComponent<ReefStableLod>();
+   ReefStableLod.ConfigureCoral(group);
+   added++;
+  }
+  if(!atmosphere)return;
+  atmosphere.questCorals=visible.Where(r=>r.gameObject.layer==8&&
+   r.shadowCastingMode==UnityEngine.Rendering.ShadowCastingMode.Off&&
+   !r.GetComponentInParent<SeaLife>()&&!r.GetComponentInParent<Rigidbody>()&&
+   !r.GetComponentInParent<Animator>()).ToArray();
+  Debug.Log($"CORAL_PLANAR added={added} registered={atmosphere.questCorals.Length} total={visible.Length}");
+ }
+ internal static bool IsColony(MeshRenderer r){
+  const string folder="Assets/UnderwaterArt/upated Models/Corals/";
+  return r.name.StartsWith("Living coral |")||r.name.StartsWith("Scanned ")||
+   (r.TryGetComponent<MeshFilter>(out var f)&&f.sharedMesh&&AssetDatabase.GetAssetPath(f.sharedMesh).StartsWith(folder,System.StringComparison.Ordinal))||
+   PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(r.gameObject)?.StartsWith(folder,System.StringComparison.Ordinal)==true;
+ }
  internal static bool Coral(LODGroup g)=>!ReefStableLod.IsGrass(g)&&(g.name.StartsWith("Scanned ")||g.GetLODs().SelectMany(l=>l.renderers).Where(r=>r).SelectMany(r=>r.sharedMaterials).Any(m=>m&&(m.name.ToLowerInvariant().Contains("coral")||m.name.ToLowerInvariant().Contains("brain")||m.name.ToLowerInvariant().Contains("acropora"))));
- public static void Apply(){var cache=new Dictionary<(Mesh,int),Mesh>();int count=0,improved=0;long saved=0;foreach(var group in Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){if(!Coral(group))continue;var old=group.GetLODs();if(old.Length==0)continue;
+ public static void Apply(){var cache=new Dictionary<(Mesh,int),Mesh>();int count=0,improved=0;long saved=0;foreach(var group in Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){if(!group.enabled||!Coral(group))continue;var old=group.GetLODs();if(old.Length==0)continue;
   long full=Cost(old[0].renderers);var levels=(LOD[])old.Clone();
   if(full>=3000&&old.Length>=2){
    // A distant authored mesh can still be expensive. Replace a lower level

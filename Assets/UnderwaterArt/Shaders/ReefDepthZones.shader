@@ -42,7 +42,9 @@ Shader "Underwater/Depth Zones" {
     float3 origin=GetCameraPositionWS();
     float distanceToPoint=max(.001,length(world-origin));
     // A world-space sphere stays fixed when the head turns. A view-depth plane does not.
-    float3 samplePosition=origin+(world-origin)*min(1,_ReefVisibility.y/distanceToPoint);
+    // Converge on the open-water sample before the mesh disappears.
+    float distant=smoothstep(.77,.96,distanceToPoint/_ReefVisibility.y);
+    float3 samplePosition=origin+(world-origin)*lerp(1,_ReefVisibility.y/distanceToPoint,distant);
     float range=max(.001,_ReefVisibility.y-_ReefVisibility.x);
     float oldFog=saturate((eyeDepth-_ReefVisibility.x)/range);
     float radialFog=saturate((distanceToPoint-_ReefVisibility.x)/range);
@@ -53,7 +55,7 @@ Shader "Underwater/Depth Zones" {
     radialFog=lerp(radialFog,1,veil);
     radialFog+=.20*radialFog*radialFog*(1-radialFog);
     // Leave a fully obscured outer band before any distance culling.
-    radialFog=lerp(radialFog,1,smoothstep(.77,.96,travel));
+    radialFog=lerp(radialFog,1,distant);
     float3 direction=(world-origin)/distanceToPoint;
     float waterDepth=max(0,8-samplePosition.y);
     float3 target=WaterColor(waterDepth);
@@ -78,7 +80,7 @@ Shader "Underwater/Depth Zones" {
     #if !UNITY_REVERSED_Z
      background=raw>=.999999;
     #endif
-    if(background){
+    if(background||distant>0){
      float3 ray=(world-origin)/distanceToPoint;
      // Continue the fixed Y=8 plane in the background beyond the camera far plane.
      // Its UVs use the world-space surface intersection, never screen coordinates.
@@ -86,9 +88,9 @@ Shader "Underwater/Depth Zones" {
       float3 hit=origin+ray*((8-origin.y)/ray.y);
       float ripple=ReefMovingRipples(hit.xz);
       float fade=smoothstep(.05,.5,ray.y)*exp(-max(0,8-origin.y)*.035);
-      target+=float3(.012,.04,.05)*(ripple-.72)*fade;
+      target+=float3(.012,.04,.05)*(ripple-.72)*fade*distant;
      }
-     return half4(max(0,target),source.a);
+     if(background||distant>=1)return half4(max(0,target),source.a);
     }
     // Remove native view-depth fog and reapply radial fog. Because radialFog >=
     // oldFog, fully hidden geometry is never reconstructed or revealed.

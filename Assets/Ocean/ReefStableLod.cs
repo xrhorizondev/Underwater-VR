@@ -5,8 +5,9 @@ namespace Underwater {
 public sealed class ReefStableLod:MonoBehaviour {
  public const float Hysteresis=.12f,CoralNearDistance=12,CoralMiddleDistance=28,CoralFarDistance=85;
  [HideInInspector] public bool distanceDriven;public bool boundedScenery;public Vector3 detailDistances;
- public static bool CrossFadeEnabled=>!Application.isPlaying;public static void RefreshFadePreference(){}
+ public static bool CrossFadeEnabled=>false;public static void RefreshFadePreference(){}
  LOD[] levels;int current=-2;
+ [HideInInspector] public bool questFogLevels;
  public int SelectedDistanceLod=>0;public bool InFadeBand=>false;
  static readonly System.Collections.Generic.List<UnityEngine.XR.XRDisplaySubsystem> displays=new();static int stereoFrame=-1;static float stereoProjection;static UnityEngine.XR.XRDisplaySubsystem display;
  public static float CoralProjectionFactor(Camera c){
@@ -33,19 +34,44 @@ public sealed class ReefStableLod:MonoBehaviour {
  }
  public static void ExtendViewingRange(LODGroup g)=>ConfigureCoral(g);
  public static void ConfigureCoral(LODGroup g){
+
+  if(!g||!g.enabled)return;
   if(Application.isPlaying){Pin(g);return;}
-  var lods=g.GetLODs();if(lods.Length==0)return;var b=VisibleBounds(g);float radius=b.extents.magnitude;var ranges=Distances(g);float factor=CoralProjectionFactor(Camera.main);
-  // Large colonies need surface-distance allowance. Cap selection scale only,
-  // preserving renderer bounds, transforms, meshes and collider geometry.
-  float size=Mathf.Max(.01f,Mathf.Max(b.size.x,Mathf.Max(b.size.y,b.size.z)));float selection=Mathf.Min(size,1.6f*(ranges.x+radius)/factor);
-  for(int i=0;i<lods.Length;i++){float boundary=Boundary(ranges,i,lods.Length),end=boundary+radius,start=boundary*.8f+radius;float lower=Mathf.Clamp(selection*factor/(2*end),.000001f,.94f),upper=i==0?1:lods[i-1].screenRelativeTransitionHeight;float startHeight=Mathf.Min(upper,selection*factor/(2*start));lods[i].screenRelativeTransitionHeight=Mathf.Min(lower,upper*.98f);lods[i].fadeTransitionWidth=Mathf.Clamp01((startHeight-lods[i].screenRelativeTransitionHeight)/Mathf.Max(.000001f,upper-lods[i].screenRelativeTransitionHeight));}
-  g.SetLODs(lods);g.localReferencePoint=g.transform.InverseTransformPoint(b.center);var s=g.transform.lossyScale;g.size=selection/Mathf.Max(.00001f,Mathf.Max(Mathf.Abs(s.x),Mathf.Max(Mathf.Abs(s.y),Mathf.Abs(s.z))));g.fadeMode=LODFadeMode.CrossFade;g.animateCrossFading=false;g.ForceLOD(-1);
- }
- static float Boundary(Vector3 r,int i,int count){if(i==count-1)return r.z;if(i==0)return r.x;return Mathf.Lerp(r.y,r.z,(float)(i-1)/Mathf.Max(1,count-2));}
- public static void Pin(LODGroup g){
-  if(!g||g.lodCount==0)return;
+  var levels=g.GetLODs();
+  if(levels.Length==0)return;
+  Bounds b=default;
+  bool first=true;
+  foreach(var level in levels){
+   if(level.renderers.Length==0)throw new System.InvalidOperationException("Empty LOD: "+g.name);
+   foreach(var r in level.renderers){
+    if(!r)throw new System.InvalidOperationException("Missing LOD renderer: "+g.name);
+    if(first)b=r.bounds;else b.Encapsulate(r.bounds);
+    first=false;
+   }
+  }
+  var scale=g.transform.lossyScale;
+  float largest=Mathf.Max(Mathf.Abs(scale.x),Mathf.Max(Mathf.Abs(scale.y),Mathf.Abs(scale.z)));
+  float radius=b.extents.magnitude;
+  if(!(largest>0&&radius>0)||float.IsInfinity(radius/largest))
+   throw new System.InvalidOperationException("Invalid LOD bounds: "+g.name);
+  // At 120 degrees per axis a corner ray reaches 69 m at 26 m view depth.
+  // Reserve 80 m to the nearest surface, independent of the authoring camera.
+  for(int i=0;i<levels.Length;i++){
+   levels[i].screenRelativeTransitionHeight=.5f*radius/(80f+radius+12f*i);
+   levels[i].fadeTransitionWidth=0;
+  }
+  g.SetLODs(levels);
+  g.localReferencePoint=g.transform.InverseTransformPoint(b.center);
+  g.size=2*radius/largest;
   g.fadeMode=LODFadeMode.None;
-  g.ForceLOD(0);
+  g.animateCrossFading=false;
+  g.ForceLOD(-1);
+ }
+ public static void Pin(LODGroup g){
+  if(!g||!g.enabled||g.lodCount==0)return;
+  g.fadeMode=LODFadeMode.None;
+  // Only build-validated scenery has thresholds beyond both eye frusta.
+  g.ForceLOD(g.TryGetComponent<ReefStableLod>(out var stable)&&stable.questFogLevels?-1:0);
  }
  void OnEnable(){if(Application.isPlaying)Pin(GetComponent<LODGroup>());}
  public static bool NeedsCoralFade(LOD[] lods,float height){for(int i=0;i<lods.Length;i++){float lower=lods[i].screenRelativeTransitionHeight,upper=i==0?1:lods[i-1].screenRelativeTransitionHeight;if(height>=lower&&height<=lower+(upper-lower)*lods[i].fadeTransitionWidth)return true;}return false;}

@@ -7,14 +7,17 @@ internal static class QuestShadowBudget {
  public static void Apply(){
   var farMeshes=new Dictionary<Mesh,Mesh>();int farCount=0;
   foreach(var group in Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){
+   if(!group.enabled)continue;
    if(!group.name.StartsWith("Scanned "))continue;var levels=group.GetLODs();if(levels.Length!=3)continue;var distant=new List<Renderer>();
    foreach(var renderer in levels[2].renderers){var f=renderer?renderer.GetComponent<MeshFilter>():null;if(!f||!f.sharedMesh)continue;
+    if(!renderer.enabled||renderer.forceRenderingOff)continue;
     if(!farMeshes.TryGetValue(f.sharedMesh,out var mesh)){mesh=CoralDistanceMesh.Create(f.sharedMesh,10);farMeshes.Add(f.sharedMesh,mesh);}
     var child=new GameObject("Quest far coral silhouette");child.transform.SetParent(f.transform,false);child.AddComponent<MeshFilter>().sharedMesh=mesh;var r=child.AddComponent<MeshRenderer>();r.sharedMaterials=renderer.sharedMaterials;r.shadowCastingMode=ShadowCastingMode.Off;r.receiveShadows=true;r.lightProbeUsage=LightProbeUsage.Off;r.reflectionProbeUsage=ReflectionProbeUsage.Off;distant.Add(r);
    }if(distant.Count>0){float farHeight=Mathf.Min(.005f,levels[levels.Length-1].screenRelativeTransitionHeight*.5f);group.SetLODs(levels.Concat(new[]{new LOD(farHeight,distant.ToArray())}).ToArray());group.RecalculateBounds();farCount++;}
   }
   var proxyMeshes=new Dictionary<Mesh,Mesh>();int count=0;long before=0,after=0;
   foreach(var renderer in Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None)){
+   if(!renderer.enabled||renderer.forceRenderingOff)continue;
    if(renderer.shadowCastingMode!=ShadowCastingMode.On)continue;var f=renderer.GetComponent<MeshFilter>();if(!f||!f.sharedMesh)continue;
    var source=f.sharedMesh;if(!proxyMeshes.TryGetValue(source,out var mesh)){mesh=source.GetIndexCount(0)>768?CoralDistanceMesh.Create(source,8):source;proxyMeshes.Add(source,mesh);}
    var child=new GameObject("Quest shadow silhouette");child.layer=renderer.gameObject.layer;child.transform.SetParent(renderer.transform,false);child.AddComponent<MeshFilter>().sharedMesh=mesh;
