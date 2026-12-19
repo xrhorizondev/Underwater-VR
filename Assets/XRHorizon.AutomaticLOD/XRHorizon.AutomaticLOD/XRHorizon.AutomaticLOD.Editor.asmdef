@@ -1,0 +1,10 @@
+{
+  "name": "XRHorizon.AutomaticLOD.Editor",
+  "rootNamespace": "XRHorizon.AutomaticLOD",
+  "references": [
+    "Whinarn.UnityMeshSimplifier.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

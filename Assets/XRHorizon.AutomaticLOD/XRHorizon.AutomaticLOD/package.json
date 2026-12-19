@@ -1,0 +1,14 @@
+{
+  "name": "com.xrhorizon.automaticlod",
+  "version": "1.0.0",
+  "displayName": "XR Horizon - Automatic LOD Generator",
+  "unity": "6000.0",
+  "description": "Create independent five-level LOD Groups for static mesh renderers in the active scene.",
+  "author": {
+    "name": "XR Horizon"
+  },
+  "dependencies": {
+    "com.whinarn.unitymeshsimplifier": "3.1.1",
+    "com.unity.modules.animation": "1.0.0"
+  }
+}

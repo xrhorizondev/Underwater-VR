@@ -17,3 +17,5 @@ Quest 2 acceptance requires native 72 Hz targeting 72 FPS, minimum 60, measured 
 Use Tools/Invoke-ReefCheck.ps1 -Mode Contacts in an isolated workspace for saved scenery colliders. Check CONTACT_CHECKED, ARCH_RAYCAST_PASSED and CONTACTS_RELOADED. Preserve Assets/ReefContacts and its metadata. The scene arch uses a different FBX from Assets/prefab/Rock arch_v004.prefab. Keep both concave.
 
 Quest tests must confirm active stereo passes. A focused OpenXR session and VrApi counters alone cannot prove rendered gameplay. Pin ADB to the verified headset when devices change.
+
+Batch independent work where safe. Keep updates minimal and final summaries limited to changes, tests and unresolved issues. Maintain only changed facts in Documentation/AI-CHECKPOINT.md. Use focused automated checks and VR validation when applicable.

@@ -32,6 +32,8 @@ Shader "Underwater/Depth Zones" {
     if(_ReefVisibility.y<=.001)return source;
     float raw=SampleSceneDepth(input.texcoord);
     float eyeDepth=LinearEyeDepth(raw,_ZBufferParams);
+    // Reconstruct the same far ray and surface ripples on both sides of a cull.
+    if(eyeDepth>=_ReefVisibility.y)raw=UNITY_RAW_FAR_CLIP_VALUE;
     float deviceDepth=raw;
     #if !UNITY_REVERSED_Z
      deviceDepth=lerp(UNITY_NEAR_CLIP_VALUE,1,raw);
@@ -46,7 +48,8 @@ Shader "Underwater/Depth Zones" {
     float radialFog=saturate((distanceToPoint-_ReefVisibility.x)/range);
     // Start with a thin veil, then soften the last stretch before geometry culls.
     float travel=saturate(distanceToPoint/_ReefVisibility.y);
-    float veil=.055*smoothstep(.08,.72,travel);
+    float clarity=_ReefVisibility.w*(1-smoothstep(.60,.88,travel));
+    float veil=lerp(.055*smoothstep(.08,.72,travel),.008*smoothstep(.36,.80,travel),clarity);
     radialFog=lerp(radialFog,1,veil);
     radialFog+=.20*radialFog*radialFog*(1-radialFog);
     // Leave a fully obscured outer band before any distance culling.
@@ -95,11 +98,11 @@ Shader "Underwater/Depth Zones" {
     light=lerp(1,light,saturate(_ReefDepthShading));
     // Absorption depends on the submerged light path. Preserve hand and mask detail.
     float path=max(0,distanceToPoint-.65);
-    float3 transmission=exp2(-path*float3(.19,.028,.015));
+    float3 transmission=exp2(-path*lerp(float3(.19,.028,.015),float3(.045,.008,.005),clarity));
     float3 detail=max(0,source.rgb-_ReefWaterColor.rgb*oldFog)*remaining*light*transmission;
     // Short paths scatter green-blue light before the distant blue dominates.
     float shallows=daylight*(1-radialFog)*smoothstep(.65,5.5,distanceToPoint);
-    detail+=shallows*float3(.001,.084,.075);
+    detail+=shallows*lerp(float3(.001,.084,.075),float3(.0005,.007,.009),clarity);
     // Refracted sunlight on upward-facing shallow sand/rock surfaces. Only
     // modulate existing light, so deep water cannot acquire a bright local pool.
     float3 normal=normalize(cross(ddy(world),ddx(world)));

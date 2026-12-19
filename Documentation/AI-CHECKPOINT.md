@@ -339,3 +339,17 @@ Contacts mode saved 1,656 MeshColliders (arch, four stitched sand sections, 1,44
 - Isolated QuestContactsAndroid, toolkit build exit 0, Unity Succeeded and signed APK validation passed. Builds/QuestContactTest/quest.apk is diagnostic only. Original installed app preserved, temporary .contacttest removed. Test-only code in isolated QuestReefPerformance.cs.
 - route-21512.log and route-21838.log complete. Two runs across 8 habitat centers, 4 scripted headings each, ~51.29 m combined. Arch active, 48/48 solid contacts each run. 6,437 app updates, min/avg/max interval 13.097/19.922/48.793 ms, 149 over 27.8 ms.
 - No verified stereo rendering. OpenXR focused at 72 Hz but main camera callback absent, eye width 0, no confirmed stereo passes. App timings cannot certify VR FPS. Next verify active eye rendering on a worn headset before visual, LOD, comfort and performance acceptance.
+
+## Fog culling — 2026-12-18
+ReefAtmosphere applies planar layer 8 culling at fog end + 3 m during play, preserving LOD0. ReefDepthZones uses the far ray for fully fogged depths. Isolated FogCullReview Fog exit 0, Builds/AutomationChecks/Fog.unity.log. 13 fade samples ended at zero contrast. 32 editor views 320x180, 77 differing pixels, max channel delta 2/255 (tolerance <=2 and <0.01%). Earlier 1 m margin peaked at 18 after shader fix. ADB empty. Verify stereo passes, edge popping, flicker, route FPS and frame times on Quest 2. No APK built.
+
+## Near clarity
+Underwater_Clear.unity duplicates Realistic with clearWater enabled only there. ReefDepthZones uses _ReefVisibility.w, full boost through 3 m fading to original at 6 m. Source build settings unchanged. Builds/ClearQuest isolated Android profile targets Clear. Builds/ClearAPK/quest.apk toolkit exit 0, Unity Succeeded, artifact and signing passed. NearFog.log 13 samples final contrast 0. Android editor 32-view cull count failed both scenes (Clear 3015, BaselineFog original 3022, peak 2/255). Extra cutoff trial ineffective, retained +3 m. Investigate Android cull differences separately. ADB empty, stereo visuals and route FPS pending.
+
+## Clear scene revision 2
+Supersedes 3–6 m boost. ReefDepthZones recovers color and reduces cyan scatter through 60% of fog range, tapering to zero at 88%. Fog distances unchanged. Builds/ReefView/Renders/{Before,Fog}/Habitat0.png matched views. FinalFog 13 samples final contrast 0, cull count failed 3971 vs previous 3015 pixels across 32 views, peak 2/255 both. Existing magenta vegetation in both previews. Builds/ReefViewAPK/quest.apk exit 0, Unity Succeeded and signed artifact passed. Device detected, no install or headset validation.
+
+Live Unity Game view verified on Underwater_Clear after enabling edit-mode atmosphere for clearWater and resetting shader flag on disable. Realistic remains original build default. Earlier test renders used a different camera pose. No runtime changes.
+
+## Original Quest 2 tour 2026-12-19
+Builds/ReefView synced from source with isolated opt-in reefTravelTest timing (2 laps x 8 centers x 6 s). RealisticRun/quest.apk under Builds, toolkit exit 0 Unity Succeeded signature passed, installed. Builds/RealisticRun/FPS.csv and route.log, active stereo 72 Hz all 16 stops, 1903 frames mean 19.70 FPS, Rocky Ledge 10.22, Jellyfish Drift 28.07, Trench spike 558.953 ms. Temporary proximity simulation. Fails 60 minimum. Profile Rocky Ledge and Trench, retest continuous swimming, dense views, physical turns and visuals.

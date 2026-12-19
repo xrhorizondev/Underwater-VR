@@ -29,17 +29,52 @@ namespace Underwater {
   public bool automaticLighting=false;
   [Tooltip("Fraction of the safe visibility range that remains clear before water haze begins.")]
   [Range(.1f,.7f)] public float fogClearFraction=.45f;
+  public bool clearWater;
   [Tooltip("Strength of depth darkening on nearby surfaces. Lower values preserve more reef detail.")]
   [Range(0,1)] public float depthShadingStrength=.65f;
   readonly System.Collections.Generic.List<UnityEngine.XR.XRDisplaySubsystem> displays=new();
   LODGroup[] fogGroups;float nextFogScan,lodLimit=float.PositiveInfinity,lodProjection;
   void OnEnable(){fogGroups=null;}
+  const int Scenery=8;
+  Camera limitedCamera;
+  float originalLimit, appliedLimit;
+  void OnDisable(){
+   RestoreCull();
+   if(clearWater&&!Application.isPlaying){
+    var visibility=Shader.GetGlobalVector("_ReefVisibility");
+    visibility.w=0;
+    Shader.SetGlobalVector("_ReefVisibility",visibility);
+   }
+  }
+  void RestoreCull(){
+   if(limitedCamera){
+    var layers=limitedCamera.layerCullDistances;
+    if(layers[Scenery]==appliedLimit){
+     layers[Scenery]=originalLimit;
+     limitedCamera.layerCullDistances=layers;
+    }
+   }
+   limitedCamera=null;
+  }
+  void CullHiddenScenery(Camera camera,float end){
+   if(camera.layerCullSpherical)return;
+   var layers=camera.layerCullDistances;
+   float cutoff=end+3f;
+   if(cutoff>=camera.farClipPlane||layers[Scenery]>0&&layers[Scenery]<=cutoff)return;
+   limitedCamera=camera;
+   originalLimit=layers[Scenery];
+   layers[Scenery]=appliedLimit=cutoff;
+   camera.layerCullDistances=layers;
+  }
   // Native fog uses view depth. Convert spherical LOD/layer limits to the
   // nearest depth at a frustum corner, then reserve 20% for bounds and motion.
-  public void ApplyVisibility(Camera camera,float deep){
+  public void ApplyVisibility(Camera camera,float deep)=>ApplyVisibility(camera,deep,Application.isPlaying);
+  public void ApplyVisibility(Camera camera,float deep,bool runtime){
+   // Exclude our previous cutoff from the visibility calculation to avoid feedback.
+   RestoreCull();
    if(!camera)return;
    float projection=ReefStableLod.CoralProjectionFactor(camera);
-   bool scan=!Application.isPlaying&&(fogGroups==null||Time.realtimeSinceStartup>=nextFogScan||Mathf.Abs(projection-lodProjection)>.001f);
+   bool scan=!runtime&&(fogGroups==null||Time.realtimeSinceStartup>=nextFogScan||Mathf.Abs(projection-lodProjection)>.001f);
    float x=1/Mathf.Abs(camera.projectionMatrix.m00),y=1/Mathf.Abs(camera.projectionMatrix.m11);
    // XR render-pass matrices remain safe while the headset sleeps or resumes.
    if(camera.stereoEnabled){SubsystemManager.GetSubsystems(displays);foreach(var display in displays)if(display.running)for(int passIndex=0;passIndex<display.GetRenderPassCount();passIndex++){display.GetRenderPass(passIndex,out var pass);for(int eye=0;eye<pass.GetRenderParameterCount();eye++){pass.GetRenderParameter(camera,eye,out var parameter);var p=parameter.projection;if(Mathf.Abs(p.m00)<.001f||Mathf.Abs(p.m11)<.001f)continue;x=Mathf.Max(x,(1+Mathf.Abs(p.m02))/Mathf.Abs(p.m00));y=Mathf.Max(y,(1+Mathf.Abs(p.m12))/Mathf.Abs(p.m11));}}}
@@ -53,10 +88,11 @@ namespace Underwater {
     foreach(var lod in lods)foreach(var r in lod.renderers)if(r&&(camera.cullingMask&(1<<r.gameObject.layer))!=0){visible=true;radius=Mathf.Max(radius,Vector3.Distance(centre,r.bounds.center)+r.bounds.extents.magnitude);}
     if(visible)lodLimit=Mathf.Min(lodLimit,Mathf.Max(.1f,size*projection/(2*height)-radius-.1f));
    }}
-   if(!Application.isPlaying)limit=Mathf.Min(limit,lodLimit/corner);
+   if(!runtime)limit=Mathf.Min(limit,lodLimit/corner);
    float end=Mathf.Min(limit*.8f,Mathf.Lerp(26f,21f,deep));
+   if(runtime)CullHiddenScenery(camera,end);
    RenderSettings.fogMode=FogMode.Linear;RenderSettings.fogStartDistance=end*Mathf.Clamp(fogClearFraction,.1f,.7f);RenderSettings.fogEndDistance=end;
-   Shader.SetGlobalVector("_ReefVisibility",new Vector4(RenderSettings.fogStartDistance,end,1,0));
+   Shader.SetGlobalVector("_ReefVisibility",new Vector4(RenderSettings.fogStartDistance,end,1,clearWater?1f:0f));
   }
   public void Apply(Camera camera){
    float y=camera?camera.transform.position.y:1;float depth=8-y;float deep=DepthBlend(depth);
@@ -75,6 +111,6 @@ namespace Underwater {
    }
    if(camera){camera.backgroundColor=RenderSettings.fogColor;if(automaticLighting)camera.clearFlags=!Application.isPlaying&&waterBackground?CameraClearFlags.Skybox:CameraClearFlags.SolidColor;}
   }
-  void Update(){if(!Application.isPlaying){if(previewInEditor)Apply(null);return;}Shader.SetGlobalFloat("_ReefTime",Time.time);if(Time.unscaledTime<nextLightingUpdate)return;nextLightingUpdate=Time.unscaledTime+.1f;if(!cachedCamera)cachedCamera=Camera.main;Apply(cachedCamera);}
+  void Update(){if(!Application.isPlaying){if(previewInEditor||clearWater)Apply(null);return;}Shader.SetGlobalFloat("_ReefTime",Time.time);if(Time.unscaledTime<nextLightingUpdate)return;nextLightingUpdate=Time.unscaledTime+.1f;if(!cachedCamera)cachedCamera=Camera.main;Apply(cachedCamera);}
  }
 }
