@@ -11,7 +11,9 @@ public static class SuppliedAssetReview {
   EditorSceneManager.OpenScene("Assets/Scenes/Underwater_Realistic.unity");
   RealisticReefBuilder.ValidateScene();
   var group=GameObject.Find("Selected supplied reef assets");
-  if(!group||group.GetComponentsInChildren<SeaLife>().Length!=4||group.GetComponentsInChildren<BoxCollider>().Length!=2)throw new Exception("Selected asset count mismatch");
+  if(!group||group.GetComponentsInChildren<SeaLife>().Length!=4)throw new Exception("Selected asset count mismatch");
+  var anchors=group.GetComponentsInChildren<Transform>().Where(t=>t.name.StartsWith("Weathered supplied anchor - ")).ToArray();
+  if(anchors.Length!=2||anchors.Any(t=>t.GetComponent<BoxCollider>()||!t.GetComponentInChildren<MeshCollider>()))throw new Exception("Anchor contact mismatch");
   foreach(var life in group.GetComponentsInChildren<SeaLife>()){
    var start=life.transform.position;var cruise=life.GetComponent<ReefCruiser>();for(int i=0;i<300;i++)cruise.Step(1f/30);
    if(Vector3.Distance(start,life.transform.position)<.3f)throw new Exception("Fish cannot swim: "+life.name);
@@ -51,7 +53,11 @@ public static class SuppliedAssetReview {
    var rs=model.GetComponentsInChildren<Renderer>();var b=rs[0].bounds;foreach(var r in rs)b.Encapsulate(r.bounds);model.transform.localScale*=2.1f/b.size.x;
    anchor.transform.rotation=Quaternion.Euler(78,zone==2?25:-35,0);anchor.transform.position=new Vector3(2.8f,0,OceanWorld.Centers[zone].z+5);
    float lift=float.NegativeInfinity;foreach(var f in model.GetComponentsInChildren<MeshFilter>())foreach(var v in f.sharedMesh.vertices){var p=f.transform.TransformPoint(v);lift=Mathf.Max(lift,ReefGeometry.Floor(p.x,p.z)-p.y);}anchor.transform.position+=Vector3.up*(lift+.015f);
-   anchor.layer=8;var box=anchor.AddComponent<BoxCollider>();b=rs[0].bounds;foreach(var r in rs)b.Encapsulate(r.bounds);box.center=anchor.transform.InverseTransformPoint(b.center);box.size=new Vector3(2.1f,.9f,.14f);
+   anchor.layer=8;
+   foreach(var f in model.GetComponentsInChildren<MeshFilter>()){
+    f.gameObject.layer=8;
+    f.gameObject.AddComponent<MeshCollider>().sharedMesh=f.sharedMesh;
+   }
   }
   EditorSceneManager.SaveScene(scene);AssetDatabase.SaveAssets();
   RealisticReefBuilder.ValidateScene();

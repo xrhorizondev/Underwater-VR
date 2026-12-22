@@ -1,3 +1,4 @@
+using System.Linq;
 using System;
 using System.IO;
 using UnityEngine;
@@ -10,7 +11,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.XR.OpenXR;
 using UnityEngine.XR.OpenXR.Features.MetaQuestSupport;
 namespace Underwater.Editor {
-[BuildCallbackVersion(39)]
+[BuildCallbackVersion(40)]
 public class QuestReefBuild : IProcessSceneWithReport {
  public int callbackOrder=>100;
  public void OnProcessScene(Scene scene,BuildReport report){if(report!=null&&report.summary.platform==BuildTarget.Android)OptimizeScene();}
@@ -38,12 +39,13 @@ public class QuestReefBuild : IProcessSceneWithReport {
    if(!PrefabUtility.SaveAsPrefabAsset(obj,arch))throw new Exception("Arch save failed");
   }finally{PrefabUtility.UnloadPrefabContents(obj);}
   var scene=EditorSceneManager.OpenScene(path);
-  if(!AssetDatabase.IsValidFolder("Assets/ReefContacts"))AssetDatabase.CreateFolder("Assets","ReefContacts");
+  AuditSolidGeometry();
   AddSceneryCollision(true);
   AssetDatabase.SaveAssets();
   if(!EditorSceneManager.SaveScene(scene))throw new Exception("Contact save failed");
   EditorSceneManager.OpenScene(path);
   AddSceneryCollision(false,true);
+  AuditSolidGeometry();
   var a=GameObject.Find("Rock arch_v004").GetComponent<MeshCollider>();
   if(!a||a.convex||a.sharedMesh!=a.GetComponent<MeshFilter>().sharedMesh)throw new Exception("Arch mismatch");
   var bounds=a.bounds;
@@ -57,11 +59,36 @@ public class QuestReefBuild : IProcessSceneWithReport {
   }
   if(!hit)throw new Exception("Arch failed raycast");
   Debug.Log("ARCH_RAYCAST_PASSED");
+  var bodies=UnityEngine.Object.FindObjectsByType<ReefSphereBody>(FindObjectsSortMode.None);
+  var overlaps=bodies.Where(b=>Physics.CheckSphere(b.WorldCenter,b.radius,ReefSphereBody.SolidMask,QueryTriggerInteraction.Ignore)).ToArray();
+  Debug.Log($"CONTACT_ANIMALS bodies={bodies.Length} overlaps={overlaps.Length} lumen={bodies.Count(b=>b.name=="Lumen")} blocked="+string.Join(",",overlaps.Select(b=>b.name).Distinct()));
+  foreach(var animal in UnityEngine.Object.FindObjectsByType<AnimalHeadCollision>(FindObjectsSortMode.None))
+   if(animal.surfaces.Any(c=>!c||c is MeshCollider m&&!m.sharedMesh))throw new Exception("Missing head contact "+animal.name);
   ReefCollisionValidation.Run();
+  LumenMovementValidation.Run();
   Debug.Log("CONTACTS_RELOADED");
  }
+ static void AuditSolidGeometry(){
+  int matched=0,boxes=0;
+  var exceptions=new System.Collections.Generic.List<string>();
+  foreach(var c in UnityEngine.Object.FindObjectsByType<Collider>(FindObjectsSortMode.None)){
+   if(!c.enabled||c.isTrigger||c.gameObject.layer!=8)continue;
+   if(c is BoxCollider){boxes++;continue;}
+   if(c is MeshCollider m&&!m.convex&&m.sharedMesh&&m.TryGetComponent<MeshFilter>(out var f)&&f.sharedMesh==m.sharedMesh)
+    matched++;
+   else exceptions.Add(c.name);
+  }
+  Debug.Log($"CONTACT_GEOMETRY matched={matched} boxes={boxes} other={string.Join(",",exceptions.Distinct())}");
+ }
  static void AddSceneryCollision(bool save=false,bool verify=false){
-  var cache=new System.Collections.Generic.Dictionary<Mesh,Mesh>();
+  foreach(var box in UnityEngine.Object.FindObjectsByType<BoxCollider>(FindObjectsSortMode.None)){
+   if(box.gameObject.layer!=8||box.isTrigger)continue;
+   if(box.name.StartsWith("Weathered supplied anchor - ")||box.name=="Broken hull plank"||
+      box.transform.Find("User coral replacements")){
+    if(verify)throw new Exception("Redundant scenery box "+box.name);
+    UnityEngine.Object.DestroyImmediate(box);
+   }
+  }
   int rocks=0,corals=0,plants=0,checkedCount=0;
   var other=new System.Collections.Generic.HashSet<string>();
   var anemone=GameObject.Find("Day 3 reef anemone");
@@ -77,6 +104,8 @@ public class QuestReefBuild : IProcessSceneWithReport {
    bool rock=f.name.StartsWith("Rocks_")||f.name=="Porous reef outcrop"||f.name=="Grounded gap limestone"||f.name=="Reef foundation stone";
    rock|=f.name.StartsWith("Rock arch_v004")||f.name=="Eroded arch voussoir"||f.name.StartsWith("Continuous seabed")||f.name.EndsWith("stitched sand")||f.name=="Broken hull plank"||f.name=="Exposed hull rib"||f.name.Contains("weathered reef bed")||AssetDatabase.GetAssetPath(mesh).StartsWith("Assets/UnderwaterArt/upated Models/Stone/");
    bool coral=AssetDatabase.GetAssetPath(mesh).StartsWith("Assets/UnderwaterArt/upated Models/Corals/",StringComparison.Ordinal);
+   rock|=f.name=="Supplied ship on trench floor"||
+    (f.transform.parent&&f.transform.parent.name.StartsWith("Weathered supplied anchor - "));
    if(f.GetComponentInParent<Rigidbody>())continue;
    var group=f.GetComponentInParent<LODGroup>();
    if(group&&group.lodCount>0&&!Array.Exists(group.GetLODs()[0].renderers,item=>item==r))continue;
@@ -85,34 +114,34 @@ public class QuestReefBuild : IProcessSceneWithReport {
     continue;
    }
    checkedCount++;
-   var existing=f.GetComponent<Collider>();
-   if(existing){
-    if(verify&&(!existing.enabled||existing.isTrigger||existing is MeshCollider mc&&!mc.sharedMesh||!plant&&f.gameObject.layer!=8))throw new Exception("Invalid scenery contact "+f.name);
+   var child=f.gameObject;
+   var collider=f.GetComponent<MeshCollider>();
+   // OctopusRestRepair pairs the extended seabed safety margin with a raised sand patch.
+   if(f.name.StartsWith("Continuous seabed")&&f.transform.Find("Octopus resting sand support") is Transform patch){
+    var support=patch.GetComponent<MeshCollider>();
+    if(!collider||!collider.sharedMesh||!support||!support.sharedMesh||!support.enabled||
+       !collider.enabled||collider.isTrigger||support.isTrigger||child.layer!=8||patch.gameObject.layer!=8)
+     throw new Exception("Invalid resting sand contacts");
     continue;
    }
-   if(f.transform.Find("Scenery contact"))continue;
-   if(verify)throw new Exception("Missing saved contact "+f.name);
-   if(coral&&!cache.TryGetValue(mesh,out _)){
-    var proxy=mesh.vertexCount>1500?FishDistanceMesh.Create(mesh,28,false):mesh;
-    if(proxy.triangles.Length==0)proxy=mesh;
-    if(save&&proxy!=mesh){
-     AssetDatabase.TryGetGUIDAndLocalFileIdentifier(mesh,out string guid,out long local);
-     AssetDatabase.CreateAsset(proxy,$"Assets/ReefContacts/{guid}_{local}.asset");
-    }
-    cache.Add(mesh,proxy);
+   if(verify){
+    if(!collider||!collider.enabled||collider.isTrigger||collider.convex||collider.sharedMesh!=mesh||
+       (plant?child.layer==8:child.layer!=8)||f.GetComponents<Collider>().Length!=1)
+     throw new Exception("Invalid scenery contact "+f.name);
+    continue;
    }
-   var child=f.gameObject;
-   if(!plant)child.layer=8;
-   var collider=child.AddComponent<MeshCollider>();
+   if(!plant&&child.layer!=8)child.layer=8;
+   if(!collider)collider=child.AddComponent<MeshCollider>();
    // Flexible blades support explicit spatial queries without stopping swimmers.
    if(plant)collider.excludeLayers=~0;
-   collider.sharedMesh=coral?cache[mesh]:mesh;
+   // Keep one shared LOD0 surface on the mesh transform through every visual LOD.
+   if(collider.sharedMesh!=mesh)collider.sharedMesh=mesh;
    if(save&&PrefabUtility.IsPartOfPrefabInstance(child))PrefabUtility.RecordPrefabInstancePropertyModifications(child);
    if(plant)plants++;else if(rock)rocks++;else corals++;
   }
   Physics.SyncTransforms();
   if(verify){File.WriteAllLines("OtherRenderers.txt",other);Debug.Log("CONTACT_CHECKED "+checkedCount);}
-  Debug.Log($"REEF_CONTACT added rocks={rocks} coralMeshes={corals} plantPatches={plants} sharedCoralShapes={cache.Count}");
+  if(!verify)Debug.Log($"REEF_CONTACT rocks={rocks} coralMeshes={corals} plantPatches={plants}");
  }
  internal static void OptimizeScene(){
   AddSceneryCollision();

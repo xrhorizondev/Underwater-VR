@@ -107,10 +107,11 @@ namespace Underwater {
   }
   // Only fixed, non-shadow-casting reef meshes are registered by the Quest build.
   // Project the entire box onto each eye's forward axis, including a tracking margin.
-  static float NearestDepth(Vector4 row,Bounds box){
+  static Vector3 AxisWeights(Vector4 row)=>new Vector3(Mathf.Abs(row.x),Mathf.Abs(row.y),Mathf.Abs(row.z));
+  static float NearestDepth(Vector4 row,Vector3 weights,in Bounds box){
    var p=box.center;var e=box.extents;
    return -(row.x*p.x+row.y*p.y+row.z*p.z+row.w)
-    -Mathf.Abs(row.x)*e.x-Mathf.Abs(row.y)*e.y-Mathf.Abs(row.z)*e.z;
+    -weights.x*e.x-weights.y*e.y-weights.z*e.z;
   }
   public void CullCorals(Camera camera){
    if(questCorals==null||questCorals.Length==0)return;
@@ -125,8 +126,11 @@ namespace Underwater {
     active?camera.worldToCameraMatrix.GetRow(2):default;
    Vector4 right=stereo?camera.GetStereoViewMatrix(Camera.StereoscopicEye.Right).GetRow(2):left;
    float limit=RenderSettings.fogEndDistance+1f;
+   var leftWeights=AxisWeights(left);
+   var rightWeights=AxisWeights(right);
+   bool distinct=stereo&&!left.Equals(right);
    for(int i=0;i<hidden.Length;i++){
-    bool skip=active&&NearestDepth(left,coralBounds[i])>limit&&(!stereo||NearestDepth(right,coralBounds[i])>limit);
+    bool skip=active&&NearestDepth(left,leftWeights,coralBounds[i])>limit&&(!distinct||NearestDepth(right,rightWeights,coralBounds[i])>limit);
     if(skip==hidden[i])continue;
     var r=questCorals[i];
     if(!r||skip&&r.forceRenderingOff)continue;

@@ -42,6 +42,8 @@ Shader "Underwater/Depth Zones" {
      deviceDepth=lerp(UNITY_NEAR_CLIP_VALUE,1,raw);
     #endif
     float3 world=ComputeWorldSpacePosition(input.texcoord,deviceDepth,UNITY_MATRIX_I_VP);
+    // All lanes must participate before background pixels leave the quad.
+    float3 dx=ddx(world),dy=ddy(world);
     float3 origin=GetCameraPositionWS();
     float distanceToPoint=max(.001,length(world-origin));
     // A world-space sphere stays fixed when the head turns. A view-depth plane does not.
@@ -117,10 +119,12 @@ Shader "Underwater/Depth Zones" {
     detail+=float3(_ReefDepthOptics.z*.16,_ReefDepthOptics.yz)*scatterPath;
     // Project onto all depth-writing surfaces, including moving bodies. Only
     // modulate existing light, so deep water cannot acquire a bright local pool.
-    float3 normal=normalize(cross(ddy(world),ddx(world)));
+    float causticRange=(1-smoothstep(3,45,depth))*(1-smoothstep(.55,.91,travel));
+    if(causticRange<=.001)return half4(max(0,detail+target*radialFog),source.a);
+    float3 normal=normalize(cross(dy,dx));
     if(dot(normal,origin-world)<0)normal=-normal;
     float incidence=saturate(dot(normal,-_ReefSunRay)*.86+.14);
-    float causticFade=(1-smoothstep(3,45,depth))*incidence*(1-smoothstep(.55,.91,travel));
+    float causticFade=causticRange*incidence;
     if(causticFade>.001){
      float3 ray=abs(_ReefSunRay.y)>.1?_ReefSunRay:float3(.25,-1,.15);
      float2 surfacePoint=world.xz-ray.xz*((world.y-8)/ray.y);
