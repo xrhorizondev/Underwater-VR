@@ -10,7 +10,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.XR.OpenXR;
 using UnityEngine.XR.OpenXR.Features.MetaQuestSupport;
 namespace Underwater.Editor {
-[BuildCallbackVersion(37)]
+[BuildCallbackVersion(39)]
 public class QuestReefBuild : IProcessSceneWithReport {
  public int callbackOrder=>100;
  public void OnProcessScene(Scene scene,BuildReport report){if(report!=null&&report.summary.platform==BuildTarget.Android)OptimizeScene();}
@@ -193,13 +193,97 @@ public class QuestReefBuild : IProcessSceneWithReport {
   foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None)){if(!group.enabled)continue;var stable=group.GetComponent<ReefStableLod>();if(!stable)stable=group.gameObject.AddComponent<ReefStableLod>();if(ReefStableLod.IsVegetation(group))stable.detailDistances=new Vector3(5.5f,13,75);else if(stable.boundedScenery)stable.detailDistances=new Vector3(6,18,95);ReefStableLod.ExtendViewingRange(group);}
   QuestCoralDetail.Apply();FishDistanceMesh.Install();ReefLodReview.ApplyGroups();QuestCoralDetail.MarkRigidBatching();
   QuestCoralDetail.PrepareCorals(UnityEngine.Object.FindFirstObjectByType<ReefAtmosphere>());
+  AddRockFogLevels();
   ConfigureFogLevels();
+  PrepareTransparentAnimals();
+  PrepareStreaming();
   // Serialize the fog mode in the build scene so automatic shader stripping
   // retains the native linear-fog variants used at runtime.
   var atmosphere=UnityEngine.Object.FindFirstObjectByType<ReefAtmosphere>();if(atmosphere)atmosphere.Apply(Camera.main);
   Debug.Log($"QUEST_SCENE_OPTIMIZED colonies={colonies} meshTrianglesAllLODsBefore={before} after={Triangles()}");
  }
+ static void PrepareStreaming(){
+  var profile=UnityEngine.Object.FindFirstObjectByType<QuestReefPerformance>();
+  if(!profile)return;
+  profile.streamTargets=CollectStreamingTargets();
+  Debug.Log("QUEST_STREAM_TEXTURES="+profile.streamTargets.Length);
+ }
+ internal static QuestReefPerformance.StreamTarget[] CollectStreamingTargets(){
+  var users=new System.Collections.Generic.Dictionary<Texture2D,System.Collections.Generic.HashSet<Renderer>>();
+  foreach(var r in UnityEngine.Object.FindObjectsByType<Renderer>(FindObjectsSortMode.None)){
+   if(!r.enabled||!(r is MeshRenderer||r is SkinnedMeshRenderer))continue;
+   foreach(var mat in r.sharedMaterials){
+    if(!mat)continue;
+    foreach(int id in mat.GetTexturePropertyNameIDs()){
+     if(!(mat.GetTexture(id) is Texture2D tex)||!tex.streamingMipmaps)continue;
+     int size=Mathf.Max(tex.width,tex.height);
+     if(size<1024||(size==1024&&r.gameObject.layer!=8))continue;
+     if(!users.TryGetValue(tex,out var set))users[tex]=set=new();
+     set.Add(r);
+    }
+   }
+  }
+  var targets=new System.Collections.Generic.List<QuestReefPerformance.StreamTarget>();
+  foreach(var item in users){
+   var renderers=new Renderer[item.Value.Count];
+   item.Value.CopyTo(renderers);
+   targets.Add(new(){texture=item.Key,users=renderers});
+  }
+  return targets.ToArray();
+ }
  static long Triangles(){long count=0;foreach(var f in UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsSortMode.None))if(f.sharedMesh)for(int s=0;s<f.sharedMesh.subMeshCount;s++)count+=(long)f.sharedMesh.GetIndexCount(s)/3;return count;}
+ // Keep the source assets and the Clear scene on their authored shaders.
+ static void PrepareTransparentAnimals(){
+  var scene=SceneManager.GetActiveScene();
+  if(scene.path!="Assets/Scenes/Underwater_Realistic.unity")return;
+  var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/UnderwaterArt/Shaders/ReefQuestTissue.shader");
+  if(!shader||ShaderUtil.ShaderHasError(shader))throw new InvalidOperationException("Quest tissue shader unavailable");
+  var copies=new System.Collections.Generic.Dictionary<Material,Material>();
+  int count=0;
+  foreach(var root in scene.GetRootGameObjects())
+  foreach(var renderer in root.GetComponentsInChildren<Renderer>(true)){
+   var slots=renderer.sharedMaterials;
+   bool changed=false;
+   for(int i=0;i<slots.Length;i++){
+    var source=slots[i];
+    if(!source||!source.shader||source.shader.name!="Underwater/Fogged Transparent Lit")continue;
+    if(!copies.TryGetValue(source,out var copy)){
+     copy=new Material(shader){name=source.name,renderQueue=source.renderQueue,enableInstancing=true};
+     copy.SetTexture("_BaseMap",source.GetTexture("_BaseMap"));
+     copy.SetTextureScale("_BaseMap",source.GetTextureScale("_BaseMap"));
+     copy.SetTextureOffset("_BaseMap",source.GetTextureOffset("_BaseMap"));
+     copy.SetColor("_BaseColor",source.GetColor("_BaseColor"));
+     copy.SetColor("_EmissionColor",source.GetColor("_EmissionColor"));
+     copy.SetFloat("_Cull",source.GetFloat("_Cull"));
+     copies.Add(source,copy);
+    }
+    slots[i]=copy;
+    changed=true;
+   }
+   if(changed){renderer.sharedMaterials=slots;count++;}
+  }
+  Debug.Log($"QUEST_TISSUE materials={copies.Count} renderers={count}");
+ }
+ // Some fixed rocks have only a source mesh. Keep that mesh until the
+ // shared fog-safe cutoff. Never claim an existing group's renderers.
+ static void AddRockFogLevels(){
+  var scene=SceneManager.GetActiveScene();
+  if(scene.path!="Assets/Scenes/Underwater_Realistic.unity")return;
+  var owned=new System.Collections.Generic.HashSet<Renderer>();
+  foreach(var group in UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsInactive.Include,FindObjectsSortMode.None))
+   foreach(var level in group.GetLODs())foreach(var renderer in level.renderers)owned.Add(renderer);
+  int added=0;
+  foreach(var r in UnityEngine.Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None)){
+   if(r.gameObject.scene!=scene||r.gameObject.layer!=8||!r.enabled||r.forceRenderingOff||owned.Contains(r))continue;
+   if(r.name!="Grounded gap limestone"&&r.name!="Reef foundation stone"&&r.name!="Rock arch_v004"&&!r.name.StartsWith("Rocks_",StringComparison.Ordinal))continue;
+   if(r.GetComponentInParent<LODGroup>()||r.shadowCastingMode==ShadowCastingMode.ShadowsOnly)continue;
+   var group=r.gameObject.AddComponent<LODGroup>();
+   group.SetLODs(new[]{new LOD(.01f,new Renderer[]{r})});
+   r.gameObject.AddComponent<ReefStableLod>();
+   added++;
+  }
+  Debug.Log($"ROCK_FOG_LEVELS added={added}");
+ }
  // Keep moving objects on the shared full-detail path.
  // A 120 degree horizontal and vertical field covers a 69 m corner ray
  // at 26 m fog depth. Reserve 80 m plus the entire group radius.

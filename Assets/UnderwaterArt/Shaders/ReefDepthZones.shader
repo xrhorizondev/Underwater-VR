@@ -12,10 +12,13 @@ Shader "Underwater/Depth Zones" {
    #include "Packages/com.unity.render-pipelines.core/Runtime/Utilities/Blit.hlsl"
    #include "Packages/com.unity.render-pipelines.core/ShaderLibrary/Color.hlsl"
    #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DeclareDepthTexture.hlsl"
+   TEXTURE2D(_ReefCaustics);
    float4 _ReefVisibility;
    float4 _ReefWaterColor, _ReefShallowWater, _ReefMiddleWater, _ReefDeepWater, _ReefAbyssWater;
    float3 _ReefSunRay;
    float _ReefDepthShading;
+   float4 _ReefDepthOptics;
+   float _ReefRayLoss;
    #include "ReefSurfaceMotion.hlsl"
    float3 WaterColor(float depth) {
     // Interpolate in sRGB like Color.Lerp on the CPU, then return to working space.
@@ -59,6 +62,8 @@ Shader "Underwater/Depth Zones" {
     float3 direction=(world-origin)/distanceToPoint;
     float waterDepth=max(0,8-samplePosition.y);
     float3 target=WaterColor(waterDepth);
+    // Scatter into open water as well as the near field. Keep blue dominant.
+    target.g+=max(0,target.b-target.g)*(_ReefDepthOptics.y*55);
     // Use the same radiance for distant geometry and open water in both eyes.
     float daylight=1-smoothstep(12,65,max(0,8-origin.y));
     float overhead=smoothstep(-.42,.92,direction.y);
@@ -73,8 +78,9 @@ Shader "Underwater/Depth Zones" {
      float2 slope=_ReefSunRay.xz/min(-.15,_ReefSunRay.y);
      float2 shaft=samplePosition.xz+slope*waterDepth;
      float bands=ReefMovingCaustics(shaft*.18,12);
-     float scatter=(bands-.55)*daylight*(.12+.4*glow)*overhead;
-     target*=1+scatter;
+     float shaftLight=smoothstep(.38,.8,bands);
+     float scatter=(shaftLight-.42)*daylight*(.13+.48*glow)*overhead;
+     target*=1+scatter*(1-_ReefRayLoss);
     }
     bool background=raw<=.000001;
     #if !UNITY_REVERSED_Z
@@ -100,21 +106,34 @@ Shader "Underwater/Depth Zones" {
     light=lerp(1,light,saturate(_ReefDepthShading));
     // Absorption depends on the submerged light path. Preserve hand and mask detail.
     float path=max(0,distanceToPoint-.65);
-    float3 transmission=exp2(-path*lerp(float3(.19,.028,.015),float3(.045,.008,.005),clarity));
+    float3 absorption=lerp(float3(.19,.028,.015),float3(.045,.008,.005),clarity);
+    absorption.r+=_ReefDepthOptics.x;
+    float3 transmission=exp2(-path*absorption);
     float3 detail=max(0,source.rgb-_ReefWaterColor.rgb*oldFog)*remaining*light*transmission;
     // Short paths scatter green-blue light before the distant blue dominates.
     float shallows=daylight*(1-radialFog)*smoothstep(.65,5.5,distanceToPoint);
     detail+=shallows*lerp(float3(.001,.084,.075),float3(.0005,.007,.009),clarity);
-    // Refracted sunlight on upward-facing shallow sand/rock surfaces. Only
+    float scatterPath=(1-radialFog)*smoothstep(.65,5.5,distanceToPoint);
+    detail+=float3(_ReefDepthOptics.z*.16,_ReefDepthOptics.yz)*scatterPath;
+    // Project onto all depth-writing surfaces, including moving bodies. Only
     // modulate existing light, so deep water cannot acquire a bright local pool.
     float3 normal=normalize(cross(ddy(world),ddx(world)));
     if(dot(normal,origin-world)<0)normal=-normal;
-    float causticFade=(1-smoothstep(12,45,depth))*saturate(normal.y);
+    float incidence=saturate(dot(normal,-_ReefSunRay)*.86+.14);
+    float causticFade=(1-smoothstep(3,45,depth))*incidence*(1-smoothstep(.55,.91,travel));
     if(causticFade>.001){
      float3 ray=abs(_ReefSunRay.y)>.1?_ReefSunRay:float3(.25,-1,.15);
      float2 surfacePoint=world.xz-ray.xz*((world.y-8)/ray.y);
-     float caustic=smoothstep(.5,.72,ReefMovingCaustics(surfacePoint,distanceToPoint));
-     detail*=1+.52*caustic*causticFade;
+     // The surface texture has a bright pedestal. Use the linear black-backed
+     // light field here so the troughs keep their original colour.
+     float2 uvA,uvB;
+     ReefRippleCoordinates(surfacePoint*1.2,uvA,uvB);
+     float mip=clamp(log2(max(1,distanceToPoint*.55)),.5,4);
+     half a=SAMPLE_TEXTURE2D_LOD(_ReefCaustics,sampler_LinearRepeat,uvA,mip).r;
+     half b=SAMPLE_TEXTURE2D_LOD(_ReefCaustics,sampler_LinearRepeat,uvB,mip).r;
+     half focus=saturate(a*.94h+b*.48h);
+     half strength=focus*causticFade*(1-_ReefDepthOptics.w);
+     detail+=strength*half3(1,.97,.82)*(detail*1.45+.055*(1-radialFog));
     }
     return half4(max(0,detail+target*radialFog),source.a);
    }

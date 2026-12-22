@@ -162,7 +162,10 @@ public static class CodexBuildAutomation
             }
 
             EnsureOutputDirectory(outputPath);
-            var buildOptions = BuildOptions.None;
+            // Android needs random access to mip data for texture streaming.
+            var buildOptions = target == BuildTarget.Android
+                ? BuildOptions.CompressWithLz4
+                : BuildOptions.None;
             // Editor-only scene optimization changes can otherwise reuse a stale
             // incremental player scene. Opt in for performance comparison builds.
             if (Environment.GetEnvironmentVariable("CODEX_UNITY_CLEAN_BUILD") == "1")

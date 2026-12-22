@@ -159,6 +159,25 @@ public static class ReefFogValidation {
     }
    }
    if(diff>0||noise>0)Debug.Log($"CULL_VIEW {views} noise={noise} diff={diff} peak={peak}");
+   if(peak>2){
+    // Isolate the two cutoffs and native LOD selection without changing acceptance.
+    int Peak(Color32[] image){
+     int p=0;
+     for(int j=0;j<image.Length;j++){
+      var x=before[j];var y=image[j];
+      p=Math.Max(p,Math.Max(Math.Abs(x.r-y.r),Math.Max(Math.Abs(x.g-y.g),Math.Abs(x.b-y.b))));
+     }
+     return p;
+    }
+    int layerAndLod=Peak(Read());
+    c.layerCullDistances=new float[32];
+    int lodOnly=Peak(Read());
+    foreach(var g in groups)if(g.enabled)g.ForceLOD(0);
+    c.layerCullDistances=limits;
+    int layerOnly=Peak(Read());
+    foreach(var g in groups)ReefStableLod.Pin(g);
+    Debug.Log($"CULL_DIAGNOSTIC view={views} layerAndLod={layerAndLod} lodOnly={lodOnly} layerOnly={layerOnly}");
+   }
    changed+=diff;
    maxDelta=Math.Max(maxDelta,peak);
   }

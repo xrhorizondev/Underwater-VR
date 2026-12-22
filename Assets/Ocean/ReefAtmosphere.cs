@@ -30,6 +30,66 @@ namespace Underwater {
   [Tooltip("Fraction of the safe visibility range that remains clear before water haze begins.")]
   [Range(.1f,.7f)] public float fogClearFraction=.45f;
   public bool clearWater;
+  [Header("Depth lighting (metres below water)")]
+  public bool depthLighting;
+  [Min(0)] public float startDepth=10, fullDepth=56;
+  [Tooltip("Additional linear scatter at mid depth. Fades towards blue below.")]
+  [Range(0,.01f)] public float greenHaze=.004f;
+  [Range(0,.03f)] public float blueHaze=.009f;
+  [Tooltip("Additional red attenuation per metre of underwater travel.")]
+  [Range(0,.05f)] public float redLightAbsorption=.012f;
+  [Header("Deep multipliers of authored values")]
+  [Range(.5f,1)] public float sunlightScale=.68f, ambientScale=.79f, shadowStrengthScale=.56f;
+  [Range(0,1)] public float causticsScale=.32f, lightRaysScale=.45f;
+  public AnimationCurve colourTransition=AnimationCurve.EaseInOut(0,0,1,1);
+  public AnimationCurve lightingTransition=AnimationCurve.EaseInOut(0,0,1,1);
+
+  static readonly int Optics=Shader.PropertyToID("_ReefDepthOptics");
+  static readonly int RayLoss=Shader.PropertyToID("_ReefRayLoss");
+  Light authoredSun;
+  float intensity, shadows;
+  Color sky,equator,ground;
+  bool applied;
+  void RestoreDepth(){
+   if(!applied)return;
+   Shader.SetGlobalVector(Optics,Vector4.zero);
+   Shader.SetGlobalFloat(RayLoss,0);
+   if(authoredSun){authoredSun.intensity=intensity;authoredSun.shadowStrength=shadows;}
+   RenderSettings.ambientSkyColor=sky;
+   RenderSettings.ambientEquatorColor=equator;
+   RenderSettings.ambientGroundColor=ground;
+   applied=false;
+  }
+  void ApplyDepth(Camera camera){
+   if(!depthLighting||automaticLighting||!camera){RestoreDepth();return;}
+   float t=Mathf.InverseLerp(startDepth,Mathf.Max(startDepth+.1f,fullDepth),8f-camera.transform.position.y);
+   if(t<=0){RestoreDepth();return;}
+   if(!applied){
+    authoredSun=sunlight;
+    if(authoredSun){intensity=authoredSun.intensity;shadows=authoredSun.shadowStrength;}
+    sky=RenderSettings.ambientSkyColor;
+    equator=RenderSettings.ambientEquatorColor;
+    ground=RenderSettings.ambientGroundColor;
+    applied=true;
+   }
+   float c=Mathf.Clamp01(colourTransition.Evaluate(t));
+   float l=Mathf.Clamp01(lightingTransition.Evaluate(t));
+   Shader.SetGlobalVector(Optics,new Vector4(redLightAbsorption*c,greenHaze*c*(4-3.4f*c),blueHaze*c,(1-causticsScale)*l));
+   Shader.SetGlobalFloat(RayLoss,(1-lightRaysScale)*l);
+   if(authoredSun){
+    authoredSun.intensity=intensity*Mathf.Lerp(1,sunlightScale,l);
+    authoredSun.shadowStrength=shadows*Mathf.Lerp(1,shadowStrengthScale,l);
+   }
+   // Trilight uses the three colours directly. Keep the original alpha.
+   float a=Mathf.Lerp(1,ambientScale,l);
+   Color gain=new Color(a,a,a,1);
+   RenderSettings.ambientSkyColor=sky*gain;
+   RenderSettings.ambientEquatorColor=equator*gain;
+   RenderSettings.ambientGroundColor=ground*gain;
+  }
+  void LateUpdate(){
+   if(Application.isPlaying&&(depthLighting||applied))ApplyDepth(cachedCamera);
+  }
   [Tooltip("Strength of depth darkening on nearby surfaces. Lower values preserve more reef detail.")]
   [Range(0,1)] public float depthShadingStrength=.65f;
   readonly System.Collections.Generic.List<UnityEngine.XR.XRDisplaySubsystem> displays=new();
@@ -77,6 +137,7 @@ namespace Underwater {
   Camera limitedCamera;
   float originalLimit, appliedLimit;
   void OnDisable(){
+   RestoreDepth();
    RenderPipelineManager.beginCameraRendering-=BeforeCamera;
    CullCorals(null);
    coralBounds=null;
@@ -137,12 +198,13 @@ namespace Underwater {
     if(visible)lodLimit=Mathf.Min(lodLimit,Mathf.Max(.1f,size*projection/(2*height)-radius-.1f));
    }}
    if(!runtime)limit=Mathf.Min(limit,lodLimit/corner);
-   float end=Mathf.Min(limit*.8f,Mathf.Lerp(26f,21f,deep));
+   float end=Mathf.Min(limit*.8f,Mathf.Lerp(26f,21f,deep)-4f*Mathf.SmoothStep(0,1,Mathf.InverseLerp(.18f,1,deep)));
    if(runtime)CullHiddenScenery(camera,end,layers,previous);
    RenderSettings.fogMode=FogMode.Linear;RenderSettings.fogStartDistance=end*Mathf.Clamp(fogClearFraction,.1f,.7f);RenderSettings.fogEndDistance=end;
    Shader.SetGlobalVector("_ReefVisibility",new Vector4(RenderSettings.fogStartDistance,end,1,clearWater?1f:0f));
   }
   public void Apply(Camera camera){
+   if(!Application.isPlaying)ApplyDepth(camera);
    float y=camera?camera.transform.position.y:1;float depth=8-y;float deep=DepthBlend(depth);
    float light=Mathf.Lerp(1,.025f,deep);Shader.SetGlobalFloat("_ReefLight",light);Shader.SetGlobalFloat("_ReefTime",Application.isPlaying?Time.time:previewTime);Shader.SetGlobalTexture("_ReefCaustics",caustics);
    RenderSettings.fog=true;RenderSettings.fogMode=FogMode.ExponentialSquared;RenderSettings.fogColor=WaterAtDepth(depth);RenderSettings.fogDensity=Mathf.Lerp(Application.platform==RuntimePlatform.Android?.02f:.015f,.045f,deep);
@@ -159,6 +221,6 @@ namespace Underwater {
    }
    if(camera){camera.backgroundColor=RenderSettings.fogColor;if(automaticLighting)camera.clearFlags=!Application.isPlaying&&waterBackground?CameraClearFlags.Skybox:CameraClearFlags.SolidColor;}
   }
-  void Update(){if(!Application.isPlaying){if(previewInEditor||clearWater)Apply(null);return;}Shader.SetGlobalFloat("_ReefTime",Time.time);if(Time.unscaledTime<nextLightingUpdate)return;nextLightingUpdate=Time.unscaledTime+.1f;if(!cachedCamera)cachedCamera=Camera.main;Apply(cachedCamera);}
+  void Update(){if(!Application.isPlaying){if(previewInEditor||clearWater)Apply(null);return;}Shader.SetGlobalFloat("_ReefTime",Time.time);if(Time.unscaledTime<nextLightingUpdate)return;nextLightingUpdate=Time.unscaledTime+.04f;if(!cachedCamera)cachedCamera=Camera.main;Apply(cachedCamera);}
  }
 }

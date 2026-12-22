@@ -6,6 +6,57 @@ public class QuestReefPerformance:MonoBehaviour {
  public const float EyeResolution=.85f;
  public const int Samples=4;
  Camera view;
+ [System.Serializable]
+ public class StreamTarget {
+  public Texture2D texture;
+  public Renderer[] users;
+  [System.NonSerialized] public float distance;
+  [System.NonSerialized] public int requested=-1;
+ }
+ [HideInInspector] public StreamTarget[] streamTargets;
+ float nextStream;
+ void Update(){
+  if(streamTargets==null||!view||Time.unscaledTime<nextStream)return;
+  nextStream=Time.unscaledTime+.2f;
+  Vector3 eye=view.transform.position;
+  ApplyStreaming(streamTargets,eye);
+ }
+ public static void ApplyStreaming(StreamTarget[] streamTargets,Vector3 eye){
+  foreach(var target in streamTargets){
+   var tex=target.texture;
+   if(!tex||!tex.streamingMipmaps)continue;
+   float nearest=float.PositiveInfinity;
+   foreach(var r in target.users){
+    if(!r||!r.enabled||!r.gameObject.activeInHierarchy)continue;
+    Bounds b=r.bounds;
+    // Include off-axis objects before a head turn. Large silhouettes need more lead.
+    float d=Mathf.Sqrt(b.SqrDistance(eye))-Mathf.Min(4,b.extents.magnitude*.4f);
+    nearest=Mathf.Min(nearest,d);
+    if(nearest<=14)break;
+   }
+   target.distance=nearest;
+   int size=Mathf.Max(tex.width,tex.height);
+   int tier=nearest<=14?4096:nearest<=23?2048:(size==1024?512:1024);
+   int mip=0;
+   while(size>tier&&mip+1<tex.mipmapCount){size>>=1;mip++;}
+   // Retain detail for another two metres on retreat.
+   if(target.requested>=0&&mip>target.requested){
+    int held=Mathf.Max(tex.width,tex.height)>>target.requested;
+    if(nearest<=(held>2048?16:25))continue;
+   }
+   if(target.requested==mip)continue;
+   tex.requestedMipmapLevel=mip;
+   target.requested=mip;
+  }
+ }
+ void OnDisable(){
+  if(streamTargets==null)return;
+  foreach(var target in streamTargets){
+   if(target.texture&&target.requested>=0)target.texture.ClearRequestedMipmapLevel();
+   target.requested=-1;
+  }
+ }
+
  System.Collections.IEnumerator Start(){
 #if UNITY_ANDROID && !UNITY_EDITOR
   var displays=new System.Collections.Generic.List<UnityEngine.XR.XRDisplaySubsystem>();
@@ -39,7 +90,13 @@ public class QuestReefPerformance:MonoBehaviour {
   Shader.SetGlobalFloat("_ReefShadowDistance",QualitySettings.shadowDistance);
   if(RenderSettings.sun){RenderSettings.sun.shadows=LightShadows.Soft;RenderSettings.sun.shadowCustomResolution=1024;}
   QualitySettings.globalTextureMipmapLimit=0;QualitySettings.anisotropicFiltering=AnisotropicFiltering.ForceEnable;
-  QualitySettings.streamingMipmapsActive=false;
+  // Full ASTC mip chains for the 4K and 2K sets can exceed 600 MiB together.
+  // This is a ceiling, not a reservation. Distant detail is still evicted.
+  QualitySettings.streamingMipmapsMemoryBudget=Mathf.Max(768f,QualitySettings.streamingMipmapsMemoryBudget);
+  QualitySettings.streamingMipmapsActive=true;
+  // Without eviction Unity can keep all previously loaded detail until memory pressure.
+  Texture.streamingTextureForceLoadAll=false;
+  Texture.streamingTextureDiscardUnusedMips=true;
   foreach(var group in FindObjectsByType<LODGroup>(FindObjectsInactive.Include,FindObjectsSortMode.None))
    ReefStableLod.Pin(group);
   // Keep the shadow cutoff and far clip behind the maximum 26 m fog end.

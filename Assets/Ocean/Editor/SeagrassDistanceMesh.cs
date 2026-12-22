@@ -22,6 +22,14 @@ internal static class SeagrassDistanceMesh {
   var mesh=new Mesh{name="Seagrass world cell "+step,indexFormat=p.Count>65535?IndexFormat.UInt32:IndexFormat.UInt16};mesh.SetVertices(p);mesh.SetNormals(n);mesh.SetUVs(0,t);mesh.SetColors(c);mesh.SetTriangles(triangles,0);mesh.RecalculateBounds();mesh.RecalculateTangents();return mesh;
  }
  public static void Install(){
+  bool realistic=UnityEngine.SceneManagement.SceneManager.GetActiveScene().path=="Assets/Scenes/Underwater_Realistic.unity";
+  // Headless Android builds can run before a render pipeline is active.
+  var bladeShader=realistic
+   ?UnityEditor.AssetDatabase.LoadAssetAtPath<Shader>("Assets/UnderwaterArt/Shaders/ReefBladeURP.shader")
+   :Resources.Load<Shader>("ReefSeagrass");
+  if(realistic&&(!bladeShader||UnityEditor.ShaderUtil.ShaderHasError(bladeShader)))
+   throw new System.InvalidOperationException("Invalid Realistic grass shader");
+  if(realistic)Debug.Log("REALISTIC_GRASS_SHADER "+bladeShader.name);
   var cells=new Dictionary<(Material,int,Vector3Int),CellData>();var materials=new Dictionary<Material,Material>();int sources=0,blades=0;long fullTriangles=0,farTriangles=0;
   foreach(var renderer in Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None)){
    if(!renderer.enabled||renderer.name.StartsWith("Grass detail ")||!renderer.sharedMaterial||!renderer.sharedMaterial.name.Contains("Seagrass"))continue;
@@ -39,7 +47,11 @@ internal static class SeagrassDistanceMesh {
    renderer.enabled=false;sources++;
   }
   foreach(var pair in cells){
-   var source=pair.Key.Item1;if(!materials.TryGetValue(source,out var material)){var shader=Resources.Load<Shader>("ReefSeagrass");if(!shader)throw new System.InvalidOperationException("Missing stable seagrass shader");material=new Material(shader){name=source.name+" opaque blades",enableInstancing=true};material.color=source.color;material.SetFloat("_Sway",.035f);materials.Add(source,material);}
+   var source=pair.Key.Item1;if(!materials.TryGetValue(source,out var material)){
+    if(!bladeShader)throw new System.InvalidOperationException("Missing stable seagrass shader");
+    material=new Material(bladeShader){name=source.name+" opaque blades",enableInstancing=true};
+    material.color=source.color;material.SetFloat("_Sway",.035f);materials.Add(source,material);
+   }
    var grid=pair.Key.Item3;var origin=((Vector3)grid+Vector3.one*.5f)*CellSize;var go=new GameObject("Seagrass cell");go.layer=pair.Key.Item2;go.transform.position=origin;var group=go.AddComponent<LODGroup>();var lods=new LOD[3];
    for(int level=0;level<3;level++){var mesh=Cell(pair.Value,origin,1<<level);var child=new GameObject("Grass detail "+level);child.layer=go.layer;child.transform.SetParent(go.transform,false);child.AddComponent<MeshFilter>().sharedMesh=mesh;var r=child.AddComponent<MeshRenderer>();r.sharedMaterial=material;r.shadowCastingMode=ShadowCastingMode.Off;r.reflectionProbeUsage=ReflectionProbeUsage.Off;r.lightProbeUsage=LightProbeUsage.Off;lods[level]=new LOD(level==0?.15f:level==1?.05f:.005f,new[]{r});if(level==0)fullTriangles+=(long)mesh.GetIndexCount(0)/3;if(level==2)farTriangles+=(long)mesh.GetIndexCount(0)/3;}
    group.SetLODs(lods);group.RecalculateBounds();var stable=go.AddComponent<ReefStableLod>();stable.detailDistances=new Vector3(20,40,90);
