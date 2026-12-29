@@ -11,10 +11,59 @@ using UnityEngine.SceneManagement;
 using UnityEngine.XR.OpenXR;
 using UnityEngine.XR.OpenXR.Features.MetaQuestSupport;
 namespace Underwater.Editor {
-[BuildCallbackVersion(40)]
+[BuildCallbackVersion(41)]
 public class QuestReefBuild : IProcessSceneWithReport {
- public int callbackOrder=>100;
- public void OnProcessScene(Scene scene,BuildReport report){if(report!=null&&report.summary.platform==BuildTarget.Android)OptimizeScene();}
+ // Identify authored meshes before Unity combines static renderers and loses asset paths.
+ public int callbackOrder=>-100;
+ public void OnProcessScene(Scene scene,BuildReport report){if(report!=null&&report.summary.platform==BuildTarget.Android){OptimizeScene();ReefOcclusion.ConfigureQuest(scene);PrepareOpaqueReef(scene);}}
+
+ // Specialize only plain opaque URP Lit scenery. Preserve material assets and texture references.
+ static void PrepareOpaqueReef(Scene scene){
+  var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/UnderwaterArt/Shaders/QuestOpaqueReef.shader");
+  var colonies=new System.Collections.Generic.Dictionary<Material,Material>();
+  if(!shader||ShaderUtil.ShaderHasError(shader))throw new Exception("Quest reef shader unavailable");
+  var variants=new System.Collections.Generic.Dictionary<Material,Material>();
+  int count=0;
+  foreach(var root in scene.GetRootGameObjects())
+  foreach(var r in root.GetComponentsInChildren<MeshRenderer>(true)){
+   if(!r.enabled||r.forceRenderingOff||!r.gameObject.activeInHierarchy||r.GetComponentInParent<SeaLife>()||r.GetComponentInParent<FishAgent>())continue;
+   if(QuestCoralDetail.IsColony(r)){
+    // Keep the editor lighting model, including indirect specular and probes.
+    var slots=r.sharedMaterials;
+    for(int slot=0;slot<slots.Length;slot++){
+     var mat=slots[slot];
+     if(!mat||!mat.shader||!mat.shader.isSupported)Debug.LogWarning("CORAL_SHADER_CHECK "+r.name);
+     else if(mat.HasProperty("_BaseColor")&&mat.GetColor("_BaseColor").maxColorComponent<0.001f)Debug.LogWarning("CORAL_BLACK_TINT "+mat.name);
+     if(!mat||mat.shader.name!="Universal Render Pipeline/Lit")continue;
+     if(!colonies.TryGetValue(mat,out var shared)){
+      shared=new Material(mat){enableInstancing=true};
+      colonies.Add(mat,shared);
+     }
+     slots[slot]=shared;
+    }
+    r.sharedMaterials=slots;
+    continue;
+   }
+   if(r.gameObject.layer!=8)continue;
+   var materials=r.sharedMaterials;bool changed=false;
+   for(int i=0;i<materials.Length;i++){
+    var m=materials[i];
+    if(!m||m.shader.name!="Universal Render Pipeline/Lit"||m.renderQueue>2500||
+       m.GetFloat("_Surface")!=0||m.GetFloat("_AlphaClip")!=0||m.GetFloat("_WorkflowMode")!=1||
+       m.shaderKeywords.Any(k=>k!="_NORMALMAP"&&k!="_ENVIRONMENTREFLECTIONS_OFF"))continue;
+    if(!variants.TryGetValue(m,out var fast)){
+     fast=new Material(m){shader=shader,name=m.name+" (Quest opaque)"};
+     if(m.IsKeywordEnabled("_NORMALMAP"))fast.EnableKeyword("_NORMALMAP");
+     foreach(var property in new[]{"_BaseMap","_BumpMap"})
+      if(fast.GetTexture(property)!=m.GetTexture(property))throw new Exception("Lost reef texture "+m.name);
+     variants.Add(m,fast);
+    }
+    materials[i]=fast;changed=true;
+   }
+   if(changed){r.sharedMaterials=materials;count++;}
+  }
+  Debug.Log($"REEF_OPAQUE_FAST coralLit={colonies.Count} renderers={count} materials={variants.Count}");
+ }
  [MenuItem("Underwater/Quest 3/Configure Android optimization")]
  public static void Configure(){
   OceanBuild.ConfigureXR();
@@ -23,7 +72,7 @@ public class QuestReefBuild : IProcessSceneWithReport {
   PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android,ScriptingImplementation.IL2CPP);PlayerSettings.Android.targetArchitectures=AndroidArchitecture.ARM64;PlayerSettings.Android.minSdkVersion=AndroidSdkVersions.AndroidApiLevel32;PlayerSettings.Android.targetSdkVersion=AndroidSdkVersions.AndroidApiLevelAuto;
   PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android,false);PlayerSettings.SetGraphicsAPIs(BuildTarget.Android,new[]{GraphicsDeviceType.Vulkan});PlayerSettings.colorSpace=ColorSpace.Linear;
   var xr=OpenXRSettings.GetSettingsForBuildTargetGroup(BuildTargetGroup.Android);if(!xr)throw new Exception("Missing Android OpenXR settings");xr.renderMode=OpenXRSettings.RenderMode.SinglePassInstanced;var meta=xr.GetFeature<MetaQuestFeature>();if(!meta)throw new Exception("Missing Meta Quest feature");meta.enabled=true;EditorUtility.SetDirty(meta);EditorUtility.SetDirty(xr);
-  foreach(string guid in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/UnderwaterArt"})){string path=AssetDatabase.GUIDToAssetPath(guid);if(AssetImporter.GetAtPath(path) is TextureImporter imp){var platform=imp.GetPlatformTextureSettings("Android");platform.name="Android";platform.overridden=true;bool coral=path.Contains("Secale_scan")||path.Contains("LivingCoral_")||path.Contains("BrainCoral_");platform.maxTextureSize=16384;platform.format=TextureImporterFormat.Automatic;platform.textureCompression=TextureImporterCompression.Uncompressed;imp.SetPlatformTextureSettings(platform);imp.mipmapEnabled=true;imp.streamingMipmaps=!coral;imp.filterMode=FilterMode.Trilinear;imp.anisoLevel=Mathf.Max(4,imp.anisoLevel);imp.SaveAndReimport();}}
+  foreach(string guid in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/UnderwaterArt"})){string path=AssetDatabase.GUIDToAssetPath(guid);if(AssetImporter.GetAtPath(path) is TextureImporter imp){var platform=imp.GetPlatformTextureSettings("Android");platform.name="Android";platform.overridden=true;bool coral=path.Contains("Secale_scan")||path.Contains("LivingCoral_")||path.Contains("BrainCoral_");platform.maxTextureSize=2048;platform.format=TextureImporterFormat.Automatic;platform.textureCompression=TextureImporterCompression.Uncompressed;imp.SetPlatformTextureSettings(platform);imp.mipmapEnabled=true;imp.streamingMipmaps=!coral;imp.filterMode=FilterMode.Trilinear;imp.anisoLevel=Mathf.Max(4,imp.anisoLevel);imp.SaveAndReimport();}}
   AssetDatabase.SaveAssets();Debug.Log("QUEST_CONFIGURED ARM64 IL2CPP Vulkan multiview uncompressed textures");
  }
  // Static proxies follow the original mesh transform even under nonuniform parents.
@@ -226,6 +275,7 @@ public class QuestReefBuild : IProcessSceneWithReport {
   ConfigureFogLevels();
   PrepareTransparentAnimals();
   PrepareStreaming();
+
   // Serialize the fog mode in the build scene so automatic shader stripping
   // retains the native linear-fog variants used at runtime.
   var atmosphere=UnityEngine.Object.FindFirstObjectByType<ReefAtmosphere>();if(atmosphere)atmosphere.Apply(Camera.main);

@@ -82,6 +82,33 @@ public class QuestReefPerformance:MonoBehaviour {
 #endif
   yield break;
  }
+#if UNITY_ANDROID && !UNITY_EDITOR
+ // Captured on Quest 2 with Vulkan multiview. Keep the collection alive for
+ // the scene and compile during loading, before the first habitat change.
+ UnityEngine.Experimental.Rendering.GraphicsStateCollection pipelines;
+ void WarmQuestPipelines(){
+  if(SystemInfo.graphicsDeviceType!=GraphicsDeviceType.Vulkan||!SystemInfo.supportsParallelPSOCreation)return;
+  var data=Resources.Load<TextAsset>("QuestReefVulkan");
+  if(!data)return;
+  // LoadFromFile needs a filesystem path. Android APK resources are compressed.
+  string path=System.IO.Path.Combine(Application.temporaryCachePath,System.IO.Path.GetRandomFileName()+".graphicsState");
+  try{
+   float start=Time.realtimeSinceStartup;
+   System.IO.File.WriteAllBytes(path,data.bytes);
+   pipelines=new UnityEngine.Experimental.Rendering.GraphicsStateCollection();
+   if(!pipelines.LoadFromFile(path)||pipelines.totalGraphicsStateCount==0){
+    Debug.LogWarning("Quest pipeline collection unavailable. Using normal shader creation.");
+    return;
+   }
+   pipelines.WarmUp(default).Complete();
+   Debug.Log($"REEF_PIPE bundled={pipelines.completedWarmupCount}/{pipelines.totalGraphicsStateCount} ms={(Time.realtimeSinceStartup-start)*1000:F1}");
+  }catch(System.Exception error){
+   Debug.LogWarning("Quest pipeline warmup skipped: "+error.Message);
+  }finally{
+   try{System.IO.File.Delete(path);}catch(System.IO.IOException){}catch(System.UnauthorizedAccessException){}
+  }
+ }
+#endif
  void Awake(){
   // Match the baseline Quest display cadence; stereo FOV stays runtime-owned.
   Application.targetFrameRate=72;
@@ -104,10 +131,13 @@ public class QuestReefPerformance:MonoBehaviour {
    pipeline.shadowCascadeCount=1;
    pipeline.shadowDistance=33;
   }
-  view=Camera.main;if(view){view.useOcclusionCulling=false;view.allowHDR=false;view.allowMSAA=true;view.farClipPlane=Mathf.Min(view.farClipPlane,33);var optics=view.GetComponent<ReefOptics>();if(optics)optics.enabled=false;view.depthTextureMode=DepthTextureMode.None;}
+  view=Camera.main;if(view){view.useOcclusionCulling=true;view.allowHDR=false;view.allowMSAA=true;view.farClipPlane=Mathf.Min(view.farClipPlane,33);var optics=view.GetComponent<ReefOptics>();if(optics)optics.enabled=false;view.depthTextureMode=DepthTextureMode.None;}
   // Mobile material conversion is performed by QuestReefBuild, before the APK
   // is written. Do not scan thousands of renderers or swap shaders on entry.
   // Unity culls against the stereo camera frustum and far plane, including the first frame after a teleport.
+#if UNITY_ANDROID && !UNITY_EDITOR
+  WarmQuestPipelines();
+#endif
   bool measureTravel=ShouldMeasureHabitatTravel();
   bool measureBudget=ShouldMeasureBudget();
   bool measureClarity=ShouldMeasureClarity();

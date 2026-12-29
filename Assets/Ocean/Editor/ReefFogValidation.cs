@@ -77,8 +77,9 @@ public static class ReefFogValidation {
    Require(group.fadeMode==LODFadeMode.None,"active fade "+group.name);
   }
   camera.farClipPlane=33;camera.useOcclusionCulling=false;
-  RenderFade(camera,atmosphere);CaptureWorld(camera,atmosphere);
+  bool fadePassed=RenderFade(camera,atmosphere);CaptureWorld(camera,atmosphere);
   CheckCull(camera,atmosphere);
+  Require(fadePassed,"rendered monotonic fade or full opacity");
   Debug.Log("REEF_FOG_VALIDATED authored/quest/depth/rotation/far/layer limits/rendered fade; no headset FPS claim");
  }
  static void Check(Camera c,ReefAtmosphere a,string label){
@@ -86,7 +87,8 @@ public static class ReefFogValidation {
   Debug.Log($"REEF_FOG {label} far={c.farClipPlane} start={RenderSettings.fogStartDistance} end={RenderSettings.fogEndDistance}");
  }
  static void Require(bool pass,string message){if(!pass)throw new Exception("Fog validation: "+message);}
- static void RenderFade(Camera c,ReefAtmosphere a){
+ static bool RenderFade(Camera c,ReefAtmosphere a){
+  bool passed=true;
   c.layerCullDistances=new float[32];c.cullingMask=1<<31;c.transform.SetPositionAndRotation(new Vector3(800,0,800),Quaternion.identity);a.Apply(c);c.clearFlags=CameraClearFlags.SolidColor;c.backgroundColor=RenderSettings.fogColor;
   var cube=GameObject.CreatePrimitive(PrimitiveType.Cube);cube.layer=31;cube.transform.localScale=Vector3.one*2;
   var mat=new Material(UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline?ReefUrpMaterials.Lit:Shader.Find("Underwater/Quest Reef"));mat.color=Color.black;cube.GetComponent<Renderer>().sharedMaterial=mat;
@@ -100,9 +102,38 @@ public static class ReefFogValidation {
    Require(!UnityEditor.ShaderUtil.ShaderHasError(tissue.shader)&&(far-water).maxColorComponent<.005f&&(water-far).maxColorComponent<.005f,"transparent fog "+path);
   }
   cube.GetComponent<Renderer>().sharedMaterial=mat;
-  // Distance sweep: central rendered contrast must vanish before culling.
-  for(int i=0;i<=12;i++){float distance=Mathf.Lerp(start*.5f,end+2,i/12f);cube.transform.position=c.transform.position+Vector3.forward*(distance+1);cube.SetActive(false);Color background=Sample(c,rt,pixels);cube.SetActive(true);Color actual=Sample(c,rt,pixels);float delta=Mathf.Max(Mathf.Abs(actual.r-background.r),Mathf.Abs(actual.g-background.g),Mathf.Abs(actual.b-background.b));if(i==0)Require(delta>.05f,"near object is visible");Require(delta<=previous+.025f,"rendered monotonic fade");if(distance>=end)Require(delta<.015f,"rendered full opacity");previous=delta;}
-  Debug.Log($"REEF_FOG_RENDERED samples=13 start={start} end={end} finalContrast={previous}");c.targetTexture=null;RenderTexture.active=null;UnityEngine.Object.DestroyImmediate(cube);UnityEngine.Object.DestroyImmediate(mat);UnityEngine.Object.DestroyImmediate(pixels);rt.Release();UnityEngine.Object.DestroyImmediate(rt);
+  // Moving the probe changes the projected caustic pattern even before fog
+  // starts. Measure monotonic extinction with constant illumination, then
+  // repeat with the authored lighting to check near visibility and opacity.
+  var optics=Shader.GetGlobalVector("_ReefDepthOptics");
+  float Sweep(bool isolate){
+   float last=100;
+   for(int i=0;i<=12;i++){
+    float distance=Mathf.Lerp(start*.5f,end+2,i/12f);
+    cube.transform.position=c.transform.position+Vector3.forward*(distance+1);
+    cube.SetActive(false);
+    Color background=Sample(c,rt,pixels);
+    cube.SetActive(true);
+    Color actual=Sample(c,rt,pixels);
+    float delta=Mathf.Max(Mathf.Abs(actual.r-background.r),Mathf.Abs(actual.g-background.g),Mathf.Abs(actual.b-background.b));
+    if((i==0&&delta<=.05f)||(isolate&&delta>last+.025f)||(distance>=end&&delta>=.015f)||float.IsNaN(delta)){
+     passed=false;
+     Debug.LogError($"FOG_FADE_FAILED isolated={isolate} sample={i} distance={distance} previous={last} contrast={delta}");
+    }
+    Debug.Log($"FOG_PROBE isolated={isolate} sample={i} contrast={delta}");
+    last=delta;
+   }
+   return last;
+  }
+  try{
+   var constant=optics;
+   constant.w=1;
+   Shader.SetGlobalVector("_ReefDepthOptics",constant);
+   Sweep(true);
+  }finally{Shader.SetGlobalVector("_ReefDepthOptics",optics);}
+  previous=Sweep(false);
+  Debug.Log($"REEF_FOG_RENDERED samples=26 start={start} end={end} finalContrast={previous} passed={passed}");c.targetTexture=null;RenderTexture.active=null;UnityEngine.Object.DestroyImmediate(cube);UnityEngine.Object.DestroyImmediate(mat);UnityEngine.Object.DestroyImmediate(pixels);rt.Release();UnityEngine.Object.DestroyImmediate(rt);
+  return passed;
  }
  static Color Sample(Camera c,RenderTexture rt,Texture2D pixels){c.Render();RenderTexture.active=rt;pixels.ReadPixels(new Rect(0,0,64,64),0,0);pixels.Apply();return pixels.GetPixel(32,32);}
  static void CheckCull(Camera c,ReefAtmosphere a){
@@ -114,7 +145,7 @@ public static class ReefFogValidation {
    pixels.ReadPixels(new Rect(0,0,320,180),0,0);pixels.Apply();
    return pixels.GetPixels32();
   }
-  int changed=0,views=0,maxDelta=0;
+  int changed=0,views=0,maxDelta=0,edgePixels=0,edgePeak=0;
   long extraTriangles=0;int extraBoxes=0;
   var groups=UnityEngine.Object.FindObjectsByType<LODGroup>(FindObjectsSortMode.None);
   var centers=OceanWorld.Centers;
@@ -139,6 +170,8 @@ public static class ReefFogValidation {
    a.ApplyVisibility(c,depth,true);
    var limits=c.layerCullDistances;
    Require(!c.layerCullSpherical&&Mathf.Approximately(limits[8],end+3),"scenery cutoff");
+   a.CullCorals(c,false);
+   var planar=Read();
    a.CullCorals(c);
    var planes=GeometryUtility.CalculateFrustumPlanes(c);
    planes[5]=new Plane(-c.transform.forward,c.transform.position+c.transform.forward*limits[8]);
@@ -151,6 +184,11 @@ public static class ReefFogValidation {
    Require(Array.TrueForAll(a.questCorals,r=>!r.forceRenderingOff),"restore coral visibility");
    int noise=0,diff=0,peak=0;
    for(int i=0;i<after.Length;i++){
+    if(!planar[i].Equals(after[i])){
+     edgePixels++;
+     var u=planar[i];var v=after[i];
+     edgePeak=Math.Max(edgePeak,Math.Max(Math.Abs(u.r-v.r),Math.Max(Math.Abs(u.g-v.g),Math.Abs(u.b-v.b))));
+    }
     if(!control[i].Equals(before[i]))noise++;
     if(!before[i].Equals(after[i])){
      diff++;
@@ -185,6 +223,8 @@ public static class ReefFogValidation {
   UnityEngine.Object.DestroyImmediate(rt);UnityEngine.Object.DestroyImmediate(pixels);
   Debug.Log($"CORAL_PLANAR extraBoxes={extraBoxes} candidateTriangles={extraTriangles}");
   Debug.Log($"REEF_CULL views={views} changedPixels={changed} maxDelta={maxDelta}");
+  Debug.Log($"CORAL_EDGE views={views} changedPixels={edgePixels} maxDelta={edgePeak}");
+  Require(edgePeak<=2 && edgePixels*10000L<views*320*180,"coral edge plane difference exceeds tolerance");
   // Allow at most two 8-bit steps and less than 0.01% of sampled pixels.
   Require(maxDelta<=2 && changed*10000L<views*320*180,"scenery difference exceeds tolerance");
  }

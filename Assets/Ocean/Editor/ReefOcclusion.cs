@@ -12,6 +12,27 @@ public static class ReefOcclusion {
  const string AreaName = "Reef occlusion viewing volume";
  const StaticEditorFlags Mask = StaticEditorFlags.OccluderStatic | StaticEditorFlags.OccludeeStatic;
 
+ static bool Animal(Renderer r) =>
+  r.GetComponentInParent<SeaLife>(true) || r.GetComponentInParent<FishAgent>(true) ||
+  r.GetComponentInParent<FishSchool>(true) || r.GetComponentInParent<AnimalHeadCollision>(true);
+
+ // Include renderers generated during Android scene processing.
+ internal static void ConfigureQuest(UnityEngine.SceneManagement.Scene scene) {
+  int animals=0, others=0;
+  foreach(var root in scene.GetRootGameObjects()) {
+   foreach(var camera in root.GetComponentsInChildren<Camera>(true)) camera.useOcclusionCulling=true;
+   foreach(var r in root.GetComponentsInChildren<Renderer>(true)) {
+    bool animal=Animal(r);
+    r.allowOcclusionWhenDynamic=!animal;
+    if(!animal){others++;continue;}
+    var flags=GameObjectUtility.GetStaticEditorFlags(r.gameObject);
+    if((flags & Mask)!=0) GameObjectUtility.SetStaticEditorFlags(r.gameObject,flags & ~Mask);
+    animals++;
+   }
+  }
+  Debug.Log($"REEF_OCCLUSION_QUEST animalRenderersExcluded={animals} otherRenderers={others}");
+ }
+
  [MenuItem("Underwater/Occlusion/Configure and bake reef")]
  public static void Bake() {
   if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
@@ -28,13 +49,14 @@ public static class ReefOcclusion {
      n == "Reef foundation stone" || n == "Grounded gap limestone" || n.StartsWith("Continuous seabed");
     bool scenery = solid || n.StartsWith("Living coral |") || n == "Seagrass patch" ||
      n == "Broken hull plank";
-    if (renderer.GetComponentInParent<SeaLife>() || renderer is SkinnedMeshRenderer ||
-        renderer is ParticleSystemRenderer) { solid = false; scenery = false; }
+    bool animal=Animal(renderer);
+    if (animal || renderer is SkinnedMeshRenderer || !renderer.enabled || renderer.forceRenderingOff ||
+        !renderer.gameObject.activeInHierarchy || renderer is ParticleSystemRenderer) { solid = false; scenery = false; }
     var flags = GameObjectUtility.GetStaticEditorFlags(renderer.gameObject) & ~Mask;
     if (scenery) { flags |= StaticEditorFlags.OccludeeStatic; occludees++; }
     if (solid) { flags |= StaticEditorFlags.OccluderStatic; occluders++; }
     GameObjectUtility.SetStaticEditorFlags(renderer.gameObject, flags);
-    renderer.allowOcclusionWhenDynamic = true;
+    renderer.allowOcclusionWhenDynamic = !animal;
     if (n.StartsWith("Continuous seabed")) {
      if (!hasFloor) { floor = renderer.bounds; hasFloor = true; }
      else floor.Encapsulate(renderer.bounds);

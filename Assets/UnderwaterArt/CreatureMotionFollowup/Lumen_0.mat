@@ -117,8 +117,8 @@ Material:
     - _EyeGloss: 0.12
     - _FillLight: 0.4
     - _GlossMapScale: 0
-    - _Glossiness: 0
-    - _GlossyReflections: 0
+    - _Glossiness: 0.72
+    - _GlossyReflections: 1
     - _Grouper: 0
     - _Metallic: 0
     - _OcclusionStrength: 1

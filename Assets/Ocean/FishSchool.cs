@@ -19,7 +19,8 @@ public class FishSchool : MonoBehaviour {
   float dt=Mathf.Min(Time.deltaTime,.05f);
   if(Application.platform==RuntimePlatform.Android&&d){
    var viewer=d.Head?d.Head.position:d.transform.position;
-   if(!ReefSimulationRange.Contains(habitatCenter,viewer,Mathf.Max(110,simulationRadius)+habitatRadius))return;
+   // Quest clips at 33 m. Keep an extra 12 m beyond the school envelope for turns and approach.
+   if(!ReefSimulationRange.Contains(habitatCenter,viewer,45f+habitatRadius)){distantTime=0;return;}
    if(!ReefSimulationRange.Contains(habitatCenter,viewer,simulationRadius+habitatRadius)){
     distantTime=0;if(positions==null)Initialize();foreach(var member in fish)member.StepDistantIdle(dt);return;
    }
@@ -39,6 +40,9 @@ public class FishSchool : MonoBehaviour {
  }
  public void Simulate(float dt,Vector3? leftPalm,Vector3? rightPalm){using var metric=ReefWorkMetrics.Measure(ReefWorkMetrics.Work.School);
   if(positions==null)Initialize();clock+=dt;decisionTimer-=dt;bool decide=decisionTimer<=0;if(decide){decisionTimer=.1f;FlockingPasses++;}
+  var diver=Diver.Instance;
+  var head=Application.isPlaying&&diver?diver.Head:null;
+  Vector3 headPosition=head?head.position:Vector3.zero;
   Vector3 mean=Vector3.zero;for(int i=0;i<fish.Length;i++){positions[i]=fish[i].transform.position;velocities[i]=fish[i].Velocity.normalized;mean+=velocities[i];}
   mean=Vector3.ProjectOnPlane(mean,Vector3.up);if(mean.sqrMagnitude>.01f)flow=Vector3.RotateTowards(flow,mean.normalized,30*Mathf.Deg2Rad*dt,0);
   Vector3 guide=habitatCenter+new Vector3(Mathf.Sin(clock*.085f)*habitatRadius*.65f,Mathf.Sin(clock*.13f)*.25f,Mathf.Cos(clock*.085f)*habitatRadius*.65f);
@@ -52,8 +56,8 @@ public class FishSchool : MonoBehaviour {
    if(neighbours>0)neighbourSteer+=alignment/neighbours*.9f+(cohesion/neighbours-positions[i]).normalized*.25f;
    flocking[i]=neighbourSteer;}
    Vector3 steer=fish[i].transform.forward*.8f+(guide-positions[i]).normalized*.65f+flocking[i];
-   Vector3 home=habitatCenter-positions[i];if(home.magnitude>habitatRadius)steer+=home.normalized*(home.magnitude-habitatRadius)*1.3f;
-   var diver=Diver.Instance;if(Application.isPlaying&&diver&&diver.Head){Vector3 away=positions[i]-diver.Head.position;float distance=away.magnitude;bool scooping=diver.GrabRequested&&fish[i].IsGrabbable&&Mathf.Min((positions[i]-diver.RightPalm).sqrMagnitude,(positions[i]-diver.LeftPalm).sqrMagnitude)<.5f*.5f;if(distance<1.3f&&!scooping)steer+=away.normalized*(1.3f-distance)*3;}
+   Vector3 home=habitatCenter-positions[i];if(home.sqrMagnitude>habitatRadius*habitatRadius)steer+=home.normalized*(home.magnitude-habitatRadius)*1.3f;
+   if(head){Vector3 away=positions[i]-headPosition;if(away.sqrMagnitude<1.3f*1.3f){float distance=away.magnitude;bool scooping=diver.GrabRequested&&fish[i].IsGrabbable&&Mathf.Min((positions[i]-diver.RightPalm).sqrMagnitude,(positions[i]-diver.LeftPalm).sqrMagnitude)<.5f*.5f;if(!scooping)steer+=away.normalized*(1.3f-distance)*3;}}
    if(reefEncounter){
  if(Application.isPlaying&&diver&&!diver.MenuOpen){bool scoop=diver.GrabRequested&&Mathf.Min((positions[i]-diver.RightPalm).sqrMagnitude,(positions[i]-diver.LeftPalm).sqrMagnitude)<.5f*.5f;
  if(!scoop&&diver.Head&&(positions[i]-diver.Head.position).sqrMagnitude<1.1f*1.1f)Scatter(diver.Head.position);}

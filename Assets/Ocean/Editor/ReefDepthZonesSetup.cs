@@ -13,7 +13,7 @@ public static class ReefDepthZonesSetup {
   if(!material){material=new Material(shader);AssetDatabase.CreateAsset(material,materialPath);}
   var renderer=AssetDatabase.LoadAssetAtPath<UniversalRendererData>(rendererPath);
   var feature=renderer.rendererFeatures.OfType<FullScreenPassRendererFeature>().FirstOrDefault(f=>f.name=="Reef depth zones");
-  if(!feature){feature=ScriptableObject.CreateInstance<FullScreenPassRendererFeature>();feature.name="Reef depth zones";AssetDatabase.AddObjectToAsset(feature,renderer);renderer.rendererFeatures.Add(feature);}
+  if(!feature){feature=ScriptableObject.CreateInstance<ReefDepthFeature>();feature.name="Reef depth zones";AssetDatabase.AddObjectToAsset(feature,renderer);renderer.rendererFeatures.Add(feature);}
   feature.passMaterial=material;feature.fetchColorBuffer=true;feature.requirements=ScriptableRenderPassInput.Depth;
   feature.injectionPoint=FullScreenPassRendererFeature.InjectionPoint.BeforeRenderingTransparents;feature.SetActive(true);feature.Create();
   EditorUtility.SetDirty(feature);EditorUtility.SetDirty(renderer);renderer.SetDirty();AssetDatabase.SaveAssets();

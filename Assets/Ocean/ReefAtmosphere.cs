@@ -113,7 +113,12 @@ namespace Underwater {
    return -(row.x*p.x+row.y*p.y+row.z*p.z+row.w)
     -weights.x*e.x-weights.y*e.y-weights.z*e.z;
   }
-  public void CullCorals(Camera camera){
+  // The nearest point on the fixed world box gives the tightest separating
+  // plane for open water. Never apply this to the camera's layer cutoff.
+  static bool BeyondWater(in Bounds bounds,Vector3 eye,float radiusSquared){
+   return bounds.SqrDistance(eye)>radiusSquared;
+  }
+  public void CullCorals(Camera camera,bool edgePlanes=true){
    if(questCorals==null||questCorals.Length==0)return;
    if(coralBounds==null){
     if(!camera)return;
@@ -122,15 +127,34 @@ namespace Underwater {
     for(int i=0;i<questCorals.Length;i++)if(questCorals[i])coralBounds[i]=questCorals[i].bounds;
    }
    bool active=camera!=null,stereo=active&&camera.stereoEnabled;
-   Vector4 left=stereo?camera.GetStereoViewMatrix(Camera.StereoscopicEye.Left).GetRow(2):
-    active?camera.worldToCameraMatrix.GetRow(2):default;
-   Vector4 right=stereo?camera.GetStereoViewMatrix(Camera.StereoscopicEye.Right).GetRow(2):left;
+   var view=stereo?camera.GetStereoViewMatrix(Camera.StereoscopicEye.Left):
+    active?camera.worldToCameraMatrix:Matrix4x4.identity;
+   var other=stereo?camera.GetStereoViewMatrix(Camera.StereoscopicEye.Right):view;
+   Vector4 left=view.GetRow(2),right=other.GetRow(2);
    float limit=RenderSettings.fogEndDistance+1f;
+   bool water=active&&edgePlanes&&!camera.orthographic&&RenderSettings.fog&&
+    Mathf.Approximately(Shader.GetGlobalVector("_ReefVisibility").y,RenderSettings.fogEndDistance);
+   Vector3 eye=water?view.inverse.MultiplyPoint3x4(Vector3.zero):default;
+   // Depth Zones returns only open water from 96% onward. Keep the full
+   // metre of tracking margin and the stereo separation allowance.
+   float radius=RenderSettings.fogEndDistance*.96f+1f;
+   float halfSeparation=0;
+   if(water&&stereo){
+    var delta=other.inverse.MultiplyPoint3x4(Vector3.zero)-eye;
+    // Inflate every plane by half the eye separation, including canted displays.
+    halfSeparation=delta.magnitude*.5f;
+    eye+=delta*.5f;radius+=halfSeparation;
+   }
+   // A point in the padded water sphere is at most radius + halfSeparation
+   // from either eye. If this fits, the two depth tests cannot reject more.
+   bool radialOnly=water&&radius+halfSeparation<=limit;
+   float radiusSquared=radius*radius;
    var leftWeights=AxisWeights(left);
    var rightWeights=AxisWeights(right);
    bool distinct=stereo&&!left.Equals(right);
    for(int i=0;i<hidden.Length;i++){
-    bool skip=active&&NearestDepth(left,leftWeights,coralBounds[i])>limit&&(!distinct||NearestDepth(right,rightWeights,coralBounds[i])>limit);
+    bool skip=active&&!radialOnly&&NearestDepth(left,leftWeights,coralBounds[i])>limit&&(!distinct||NearestDepth(right,rightWeights,coralBounds[i])>limit);
+    if(water&&!skip)skip=BeyondWater(coralBounds[i],eye,radiusSquared);
     if(skip==hidden[i])continue;
     var r=questCorals[i];
     if(!r||skip&&r.forceRenderingOff)continue;

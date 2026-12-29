@@ -9,9 +9,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b00045f12942b46c698459096c89274e, type: 3}
+  m_Script: {fileID: 11500000, guid: dfe9c46ffcbf4f438a94ab79d5840fb1, type: 3}
   m_Name: Reef depth zones
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.FullScreenPassRendererFeature
+  m_EditorClassIdentifier: Assembly-CSharp::Underwater.ReefDepthFeature
   m_Active: 1
   injectionPoint: 450
   fetchColorBuffer: 1
