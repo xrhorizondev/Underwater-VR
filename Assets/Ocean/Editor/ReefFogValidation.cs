@@ -231,6 +231,11 @@ public static class ReefFogValidation {
  static void CaptureWorld(Camera c,ReefAtmosphere a){
   c.cullingMask=-1;var rt=new RenderTexture(640,360,24);var image=new Texture2D(640,360,TextureFormat.RGB24,false);c.targetTexture=rt;c.aspect=640f/360;
   System.IO.Directory.CreateDirectory("Renders/Fog");
+  var shallow=OceanWorld.Centers[0];
+  c.transform.SetPositionAndRotation(new Vector3(shallow.x,0,shallow.z),Quaternion.Euler(-90,0,0));
+  a.Apply(c);c.Render();RenderTexture.active=rt;
+  image.ReadPixels(new Rect(0,0,640,360),0,0);image.Apply();
+  System.IO.File.WriteAllBytes("Renders/Fog/SurfaceUp.png",image.EncodeToPNG());
   for(int i=0;i<OceanWorld.Centers.Length;i++){var center=OceanWorld.Centers[i];c.transform.position=center+new Vector3(0,2,-5);c.transform.LookAt(center+new Vector3(0,1,15));a.Apply(c);c.Render();RenderTexture.active=rt;image.ReadPixels(new Rect(0,0,640,360),0,0);image.Apply();System.IO.File.WriteAllBytes($"Renders/Fog/Habitat{i}.png",image.EncodeToPNG());}
   c.targetTexture=null;RenderTexture.active=null;rt.Release();UnityEngine.Object.DestroyImmediate(rt);UnityEngine.Object.DestroyImmediate(image);
  }

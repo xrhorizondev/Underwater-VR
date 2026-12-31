@@ -101,18 +101,23 @@ Shader "Underwater/Depth Zones" {
     #if !UNITY_REVERSED_Z
      background=raw>=.999999;
     #endif
-    if(background||distant>0){
-     float3 ray=direction;
-     // Continue the fixed Y=8 plane in the background beyond the camera far plane.
-     // Its UVs use the world-space surface intersection, never screen coordinates.
-     if(ray.y>.05&&origin.y<8){
-      float3 hit=origin+ray*((8-origin.y)/ray.y);
-      float ripple=ReefMovingRipples(hit.xz);
-      float fade=smoothstep(.05,.5,ray.y)*exp(-max(0,8-origin.y)*.035);
-      target+=float3(.012,.04,.05)*(ripple-.72)*fade*distant;
+    // Continue the Y=8 surface through the fog and past the far clip.
+    // Only fully exposed water gets the full highlight over nearby geometry.
+    float3 glint=0;
+    if(direction.y>.08 && origin.y<8 && daylight>0){
+     float pathToSea=(8-origin.y)/direction.y;
+     float exposed=background?1:max(distant,smoothstep(-.03,0,distanceToPoint-pathToSea));
+     if(exposed>0){
+      float2 hit=origin.xz+direction.xz*pathToSea;
+      float2 uv,other;
+      ReefRippleCoordinates(hit*1.2,uv,other);
+      float lod=clamp(log2(max(1,pathToSea*.38)),.5,4);
+      half crest=SAMPLE_TEXTURE2D_LOD(_ReefCaustics,sampler_LinearRepeat,uv,lod).r;
+      float fade=exposed*daylight*smoothstep(.08,.55,direction.y)*exp(-pathToSea*.026);
+      glint=float3(.38,.43,.36)*smoothstep(.055,.48,crest)*fade*(.65+.65*towardSun);
      }
-     if(background||distant>=1)return half4(max(0,target),source.a);
     }
+    if(background||distant>=1)return half4(max(0,target+glint),source.a);
     #if defined(SHADER_API_MOBILE)
     float oldFog,radialFog,travel,clarity;
     ReefFogWeights(eyeDepth,distanceToPoint,distant,oldFog,radialFog,travel,clarity);
@@ -128,7 +133,7 @@ Shader "Underwater/Depth Zones" {
     float3 absorption=lerp(float3(.19,.028,.015),float3(.045,.008,.005),clarity);
     absorption.r+=_ReefDepthOptics.x;
     float3 transmission=exp2(-path*absorption);
-    float3 detail=max(0,source.rgb-_ReefWaterColor.rgb*oldFog)*remaining*light*transmission;
+    float3 detail=max(0,source.rgb-_ReefWaterColor.rgb*oldFog)*remaining*light*transmission+glint;
     // Short paths scatter green-blue light before the distant blue dominates.
     float scatterPath=(1-radialFog)*smoothstep(.65,5.5,distanceToPoint);
     float shallows=daylight*scatterPath;
